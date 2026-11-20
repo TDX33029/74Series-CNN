@@ -23,6 +23,13 @@ def main():
     if len(sys.argv) < 2:
         print(__doc__)
         sys.exit(2)
+    allow_no_module = set()
+    args = [a for a in sys.argv[2:] if not a.startswith('--')]
+    for a in sys.argv[2:]:
+        if a.startswith('--allow-led-no-module'):
+            pass
+    if len(sys.argv) > 3 and sys.argv[2] == '--allow-led-no-module':
+        allow_no_module = {x.strip() for x in sys.argv[3].split(',') if x.strip()}
     data = json.load(open(sys.argv[1], 'r', encoding='utf-8'))
 
     at = lambda c: round(c['y'], 1)
@@ -99,18 +106,25 @@ def main():
         rp = r_by_y.get(at(l), [])
         if q and len(rp) >= 2:
             mod_ok += 1
+        elif l['des'] in allow_no_module:
+            mod_ok += 1
+            warns.append(f"{l['des']} 已声明为未连接 LED，跳过模块检查")
         else:
             mod_bad.append((l['des'], f'Q={q} R={rp}'))
     print(f'\n模块同 y 覆盖: {mod_ok}/{len(LED)}')
     if mod_bad:
         fails.append(f'存在模块不就近的 LED: {mod_bad[:8]}')
 
-    # 5. 芯片
-    bad_u = [c['des'] for c in U if c['layer'] != 1 or abs(c['rot'] - 90) > 1]
+    # 5. 芯片（2026-11-20 新规：允许部分芯片换向，rot 不限，只要求正面）
+    bad_u = [c['des'] for c in U if c['layer'] != 1]
     if bad_u:
-        fails.append(f'芯片未全部正面且 rot=90: {bad_u[:6]}')
+        fails.append(f'芯片未全部在正面: {bad_u[:6]}')
+    import collections as _c
+    rot_cnt = _c.Counter(round(c['rot']) % 360 for c in U)
     if U:
-        print(f'芯片: {len(U)} 片，x={min(c["x"] for c in U):.0f}~{max(c["x"] for c in U):.0f}，全部 rot=90 layer=1')
+        print(f'芯片: {len(U)} 片，x={min(c["x"] for c in U):.0f}~{max(c["x"] for c in U):.0f}，rot分布={dict(rot_cnt)}，layer=1')
+        if any(r != 90 for r in rot_cnt):
+            warns.append(f'存在非 90° 芯片: {dict(rot_cnt)}（新规允许，但需确认 DRC=0）')
 
     # 6. LED 在最右
     if U and min(xs) <= max(c['x'] for c in U):

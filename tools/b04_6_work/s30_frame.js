@@ -1,0 +1,10 @@
+const TARGET='8895b32d49c2124b';
+const doc = await eda.dmt_SelectControl.getCurrentDocumentInfo();
+if (doc.uuid !== TARGET) return 'ABORT wrong doc '+doc.uuid;
+const pls = await eda.pcb_PrimitivePolyline.getAll();
+const polys = pls.map(p=>({id:p.getState_PrimitiveId(),layer:p.getState_Layer(),polygon:p.polygon}));
+const comps = await eda.pcb_PrimitiveComponent.getAll();
+const j = comps.find(k=>k.getState_Designator()==='J20306');
+const r = await eda.pcb_Drc.check(true,false,true);
+const arr=Array.isArray(r)?r:[];
+return JSON.stringify({polys, j:{x:j.getState_X(),y:j.getState_Y(),rot:j.getState_Rotation(),layer:j.getState_Layer()}, drc:arr.map(c=>({name:c.name,n:(c.list||[]).reduce((s,sub)=>s+((sub.list&&sub.list.length)||0),0)}))});
