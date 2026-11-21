@@ -1,0 +1,41 @@
+[2026-11-21T16:28:49] === B08-4 单板应用开始, 申请EDA写锁(全程独占) ===
+[2026-11-21T16:28:49] 写锁已获取(全程持有)
+[2026-11-21T16:28:49] ===== 开始 B08-4_FC1 uuid=bee5fd029b4385d7 =====
+[2026-11-21T16:28:49] health 尝试1: OK
+[2026-11-21T16:28:49] B08-4_FC1 health: PASS
+[2026-11-21T16:28:52] openDocument 尝试1: OK
+[2026-11-21T16:28:52] B08-4_FC1 openDocument/uuid: PASS {"expect":"bee5fd029b4385d7","current":"bee5fd029b4385d7","docType":3,"uuidMatch":true,"error":null}
+[2026-11-21T16:28:52] B08-4_FC1 before复用原始基线(不覆盖): comps=114
+[2026-11-21T16:28:57] B08-4_FC1 apply_xy 尝试1 rc=0 :: applied=113 missing=[] saved=True
+[2026-11-21T16:28:57] B08-4_FC1 apply_xy: PASS
+[2026-11-21T16:29:01] B08-4_FC1 重导出after 尝试1 rc=0 :: OK D:\Document\tempPrj\74Series-CNN\tools\B08_batch\applied\B08-4_FC1_after.json: comps=114 pads=764 outline=1
+[2026-11-21T16:29:01] B08-4_FC1 after重导出: PASS
+[2026-11-21T16:29:01] B08-4_FC1 verify_led_layout 尝试1 rc=0 :: LED��=21 x��={3846: 21} �ھ�ֲ�={192.0: 2, 122.0: 18} y��Χ[-3140,-560]
+  ��Դ��(1��): ['LEDP1']
+  ��Դ�������� OK y=[-3140]
+Q:20��(ÿ�ź�LED��1ͬy;����0)=OK; R:40��(ÿ�ź�LED��2ͬy;����0)=OK
+  ÿ����Դ�ƶ���ͬy RP OK
+�̶�����(���/J): OK
+����: PASS �� LED/Q/R/RP����ȫ�����Ϲ淶
+[2026-11-21T16:29:01] B08-4_FC1 verify_led_layout: PASS
+[2026-11-21T16:29:01] B08-4_FC1 strict_check_all 尝试1 rc=0 :: [ͬ���϶] gap<6.0mil(�ο���,�滮��>=10mil): 0 ��
+[Խ��] y����-1 x[0,3937] y[-3228,0]: 0 �� (J����)
+[����] ͬ���ص�>4mil^2: 0 ��
+[���TH-SMD] xy���ؼ�϶<25.0mil: 34 ��, ��ʵ�ص�(gap<0): 0 �� (����ʵ�ص���FAIL;�ӽ���gap>=0�����ο�,ԭ����ܴ�����DRC=0)
+   U9142<->R8023 gap=11.6
+   U9142<->R8039 gap=11.6
+   U9004<->R8049 gap=11.7
+   U9004<->R8059 gap=11.7
+   U9006<->R8037 gap=11.8
+   U9004<->R8055 gap=12.0
+   U9004<->R80
+[2026-11-21T16:29:01] B08-4_FC1 strict_check_all: PASS
+[2026-11-21T16:29:03] B08-4_FC1 DRC 尝试1 rc=0 :: DRC ���:
+  Connection Error: 736
+
+PASS: ������ Connection Error��δ���ߣ���������
+[2026-11-21T16:29:03] B08-4_FC1 真DRC Clearance=0 pass=True
+[2026-11-21T16:29:03] B08-4_FC1 固定对象核对: PASS
+[2026-11-21T16:29:03] ===== B08-4_FC1 全部PASS =====
+[2026-11-21T16:29:03] 写锁已释放
+[2026-11-21T16:29:03] === 汇总写入 apply_b06_b07_5boards_summary.json; stopped=False ===

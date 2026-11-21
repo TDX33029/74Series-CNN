@@ -1,0 +1,65 @@
+# B04-1_CONV1 模拟摆放仿真报告
+
+芯片数: 33 ; 板框 x[0,3937] y[-3228,0]
+
+## 1. 约束矩形(焊盘外沿×本体长)重叠  [必须=0]
+  OVERLAP U14002 <-> U14003 面积=287222
+  OVERLAP U14007 <-> U7091 面积=275017
+  OVERLAP U14008 <-> U7115 面积=214494
+  OVERLAP U7092 <-> U7096 面积=266742
+  OVERLAP U7092 <-> U7097 面积=11844
+  OVERLAP U7095 <-> U7096 面积=11989
+  OVERLAP U7100 <-> U7102 面积=2946
+  OVERLAP U7102 <-> U7107 面积=275017
+  OVERLAP U7105 <-> U7106 面积=139293
+  OVERLAP U7106 <-> U7109 面积=102884
+  OVERLAP U7113 <-> U7114 面积=40131
+  结果: 11 处重叠 FAIL
+
+## 2. 焊盘外沿间隙 <6mil  [DRC 必须=0]
+  TOO CLOSE U14002 <-> U14003 gap=0.0mil
+  TOO CLOSE U14007 <-> U7091 gap=0.0mil
+  TOO CLOSE U14008 <-> U7115 gap=0.0mil
+  TOO CLOSE U7092 <-> U7096 gap=0.0mil
+  TOO CLOSE U7092 <-> U7097 gap=0.0mil
+  TOO CLOSE U7095 <-> U7096 gap=0.0mil
+  TOO CLOSE U7102 <-> U7107 gap=0.0mil
+  TOO CLOSE U7105 <-> U7106 gap=0.0mil
+  TOO CLOSE U7106 <-> U7109 gap=0.0mil
+  TOO CLOSE U7113 <-> U7114 gap=0.0mil
+  结果: 10 处焊盘间隙违规 FAIL
+
+## 3. 塑料本体(Body)重叠  [必须=0]
+  BODY OVERLAP U14002 <-> U14003 面积=191104
+  BODY OVERLAP U14007 <-> U7091 面积=178002
+  BODY OVERLAP U14008 <-> U7115 面积=138829
+  BODY OVERLAP U7092 <-> U7096 面积=188046
+  BODY OVERLAP U7092 <-> U7097 面积=8350
+  BODY OVERLAP U7095 <-> U7096 面积=8452
+  BODY OVERLAP U7100 <-> U7102 面积=1907
+  BODY OVERLAP U7102 <-> U7107 面积=178002
+  BODY OVERLAP U7105 <-> U7106 面积=98198
+  BODY OVERLAP U7106 <-> U7109 面积=72531
+  BODY OVERLAP U7113 <-> U7114 面积=27263
+  结果: 11 处本体重叠 FAIL
+
+## 4. 板框越界  [必须=0]
+  结果: 0 处越界 PASS
+
+## 5. 排针J / LED 避让 (焊盘外沿间隙>=6mil)
+  结果: 0 处冲突 PASS
+
+## 6. 丝印外框重叠统计 (仅提示, 不影响电气/物理)
+  丝印重叠对数: 38 （原布局为 43 对）
+    U14002<->U14003: 315548 mil^2
+    U7092<->U7096: 284777 mil^2
+    U7102<->U7107: 284050 mil^2
+    U14007<->U7091: 284050 mil^2
+    U14008<->U7115: 220342 mil^2
+    U7105<->U7106: 151941 mil^2
+    U7106<->U7109: 113994 mil^2
+    U7113<->U7114: 46855 mil^2
+    U7095<->U7096: 19258 mil^2
+    U7092<->U7097: 19106 mil^2
+
+## 结论: FAIL（需修复上面 FAIL 项）

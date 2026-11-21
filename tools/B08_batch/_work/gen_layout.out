@@ -1,0 +1,37 @@
+wrote tools/B08_batch/plans/B08-6_FC1/layout.json entries= 100
+
+--- U 列分配 ---
+ x=375.0: U16021(y=-450.0) ↓ U16020(y=-1221.84) ↓ U9134(y=-2131.51)
+ x=770.0: U9002(y=-450.0) ↓ U9003(y=-1326.2) ↓ U9019(y=-2212.25)
+ x=1184.3: U9020(y=-450.0) ↓ U9027(y=-1253.34) ↓ U9023(y=-2056.68)
+ x=1592.3: U9024(y=-450.0) ↓ U9031(y=-1241.53) ↓ U9111(y=-2044.87)
+ x=1989.3: U9115(y=-450.0) ↓ U9116(y=-1265.15) ↓ U9112(y=-2080.3)
+ x=2400.0: U9028(y=-450.0) ↓ U9032(y=-1253.34) ↓ U9144(y=-2139.39)
+
+--- LED 分组 ---
+   -560.0 数据 LED_W_ADDR8              Q=Q8029    R+VLED=R8053    Rsig=R8054
+   -682.0 数据 LED_W_ADDR10             Q=Q8025    R+VLED=R8045    Rsig=R8046
+   -804.0 数据 LED_W_ADDR11             Q=Q8026    R+VLED=R8047    Rsig=R8048
+   -926.0 数据 LED_W_ADDR12             Q=Q8027    R+VLED=R8049    Rsig=R8050
+  -1048.0 数据 LED_W_ADDR13             Q=Q8028    R+VLED=R8051    Rsig=R8052
+  -1170.0 数据 LED_FC1_ACC17            Q=Q8010    R+VLED=R8019    Rsig=R8020
+  -1292.0 数据 LED_FC1_ACC18            Q=Q8011    R+VLED=R8021    Rsig=R8022
+  -1414.0 数据 LED_NEURON31_LO_N        Q=Q8012    R+VLED=R8023    Rsig=R1
+  -1536.0 数据 LED_NEURON_PE_N          Q=Q8024    R+VLED=R8043    Rsig=R8044
+  -1658.0 数据 LED_INDEX31_HI_N         Q=Q8013    R+VLED=R8024    Rsig=R2
+  -1780.0 数据 LED_MEM_STAT_ACK         Q=Q8018    R+VLED=R8031    Rsig=R8032
+  -1972.0 控制 LED_ADD_SEL0             Q=Q8022    R+VLED=R8039    Rsig=R8040
+  -2094.0 控制 LED_ADD_SEL1             Q=Q8023    R+VLED=R8041    Rsig=R8042
+  -2216.0 控制 LED_CNT_RESET_N          Q=Q8015    R+VLED=R8026    Rsig=R4
+  -2338.0 控制 LED_FC1_REQ_START        Q=Q8020    R+VLED=R8035    Rsig=R8036
+  -2460.0 控制 LED_FC1_REQ_QSTB         Q=Q8019    R+VLED=R8033    Rsig=R8034
+  -2582.0 控制 LED_FC1_REQ_DONE         Q=Q8014    R+VLED=R8025    Rsig=R3
+  -2704.0 控制 LED_FC1_REQ_BUSY         Q=Q8017    R+VLED=R8029    Rsig=R8030
+  -2826.0 控制 LED_FC1_BUSY_N           Q=Q8021    R+VLED=R8037    Rsig=R8038
+  -2948.0 控制 LED_RQ_BUSY1             Q=Q8016    R+VLED=R8027    Rsig=R8028
+  -3140.0 电源 LEDP1                    Q=-RP1-    R+VLED=-        Rsig=-
+
+--- 关键几何 ---
+U x范围 375.0 2400.0
+U 最大焊盘外沿y(相对中心) 486.0
+LED y范围 -3140.0 -560.0

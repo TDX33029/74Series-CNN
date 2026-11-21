@@ -1,0 +1,1 @@
+let info=null,err=null;try{info=await eda.dmt_SelectControl.getCurrentDocumentInfo();}catch(e){err=String(e);}return JSON.stringify({edaConnected:(err===null&&!!info),info:info?{uuid:info.uuid,documentType:info.documentType}:null,error:err});

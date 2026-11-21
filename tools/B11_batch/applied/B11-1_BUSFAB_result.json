@@ -1,0 +1,110 @@
+{
+ "board": "B11-1_BUSFAB",
+ "uuid": "5f343c18d39c83a3",
+ "steps": {
+  "health": {
+   "ok": true,
+   "info": {
+    "service": "easyeda-bridge",
+    "status": "ok",
+    "edaConnected": true,
+    "edaWindowCount": 1,
+    "activeWindowId": "c381b89b-dbbc-4a18-bc36-3d80563a365a",
+    "pendingRequests": 0,
+    "timestamp": 1795246450258
+   }
+  },
+  "lock": {
+   "ok": true
+  },
+  "open_uuid": {
+   "ok": true,
+   "info": {
+    "ok": true,
+    "uuid": "5f343c18d39c83a3",
+    "docType": 3,
+    "projectUuid": "86c1d8c59be2462ebb49fab075a5c297"
+   }
+  },
+  "before": {
+   "ok": true,
+   "info": {
+    "comps": 94,
+    "pads": 444,
+    "outline": 1,
+    "path": "D:\\Document\\tempPrj\\74Series-CNN\\tools\\B11_batch\\applied\\B11-1_BUSFAB_before.json"
+   },
+   "path": "D:\\Document\\tempPrj\\74Series-CNN\\tools\\B11_batch\\applied\\B11-1_BUSFAB_before.json"
+  },
+  "apply": {
+   "ok": true,
+   "info": {
+    "rc": 0,
+    "applied": 93,
+    "missing": [],
+    "saved": true,
+    "verify_n": 93,
+    "out": "applied=93 missing=[] saved=True"
+   }
+  },
+  "after": {
+   "ok": true,
+   "info": {
+    "comps": 94,
+    "pads": 444,
+    "outline": 1,
+    "path": "D:\\Document\\tempPrj\\74Series-CNN\\tools\\B11_batch\\applied\\B11-1_BUSFAB_after.json"
+   },
+   "path": "D:\\Document\\tempPrj\\74Series-CNN\\tools\\B11_batch\\applied\\B11-1_BUSFAB_after.json"
+  },
+  "readback": {
+   "ok": true,
+   "bad": []
+  },
+  "verify_led": {
+   "rc": 0,
+   "out": "LED数=21 x列={3846: 21} 节距分布={192.0: 2, 122.0: 18} y范围[-3140,-560]\n  电源灯(1个): ['LEDP1']\n  电源灯在最下 OK y=[-3140]\nQ:20个(每信号LED≥1同y;冗余0)=OK; R:40个(每信号LED≥2同y;冗余0)=OK\n  每个电源灯都有同y RP OK\n固定对象(板框/J): OK\n结论: PASS — LED/Q/R/RP布局全部符合规范"
+  },
+  "strict": {
+   "rc": 0,
+   "out": "[同层间隙] gap<6.0mil(参考线,规划宜>=10mil): 0 对\n[越界] y符号-1 x[0,3937] y[-3228,0]: 0 处 (J豁免)\n[本体] 同层重叠>4mil^2: 0 对\n[异层TH-SMD] xy外沿间隙<25.0mil: 0 对, 真实重叠(gap<0): 0 对 (仅真实重叠判FAIL;接近项gap>=0仅供参考,原板可能存在且DRC=0)\n结论: PASS — 全部合规(y符号-1)"
+  },
+  "drc": {
+   "ok": true,
+   "info": {
+    "rc": 0,
+    "clearance": 0,
+    "cats": {
+     "Connection Error": 421
+    }
+   },
+   "output": "DRC 结果:\n  Connection Error: 421\n\nPASS: 仅存在 Connection Error（未连线，正常）。"
+  },
+  "fixed": {
+   "ok": true,
+   "errs": [],
+   "snapshot": {
+    "outline_polygons": [
+     [
+      "R",
+      0,
+      0,
+      3937.0079,
+      3228.3465,
+      0,
+      0
+     ]
+    ],
+    "J": {
+     "J21001": {
+      "x": 95,
+      "y": -1620,
+      "rot": 90,
+      "layer": 1
+     }
+    }
+   }
+  }
+ },
+ "final": "PASS"
+}

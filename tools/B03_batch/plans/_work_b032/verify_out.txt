@@ -1,0 +1,39 @@
+=== 1. outline polygon ===
+board : [{"id": "56de8651037f69f0", "layer": 11, "polygon": ["R", 0, 0, 3937.0079, 3228.3465, 0, 0]}]
+dump  : [{"id": "56de8651037f69f0", "layer": 11, "polygon": ["R", 0, 0, 3937.0079, 3228.3465, 0, 0]}]
+SAME  : True
+
+=== 2. fixed objects: 83 ===
+fixed objects compared: 83  changed: 0
+
+=== 3. counts by type ===
+board : {'J': 1, 'LED': 21, 'Q': 20, 'R': 40, 'RP': 1, 'U': 9}
+dump  : {'J': 1, 'LED': 21, 'Q': 20, 'R': 40, 'RP': 1, 'U': 9}
+
+=== 4. per-column adjacent body gaps ===
+col x=570 : U4009@-733.35 U4017@-2200.04
+   U4009 <-> U4017 : L=1456.7/1456.7 gap=10.00 mil
+col x=1265 : U4011@-733.35 U4014@-2200.04
+   U4011 <-> U4014 : L=1456.7/1456.7 gap=10.00 mil
+col x=1960 : U4010@-733.35 U4016@-2200.04
+   U4010 <-> U4016 : L=1456.7/1456.7 gap=10.00 mil
+col x=2655 : U4018@-2062.29
+col x=2710 : U4049@-646.46
+col x=3200 : U4031@-1582.49
+gaps min=10.00 max=10.00 ; zero-touch count=0
+
+=== 5. layer / backside SMD band ===
+U layers: {1}
+Q   n=20 x=[3565] y=[-2964,-586] layers={2}
+R   n=40 x=[3410, 3475] y=[-2964,-586] layers={2}
+RP  n= 1 x=[3565] y=[-3146,-3146] layers={2}
+rightmost U pad outer x = 3385.95 (U4031); R band x=3410 -> clearance 24.05 mil
+U bodies fully on front layer (1); backside band is layer 2 -> no same-layer overlap
+
+=== 6. column order vs ideal-y ===
+col x=570 order=['U4009', 'U4017'] ideals=[-2024, -2066] sorted_OK=True
+col x=1265 order=['U4011', 'U4014'] ideals=[-2020, -2066] sorted_OK=True
+col x=1960 order=['U4010', 'U4016'] ideals=[-2024, -2062] sorted_OK=True
+col x=2655 order=['U4018'] ideals=[-2062] sorted_OK=True
+col x=2710 order=['U4049'] ideals=[-646] sorted_OK=True
+col x=3200 order=['U4031'] ideals=[-1582] sorted_OK=True

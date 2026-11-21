@@ -1,0 +1,178 @@
+[2026-11-21T15:54:29] === B06/B07 5板应用开始, 申请EDA写锁(全程独占) ===
+[2026-11-21T15:54:29] 写锁已获取(全程持有)
+[2026-11-21T15:54:29] ===== 开始 B06-1_CONV2 uuid=1065a48992fe514e =====
+[2026-11-21T15:54:29] health 尝试1: OK
+[2026-11-21T15:54:29] B06-1_CONV2 health: PASS
+[2026-11-21T15:54:31] openDocument 尝试1: FAIL err=bridge error: {'success': False, 'error': 'EDA window "e9a8d534-132a-4a91-b758-68c5b06e856f" disconnected'}
+[2026-11-21T15:54:45] openDocument 尝试2: OK
+[2026-11-21T15:54:45] B06-1_CONV2 openDocument/uuid: PASS {"expect":"1065a48992fe514e","current":"1065a48992fe514e","docType":3,"uuidMatch":true,"error":null}
+[2026-11-21T15:54:46] B06-1_CONV2 备份before 尝试1 rc=0 :: OK D:\Document\tempPrj\74Series-CNN\tools\B06_batch\applied\B06-1_CONV2_before.json: comps=109 pads=724 outline=1
+[2026-11-21T15:54:46] B06-1_CONV2 before备份: PASS
+[2026-11-21T15:54:48] B06-1_CONV2 apply_xy 尝试1 rc=1 :: ERROR: bridge error: {'success': False, 'error': 'EDA window "090251fa-d5ee-4705-a2be-97bc3f48425e" disconnected'}
+[2026-11-21T15:55:03] B06-1_CONV2 apply_xy 尝试2 rc=0 :: applied=108 missing=[] saved=True
+[2026-11-21T15:55:03] B06-1_CONV2 apply_xy: PASS
+[2026-11-21T15:55:05] B06-1_CONV2 重导出after 尝试1 rc=0 :: OK D:\Document\tempPrj\74Series-CNN\tools\B06_batch\applied\B06-1_CONV2_after.json: comps=109 pads=724 outline=1
+[2026-11-21T15:55:05] B06-1_CONV2 after重导出: PASS
+[2026-11-21T15:55:05] B06-1_CONV2 verify_led_layout 尝试1 rc=0 :: LED��=21 x��={3846: 21} �ھ�ֲ�={192.0: 2, 122.0: 18} y��Χ[-3140,-560]
+  ��Դ��(1��): ['LEDP1']
+  ��Դ�������� OK y=[-3140]
+Q:20��(ÿ�ź�LED��1ͬy;����0)=OK; R:40��(ÿ�ź�LED��2ͬy;����0)=OK
+  ÿ����Դ�ƶ���ͬy RP OK
+�̶�����(���/J): OK
+����: PASS �� LED/Q/R/RP����ȫ�����Ϲ淶
+[2026-11-21T15:55:05] B06-1_CONV2 verify_led_layout: PASS
+[2026-11-21T15:55:05] B06-1_CONV2 strict_check_all 尝试1 rc=0 :: [ͬ���϶] gap<6.0mil(�ο���,�滮��>=10mil): 0 ��
+[Խ��] y����-1 x[0,3937] y[-3228,0]: 0 �� (J����)
+[����] ͬ���ص�>4mil^2: 0 ��
+[���TH-SMD] xy���ؼ�϶<25.0mil: 29 ��, ��ʵ�ص�(gap<0): 0 �� (����ʵ�ص���FAIL;�ӽ���gap>=0�����ο�,ԭ����ܴ�����DRC=0)
+   U8093<->R31085 gap=14.4
+   U8187<->R1 gap=14.4
+   U8187<->R31076 gap=14.4
+   U8093<->R31101 gap=14.4
+   U8091<->R31091 gap=14.4
+   U8091<->R31109 gap=14.4
+   U8098<->R
+[2026-11-21T15:55:05] B06-1_CONV2 strict_check_all: PASS
+[2026-11-21T15:55:06] B06-1_CONV2 DRC 尝试1 rc=1 :: ERROR: bridge error: {'success': False, 'error': 'EDA window "da57436c-2ef0-4830-bded-4fc34702a49d" disconnected'}
+[2026-11-21T15:55:19] B06-1_CONV2 DRC 尝试2 rc=0 :: DRC ���:
+  Connection Error: 716
+
+PASS: ������ Connection Error��δ���ߣ���������
+[2026-11-21T15:55:19] B06-1_CONV2 真DRC Clearance=0 pass=True
+[2026-11-21T15:55:19] B06-1_CONV2 固定对象核对: PASS
+[2026-11-21T15:55:19] ===== B06-1_CONV2 全部PASS =====
+[2026-11-21T15:55:19] ===== 开始 B06-2_CONV2 uuid=b4821cc3c9ac1c41 =====
+[2026-11-21T15:55:19] health 尝试1: OK
+[2026-11-21T15:55:19] B06-2_CONV2 health: PASS
+[2026-11-21T15:55:22] openDocument 尝试1: OK
+[2026-11-21T15:55:22] B06-2_CONV2 openDocument/uuid: PASS {"expect":"b4821cc3c9ac1c41","current":"b4821cc3c9ac1c41","docType":3,"uuidMatch":true,"error":null}
+[2026-11-21T15:55:22] B06-2_CONV2 备份before 尝试1 rc=0 :: OK D:\Document\tempPrj\74Series-CNN\tools\B06_batch\applied\B06-2_CONV2_before.json: comps=108 pads=718 outline=1
+[2026-11-21T15:55:22] B06-2_CONV2 before备份: PASS
+[2026-11-21T15:55:23] B06-2_CONV2 apply_xy 尝试1 rc=1 :: ERROR: bridge error: {'success': False, 'error': 'EDA window "7a0a1034-f943-4e41-9096-e5739e19a0d3" disconnected'}
+[2026-11-21T15:55:38] B06-2_CONV2 apply_xy 尝试2 rc=0 :: applied=107 missing=[] saved=True
+[2026-11-21T15:55:38] B06-2_CONV2 apply_xy: PASS
+[2026-11-21T15:55:40] B06-2_CONV2 重导出after 尝试1 rc=0 :: OK D:\Document\tempPrj\74Series-CNN\tools\B06_batch\applied\B06-2_CONV2_after.json: comps=108 pads=718 outline=1
+[2026-11-21T15:55:40] B06-2_CONV2 after重导出: PASS
+[2026-11-21T15:55:40] B06-2_CONV2 verify_led_layout 尝试1 rc=0 :: LED��=21 x��={3846: 21} �ھ�ֲ�={192.0: 2, 122.0: 18} y��Χ[-3140,-560]
+  ��Դ��(1��): ['LEDP1']
+  ��Դ�������� OK y=[-3140]
+Q:20��(ÿ�ź�LED��1ͬy;����0)=OK; R:40��(ÿ�ź�LED��2ͬy;����0)=OK
+  ÿ����Դ�ƶ���ͬy RP OK
+�̶�����(���/J): OK
+����: PASS �� LED/Q/R/RP����ȫ�����Ϲ淶
+[2026-11-21T15:55:40] B06-2_CONV2 verify_led_layout: PASS
+[2026-11-21T15:55:40] B06-2_CONV2 strict_check_all 尝试1 rc=0 :: [ͬ���϶] gap<6.0mil(�ο���,�滮��>=10mil): 0 ��
+[Խ��] y����-1 x[0,3937] y[-3228,0]: 0 �� (J����)
+[����] ͬ���ص�>4mil^2: 0 ��
+[���TH-SMD] xy���ؼ�϶<25.0mil: 0 ��, ��ʵ�ص�(gap<0): 0 �� (����ʵ�ص���FAIL;�ӽ���gap>=0�����ο�,ԭ����ܴ�����DRC=0)
+����: PASS �� ȫ���Ϲ�(y����-1)
+[2026-11-21T15:55:40] B06-2_CONV2 strict_check_all: PASS
+[2026-11-21T15:55:41] B06-2_CONV2 DRC 尝试1 rc=1 :: ERROR: bridge error: {'success': False, 'error': 'EDA window "1ace6ba3-6c26-40bf-9a35-225392578133" disconnected'}
+[2026-11-21T15:55:54] B06-2_CONV2 DRC 尝试2 rc=0 :: DRC ���:
+  Connection Error: 716
+
+PASS: ������ Connection Error��δ���ߣ���������
+[2026-11-21T15:55:54] B06-2_CONV2 真DRC Clearance=0 pass=True
+[2026-11-21T15:55:54] B06-2_CONV2 固定对象核对: PASS
+[2026-11-21T15:55:54] ===== B06-2_CONV2 全部PASS =====
+[2026-11-21T15:55:54] ===== 开始 B06-6_CONV2 uuid=55d63dec0f1ca079 =====
+[2026-11-21T15:55:54] health 尝试1: OK
+[2026-11-21T15:55:54] B06-6_CONV2 health: PASS
+[2026-11-21T15:55:57] openDocument 尝试1: OK
+[2026-11-21T15:55:57] B06-6_CONV2 openDocument/uuid: PASS {"expect":"55d63dec0f1ca079","current":"55d63dec0f1ca079","docType":3,"uuidMatch":true,"error":null}
+[2026-11-21T15:55:57] B06-6_CONV2 备份before 尝试1 rc=0 :: OK D:\Document\tempPrj\74Series-CNN\tools\B06_batch\applied\B06-6_CONV2_before.json: comps=96 pads=462 outline=1
+[2026-11-21T15:55:57] B06-6_CONV2 before备份: PASS
+[2026-11-21T15:55:58] B06-6_CONV2 apply_xy 尝试1 rc=1 :: ERROR: bridge error: {'success': False, 'error': 'EDA window "55cee565-493d-4277-b62c-54570bf5f108" disconnected'}
+[2026-11-21T15:56:12] B06-6_CONV2 apply_xy 尝试2 rc=0 :: applied=95 missing=[] saved=True
+[2026-11-21T15:56:12] B06-6_CONV2 apply_xy: PASS
+[2026-11-21T15:56:14] B06-6_CONV2 重导出after 尝试1 rc=0 :: OK D:\Document\tempPrj\74Series-CNN\tools\B06_batch\applied\B06-6_CONV2_after.json: comps=96 pads=462 outline=1
+[2026-11-21T15:56:14] B06-6_CONV2 after重导出: PASS
+[2026-11-21T15:56:15] B06-6_CONV2 verify_led_layout 尝试1 rc=0 :: LED��=21 x��={3846: 21} �ھ�ֲ�={192.0: 2, 122.0: 18} y��Χ[-3140,-560]
+  ��Դ��(1��): ['LEDP1']
+  ��Դ�������� OK y=[-3140]
+Q:20��(ÿ�ź�LED��1ͬy;����0)=OK; R:40��(ÿ�ź�LED��2ͬy;����0)=OK
+  ÿ����Դ�ƶ���ͬy RP OK
+�̶�����(���/J): OK
+����: PASS �� LED/Q/R/RP����ȫ�����Ϲ淶
+[2026-11-21T15:56:15] B06-6_CONV2 verify_led_layout: PASS
+[2026-11-21T15:56:15] B06-6_CONV2 strict_check_all 尝试1 rc=0 :: [ͬ���϶] gap<6.0mil(�ο���,�滮��>=10mil): 0 ��
+[Խ��] y����-1 x[0,3937] y[-3228,0]: 0 �� (J����)
+[����] ͬ���ص�>4mil^2: 0 ��
+[���TH-SMD] xy���ؼ�϶<25.0mil: 0 ��, ��ʵ�ص�(gap<0): 0 �� (����ʵ�ص���FAIL;�ӽ���gap>=0�����ο�,ԭ����ܴ�����DRC=0)
+����: PASS �� ȫ���Ϲ�(y����-1)
+[2026-11-21T15:56:15] B06-6_CONV2 strict_check_all: PASS
+[2026-11-21T15:56:16] B06-6_CONV2 DRC 尝试1 rc=0 :: DRC ���:
+  Connection Error: 441
+
+PASS: ������ Connection Error��δ���ߣ���������
+[2026-11-21T15:56:16] B06-6_CONV2 真DRC Clearance=0 pass=True
+[2026-11-21T15:56:16] B06-6_CONV2 固定对象核对: PASS
+[2026-11-21T15:56:16] ===== B06-6_CONV2 全部PASS =====
+[2026-11-21T15:56:16] ===== 开始 B06-7_CONV2 uuid=a2e6de1206f77143 =====
+[2026-11-21T15:56:16] health 尝试1: OK
+[2026-11-21T15:56:16] B06-7_CONV2 health: PASS
+[2026-11-21T15:56:19] openDocument 尝试1: OK
+[2026-11-21T15:56:19] B06-7_CONV2 openDocument/uuid: PASS {"expect":"a2e6de1206f77143","current":"a2e6de1206f77143","docType":3,"uuidMatch":true,"error":null}
+[2026-11-21T15:56:19] B06-7_CONV2 备份before 尝试1 rc=0 :: OK D:\Document\tempPrj\74Series-CNN\tools\B06_batch\applied\B06-7_CONV2_before.json: comps=96 pads=468 outline=1
+[2026-11-21T15:56:19] B06-7_CONV2 before备份: PASS
+[2026-11-21T15:56:23] B06-7_CONV2 apply_xy 尝试1 rc=0 :: applied=95 missing=[] saved=True
+[2026-11-21T15:56:23] B06-7_CONV2 apply_xy: PASS
+[2026-11-21T15:56:24] B06-7_CONV2 重导出after 尝试1 rc=0 :: OK D:\Document\tempPrj\74Series-CNN\tools\B06_batch\applied\B06-7_CONV2_after.json: comps=96 pads=468 outline=1
+[2026-11-21T15:56:24] B06-7_CONV2 after重导出: PASS
+[2026-11-21T15:56:24] B06-7_CONV2 verify_led_layout 尝试1 rc=0 :: LED��=21 x��={3846: 21} �ھ�ֲ�={192.0: 2, 122.0: 18} y��Χ[-3140,-560]
+  ��Դ��(1��): ['LEDP1']
+  ��Դ�������� OK y=[-3140]
+Q:20��(ÿ�ź�LED��1ͬy;����0)=OK; R:40��(ÿ�ź�LED��2ͬy;����0)=OK
+  ÿ����Դ�ƶ���ͬy RP OK
+�̶�����(���/J): OK
+����: PASS �� LED/Q/R/RP����ȫ�����Ϲ淶
+[2026-11-21T15:56:24] B06-7_CONV2 verify_led_layout: PASS
+[2026-11-21T15:56:24] B06-7_CONV2 strict_check_all 尝试1 rc=0 :: [ͬ���϶] gap<6.0mil(�ο���,�滮��>=10mil): 0 ��
+[Խ��] y����-1 x[0,3937] y[-3228,0]: 0 �� (J����)
+[����] ͬ���ص�>4mil^2: 0 ��
+[���TH-SMD] xy���ؼ�϶<25.0mil: 0 ��, ��ʵ�ص�(gap<0): 0 �� (����ʵ�ص���FAIL;�ӽ���gap>=0�����ο�,ԭ����ܴ�����DRC=0)
+����: PASS �� ȫ���Ϲ�(y����-1)
+[2026-11-21T15:56:24] B06-7_CONV2 strict_check_all: PASS
+[2026-11-21T15:56:25] B06-7_CONV2 DRC 尝试1 rc=0 :: DRC ���:
+  Connection Error: 465
+
+PASS: ������ Connection Error��δ���ߣ���������
+[2026-11-21T15:56:25] B06-7_CONV2 真DRC Clearance=0 pass=True
+[2026-11-21T15:56:25] B06-7_CONV2 固定对象核对: PASS
+[2026-11-21T15:56:25] ===== B06-7_CONV2 全部PASS =====
+[2026-11-21T15:56:25] ===== 开始 B07-2_POOL2 uuid=000c8f570cc54920 =====
+[2026-11-21T15:56:26] health 尝试1: OK
+[2026-11-21T15:56:26] B07-2_POOL2 health: PASS
+[2026-11-21T15:56:28] openDocument 尝试1: OK
+[2026-11-21T15:56:28] B07-2_POOL2 openDocument/uuid: PASS {"expect":"000c8f570cc54920","current":"000c8f570cc54920","docType":3,"uuidMatch":true,"error":null}
+[2026-11-21T15:56:29] B07-2_POOL2 备份before 尝试1 rc=0 :: OK D:\Document\tempPrj\74Series-CNN\tools\B07_batch\applied\B07-2_POOL2_before.json: comps=142 pads=603 outline=1
+[2026-11-21T15:56:29] B07-2_POOL2 before备份: PASS
+[2026-11-21T15:56:33] B07-2_POOL2 apply_xy 尝试1 rc=1 :: ERROR: bridge error: {'success': False, 'error': 'EDA window "59125eb0-d0fd-4acc-81b6-9a72c5a3d668" disconnected'}
+[2026-11-21T15:56:49] B07-2_POOL2 apply_xy 尝试2 rc=0 :: applied=141 missing=[] saved=True
+[2026-11-21T15:56:49] B07-2_POOL2 apply_xy: PASS
+[2026-11-21T15:56:51] B07-2_POOL2 重导出after 尝试1 rc=1 :: ERROR: bridge error: {'success': False, 'error': 'EDA window "fccc15f3-f1d6-48be-b739-06d4c2bd73f8" disconnected'}
+[2026-11-21T15:57:03] B07-2_POOL2 重导出after 尝试2 rc=0 :: OK D:\Document\tempPrj\74Series-CNN\tools\B07_batch\applied\B07-2_POOL2_after.json: comps=142 pads=603 outline=1
+[2026-11-21T15:57:03] B07-2_POOL2 after重导出: PASS
+[2026-11-21T15:57:03] B07-2_POOL2 verify_led_layout 尝试1 rc=0 :: LED��=32 x��={3845: 32} �ھ�ֲ�={165.0: 2, 95.0: 29} y��Χ[-3162,-77]
+  ��Դ��(1��): ['LEDP1']
+  ��Դ�������� OK y=[-3162]
+Q:31��(ÿ�ź�LED��1ͬy;����0)=OK; R:62��(ÿ�ź�LED��2ͬy;����0)=OK
+  ÿ����Դ�ƶ���ͬy RP OK
+�̶�����(���/J): OK
+����: PASS �� LED/Q/R/RP����ȫ�����Ϲ淶
+[2026-11-21T15:57:03] B07-2_POOL2 verify_led_layout: PASS
+[2026-11-21T15:57:03] B07-2_POOL2 strict_check_all 尝试1 rc=0 :: [ͬ���϶] gap<6.0mil(�ο���,�滮��>=10mil): 0 ��
+[Խ��] y����-1 x[0,3937] y[-3228,0]: 0 �� (J����)
+[����] ͬ���ص�>4mil^2: 0 ��
+[���TH-SMD] xy���ؼ�϶<25.0mil: 0 ��, ��ʵ�ص�(gap<0): 0 �� (����ʵ�ص���FAIL;�ӽ���gap>=0�����ο�,ԭ����ܴ�����DRC=0)
+����: PASS �� ȫ���Ϲ�(y����-1)
+[2026-11-21T15:57:03] B07-2_POOL2 strict_check_all: PASS
+[2026-11-21T15:57:05] B07-2_POOL2 DRC 尝试1 rc=0 :: DRC ���:
+  Connection Error: 589
+
+PASS: ������ Connection Error��δ���ߣ���������
+[2026-11-21T15:57:05] B07-2_POOL2 真DRC Clearance=0 pass=True
+[2026-11-21T15:57:05] B07-2_POOL2 固定对象核对: PASS
+[2026-11-21T15:57:05] ===== B07-2_POOL2 全部PASS =====
+[2026-11-21T15:57:05] 写锁已释放
+[2026-11-21T15:57:05] === 汇总写入 apply_b06_b07_5boards_summary.json; stopped=False ===

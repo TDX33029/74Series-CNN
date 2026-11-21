@@ -1,0 +1,1231 @@
+FIXED-OBJECT BASELINE (阶段1实测, 后续核对未改动用)
+======================================================================
+BOARD B04-4_CONV1  uuid=927fcbdb96452313  doc_type=3
+======================================================================
+OUTLINE layer11 polygon(raw)=['R', 0, 0, 3937.0079, 3228.3465, 0, 0]
+OUTLINE vertices=4  X_range=(0, 3937.0079)  Y_range=(0, 3228.3465)  W=3937.01 H=3228.35
+COMP COUNTS U=33 LED=20(+LEDP=1) Q=20 R=40 RP=1 J=1 OTHER=0 TOTAL=116
+PADS nPads=782 allPads_len=782
+
+--- LEDs sorted by y desc (value) ---
+  LED_DATA3    x=3847      y=-566       rot=0    layer=1   nets=['$3N102', '$3N103']
+  LED_DATA2    x=3847      y=-688       rot=0    layer=1   nets=['$3N96', '$3N97']
+  LED_C1_SP_LAST_LO_N x=3847      y=-880       rot=0    layer=1   nets=['$2N2757', '$2N2759']
+  LED_C1_SP_LAST_HI_N x=3847      y=-1002      rot=0    layer=1   nets=['$2N2750', '$2N2752']
+  LED_C1_SP_LAST x=3847      y=-1124      rot=0    layer=1   nets=['$2N2743', '$2N2745']
+  LED_C1_OY_PE_N x=3847      y=-1246      rot=0    layer=1   nets=['$2N2792', '$2N2794']
+  LED_C1_OY_LAST_LO_N x=3847      y=-1368      rot=0    layer=1   nets=['$2N2722', '$2N2724']
+  LED_C1_OY_LAST x=3847      y=-1490      rot=0    layer=1   nets=['$2N2715', '$2N2717']
+  LED_C1_OY_EN x=3847      y=-1612      rot=0    layer=1   nets=['$2N2785', '$2N2787']
+  LED_C1_OX_PE_N x=3847      y=-1734      rot=0    layer=1   nets=['$2N2778', '$2N2780']
+  LED_C1_OX_LAST_LO_N x=3847      y=-1856      rot=0    layer=1   nets=['$2N2692', '$2N2693']
+  LED_C1_OX_LAST x=3847      y=-1978      rot=0    layer=1   nets=['$2N2708', '$2N2710']
+  LED_C1_MAC_EN x=3847      y=-2100      rot=0    layer=1   nets=['$2N2685', '$2N2686']
+  LED_C1_KY_PE_N x=3847      y=-2222      rot=0    layer=1   nets=['$2N2771', '$2N2773']
+  LED_C1_KY_LAST_LO_N x=3847      y=-2344      rot=0    layer=1   nets=['$2N2678', '$2N2679']
+  LED_C1_KY_LAST x=3847      y=-2466      rot=0    layer=1   nets=['$2N2736', '$2N2738']
+  LED_C1_KY_EN x=3847      y=-2588      rot=0    layer=1   nets=['$2N2799', '$2N2801']
+  LED_C1_KX_PE_N x=3847      y=-2710      rot=0    layer=1   nets=['$2N2764', '$2N2766']
+  LED_C1_KX_LAST_LO_N x=3847      y=-2832      rot=0    layer=1   nets=['$2N2672', '$2N2695']
+  LED_C1_KX_LAST x=3847      y=-2954      rot=0    layer=1   nets=['$2N2729', '$2N2731']
+  LEDP1        x=3847      y=-3146      rot=0    layer=1   nets=['GND', 'LEDPWR_A']
+LED distinct y values (desc): [-566, -688, -880, -1002, -1124, -1246, -1368, -1490, -1612, -1734, -1856, -1978, -2100, -2222, -2344, -2466, -2588, -2710, -2832, -2954, -3146]
+LED(non-power) y相邻差(desc)=[122, 192, 122, 122, 122, 122, 122, 122, 122, 122, 122, 122, 122, 122, 122, 122, 122, 122, 122]
+
+--- J (排针) ---
+  J20304       x=95        y=-1620      rot=90   layer=1   fp=HDR-TH_64P-P2.54-V-M-R2-C32-S2.54-2
+
+--- RP ---
+  RP1          x=3469.25   y=-3146      rot=90   layer=2   nets=['+5V', 'LEDPWR_A']
+--- Q modules (by y,x) ---
+  Q4012        x=3545      y=-2954      rot=90   layer=2   nets=['$2N2731', '$2N2733', 'GND']
+  Q4005        x=3545      y=-2832      rot=90   layer=2   nets=['$2N2695', '$2N2696', 'GND']
+  Q4017        x=3545      y=-2710      rot=90   layer=2   nets=['$2N2766', '$2N2768', 'GND']
+  Q4022        x=3545      y=-2588      rot=90   layer=2   nets=['$2N2801', '$2N2803', 'GND']
+  Q4013        x=3545      y=-2466      rot=90   layer=2   nets=['$2N2738', '$2N2740', 'GND']
+  Q4006        x=3545      y=-2344      rot=90   layer=2   nets=['$2N2675', '$2N2678', 'GND']
+  Q4018        x=3545      y=-2222      rot=90   layer=2   nets=['$2N2773', '$2N2775', 'GND']
+  Q4007        x=3545      y=-2100      rot=90   layer=2   nets=['$2N2685', '$2N2702', 'GND']
+  Q4009        x=3545      y=-1978      rot=90   layer=2   nets=['$2N2710', '$2N2712', 'GND']
+  Q4008        x=3545      y=-1856      rot=90   layer=2   nets=['$2N2689', '$2N2692', 'GND']
+  Q4019        x=3545      y=-1734      rot=90   layer=2   nets=['$2N2780', '$2N2782', 'GND']
+  Q4020        x=3545      y=-1612      rot=90   layer=2   nets=['$2N2787', '$2N2789', 'GND']
+  Q4010        x=3545      y=-1490      rot=90   layer=2   nets=['$2N2717', '$2N2719', 'GND']
+  Q4011        x=3545      y=-1368      rot=90   layer=2   nets=['$2N2724', '$2N2726', 'GND']
+  Q4021        x=3545      y=-1246      rot=90   layer=2   nets=['$2N2794', '$2N2796', 'GND']
+  Q4014        x=3545      y=-1124      rot=90   layer=2   nets=['$2N2745', '$2N2747', 'GND']
+  Q4015        x=3545      y=-1002      rot=90   layer=2   nets=['$2N2752', '$2N2754', 'GND']
+  Q4016        x=3545      y=-880       rot=90   layer=2   nets=['$2N2759', '$2N2761', 'GND']
+  Q4003        x=3545      y=-688       rot=90   layer=2   nets=['$3N94', '$3N96', 'GND']
+  Q4004        x=3545      y=-566       rot=90   layer=2   nets=['$3N100', '$3N102', 'GND']
+--- R modules (by y,x) ---
+  R4020        x=3469.25   y=-2954      rot=90   layer=2   nets=['$2N2733', '/B04_S07_CONV1/C1_KX_LAST']
+  R4019        x=3620.75   y=-2954      rot=90   layer=2   nets=['$2N2729', '+VLED']
+  R1           x=3469.25   y=-2832      rot=90   layer=2   nets=['$2N2696', '/B04_S07_CONV1/C1_KX_LAST_LO_N']
+  R4009        x=3620.75   y=-2832      rot=90   layer=2   nets=['$2N2672', '+VLED']
+  R4030        x=3469.25   y=-2710      rot=90   layer=2   nets=['$2N2768', '/B04_S07_CONV1/C1_KX_PE_N']
+  R4029        x=3620.75   y=-2710      rot=90   layer=2   nets=['$2N2764', '+VLED']
+  R4040        x=3469.25   y=-2588      rot=90   layer=2   nets=['$2N2803', '/B04_S07_CONV1/C1_KY_EN']
+  R4039        x=3620.75   y=-2588      rot=90   layer=2   nets=['$2N2799', '+VLED']
+  R4022        x=3469.25   y=-2466      rot=90   layer=2   nets=['$2N2740', '/B04_S07_CONV1/C1_KY_LAST']
+  R4021        x=3620.75   y=-2466      rot=90   layer=2   nets=['$2N2736', '+VLED']
+  R2           x=3469.25   y=-2344      rot=90   layer=2   nets=['$2N2675', '/B04_S07_CONV1/C1_KY_LAST_LO_N']
+  R4010        x=3620.75   y=-2344      rot=90   layer=2   nets=['$2N2679', '+VLED']
+  R4032        x=3469.25   y=-2222      rot=90   layer=2   nets=['$2N2775', '/B04_S07_CONV1/C1_KY_PE_N']
+  R4031        x=3620.75   y=-2222      rot=90   layer=2   nets=['$2N2771', '+VLED']
+  R4011        x=3469.25   y=-2100      rot=90   layer=2   nets=['$2N2702', '/B04_S07_CONV1/C1_MAC_EN']
+  R3           x=3620.75   y=-2100      rot=90   layer=2   nets=['$2N2686', '+VLED']
+  R4014        x=3469.25   y=-1978      rot=90   layer=2   nets=['$2N2712', '/B04_S07_CONV1/C1_OX_LAST']
+  R4013        x=3620.75   y=-1978      rot=90   layer=2   nets=['$2N2708', '+VLED']
+  R4           x=3469.25   y=-1856      rot=90   layer=2   nets=['$2N2689', '/B04_S07_CONV1/C1_OX_LAST_LO_N']
+  R4012        x=3620.75   y=-1856      rot=90   layer=2   nets=['$2N2693', '+VLED']
+  R4034        x=3469.25   y=-1734      rot=90   layer=2   nets=['$2N2782', '/B04_S07_CONV1/C1_OX_PE_N']
+  R4033        x=3620.75   y=-1734      rot=90   layer=2   nets=['$2N2778', '+VLED']
+  R4036        x=3469.25   y=-1612      rot=90   layer=2   nets=['$2N2789', '/B04_S07_CONV1/C1_OY_EN']
+  R4035        x=3620.75   y=-1612      rot=90   layer=2   nets=['$2N2785', '+VLED']
+  R4016        x=3469.25   y=-1490      rot=90   layer=2   nets=['$2N2719', '/B04_S07_CONV1/C1_OY_LAST']
+  R4015        x=3620.75   y=-1490      rot=90   layer=2   nets=['$2N2715', '+VLED']
+  R4018        x=3469.25   y=-1368      rot=90   layer=2   nets=['$2N2726', '/B04_S07_CONV1/C1_OY_LAST_LO_N']
+  R4017        x=3620.75   y=-1368      rot=90   layer=2   nets=['$2N2722', '+VLED']
+  R4038        x=3469.25   y=-1246      rot=90   layer=2   nets=['$2N2796', '/B04_S07_CONV1/C1_OY_PE_N']
+  R4037        x=3620.75   y=-1246      rot=90   layer=2   nets=['$2N2792', '+VLED']
+  R4024        x=3469.25   y=-1124      rot=90   layer=2   nets=['$2N2747', '/B04_S07_CONV1/C1_SP_LAST']
+  R4023        x=3620.75   y=-1124      rot=90   layer=2   nets=['$2N2743', '+VLED']
+  R4026        x=3469.25   y=-1002      rot=90   layer=2   nets=['$2N2754', '/B04_S07_CONV1/C1_SP_LAST_HI_N']
+  R4025        x=3620.75   y=-1002      rot=90   layer=2   nets=['$2N2750', '+VLED']
+  R4028        x=3469.25   y=-880       rot=90   layer=2   nets=['$2N2761', '/B04_S07_CONV1/C1_SP_LAST_LO_N']
+  R4027        x=3620.75   y=-880       rot=90   layer=2   nets=['$2N2757', '+VLED']
+  R4006        x=3469.25   y=-688       rot=90   layer=2   nets=['$3N94', 'DATA2']
+  R4005        x=3620.75   y=-688       rot=90   layer=2   nets=['$3N97', '+VLED']
+  R4008        x=3469.25   y=-566       rot=90   layer=2   nets=['$3N100', 'DATA3']
+  R4007        x=3620.75   y=-566       rot=90   layer=2   nets=['$3N103', '+VLED']
+
+--- RAW JSON BASELINE ---
+{
+  "board": "B04-4_CONV1",
+  "uuid": "927fcbdb96452313",
+  "outline": [
+    {
+      "id": "7339b9a32d4c2f1d",
+      "layer": 11,
+      "polygon": [
+        "R",
+        0,
+        0,
+        3937.0079,
+        3228.3465,
+        0,
+        0
+      ]
+    }
+  ],
+  "outline_parsed": {
+    "vertices": 4,
+    "points": [
+      [
+        0,
+        0
+      ],
+      [
+        3937.0079,
+        0
+      ],
+      [
+        3937.0079,
+        3228.3465
+      ],
+      [
+        0,
+        3228.3465
+      ]
+    ],
+    "x_range": [
+      0,
+      3937.0079
+    ],
+    "y_range": [
+      0,
+      3228.3465
+    ]
+  },
+  "allPads_count": 782,
+  "counts": {
+    "U": 33,
+    "LED": 20,
+    "LEDP": 1,
+    "Q": 20,
+    "R": 40,
+    "RP": 1,
+    "J": 1,
+    "OTHER": 0
+  },
+  "fixed_objects": {
+    "LED+LEDP": [
+      {
+        "des": "LED_DATA3",
+        "x": 3847,
+        "y": -566,
+        "rot": 0,
+        "layer": 1,
+        "fp": "LED-TH_L5.0-W2.0-RD",
+        "nets": [
+          "$3N102",
+          "$3N103"
+        ]
+      },
+      {
+        "des": "LED_DATA2",
+        "x": 3847,
+        "y": -688,
+        "rot": 0,
+        "layer": 1,
+        "fp": "LED-TH_L5.0-W2.0-RD",
+        "nets": [
+          "$3N96",
+          "$3N97"
+        ]
+      },
+      {
+        "des": "LED_C1_SP_LAST_LO_N",
+        "x": 3847,
+        "y": -880,
+        "rot": 0,
+        "layer": 1,
+        "fp": "LED-TH_L5.0-W2.0-RD",
+        "nets": [
+          "$2N2757",
+          "$2N2759"
+        ]
+      },
+      {
+        "des": "LED_C1_SP_LAST_HI_N",
+        "x": 3847,
+        "y": -1002,
+        "rot": 0,
+        "layer": 1,
+        "fp": "LED-TH_L5.0-W2.0-RD",
+        "nets": [
+          "$2N2750",
+          "$2N2752"
+        ]
+      },
+      {
+        "des": "LED_C1_SP_LAST",
+        "x": 3847,
+        "y": -1124,
+        "rot": 0,
+        "layer": 1,
+        "fp": "LED-TH_L5.0-W2.0-RD",
+        "nets": [
+          "$2N2743",
+          "$2N2745"
+        ]
+      },
+      {
+        "des": "LED_C1_OY_PE_N",
+        "x": 3847,
+        "y": -1246,
+        "rot": 0,
+        "layer": 1,
+        "fp": "LED-TH_L5.0-W2.0-RD",
+        "nets": [
+          "$2N2792",
+          "$2N2794"
+        ]
+      },
+      {
+        "des": "LED_C1_OY_LAST_LO_N",
+        "x": 3847,
+        "y": -1368,
+        "rot": 0,
+        "layer": 1,
+        "fp": "LED-TH_L5.0-W2.0-RD",
+        "nets": [
+          "$2N2722",
+          "$2N2724"
+        ]
+      },
+      {
+        "des": "LED_C1_OY_LAST",
+        "x": 3847,
+        "y": -1490,
+        "rot": 0,
+        "layer": 1,
+        "fp": "LED-TH_L5.0-W2.0-RD",
+        "nets": [
+          "$2N2715",
+          "$2N2717"
+        ]
+      },
+      {
+        "des": "LED_C1_OY_EN",
+        "x": 3847,
+        "y": -1612,
+        "rot": 0,
+        "layer": 1,
+        "fp": "LED-TH_L5.0-W2.0-RD",
+        "nets": [
+          "$2N2785",
+          "$2N2787"
+        ]
+      },
+      {
+        "des": "LED_C1_OX_PE_N",
+        "x": 3847,
+        "y": -1734,
+        "rot": 0,
+        "layer": 1,
+        "fp": "LED-TH_L5.0-W2.0-RD",
+        "nets": [
+          "$2N2778",
+          "$2N2780"
+        ]
+      },
+      {
+        "des": "LED_C1_OX_LAST_LO_N",
+        "x": 3847,
+        "y": -1856,
+        "rot": 0,
+        "layer": 1,
+        "fp": "LED-TH_L5.0-W2.0-RD",
+        "nets": [
+          "$2N2692",
+          "$2N2693"
+        ]
+      },
+      {
+        "des": "LED_C1_OX_LAST",
+        "x": 3847,
+        "y": -1978,
+        "rot": 0,
+        "layer": 1,
+        "fp": "LED-TH_L5.0-W2.0-RD",
+        "nets": [
+          "$2N2708",
+          "$2N2710"
+        ]
+      },
+      {
+        "des": "LED_C1_MAC_EN",
+        "x": 3847,
+        "y": -2100,
+        "rot": 0,
+        "layer": 1,
+        "fp": "LED-TH_L5.0-W2.0-RD",
+        "nets": [
+          "$2N2685",
+          "$2N2686"
+        ]
+      },
+      {
+        "des": "LED_C1_KY_PE_N",
+        "x": 3847,
+        "y": -2222,
+        "rot": 0,
+        "layer": 1,
+        "fp": "LED-TH_L5.0-W2.0-RD",
+        "nets": [
+          "$2N2771",
+          "$2N2773"
+        ]
+      },
+      {
+        "des": "LED_C1_KY_LAST_LO_N",
+        "x": 3847,
+        "y": -2344,
+        "rot": 0,
+        "layer": 1,
+        "fp": "LED-TH_L5.0-W2.0-RD",
+        "nets": [
+          "$2N2678",
+          "$2N2679"
+        ]
+      },
+      {
+        "des": "LED_C1_KY_LAST",
+        "x": 3847,
+        "y": -2466,
+        "rot": 0,
+        "layer": 1,
+        "fp": "LED-TH_L5.0-W2.0-RD",
+        "nets": [
+          "$2N2736",
+          "$2N2738"
+        ]
+      },
+      {
+        "des": "LED_C1_KY_EN",
+        "x": 3847,
+        "y": -2588,
+        "rot": 0,
+        "layer": 1,
+        "fp": "LED-TH_L5.0-W2.0-RD",
+        "nets": [
+          "$2N2799",
+          "$2N2801"
+        ]
+      },
+      {
+        "des": "LED_C1_KX_PE_N",
+        "x": 3847,
+        "y": -2710,
+        "rot": 0,
+        "layer": 1,
+        "fp": "LED-TH_L5.0-W2.0-RD",
+        "nets": [
+          "$2N2764",
+          "$2N2766"
+        ]
+      },
+      {
+        "des": "LED_C1_KX_LAST_LO_N",
+        "x": 3847,
+        "y": -2832,
+        "rot": 0,
+        "layer": 1,
+        "fp": "LED-TH_L5.0-W2.0-RD",
+        "nets": [
+          "$2N2672",
+          "$2N2695"
+        ]
+      },
+      {
+        "des": "LED_C1_KX_LAST",
+        "x": 3847,
+        "y": -2954,
+        "rot": 0,
+        "layer": 1,
+        "fp": "LED-TH_L5.0-W2.0-RD",
+        "nets": [
+          "$2N2729",
+          "$2N2731"
+        ]
+      },
+      {
+        "des": "LEDP1",
+        "x": 3847,
+        "y": -3146,
+        "rot": 0,
+        "layer": 1,
+        "fp": "LED-TH_L5.0-W2.0-RD",
+        "nets": [
+          "GND",
+          "LEDPWR_A"
+        ]
+      }
+    ],
+    "Q": [
+      {
+        "des": "Q4012",
+        "x": 3545,
+        "y": -2954,
+        "rot": 90,
+        "layer": 2,
+        "fp": "SOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR",
+        "nets": [
+          "$2N2731",
+          "$2N2733",
+          "GND"
+        ]
+      },
+      {
+        "des": "Q4005",
+        "x": 3545,
+        "y": -2832,
+        "rot": 90,
+        "layer": 2,
+        "fp": "SOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR",
+        "nets": [
+          "$2N2695",
+          "$2N2696",
+          "GND"
+        ]
+      },
+      {
+        "des": "Q4017",
+        "x": 3545,
+        "y": -2710,
+        "rot": 90,
+        "layer": 2,
+        "fp": "SOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR",
+        "nets": [
+          "$2N2766",
+          "$2N2768",
+          "GND"
+        ]
+      },
+      {
+        "des": "Q4022",
+        "x": 3545,
+        "y": -2588,
+        "rot": 90,
+        "layer": 2,
+        "fp": "SOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR",
+        "nets": [
+          "$2N2801",
+          "$2N2803",
+          "GND"
+        ]
+      },
+      {
+        "des": "Q4013",
+        "x": 3545,
+        "y": -2466,
+        "rot": 90,
+        "layer": 2,
+        "fp": "SOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR",
+        "nets": [
+          "$2N2738",
+          "$2N2740",
+          "GND"
+        ]
+      },
+      {
+        "des": "Q4006",
+        "x": 3545,
+        "y": -2344,
+        "rot": 90,
+        "layer": 2,
+        "fp": "SOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR",
+        "nets": [
+          "$2N2675",
+          "$2N2678",
+          "GND"
+        ]
+      },
+      {
+        "des": "Q4018",
+        "x": 3545,
+        "y": -2222,
+        "rot": 90,
+        "layer": 2,
+        "fp": "SOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR",
+        "nets": [
+          "$2N2773",
+          "$2N2775",
+          "GND"
+        ]
+      },
+      {
+        "des": "Q4007",
+        "x": 3545,
+        "y": -2100,
+        "rot": 90,
+        "layer": 2,
+        "fp": "SOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR",
+        "nets": [
+          "$2N2685",
+          "$2N2702",
+          "GND"
+        ]
+      },
+      {
+        "des": "Q4009",
+        "x": 3545,
+        "y": -1978,
+        "rot": 90,
+        "layer": 2,
+        "fp": "SOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR",
+        "nets": [
+          "$2N2710",
+          "$2N2712",
+          "GND"
+        ]
+      },
+      {
+        "des": "Q4008",
+        "x": 3545,
+        "y": -1856,
+        "rot": 90,
+        "layer": 2,
+        "fp": "SOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR",
+        "nets": [
+          "$2N2689",
+          "$2N2692",
+          "GND"
+        ]
+      },
+      {
+        "des": "Q4019",
+        "x": 3545,
+        "y": -1734,
+        "rot": 90,
+        "layer": 2,
+        "fp": "SOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR",
+        "nets": [
+          "$2N2780",
+          "$2N2782",
+          "GND"
+        ]
+      },
+      {
+        "des": "Q4020",
+        "x": 3545,
+        "y": -1612,
+        "rot": 90,
+        "layer": 2,
+        "fp": "SOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR",
+        "nets": [
+          "$2N2787",
+          "$2N2789",
+          "GND"
+        ]
+      },
+      {
+        "des": "Q4010",
+        "x": 3545,
+        "y": -1490,
+        "rot": 90,
+        "layer": 2,
+        "fp": "SOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR",
+        "nets": [
+          "$2N2717",
+          "$2N2719",
+          "GND"
+        ]
+      },
+      {
+        "des": "Q4011",
+        "x": 3545,
+        "y": -1368,
+        "rot": 90,
+        "layer": 2,
+        "fp": "SOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR",
+        "nets": [
+          "$2N2724",
+          "$2N2726",
+          "GND"
+        ]
+      },
+      {
+        "des": "Q4021",
+        "x": 3545,
+        "y": -1246,
+        "rot": 90,
+        "layer": 2,
+        "fp": "SOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR",
+        "nets": [
+          "$2N2794",
+          "$2N2796",
+          "GND"
+        ]
+      },
+      {
+        "des": "Q4014",
+        "x": 3545,
+        "y": -1124,
+        "rot": 90,
+        "layer": 2,
+        "fp": "SOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR",
+        "nets": [
+          "$2N2745",
+          "$2N2747",
+          "GND"
+        ]
+      },
+      {
+        "des": "Q4015",
+        "x": 3545,
+        "y": -1002,
+        "rot": 90,
+        "layer": 2,
+        "fp": "SOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR",
+        "nets": [
+          "$2N2752",
+          "$2N2754",
+          "GND"
+        ]
+      },
+      {
+        "des": "Q4016",
+        "x": 3545,
+        "y": -880,
+        "rot": 90,
+        "layer": 2,
+        "fp": "SOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR",
+        "nets": [
+          "$2N2759",
+          "$2N2761",
+          "GND"
+        ]
+      },
+      {
+        "des": "Q4003",
+        "x": 3545,
+        "y": -688,
+        "rot": 90,
+        "layer": 2,
+        "fp": "SOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR",
+        "nets": [
+          "$3N94",
+          "$3N96",
+          "GND"
+        ]
+      },
+      {
+        "des": "Q4004",
+        "x": 3545,
+        "y": -566,
+        "rot": 90,
+        "layer": 2,
+        "fp": "SOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR",
+        "nets": [
+          "$3N100",
+          "$3N102",
+          "GND"
+        ]
+      }
+    ],
+    "R": [
+      {
+        "des": "R4020",
+        "x": 3469.25,
+        "y": -2954,
+        "rot": 90,
+        "layer": 2,
+        "fp": "R0402",
+        "nets": [
+          "$2N2733",
+          "/B04_S07_CONV1/C1_KX_LAST"
+        ]
+      },
+      {
+        "des": "R4019",
+        "x": 3620.75,
+        "y": -2954,
+        "rot": 90,
+        "layer": 2,
+        "fp": "R0402",
+        "nets": [
+          "$2N2729",
+          "+VLED"
+        ]
+      },
+      {
+        "des": "R1",
+        "x": 3469.25,
+        "y": -2832,
+        "rot": 90,
+        "layer": 2,
+        "fp": "R0402",
+        "nets": [
+          "$2N2696",
+          "/B04_S07_CONV1/C1_KX_LAST_LO_N"
+        ]
+      },
+      {
+        "des": "R4009",
+        "x": 3620.75,
+        "y": -2832,
+        "rot": 90,
+        "layer": 2,
+        "fp": "R0402",
+        "nets": [
+          "$2N2672",
+          "+VLED"
+        ]
+      },
+      {
+        "des": "R4030",
+        "x": 3469.25,
+        "y": -2710,
+        "rot": 90,
+        "layer": 2,
+        "fp": "R0402",
+        "nets": [
+          "$2N2768",
+          "/B04_S07_CONV1/C1_KX_PE_N"
+        ]
+      },
+      {
+        "des": "R4029",
+        "x": 3620.75,
+        "y": -2710,
+        "rot": 90,
+        "layer": 2,
+        "fp": "R0402",
+        "nets": [
+          "$2N2764",
+          "+VLED"
+        ]
+      },
+      {
+        "des": "R4040",
+        "x": 3469.25,
+        "y": -2588,
+        "rot": 90,
+        "layer": 2,
+        "fp": "R0402",
+        "nets": [
+          "$2N2803",
+          "/B04_S07_CONV1/C1_KY_EN"
+        ]
+      },
+      {
+        "des": "R4039",
+        "x": 3620.75,
+        "y": -2588,
+        "rot": 90,
+        "layer": 2,
+        "fp": "R0402",
+        "nets": [
+          "$2N2799",
+          "+VLED"
+        ]
+      },
+      {
+        "des": "R4022",
+        "x": 3469.25,
+        "y": -2466,
+        "rot": 90,
+        "layer": 2,
+        "fp": "R0402",
+        "nets": [
+          "$2N2740",
+          "/B04_S07_CONV1/C1_KY_LAST"
+        ]
+      },
+      {
+        "des": "R4021",
+        "x": 3620.75,
+        "y": -2466,
+        "rot": 90,
+        "layer": 2,
+        "fp": "R0402",
+        "nets": [
+          "$2N2736",
+          "+VLED"
+        ]
+      },
+      {
+        "des": "R2",
+        "x": 3469.25,
+        "y": -2344,
+        "rot": 90,
+        "layer": 2,
+        "fp": "R0402",
+        "nets": [
+          "$2N2675",
+          "/B04_S07_CONV1/C1_KY_LAST_LO_N"
+        ]
+      },
+      {
+        "des": "R4010",
+        "x": 3620.75,
+        "y": -2344,
+        "rot": 90,
+        "layer": 2,
+        "fp": "R0402",
+        "nets": [
+          "$2N2679",
+          "+VLED"
+        ]
+      },
+      {
+        "des": "R4032",
+        "x": 3469.25,
+        "y": -2222,
+        "rot": 90,
+        "layer": 2,
+        "fp": "R0402",
+        "nets": [
+          "$2N2775",
+          "/B04_S07_CONV1/C1_KY_PE_N"
+        ]
+      },
+      {
+        "des": "R4031",
+        "x": 3620.75,
+        "y": -2222,
+        "rot": 90,
+        "layer": 2,
+        "fp": "R0402",
+        "nets": [
+          "$2N2771",
+          "+VLED"
+        ]
+      },
+      {
+        "des": "R4011",
+        "x": 3469.25,
+        "y": -2100,
+        "rot": 90,
+        "layer": 2,
+        "fp": "R0402",
+        "nets": [
+          "$2N2702",
+          "/B04_S07_CONV1/C1_MAC_EN"
+        ]
+      },
+      {
+        "des": "R3",
+        "x": 3620.75,
+        "y": -2100,
+        "rot": 90,
+        "layer": 2,
+        "fp": "R0402",
+        "nets": [
+          "$2N2686",
+          "+VLED"
+        ]
+      },
+      {
+        "des": "R4014",
+        "x": 3469.25,
+        "y": -1978,
+        "rot": 90,
+        "layer": 2,
+        "fp": "R0402",
+        "nets": [
+          "$2N2712",
+          "/B04_S07_CONV1/C1_OX_LAST"
+        ]
+      },
+      {
+        "des": "R4013",
+        "x": 3620.75,
+        "y": -1978,
+        "rot": 90,
+        "layer": 2,
+        "fp": "R0402",
+        "nets": [
+          "$2N2708",
+          "+VLED"
+        ]
+      },
+      {
+        "des": "R4",
+        "x": 3469.25,
+        "y": -1856,
+        "rot": 90,
+        "layer": 2,
+        "fp": "R0402",
+        "nets": [
+          "$2N2689",
+          "/B04_S07_CONV1/C1_OX_LAST_LO_N"
+        ]
+      },
+      {
+        "des": "R4012",
+        "x": 3620.75,
+        "y": -1856,
+        "rot": 90,
+        "layer": 2,
+        "fp": "R0402",
+        "nets": [
+          "$2N2693",
+          "+VLED"
+        ]
+      },
+      {
+        "des": "R4034",
+        "x": 3469.25,
+        "y": -1734,
+        "rot": 90,
+        "layer": 2,
+        "fp": "R0402",
+        "nets": [
+          "$2N2782",
+          "/B04_S07_CONV1/C1_OX_PE_N"
+        ]
+      },
+      {
+        "des": "R4033",
+        "x": 3620.75,
+        "y": -1734,
+        "rot": 90,
+        "layer": 2,
+        "fp": "R0402",
+        "nets": [
+          "$2N2778",
+          "+VLED"
+        ]
+      },
+      {
+        "des": "R4036",
+        "x": 3469.25,
+        "y": -1612,
+        "rot": 90,
+        "layer": 2,
+        "fp": "R0402",
+        "nets": [
+          "$2N2789",
+          "/B04_S07_CONV1/C1_OY_EN"
+        ]
+      },
+      {
+        "des": "R4035",
+        "x": 3620.75,
+        "y": -1612,
+        "rot": 90,
+        "layer": 2,
+        "fp": "R0402",
+        "nets": [
+          "$2N2785",
+          "+VLED"
+        ]
+      },
+      {
+        "des": "R4016",
+        "x": 3469.25,
+        "y": -1490,
+        "rot": 90,
+        "layer": 2,
+        "fp": "R0402",
+        "nets": [
+          "$2N2719",
+          "/B04_S07_CONV1/C1_OY_LAST"
+        ]
+      },
+      {
+        "des": "R4015",
+        "x": 3620.75,
+        "y": -1490,
+        "rot": 90,
+        "layer": 2,
+        "fp": "R0402",
+        "nets": [
+          "$2N2715",
+          "+VLED"
+        ]
+      },
+      {
+        "des": "R4018",
+        "x": 3469.25,
+        "y": -1368,
+        "rot": 90,
+        "layer": 2,
+        "fp": "R0402",
+        "nets": [
+          "$2N2726",
+          "/B04_S07_CONV1/C1_OY_LAST_LO_N"
+        ]
+      },
+      {
+        "des": "R4017",
+        "x": 3620.75,
+        "y": -1368,
+        "rot": 90,
+        "layer": 2,
+        "fp": "R0402",
+        "nets": [
+          "$2N2722",
+          "+VLED"
+        ]
+      },
+      {
+        "des": "R4038",
+        "x": 3469.25,
+        "y": -1246,
+        "rot": 90,
+        "layer": 2,
+        "fp": "R0402",
+        "nets": [
+          "$2N2796",
+          "/B04_S07_CONV1/C1_OY_PE_N"
+        ]
+      },
+      {
+        "des": "R4037",
+        "x": 3620.75,
+        "y": -1246,
+        "rot": 90,
+        "layer": 2,
+        "fp": "R0402",
+        "nets": [
+          "$2N2792",
+          "+VLED"
+        ]
+      },
+      {
+        "des": "R4024",
+        "x": 3469.25,
+        "y": -1124,
+        "rot": 90,
+        "layer": 2,
+        "fp": "R0402",
+        "nets": [
+          "$2N2747",
+          "/B04_S07_CONV1/C1_SP_LAST"
+        ]
+      },
+      {
+        "des": "R4023",
+        "x": 3620.75,
+        "y": -1124,
+        "rot": 90,
+        "layer": 2,
+        "fp": "R0402",
+        "nets": [
+          "$2N2743",
+          "+VLED"
+        ]
+      },
+      {
+        "des": "R4026",
+        "x": 3469.25,
+        "y": -1002,
+        "rot": 90,
+        "layer": 2,
+        "fp": "R0402",
+        "nets": [
+          "$2N2754",
+          "/B04_S07_CONV1/C1_SP_LAST_HI_N"
+        ]
+      },
+      {
+        "des": "R4025",
+        "x": 3620.75,
+        "y": -1002,
+        "rot": 90,
+        "layer": 2,
+        "fp": "R0402",
+        "nets": [
+          "$2N2750",
+          "+VLED"
+        ]
+      },
+      {
+        "des": "R4028",
+        "x": 3469.25,
+        "y": -880,
+        "rot": 90,
+        "layer": 2,
+        "fp": "R0402",
+        "nets": [
+          "$2N2761",
+          "/B04_S07_CONV1/C1_SP_LAST_LO_N"
+        ]
+      },
+      {
+        "des": "R4027",
+        "x": 3620.75,
+        "y": -880,
+        "rot": 90,
+        "layer": 2,
+        "fp": "R0402",
+        "nets": [
+          "$2N2757",
+          "+VLED"
+        ]
+      },
+      {
+        "des": "R4006",
+        "x": 3469.25,
+        "y": -688,
+        "rot": 90,
+        "layer": 2,
+        "fp": "R0402",
+        "nets": [
+          "$3N94",
+          "DATA2"
+        ]
+      },
+      {
+        "des": "R4005",
+        "x": 3620.75,
+        "y": -688,
+        "rot": 90,
+        "layer": 2,
+        "fp": "R0402",
+        "nets": [
+          "$3N97",
+          "+VLED"
+        ]
+      },
+      {
+        "des": "R4008",
+        "x": 3469.25,
+        "y": -566,
+        "rot": 90,
+        "layer": 2,
+        "fp": "R0402",
+        "nets": [
+          "$3N100",
+          "DATA3"
+        ]
+      },
+      {
+        "des": "R4007",
+        "x": 3620.75,
+        "y": -566,
+        "rot": 90,
+        "layer": 2,
+        "fp": "R0402",
+        "nets": [
+          "$3N103",
+          "+VLED"
+        ]
+      }
+    ],
+    "RP": [
+      {
+        "des": "RP1",
+        "x": 3469.25,
+        "y": -3146,
+        "rot": 90,
+        "layer": 2,
+        "fp": "R0402",
+        "nets": [
+          "+5V",
+          "LEDPWR_A"
+        ]
+      }
+    ],
+    "J": [
+      {
+        "des": "J20304",
+        "x": 95,
+        "y": -1620,
+        "rot": 90,
+        "layer": 1,
+        "fp": "HDR-TH_64P-P2.54-V-M-R2-C32-S2.54-2",
+        "nets": [
+          "+5V",
+          "+VLED",
+          "/B04_S07_CONV1/C1_ADD_SEL0",
+          "/B04_S07_CONV1/C1_CNT_RESET_N",
+          "/B04_S07_CONV1/C1_IN_ADDR4",
+          "/B04_S07_CONV1/C1_IN_ADDR5",
+          "/B04_S07_CONV1/C1_IN_ADDR6",
+          "/B04_S07_CONV1/C1_IN_ADDR7",
+          "/B04_S07_CONV1/C1_IN_ADDR8",
+          "/B04_S07_CONV1/C1_IN_ADDR9",
+          "/B04_S07_CONV1/C1_KXKY",
+          "/B04_S07_CONV1/C1_KX_LAST",
+          "/B04_S07_CONV1/C1_KY2",
+          "/B04_S07_CONV1/C1_KY5_C0",
+          "/B04_S07_CONV1/C1_KY_EN",
+          "/B04_S07_CONV1/C1_KY_LAST",
+          "/B04_S07_CONV1/C1_MAC_EN",
+          "/B04_S07_CONV1/C1_MX1_0",
+          "/B04_S07_CONV1/C1_MX1_1",
+          "/B04_S07_CONV1/C1_MX1_2",
+          "/B04_S07_CONV1/C1_MX1_3",
+          "/B04_S07_CONV1/C1_OC0",
+          "/B04_S07_CONV1/C1_OC1",
+          "/B04_S07_CONV1/C1_OC2",
+          "/B04_S07_CONV1/C1_OC25_4",
+          "/B04_S07_CONV1/C1_OC25_5",
+          "/B04_S07_CONV1/C1_OC25_6",
+          "/B04_S07_CONV1/C1_OC25_7",
+          "/B04_S07_CONV1/C1_OC_EN",
+          "/B04_S07_CONV1/C1_OUT_STB",
+          "/B04_S07_CONV1/C1_OX_EN",
+          "/B04_S07_CONV1/C1_PAD_ACTIVE",
+          "/B04_S07_CONV1/C1_SP_LAST",
+          "/B04_S07_CONV1/C1_SP_LAST_HI_N",
+          "/B04_S07_CONV1/C1_SP_LAST_LO_N",
+          "/B04_S07_CONV1/C1_W1_C0",
+          "/B04_S07_CONV1/C1_WAIT_A",
+          "/B04_S07_CONV1/C1_WAIT_A_N",
+          "/B04_S07_CONV1/C1_WA_C0",
+          "CLK",
+          "DATA2",
+          "DATA3",
+          "GND"
+        ]
+      }
+    ]
+  }
+}

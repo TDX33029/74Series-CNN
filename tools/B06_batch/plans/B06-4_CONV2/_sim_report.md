@@ -1,0 +1,83 @@
+# PCB 布局模拟仿真报告
+
+芯片数: 25 ; 板框(实测) x[0,3937] y[-3228,0]
+
+## 1. 约束矩形(焊盘外沿×本体长)重叠  [必须=0]
+  OVERLAP U15012 <-> U8007 面积=221791
+  OVERLAP U15012 <-> U8009 面积=213337
+  OVERLAP U8007 <-> U8017 面积=187471
+  OVERLAP U8008 <-> U8019 面积=335669
+  OVERLAP U8008 <-> U8135 面积=555398
+  OVERLAP U8008 <-> U8138 面积=37937
+  OVERLAP U8008 <-> U8141 面积=38296
+  OVERLAP U8009 <-> U8133 面积=18373
+  OVERLAP U8010 <-> U8011 面积=365940
+  OVERLAP U8010 <-> U8133 面积=157537
+  OVERLAP U8010 <-> U8135 面积=6642
+  OVERLAP U8010 <-> U8137 面积=102087
+  OVERLAP U8010 <-> U8155 面积=26745
+  OVERLAP U8011 <-> U8018 面积=20420
+  OVERLAP U8011 <-> U8143 面积=71182
+  OVERLAP U8016 <-> U8133 面积=74478
+  OVERLAP U8016 <-> U8138 面积=5972
+  OVERLAP U8017 <-> U8139 面积=184969
+  OVERLAP U8019 <-> U8135 面积=26142
+  OVERLAP U8019 <-> U8138 面积=948
+  OVERLAP U8019 <-> U8141 面积=229408
+  OVERLAP U8132 <-> U8135 面积=205802
+  OVERLAP U8132 <-> U8155 面积=107943
+  OVERLAP U8134 <-> U8142 面积=35365
+  OVERLAP U8136 <-> U8139 面积=52654
+  OVERLAP U8136 <-> U8142 面积=20121
+  OVERLAP U8139 <-> U8148 面积=30232
+  结果: 27 处重叠 FAIL
+
+## 2. 焊盘外沿间隙 <6mil  [DRC 必须=0]
+  TOO CLOSE U15012 <-> U8007 gap=0.0mil
+  TOO CLOSE U15012 <-> U8009 gap=0.0mil
+  TOO CLOSE U8007 <-> U8017 gap=0.0mil
+  TOO CLOSE U8008 <-> U8019 gap=0.0mil
+  TOO CLOSE U8008 <-> U8135 gap=0.0mil
+  TOO CLOSE U8008 <-> U8141 gap=0.0mil
+  TOO CLOSE U8010 <-> U8011 gap=0.0mil
+  TOO CLOSE U8010 <-> U8133 gap=0.0mil
+  TOO CLOSE U8010 <-> U8137 gap=0.0mil
+  TOO CLOSE U8011 <-> U8143 gap=0.0mil
+  TOO CLOSE U8016 <-> U8133 gap=0.0mil
+  TOO CLOSE U8016 <-> U8138 gap=0.0mil
+  TOO CLOSE U8017 <-> U8139 gap=0.0mil
+  TOO CLOSE U8019 <-> U8135 gap=0.0mil
+  TOO CLOSE U8019 <-> U8141 gap=0.0mil
+  TOO CLOSE U8132 <-> U8135 gap=0.0mil
+  TOO CLOSE U8132 <-> U8155 gap=0.0mil
+  TOO CLOSE U8134 <-> U8142 gap=0.0mil
+  TOO CLOSE U8136 <-> U8139 gap=0.0mil
+  TOO CLOSE U8139 <-> U8148 gap=0.0mil
+  结果: 20 处焊盘间隙违规 FAIL
+
+## 3. 塑料本体(Body)重叠  [必须=0]
+  结果: 0 处本体重叠 PASS
+
+## 4. 板框越界  [必须=0]
+  OUT OF BOARD U8009 rect=(2480, -3344, 2860, -2577)
+  OUT OF BOARD U8141 rect=(445, -3409, 825, -2643)
+  OUT OF BOARD U8142 rect=(3326, -619, 3704, 59)
+  结果: 3 处越界 FAIL
+
+## 5. 排针J / LED 避让 (焊盘外沿间隙>=6mil)
+  结果: 0 处冲突 PASS
+
+## 6. 丝印外框重叠统计 (仅提示, 不影响电气/物理)
+  丝印重叠对数: 16（仅提示）
+    U8132<->U8155: 110644 mil^2
+    U8016<->U8133: 76820 mil^2
+    U8009<->U8140: 25866 mil^2
+    U8010<->U8133: 17367 mil^2
+    U8136<->U8142: 16061 mil^2
+    U8009<->U8133: 11845 mil^2
+    U15012<->U8140: 11028 mil^2
+    U8132<->U8135: 8484 mil^2
+    U8016<->U8138: 7000 mil^2
+    U8136<->U8139: 3661 mil^2
+
+## 结论: FAIL（需修复上面 FAIL 项）
