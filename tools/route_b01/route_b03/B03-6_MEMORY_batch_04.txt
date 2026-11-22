@@ -1,0 +1,63 @@
+NETS: ["$2N1432", "$2N1434", "$2N1437", "$2N1438", "$2N1440", "$2N1443", "$2N1444", "$2N1446"]
+RC=0 TIMEOUT=False SUCCESS=None FAILED=None
+
+official auto-route (existing copper kept): map[cornerStyle:45 ignoreNets:[GND +5V +VLED] layers:[1 2 15 16 17 18] nets:[$2N1432 $2N1434 $2N1437 $2N1438 $2N1440 $2N1443 $2N1444 $2N1446] optimization:completion] — may take minutes
+{
+  "after": {
+    "arcs": 0,
+    "tracks": 132,
+    "vias": 4
+  },
+  "before": {
+    "arcs": 0,
+    "tracks": 109,
+    "vias": 4
+  },
+  "created": {
+    "arcs": 0,
+    "tracks": 23,
+    "vias": 0
+  },
+  "lockedBefore": 0,
+  "lockedLost": [],
+  "props": {
+    "RoutingNets": [
+      "$2N1432",
+      "$2N1434",
+      "$2N1437",
+      "$2N1438",
+      "$2N1440",
+      "$2N1443",
+      "$2N1444",
+      "$2N1446"
+    ],
+    "cornerStyle": 0,
+    "existingPrimitiveMode": "keep",
+    "ignoreNets": [
+      "GND",
+      "+5V",
+      "+VLED"
+    ],
+    "layers": [
+      1,
+      2,
+      15,
+      16,
+      17,
+      18
+    ],
+    "optimization": 1
+  },
+  "removedPrimitiveIds": [],
+  "router": {
+    "duration": 4286,
+    "failedNets": [],
+    "success": true,
+    "successNetsCount": 8,
+    "totalNetsCount": 8
+  }
+}
+router: success=true nets 8/8 routed, failed=[], 4286ms
+created: map[arcs:0 tracks:23 vias:0]; removed: []
+next: pcb save → doc reload → pcb drc / pcb check (routing results read before a reload may be stale)
+

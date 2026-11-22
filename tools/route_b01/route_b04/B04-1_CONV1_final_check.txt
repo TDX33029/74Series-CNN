@@ -1,0 +1,4772 @@
+{
+  "passed": false,
+  "summary": {
+    "danglingEnds": 0,
+    "acuteAngles": 1,
+    "nonOrthogonal": 0,
+    "trackOverPad": 0,
+    "clearance": 7,
+    "silkscreenFlipped": 95,
+    "overlappingVias": 0,
+    "singleLayerVias": 0,
+    "widthMismatches": 0,
+    "duplicateSegments": 0,
+    "parallelCoupling": 99,
+    "antennaKeepout": 0,
+    "netlessPours": 0,
+    "viaCrossesPlane": 0,
+    "floatingIslands": 0,
+    "powerNotPoured": 3,
+    "netlessViaInPad": 0,
+    "widthUnderSpec": 0,
+    "silkOverPad": 112,
+    "silkOffBoard": 20,
+    "decapTooFar": 0,
+    "viaInPad": 0,
+    "copperNearEdge": 0,
+    "fiducialMissing": 0,
+    "zoneViolation": 0,
+    "internalOnEdge": 0,
+    "connectorPlugClearance": 0,
+    "connectorMatingBlocked": 0,
+    "connectorOpeningInward": 0,
+    "errors": 7,
+    "warnings": 337,
+    "total": 337
+  },
+  "trackCount": 2080,
+  "viaCount": 73,
+  "padCount": 788,
+  "findings": [
+    {
+      "type": "acute-angle",
+      "level": "WARN",
+      "net": "C1_ACC31",
+      "layer": 16,
+      "primitives": [
+        "b89fd79806c97389",
+        "a9a3b98df3ffcd11"
+      ],
+      "angleDeg": 45,
+      "message": "trace bends 45° (\u003c90°) — acid-trap acute angle [规范 §4.1 转角禁直角/锐角 — pcb-design-rules.md]",
+      "at": {
+        "x": 2704.48,
+        "y": -802.18
+      }
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "$3N9489",
+        "$3N9503"
+      ],
+      "layer": 2,
+      "primitives": [
+        "0181cc0caf6e7887",
+        "d94b3a1a43203562"
+      ],
+      "message": "parallel traces 14.6 mil apart over 49 mil (\u003c 30.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "$3N9544",
+        "$3N9545"
+      ],
+      "layer": 2,
+      "primitives": [
+        "2ac6db9360001d44",
+        "e71802c30849c7ce"
+      ],
+      "message": "parallel traces 14.6 mil apart over 98 mil (\u003c 30.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "$3N9531",
+        "$3N9537"
+      ],
+      "layer": 2,
+      "primitives": [
+        "595b6c53606ccf15",
+        "0819c3fa9415a447"
+      ],
+      "message": "parallel traces 15.2 mil apart over 104 mil (\u003c 30.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "$3N9551",
+        "$3N9552"
+      ],
+      "layer": 2,
+      "primitives": [
+        "920db091d9c93347",
+        "354071385f61f9d6"
+      ],
+      "message": "parallel traces 16.1 mil apart over 85 mil (\u003c 30.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "$3N9566",
+        "$3N9579"
+      ],
+      "layer": 2,
+      "primitives": [
+        "a745f57ad731062a",
+        "04eb0ad31bd5dcb0"
+      ],
+      "message": "parallel traces 27.1 mil apart over 116 mil (\u003c 30.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "$3N9580",
+        "$3N9586"
+      ],
+      "layer": 2,
+      "primitives": [
+        "74265342e065bbda",
+        "2eb9ebe94ce991ed"
+      ],
+      "message": "parallel traces 15.1 mil apart over 104 mil (\u003c 30.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "$3N9735",
+        "$3N9737"
+      ],
+      "layer": 2,
+      "primitives": [
+        "82908b9b3698b64d",
+        "0765ea38f0550c25"
+      ],
+      "message": "parallel traces 17.0 mil apart over 86 mil (\u003c 30.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "$3N9587",
+        "$6N244"
+      ],
+      "layer": 2,
+      "primitives": [
+        "9230b915fbe7fe3a",
+        "bc0bd4500d150378"
+      ],
+      "message": "parallel traces 20.1 mil apart over 109 mil (\u003c 30.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "$3N9742",
+        "$3N9744"
+      ],
+      "layer": 2,
+      "primitives": [
+        "c3e790b6370f59dc",
+        "4e3b7b63279038a9"
+      ],
+      "message": "parallel traces 14.6 mil apart over 83 mil (\u003c 30.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "$3N9756",
+        "$3N9765"
+      ],
+      "layer": 2,
+      "primitives": [
+        "ad2a876fe782840b",
+        "6e450bd773a45330"
+      ],
+      "message": "parallel traces 14.2 mil apart over 103 mil (\u003c 30.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "$6N250",
+        "$6N251"
+      ],
+      "layer": 2,
+      "primitives": [
+        "f0d9c76b9ba00f55",
+        "f77c76b700b63b7d"
+      ],
+      "message": "parallel traces 14.6 mil apart over 85 mil (\u003c 30.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "/B04_S07_CONV1/C1_ACCSUM_C3",
+        "/B04_S13_REQUANT_C1/C1_RQ_SAT_POS"
+      ],
+      "layer": 15,
+      "primitives": [
+        "b9657294f27f0ab9",
+        "ccdf9266b1aa1b08"
+      ],
+      "message": "parallel traces 27.3 mil apart over 226 mil (\u003c 30.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "/B04_S07_CONV1/C1_ACCSUM_C3",
+        "C1_ACC12"
+      ],
+      "layer": 15,
+      "primitives": [
+        "b9657294f27f0ab9",
+        "a2b675bb386ef2a2"
+      ],
+      "message": "parallel traces 15.1 mil apart over 170 mil (\u003c 30.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "/B04_S07_CONV1/C1_ACCSUM_C3",
+        "/B04_S13_REQUANT_C1/C1_RQ_HIGH_L0_3"
+      ],
+      "layer": 15,
+      "primitives": [
+        "1d6de7a2e7b3d95b",
+        "56e4cc76a9696487"
+      ],
+      "message": "parallel traces 24.8 mil apart over 89 mil (\u003c 30.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "/B04_S07_CONV1/C1_ACC_MR_N",
+        "/B04_S07_CONV1/C1_SUM25"
+      ],
+      "layer": 17,
+      "primitives": [
+        "b77436dd31486875",
+        "4b2695df7dfc924a"
+      ],
+      "message": "parallel traces 29.5 mil apart over 277 mil (\u003c 30.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "/B04_S07_CONV1/C1_ACC_MR_N",
+        "/B04_S07_CONV1/C1_BM17"
+      ],
+      "layer": 17,
+      "primitives": [
+        "e0ee68e70761fff7",
+        "2774bca7083dce31"
+      ],
+      "message": "parallel traces 26.8 mil apart over 29 mil (\u003c 30.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "/B04_S07_CONV1/C1_ACC_MR_N",
+        "/B04_S07_CONV1/C1_SUM25"
+      ],
+      "layer": 17,
+      "primitives": [
+        "e0ee68e70761fff7",
+        "7940be966c5012c8"
+      ],
+      "message": "parallel traces 16.6 mil apart over 538 mil (\u003c 30.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "/B04_S07_CONV1/C1_ACCSUM_C5",
+        "C1_ACC24"
+      ],
+      "layer": 18,
+      "primitives": [
+        "f0d0052526e7ace5",
+        "42e4cc0ab116de6f"
+      ],
+      "message": "parallel traces 27.7 mil apart over 285 mil (\u003c 30.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "/B04_S07_CONV1/C1_ACCSUM_C5",
+        "C1_ACC24"
+      ],
+      "layer": 18,
+      "primitives": [
+        "a4c64397842ffb79",
+        "92cc3a424314eb72"
+      ],
+      "message": "parallel traces 24.2 mil apart over 81 mil (\u003c 30.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "/B04_S07_CONV1/C1_ACC_LD",
+        "/B04_S07_CONV1/C1_S34_8"
+      ],
+      "layer": 15,
+      "primitives": [
+        "6d10d1812130e0f4",
+        "6609494a3dec2183"
+      ],
+      "message": "parallel traces 23.2 mil apart over 232 mil (\u003c 30.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "/B04_S07_CONV1/C1_BM17",
+        "CLK"
+      ],
+      "layer": 17,
+      "primitives": [
+        "7cdbd623fa234aa9",
+        "8e2a02ffca660eb9"
+      ],
+      "message": "parallel traces 24.0 mil apart over 303 mil (\u003c 30.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "/B04_S07_CONV1/C1_BM17",
+        "/B04_S13_REQUANT_C1/C1_RQ_HIGH_L0_3"
+      ],
+      "layer": 17,
+      "primitives": [
+        "7178a797e91eae98",
+        "2742f0f4d2789bc9"
+      ],
+      "message": "parallel traces 24.7 mil apart over 377 mil (\u003c 30.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "/B04_S07_CONV1/C1_BM8",
+        "C1_ACC10"
+      ],
+      "layer": 16,
+      "primitives": [
+        "8b4fda382ecb89b3",
+        "5754eef5e3afd493"
+      ],
+      "message": "parallel traces 25.6 mil apart over 164 mil (\u003c 30.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "/B04_S07_CONV1/C1_B_LAT_D0",
+        "/B04_S07_CONV1/C1_B_LAT_D2"
+      ],
+      "layer": 16,
+      "primitives": [
+        "3ef4de875e95c5eb",
+        "643d5f13f4877f69"
+      ],
+      "message": "parallel traces 14.6 mil apart over 244 mil (\u003c 30.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "/B04_S07_CONV1/C1_B_LAT_D1",
+        "/B04_S07_CONV1/C1_SUM25"
+      ],
+      "layer": 17,
+      "primitives": [
+        "c36d9846938b1d54",
+        "7940be966c5012c8"
+      ],
+      "message": "parallel traces 26.7 mil apart over 234 mil (\u003c 30.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "/B04_S07_CONV1/C1_B_LAT_D2",
+        "C1_ACC13"
+      ],
+      "layer": 16,
+      "primitives": [
+        "d5d6e93275603520",
+        "5292e52dfa5eb66f"
+      ],
+      "message": "parallel traces 28.3 mil apart over 81 mil (\u003c 30.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "/B04_S07_CONV1/C1_OUT_D2",
+        "/B04_S07_CONV1/C1_OUT_DATA0"
+      ],
+      "layer": 17,
+      "primitives": [
+        "a531bbf727b67dd3",
+        "46f3397064baa350"
+      ],
+      "message": "parallel traces 21.2 mil apart over 77 mil (\u003c 30.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "/B04_S07_CONV1/C1_OUT_D2",
+        "/B04_S07_CONV1/C1_OUT_DATA2"
+      ],
+      "layer": 17,
+      "primitives": [
+        "ff1836bb0295e791",
+        "964dca418ef7952e"
+      ],
+      "message": "parallel traces 17.9 mil apart over 234 mil (\u003c 30.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "/B04_S07_CONV1/C1_OUT_D4",
+        "/B04_S13_REQUANT_C1/C1_RQ_QVAL6"
+      ],
+      "layer": 17,
+      "primitives": [
+        "14e2973421069051",
+        "b32851e7ddf47a59"
+      ],
+      "message": "parallel traces 15.9 mil apart over 175 mil (\u003c 30.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "/B04_S07_CONV1/C1_OUT_D3",
+        "C1_REQ_Q3"
+      ],
+      "layer": 16,
+      "primitives": [
+        "60b497ac8d9b273f",
+        "c21f448cbc3d8b4e"
+      ],
+      "message": "parallel traces 21.1 mil apart over 318 mil (\u003c 30.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "/B04_S07_CONV1/C1_OUT_D0",
+        "/B04_S07_CONV1/C1_OUT_DATA1"
+      ],
+      "layer": 15,
+      "primitives": [
+        "9c0b8f2f95646439",
+        "f95838479482ed09"
+      ],
+      "message": "parallel traces 26.9 mil apart over 181 mil (\u003c 30.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "/B04_S07_CONV1/C1_OUT_BUF_N",
+        "C1_ACC24"
+      ],
+      "layer": 18,
+      "primitives": [
+        "e62144a2f7b0731a",
+        "804fd1017fb07b60"
+      ],
+      "message": "parallel traces 14.6 mil apart over 341 mil (\u003c 30.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "/B04_S07_CONV1/C1_OUT_BUF_N",
+        "C1_ACC24"
+      ],
+      "layer": 18,
+      "primitives": [
+        "c7dd7273111eb0e2",
+        "804fd1017fb07b60"
+      ],
+      "message": "parallel traces 27.0 mil apart over 26 mil (\u003c 30.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "/B04_S07_CONV1/C1_OUT_DATA3",
+        "/B04_S07_CONV1/C1_OUT_DATA7"
+      ],
+      "layer": 15,
+      "primitives": [
+        "df1731ade30b28d2",
+        "5dda8c036acc7ebc"
+      ],
+      "message": "parallel traces 20.4 mil apart over 23 mil (\u003c 30.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "/B04_S07_CONV1/C1_OUT_DATA3",
+        "/B04_S13_REQUANT_C1/C1_RQ_QVAL4"
+      ],
+      "layer": 15,
+      "primitives": [
+        "df1731ade30b28d2",
+        "b5f0f2ce7698a04e"
+      ],
+      "message": "parallel traces 23.4 mil apart over 242 mil (\u003c 30.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "/B04_S07_CONV1/C1_OUT_DATA1",
+        "/B04_S07_CONV1/C1_OUT_DATA7"
+      ],
+      "layer": 15,
+      "primitives": [
+        "3302bcc583affcd6",
+        "b8f0c645f89c6772"
+      ],
+      "message": "parallel traces 14.1 mil apart over 174 mil (\u003c 30.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "/B04_S07_CONV1/C1_OUT_D6",
+        "/B04_S07_CONV1/C1_OUT_D7"
+      ],
+      "layer": 18,
+      "primitives": [
+        "b4a2928f6fb00aac",
+        "38334c5c2f85b958"
+      ],
+      "message": "parallel traces 23.0 mil apart over 147 mil (\u003c 30.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "/B04_S07_CONV1/C1_OUT_D6",
+        "/B04_S07_CONV1/C1_OUT_DATA6"
+      ],
+      "layer": 18,
+      "primitives": [
+        "a6639e98f4d9858c",
+        "c156be8edd75bec9"
+      ],
+      "message": "parallel traces 17.7 mil apart over 172 mil (\u003c 30.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "/B04_S07_CONV1/C1_OUT_DATA2",
+        "C1_ACC24"
+      ],
+      "layer": 18,
+      "primitives": [
+        "229d1f18bf24e67a",
+        "42a19cf59bbbdce1"
+      ],
+      "message": "parallel traces 23.7 mil apart over 165 mil (\u003c 30.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "/B04_S07_CONV1/C1_OUT_DATA0",
+        "/B04_S07_CONV1/C1_OUT_DATA2"
+      ],
+      "layer": 17,
+      "primitives": [
+        "f6d1b75d4916ee06",
+        "46f3397064baa350"
+      ],
+      "message": "parallel traces 14.8 mil apart over 166 mil (\u003c 30.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "/B04_S07_CONV1/C1_OUT_DATA0",
+        "/B04_S07_CONV1/C1_OUT_DATA6"
+      ],
+      "layer": 18,
+      "primitives": [
+        "b6be7289e7def3f3",
+        "06915ed356bf3dc5"
+      ],
+      "message": "parallel traces 27.3 mil apart over 27 mil (\u003c 30.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "/B04_S07_CONV1/C1_OUT_DATA6",
+        "/B04_S07_CONV1/C1_OUT_DATA7"
+      ],
+      "layer": 17,
+      "primitives": [
+        "40df2527617aab6b",
+        "5fe26dc0682482a5"
+      ],
+      "message": "parallel traces 15.3 mil apart over 634 mil (\u003c 30.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "/B04_S07_CONV1/C1_OUT_DATA5",
+        "/B04_S13_REQUANT_C1/C1_RQ_QVAL6"
+      ],
+      "layer": 17,
+      "primitives": [
+        "21f2b5aa533f19df",
+        "b32851e7ddf47a59"
+      ],
+      "message": "parallel traces 14.6 mil apart over 172 mil (\u003c 30.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "/B04_S07_CONV1/C1_OUT_DATA7",
+        "C1_ACC18"
+      ],
+      "layer": 15,
+      "primitives": [
+        "b8f0c645f89c6772",
+        "613230a22de56689"
+      ],
+      "message": "parallel traces 14.6 mil apart over 189 mil (\u003c 30.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "/B04_S07_CONV1/C1_P3_13",
+        "/B04_S07_CONV1/C1_P4_13"
+      ],
+      "layer": 15,
+      "primitives": [
+        "d8b8f88be4ebe291",
+        "289d984c2e033006"
+      ],
+      "message": "parallel traces 16.6 mil apart over 25 mil (\u003c 30.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "/B04_S07_CONV1/C1_P3_15",
+        "/B04_S07_CONV1/C1_S34_C4"
+      ],
+      "layer": 15,
+      "primitives": [
+        "ded3c8be83ce88d5",
+        "a443f765e1a1e756"
+      ],
+      "message": "parallel traces 14.6 mil apart over 381 mil (\u003c 30.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "/B04_S07_CONV1/C1_P3_15",
+        "/B04_S07_CONV1/C1_P4_15"
+      ],
+      "layer": 15,
+      "primitives": [
+        "9aedaf78f230a58a",
+        "2854bb7fc96e0a8c"
+      ],
+      "message": "parallel traces 14.6 mil apart over 277 mil (\u003c 30.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "/B04_S07_CONV1/C1_P4_13",
+        "/B04_S07_CONV1/C1_P4_15"
+      ],
+      "layer": 15,
+      "primitives": [
+        "80a81c43ce6d6437",
+        "f4b02de8fa5e97fa"
+      ],
+      "message": "parallel traces 18.5 mil apart over 130 mil (\u003c 30.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "/B04_S07_CONV1/C1_P3_8",
+        "/B04_S07_CONV1/C1_P4_11"
+      ],
+      "layer": 16,
+      "primitives": [
+        "9cf8ae44f2d50448",
+        "23c58d61aef7f9e7"
+      ],
+      "message": "parallel traces 14.6 mil apart over 384 mil (\u003c 30.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "/B04_S07_CONV1/C1_P3_9",
+        "/B04_S07_CONV1/C1_S12_16"
+      ],
+      "layer": 17,
+      "primitives": [
+        "de34bca34b789cc6",
+        "1e14c7d867f9a570"
+      ],
+      "message": "parallel traces 15.2 mil apart over 44 mil (\u003c 30.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "/B04_S07_CONV1/C1_P3_9",
+        "/B04_S07_CONV1/C1_S12_16"
+      ],
+      "layer": 17,
+      "primitives": [
+        "cce49390d0fb4c3d",
+        "7f5d8d06d1735f13"
+      ],
+      "message": "parallel traces 25.4 mil apart over 37 mil (\u003c 30.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "/B04_S07_CONV1/C1_PSUM10",
+        "/B04_S07_CONV1/C1_PSUM11"
+      ],
+      "layer": 15,
+      "primitives": [
+        "55a8cc89f95f1ba3",
+        "7f8c665604e199fe"
+      ],
+      "message": "parallel traces 19.2 mil apart over 338 mil (\u003c 30.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "/B04_S07_CONV1/C1_PSUM13",
+        "/B04_S07_CONV1/C1_S34_11"
+      ],
+      "layer": 15,
+      "primitives": [
+        "8bc68b0626fcb33f",
+        "b41bef442573cfab"
+      ],
+      "message": "parallel traces 26.4 mil apart over 205 mil (\u003c 30.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "/B04_S07_CONV1/C1_PAD_ACTIVE",
+        "/B04_S13_REQUANT_C1/C1_RQ_HIGH_L0_1"
+      ],
+      "layer": 15,
+      "primitives": [
+        "7b5fae57cea125cb",
+        "fafac3c9623318e4"
+      ],
+      "message": "parallel traces 23.3 mil apart over 23 mil (\u003c 30.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "/B04_S07_CONV1/C1_PSUM17",
+        "C1_ACC24"
+      ],
+      "layer": 15,
+      "primitives": [
+        "7292ae8cdb3b3015",
+        "fcaedb506762d7f4"
+      ],
+      "message": "parallel traces 28.2 mil apart over 55 mil (\u003c 30.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "/B04_S07_CONV1/C1_S12_11",
+        "/B04_S07_CONV1/C1_S12_12"
+      ],
+      "layer": 16,
+      "primitives": [
+        "6b974cbda463805a",
+        "f8a9a9a4aa3af6e5"
+      ],
+      "message": "parallel traces 16.2 mil apart over 152 mil (\u003c 30.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "/B04_S07_CONV1/C1_S12_11",
+        "/B04_S07_CONV1/C1_S12_14"
+      ],
+      "layer": 15,
+      "primitives": [
+        "a78644bc6e7b2ddd",
+        "c9b4cc76fd1884b3"
+      ],
+      "message": "parallel traces 14.6 mil apart over 80 mil (\u003c 30.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "/B04_S07_CONV1/C1_PSUM_C3",
+        "/B04_S07_CONV1/C1_S34_15"
+      ],
+      "layer": 15,
+      "primitives": [
+        "2a5af17954cf46bc",
+        "fbc21f104a3a92d5"
+      ],
+      "message": "parallel traces 27.2 mil apart over 93 mil (\u003c 30.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "/B04_S07_CONV1/C1_S12_8",
+        "/B04_S13_REQUANT_C1/C1_RQ_NEG_N"
+      ],
+      "layer": 16,
+      "primitives": [
+        "132696d3c0ed498e",
+        "f81a862ce73ec576"
+      ],
+      "message": "parallel traces 16.9 mil apart over 38 mil (\u003c 30.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "/B04_S07_CONV1/C1_S12_8",
+        "/B04_S13_REQUANT_C1/C1_RQ_NEG_N"
+      ],
+      "layer": 16,
+      "primitives": [
+        "30a1e1d2218345d4",
+        "9c72ff952e3a7542"
+      ],
+      "message": "parallel traces 14.6 mil apart over 163 mil (\u003c 30.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "/B04_S07_CONV1/C1_S34_8",
+        "C1_ACC16"
+      ],
+      "layer": 15,
+      "primitives": [
+        "6609494a3dec2183",
+        "ad0341b8b23e1387"
+      ],
+      "message": "parallel traces 23.0 mil apart over 489 mil (\u003c 30.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "/B04_S07_CONV1/C1_SUM17",
+        "C1_ACC17"
+      ],
+      "layer": 17,
+      "primitives": [
+        "b8a8acf41b5142e8",
+        "7aabaa29458fe4e8"
+      ],
+      "message": "parallel traces 26.9 mil apart over 27 mil (\u003c 30.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "/B04_S07_CONV1/C1_SUM14",
+        "/B04_S07_CONV1/C1_SUM15"
+      ],
+      "layer": 15,
+      "primitives": [
+        "19d871ef0c03bf49",
+        "1d2c90ba4f3f438a"
+      ],
+      "message": "parallel traces 26.6 mil apart over 168 mil (\u003c 30.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "/B04_S07_CONV1/C1_SUM14",
+        "C1_ACC15"
+      ],
+      "layer": 15,
+      "primitives": [
+        "19d871ef0c03bf49",
+        "a403e9cad87e3d96"
+      ],
+      "message": "parallel traces 14.6 mil apart over 88 mil (\u003c 30.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "/B04_S07_CONV1/C1_SUM14",
+        "/B04_S07_CONV1/C1_SUM15"
+      ],
+      "layer": 15,
+      "primitives": [
+        "6e1c52b717b920b0",
+        "13b8b2780420356d"
+      ],
+      "message": "parallel traces 15.3 mil apart over 94 mil (\u003c 30.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "/B04_S07_CONV1/C1_SUM14",
+        "C1_ACC15"
+      ],
+      "layer": 15,
+      "primitives": [
+        "6e1c52b717b920b0",
+        "9dc378cff24c7a1a"
+      ],
+      "message": "parallel traces 19.6 mil apart over 156 mil (\u003c 30.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "/B04_S07_CONV1/C1_SUM23",
+        "C1_ACC16"
+      ],
+      "layer": 17,
+      "primitives": [
+        "d2d158e5bd2516c7",
+        "454533f32f22ef11"
+      ],
+      "message": "parallel traces 22.8 mil apart over 108 mil (\u003c 30.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "/B04_S07_CONV1/C1_SUM24",
+        "C1_ACC11"
+      ],
+      "layer": 15,
+      "primitives": [
+        "0b26ce1e20dea8d8",
+        "ce1776cfad1ce6bf"
+      ],
+      "message": "parallel traces 27.8 mil apart over 241 mil (\u003c 30.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "/B04_S07_CONV1/C1_SUM24",
+        "/B04_S07_CONV1/C1_SUM26"
+      ],
+      "layer": 15,
+      "primitives": [
+        "a1842d5391ef7681",
+        "36e582eb0b83caab"
+      ],
+      "message": "parallel traces 23.3 mil apart over 238 mil (\u003c 30.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "/B04_S07_CONV1/C1_SUM24",
+        "/B04_S07_CONV1/C1_SUM26"
+      ],
+      "layer": 15,
+      "primitives": [
+        "44faeff9f3135b78",
+        "28a7c99657899e86"
+      ],
+      "message": "parallel traces 14.6 mil apart over 265 mil (\u003c 30.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "/B04_S13_REQUANT_C1/C1_RQ_HIGH",
+        "C1_REQ_Q0"
+      ],
+      "layer": 17,
+      "primitives": [
+        "9003f018ce8d8d59",
+        "381002e8976ea2f0"
+      ],
+      "message": "parallel traces 24.3 mil apart over 85 mil (\u003c 30.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "/B04_S07_CONV1/C1_SUM27",
+        "/B04_S13_REQUANT_C1/C1_RQ_HIGH_L0_3"
+      ],
+      "layer": 15,
+      "primitives": [
+        "d0de60cf2396a676",
+        "56e4cc76a9696487"
+      ],
+      "message": "parallel traces 14.1 mil apart over 144 mil (\u003c 30.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "/B04_S13_REQUANT_C1/C1_RQ_HIGH_L0_5",
+        "/B04_S13_REQUANT_C1/C1_RQ_SAT6"
+      ],
+      "layer": 18,
+      "primitives": [
+        "b55ec77694d3915c",
+        "e31e32a9ef40ae6f"
+      ],
+      "message": "parallel traces 15.0 mil apart over 442 mil (\u003c 30.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "/B04_S13_REQUANT_C1/C1_RQ_HIGH_L0_0",
+        "/B04_S13_REQUANT_C1/C1_RQ_SAT0"
+      ],
+      "layer": 17,
+      "primitives": [
+        "c3492c093d43cd03",
+        "35c7eb5e9b084d52"
+      ],
+      "message": "parallel traces 26.0 mil apart over 378 mil (\u003c 30.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "/B04_S13_REQUANT_C1/C1_RQ_HIGH_L0_6",
+        "/B04_S13_REQUANT_C1/C1_RQ_SAT5"
+      ],
+      "layer": 16,
+      "primitives": [
+        "5de3e6cdb4b0d207",
+        "9c864483a81d9a99"
+      ],
+      "message": "parallel traces 14.6 mil apart over 973 mil (\u003c 30.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "/B04_S13_REQUANT_C1/C1_RQ_HIGH_L0_2",
+        "C1_ACC11"
+      ],
+      "layer": 15,
+      "primitives": [
+        "7fa096c0e06a7948",
+        "a4467130c2956dce"
+      ],
+      "message": "parallel traces 28.5 mil apart over 280 mil (\u003c 30.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "/B04_S13_REQUANT_C1/C1_RQ_HIGH_L1_3",
+        "C1_ACC14"
+      ],
+      "layer": 15,
+      "primitives": [
+        "bfaf204e4e728768",
+        "a522e7166e6a07b8"
+      ],
+      "message": "parallel traces 18.5 mil apart over 61 mil (\u003c 30.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "/B04_S13_REQUANT_C1/C1_RQ_HIGH_L2_0",
+        "/B04_S13_REQUANT_C1/C1_RQ_SAT7"
+      ],
+      "layer": 16,
+      "primitives": [
+        "87be563df77df424",
+        "a7f46ea16efa7302"
+      ],
+      "message": "parallel traces 14.1 mil apart over 271 mil (\u003c 30.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "/B04_S13_REQUANT_C1/C1_RQ_QVAL5",
+        "/B04_S13_REQUANT_C1/C1_RQ_QVAL7"
+      ],
+      "layer": 15,
+      "primitives": [
+        "4a7860415bfd608d",
+        "f0c777e3026a37ae"
+      ],
+      "message": "parallel traces 14.1 mil apart over 1637 mil (\u003c 30.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "/B04_S13_REQUANT_C1/C1_RQ_SAT1",
+        "C1_REQ_Q0"
+      ],
+      "layer": 17,
+      "primitives": [
+        "c2366e89ea8c58fa",
+        "05d49e774e51eed6"
+      ],
+      "message": "parallel traces 28.1 mil apart over 109 mil (\u003c 30.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "/B04_S13_REQUANT_C1/C1_RQ_SAT0",
+        "/B04_S13_REQUANT_C1/C1_RQ_SAT1"
+      ],
+      "layer": 17,
+      "primitives": [
+        "568c12134ca8f8c7",
+        "35c7eb5e9b084d52"
+      ],
+      "message": "parallel traces 23.2 mil apart over 461 mil (\u003c 30.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "/B04_S13_REQUANT_C1/C1_RQ_SAT1",
+        "C1_REQ_Q2"
+      ],
+      "layer": 17,
+      "primitives": [
+        "568c12134ca8f8c7",
+        "641dc28c9a0a068a"
+      ],
+      "message": "parallel traces 27.6 mil apart over 553 mil (\u003c 30.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "/B04_S13_REQUANT_C1/C1_RQ_SAT2",
+        "/B04_S13_REQUANT_C1/C1_RQ_SAT3"
+      ],
+      "layer": 17,
+      "primitives": [
+        "3ccb63cd46caab58",
+        "c0151bcbae9eba20"
+      ],
+      "message": "parallel traces 25.7 mil apart over 295 mil (\u003c 30.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "/B04_S13_REQUANT_C1/C1_RQ_SAT7",
+        "DATA2"
+      ],
+      "layer": 16,
+      "primitives": [
+        "cd4c2e9daf019e1c",
+        "95ea3268969ba518"
+      ],
+      "message": "parallel traces 14.6 mil apart over 422 mil (\u003c 30.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "/B04_S13_REQUANT_C1/C1_RQ_SAT4",
+        "DATA0"
+      ],
+      "layer": 18,
+      "primitives": [
+        "1bb5a163b2419d13",
+        "13b86208c2e0f71e"
+      ],
+      "message": "parallel traces 14.6 mil apart over 101 mil (\u003c 30.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "/B04_S13_REQUANT_C1/C1_RQ_SAT_POS",
+        "C1_ACC24"
+      ],
+      "layer": 15,
+      "primitives": [
+        "643bcf5e78beede8",
+        "91be47393f293222"
+      ],
+      "message": "parallel traces 23.5 mil apart over 101 mil (\u003c 30.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "/B04_S13_REQUANT_C1/C1_RQ_SAT2",
+        "C1_ACC31"
+      ],
+      "layer": 17,
+      "primitives": [
+        "c0151bcbae9eba20",
+        "4f475c3291516593"
+      ],
+      "message": "parallel traces 19.3 mil apart over 293 mil (\u003c 30.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "C1_ACC27",
+        "C1_ACC28"
+      ],
+      "layer": 18,
+      "primitives": [
+        "37613c44074e93f5",
+        "7d38c275d2abcd3f"
+      ],
+      "message": "parallel traces 18.6 mil apart over 336 mil (\u003c 30.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "C1_ACC28",
+        "C1_ACC29"
+      ],
+      "layer": 17,
+      "primitives": [
+        "6e31d2e528df5c6f",
+        "1de9cd1f3fc08774"
+      ],
+      "message": "parallel traces 21.1 mil apart over 48 mil (\u003c 30.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "C1_REQ_Q0",
+        "C1_REQ_Q2"
+      ],
+      "layer": 17,
+      "primitives": [
+        "4ae88333a86952ed",
+        "641dc28c9a0a068a"
+      ],
+      "message": "parallel traces 27.6 mil apart over 824 mil (\u003c 30.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "C1_ACC11",
+        "C1_REQ_Q7"
+      ],
+      "layer": 18,
+      "primitives": [
+        "85bb3ecde19e3506",
+        "d95c2ad21c03a0b7"
+      ],
+      "message": "parallel traces 23.9 mil apart over 109 mil (\u003c 30.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "C1_ACC12",
+        "C1_ACC16"
+      ],
+      "layer": 15,
+      "primitives": [
+        "1589ba2b718bf2e0",
+        "783f357074743c81"
+      ],
+      "message": "parallel traces 23.6 mil apart over 39 mil (\u003c 30.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "C1_ACC17",
+        "C1_REQ_Q3"
+      ],
+      "layer": 16,
+      "primitives": [
+        "04489060668f6626",
+        "3f340dec32410520"
+      ],
+      "message": "parallel traces 28.9 mil apart over 148 mil (\u003c 30.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "C1_ACC19",
+        "C1_ACC22"
+      ],
+      "layer": 15,
+      "primitives": [
+        "9eafef40e2e120f1",
+        "51d0562d22651797"
+      ],
+      "message": "parallel traces 14.6 mil apart over 182 mil (\u003c 30.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "C1_ACC20",
+        "C1_ACC22"
+      ],
+      "layer": 15,
+      "primitives": [
+        "18d7ca33baf02459",
+        "964ff16a5dd9fc28"
+      ],
+      "message": "parallel traces 27.8 mil apart over 47 mil (\u003c 30.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "C1_ACC20",
+        "C1_ACC23"
+      ],
+      "layer": 18,
+      "primitives": [
+        "b596803cc2e414a7",
+        "b86f0ebfccaeab4b"
+      ],
+      "message": "parallel traces 19.4 mil apart over 83 mil (\u003c 30.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "C1_ACC20",
+        "C1_ACC22"
+      ],
+      "layer": 18,
+      "primitives": [
+        "7d4b7e35a84c4d71",
+        "70619fc9ac7c8618"
+      ],
+      "message": "parallel traces 14.6 mil apart over 47 mil (\u003c 30.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "C1_ACC22",
+        "C1_ACC24"
+      ],
+      "layer": 18,
+      "primitives": [
+        "945fb81b6be3559d",
+        "42e4cc0ab116de6f"
+      ],
+      "message": "parallel traces 27.6 mil apart over 204 mil (\u003c 30.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "C1_REQ_Q1",
+        "C1_REQ_Q3"
+      ],
+      "layer": 16,
+      "primitives": [
+        "65f3278ab5fd7a29",
+        "0576931dff691e07"
+      ],
+      "message": "parallel traces 14.6 mil apart over 48 mil (\u003c 30.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "silkscreen-flipped",
+      "level": "WARN",
+      "layer": 3,
+      "designator": "J20301",
+      "primitives": [
+        "a4aec218e30eab10e135"
+      ],
+      "message": "designator 'J20301' is rotated 90° (sideways (侧向)) — not upright (放反/朝向不正) [规范 §11.2 位号清晰可辨 — pcb-design-rules.md]",
+      "at": {
+        "x": 257.75,
+        "y": -3220.79
+      }
+    },
+    {
+      "type": "silkscreen-flipped",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "Q4001",
+      "primitives": [
+        "a371ad6d5377f84de19"
+      ],
+      "message": "designator 'Q4001' is rotated 90° (sideways (侧向)) — not upright (放反/朝向不正) [规范 §11.2 位号清晰可辨 — pcb-design-rules.md]",
+      "at": {
+        "x": 3603.09,
+        "y": -869.05
+      }
+    },
+    {
+      "type": "silkscreen-flipped",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "Q4002",
+      "primitives": [
+        "e32e7c3afdbbe0fde19"
+      ],
+      "message": "designator 'Q4002' is rotated 90° (sideways (侧向)) — not upright (放反/朝向不正) [规范 §11.2 位号清晰可辨 — pcb-design-rules.md]",
+      "at": {
+        "x": 3603.09,
+        "y": -747.06
+      }
+    },
+    {
+      "type": "silkscreen-flipped",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "Q21002",
+      "primitives": [
+        "f5aa6d56d0d58d4fe19"
+      ],
+      "message": "designator 'Q21002' is rotated 90° (sideways (侧向)) — not upright (放反/朝向不正) [规范 §11.2 位号清晰可辨 — pcb-design-rules.md]",
+      "at": {
+        "x": 3603.09,
+        "y": -625.05
+      }
+    },
+    {
+      "type": "silkscreen-flipped",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "Q21006",
+      "primitives": [
+        "b276bf88e2229af2e19"
+      ],
+      "message": "designator 'Q21006' is rotated 90° (sideways (侧向)) — not upright (放反/朝向不正) [规范 §11.2 位号清晰可辨 — pcb-design-rules.md]",
+      "at": {
+        "x": 3603.09,
+        "y": -2333.05
+      }
+    },
+    {
+      "type": "silkscreen-flipped",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "Q21007",
+      "primitives": [
+        "80dbe57a7c6f8513e19"
+      ],
+      "message": "designator 'Q21007' is rotated 90° (sideways (侧向)) — not upright (放反/朝向不正) [规范 §11.2 位号清晰可辨 — pcb-design-rules.md]",
+      "at": {
+        "x": 3603.09,
+        "y": -2211.05
+      }
+    },
+    {
+      "type": "silkscreen-flipped",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "Q21009",
+      "primitives": [
+        "95972ef7069ffc0be19"
+      ],
+      "message": "designator 'Q21009' is rotated 90° (sideways (侧向)) — not upright (放反/朝向不正) [规范 §11.2 位号清晰可辨 — pcb-design-rules.md]",
+      "at": {
+        "x": 3603.09,
+        "y": -2089.05
+      }
+    },
+    {
+      "type": "silkscreen-flipped",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "Q21010",
+      "primitives": [
+        "0bdc7e067f533e88e19"
+      ],
+      "message": "designator 'Q21010' is rotated 90° (sideways (侧向)) — not upright (放反/朝向不正) [规范 §11.2 位号清晰可辨 — pcb-design-rules.md]",
+      "at": {
+        "x": 3603.09,
+        "y": -1967.06
+      }
+    },
+    {
+      "type": "silkscreen-flipped",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "Q21013",
+      "primitives": [
+        "9d67aac75ae1d1c1e19"
+      ],
+      "message": "designator 'Q21013' is rotated 90° (sideways (侧向)) — not upright (放反/朝向不正) [规范 §11.2 位号清晰可辨 — pcb-design-rules.md]",
+      "at": {
+        "x": 3603.09,
+        "y": -1845.06
+      }
+    },
+    {
+      "type": "silkscreen-flipped",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "Q21014",
+      "primitives": [
+        "c9e3bef4b86bb219e19"
+      ],
+      "message": "designator 'Q21014' is rotated 90° (sideways (侧向)) — not upright (放反/朝向不正) [规范 §11.2 位号清晰可辨 — pcb-design-rules.md]",
+      "at": {
+        "x": 3603.09,
+        "y": -1723.05
+      }
+    },
+    {
+      "type": "silkscreen-flipped",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "Q21015",
+      "primitives": [
+        "7868e9b7e862844ae19"
+      ],
+      "message": "designator 'Q21015' is rotated 90° (sideways (侧向)) — not upright (放反/朝向不正) [规范 §11.2 位号清晰可辨 — pcb-design-rules.md]",
+      "at": {
+        "x": 3603.09,
+        "y": -1601.06
+      }
+    },
+    {
+      "type": "silkscreen-flipped",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "Q21016",
+      "primitives": [
+        "e1c6bfdcb328855ae19"
+      ],
+      "message": "designator 'Q21016' is rotated 90° (sideways (侧向)) — not upright (放反/朝向不正) [规范 §11.2 位号清晰可辨 — pcb-design-rules.md]",
+      "at": {
+        "x": 3603.09,
+        "y": -1479.06
+      }
+    },
+    {
+      "type": "silkscreen-flipped",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "Q21017",
+      "primitives": [
+        "f0d8510c560fa3d8e19"
+      ],
+      "message": "designator 'Q21017' is rotated 90° (sideways (侧向)) — not upright (放反/朝向不正) [规范 §11.2 位号清晰可辨 — pcb-design-rules.md]",
+      "at": {
+        "x": 3603.09,
+        "y": -1357.06
+      }
+    },
+    {
+      "type": "silkscreen-flipped",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "Q21018",
+      "primitives": [
+        "8c20d7d6822dba70e19"
+      ],
+      "message": "designator 'Q21018' is rotated 90° (sideways (侧向)) — not upright (放反/朝向不正) [规范 §11.2 位号清晰可辨 — pcb-design-rules.md]",
+      "at": {
+        "x": 3603.09,
+        "y": -1235.06
+      }
+    },
+    {
+      "type": "silkscreen-flipped",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "Q21019",
+      "primitives": [
+        "2993a4f64add2709e19"
+      ],
+      "message": "designator 'Q21019' is rotated 90° (sideways (侧向)) — not upright (放反/朝向不正) [规范 §11.2 位号清晰可辨 — pcb-design-rules.md]",
+      "at": {
+        "x": 3603.09,
+        "y": -1113.06
+      }
+    },
+    {
+      "type": "silkscreen-flipped",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "Q21020",
+      "primitives": [
+        "c20313f6cd8bf13ae19"
+      ],
+      "message": "designator 'Q21020' is rotated 90° (sideways (侧向)) — not upright (放反/朝向不正) [规范 §11.2 位号清晰可辨 — pcb-design-rules.md]",
+      "at": {
+        "x": 3603.09,
+        "y": -991.06
+      }
+    },
+    {
+      "type": "silkscreen-flipped",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "R4001",
+      "primitives": [
+        "b5d30c7bf39d751de16"
+      ],
+      "message": "designator 'R4001' is rotated 90° (sideways (侧向)) — not upright (放反/朝向不正) [规范 §11.2 位号清晰可辨 — pcb-design-rules.md]",
+      "at": {
+        "x": 3630.63,
+        "y": -850.18
+      }
+    },
+    {
+      "type": "silkscreen-flipped",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "R4002",
+      "primitives": [
+        "0fc04162311e1662e16"
+      ],
+      "message": "designator 'R4002' is rotated 90° (sideways (侧向)) — not upright (放反/朝向不正) [规范 §11.2 位号清晰可辨 — pcb-design-rules.md]",
+      "at": {
+        "x": 3494.63,
+        "y": -850.18
+      }
+    },
+    {
+      "type": "silkscreen-flipped",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "R4003",
+      "primitives": [
+        "0ff95f0221ebc339e16"
+      ],
+      "message": "designator 'R4003' is rotated 90° (sideways (侧向)) — not upright (放反/朝向不正) [规范 §11.2 位号清晰可辨 — pcb-design-rules.md]",
+      "at": {
+        "x": 3630.63,
+        "y": -728.18
+      }
+    },
+    {
+      "type": "silkscreen-flipped",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "R4004",
+      "primitives": [
+        "4e0df543e58aa786e16"
+      ],
+      "message": "designator 'R4004' is rotated 90° (sideways (侧向)) — not upright (放反/朝向不正) [规范 §11.2 位号清晰可辨 — pcb-design-rules.md]",
+      "at": {
+        "x": 3494.63,
+        "y": -728.18
+      }
+    },
+    {
+      "type": "silkscreen-flipped",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "R31003",
+      "primitives": [
+        "9dd36756c0d56d2ae16"
+      ],
+      "message": "designator 'R31003' is rotated 90° (sideways (侧向)) — not upright (放反/朝向不正) [规范 §11.2 位号清晰可辨 — pcb-design-rules.md]",
+      "at": {
+        "x": 3630.63,
+        "y": -606.17
+      }
+    },
+    {
+      "type": "silkscreen-flipped",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "R31004",
+      "primitives": [
+        "75ff38178d0f84f3e16"
+      ],
+      "message": "designator 'R31004' is rotated 90° (sideways (侧向)) — not upright (放反/朝向不正) [规范 §11.2 位号清晰可辨 — pcb-design-rules.md]",
+      "at": {
+        "x": 3494.63,
+        "y": -606.17
+      }
+    },
+    {
+      "type": "silkscreen-flipped",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "R31011",
+      "primitives": [
+        "cc4939d0b65e33e6e16"
+      ],
+      "message": "designator 'R31011' is rotated 90° (sideways (侧向)) — not upright (放反/朝向不正) [规范 §11.2 位号清晰可辨 — pcb-design-rules.md]",
+      "at": {
+        "x": 3630.63,
+        "y": -2314.18
+      }
+    },
+    {
+      "type": "silkscreen-flipped",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "R31012",
+      "primitives": [
+        "0bc560e1f6ac5e08e16"
+      ],
+      "message": "designator 'R31012' is rotated 90° (sideways (侧向)) — not upright (放反/朝向不正) [规范 §11.2 位号清晰可辨 — pcb-design-rules.md]",
+      "at": {
+        "x": 3494.63,
+        "y": -2314.18
+      }
+    },
+    {
+      "type": "silkscreen-flipped",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "R31013",
+      "primitives": [
+        "b24a8ab508d68edce16"
+      ],
+      "message": "designator 'R31013' is rotated 90° (sideways (侧向)) — not upright (放反/朝向不正) [规范 §11.2 位号清晰可辨 — pcb-design-rules.md]",
+      "at": {
+        "x": 3630.63,
+        "y": -2192.18
+      }
+    },
+    {
+      "type": "silkscreen-flipped",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "R31014",
+      "primitives": [
+        "0fac78543200d8f2e16"
+      ],
+      "message": "designator 'R31014' is rotated 90° (sideways (侧向)) — not upright (放反/朝向不正) [规范 §11.2 位号清晰可辨 — pcb-design-rules.md]",
+      "at": {
+        "x": 3494.63,
+        "y": -2192.18
+      }
+    },
+    {
+      "type": "silkscreen-flipped",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "R31017",
+      "primitives": [
+        "8b76bda29b90a9ebe16"
+      ],
+      "message": "designator 'R31017' is rotated 90° (sideways (侧向)) — not upright (放反/朝向不正) [规范 §11.2 位号清晰可辨 — pcb-design-rules.md]",
+      "at": {
+        "x": 3630.63,
+        "y": -2070.18
+      }
+    },
+    {
+      "type": "silkscreen-flipped",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "R31018",
+      "primitives": [
+        "2f77da2475210f35e16"
+      ],
+      "message": "designator 'R31018' is rotated 90° (sideways (侧向)) — not upright (放反/朝向不正) [规范 §11.2 位号清晰可辨 — pcb-design-rules.md]",
+      "at": {
+        "x": 3494.63,
+        "y": -2070.18
+      }
+    },
+    {
+      "type": "silkscreen-flipped",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "R31019",
+      "primitives": [
+        "f75086cddb18cd7ce16"
+      ],
+      "message": "designator 'R31019' is rotated 90° (sideways (侧向)) — not upright (放反/朝向不正) [规范 §11.2 位号清晰可辨 — pcb-design-rules.md]",
+      "at": {
+        "x": 3630.63,
+        "y": -1948.18
+      }
+    },
+    {
+      "type": "silkscreen-flipped",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "R31020",
+      "primitives": [
+        "a7fda3390831b981e16"
+      ],
+      "message": "designator 'R31020' is rotated 90° (sideways (侧向)) — not upright (放反/朝向不正) [规范 §11.2 位号清晰可辨 — pcb-design-rules.md]",
+      "at": {
+        "x": 3494.63,
+        "y": -1948.18
+      }
+    },
+    {
+      "type": "silkscreen-flipped",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "R31025",
+      "primitives": [
+        "f8b12271cbdadd5ee16"
+      ],
+      "message": "designator 'R31025' is rotated 90° (sideways (侧向)) — not upright (放反/朝向不正) [规范 §11.2 位号清晰可辨 — pcb-design-rules.md]",
+      "at": {
+        "x": 3630.63,
+        "y": -1826.18
+      }
+    },
+    {
+      "type": "silkscreen-flipped",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "R31026",
+      "primitives": [
+        "45f8983b07173f3be16"
+      ],
+      "message": "designator 'R31026' is rotated 90° (sideways (侧向)) — not upright (放反/朝向不正) [规范 §11.2 位号清晰可辨 — pcb-design-rules.md]",
+      "at": {
+        "x": 3494.63,
+        "y": -1826.18
+      }
+    },
+    {
+      "type": "silkscreen-flipped",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "R31027",
+      "primitives": [
+        "b2e4d10d298583f3e16"
+      ],
+      "message": "designator 'R31027' is rotated 90° (sideways (侧向)) — not upright (放反/朝向不正) [规范 §11.2 位号清晰可辨 — pcb-design-rules.md]",
+      "at": {
+        "x": 3630.63,
+        "y": -1704.18
+      }
+    },
+    {
+      "type": "silkscreen-flipped",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "R31028",
+      "primitives": [
+        "9af1e7f6e628c57fe16"
+      ],
+      "message": "designator 'R31028' is rotated 90° (sideways (侧向)) — not upright (放反/朝向不正) [规范 §11.2 位号清晰可辨 — pcb-design-rules.md]",
+      "at": {
+        "x": 3494.63,
+        "y": -1704.18
+      }
+    },
+    {
+      "type": "silkscreen-flipped",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "R31029",
+      "primitives": [
+        "bf21377ceaee8b69e16"
+      ],
+      "message": "designator 'R31029' is rotated 90° (sideways (侧向)) — not upright (放反/朝向不正) [规范 §11.2 位号清晰可辨 — pcb-design-rules.md]",
+      "at": {
+        "x": 3630.63,
+        "y": -1582.18
+      }
+    },
+    {
+      "type": "silkscreen-flipped",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "R31030",
+      "primitives": [
+        "2618b16acc179a5ce16"
+      ],
+      "message": "designator 'R31030' is rotated 90° (sideways (侧向)) — not upright (放反/朝向不正) [规范 §11.2 位号清晰可辨 — pcb-design-rules.md]",
+      "at": {
+        "x": 3494.63,
+        "y": -1582.18
+      }
+    },
+    {
+      "type": "silkscreen-flipped",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "R31031",
+      "primitives": [
+        "6bf9a250973d67e0e16"
+      ],
+      "message": "designator 'R31031' is rotated 90° (sideways (侧向)) — not upright (放反/朝向不正) [规范 §11.2 位号清晰可辨 — pcb-design-rules.md]",
+      "at": {
+        "x": 3630.63,
+        "y": -1460.17
+      }
+    },
+    {
+      "type": "silkscreen-flipped",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "R31032",
+      "primitives": [
+        "bd3ce48ae194e421e16"
+      ],
+      "message": "designator 'R31032' is rotated 90° (sideways (侧向)) — not upright (放反/朝向不正) [规范 §11.2 位号清晰可辨 — pcb-design-rules.md]",
+      "at": {
+        "x": 3494.63,
+        "y": -1460.17
+      }
+    },
+    {
+      "type": "silkscreen-flipped",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "R31033",
+      "primitives": [
+        "bdd0beb499993f30e16"
+      ],
+      "message": "designator 'R31033' is rotated 90° (sideways (侧向)) — not upright (放反/朝向不正) [规范 §11.2 位号清晰可辨 — pcb-design-rules.md]",
+      "at": {
+        "x": 3630.63,
+        "y": -1338.18
+      }
+    },
+    {
+      "type": "silkscreen-flipped",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "R31034",
+      "primitives": [
+        "5131fc5cc24173c2e16"
+      ],
+      "message": "designator 'R31034' is rotated 90° (sideways (侧向)) — not upright (放反/朝向不正) [规范 §11.2 位号清晰可辨 — pcb-design-rules.md]",
+      "at": {
+        "x": 3494.63,
+        "y": -1338.18
+      }
+    },
+    {
+      "type": "silkscreen-flipped",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "R31035",
+      "primitives": [
+        "555890c0e9a2eeede16"
+      ],
+      "message": "designator 'R31035' is rotated 90° (sideways (侧向)) — not upright (放反/朝向不正) [规范 §11.2 位号清晰可辨 — pcb-design-rules.md]",
+      "at": {
+        "x": 3630.63,
+        "y": -1216.18
+      }
+    },
+    {
+      "type": "silkscreen-flipped",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "R31036",
+      "primitives": [
+        "6d9955be6f6c6545e16"
+      ],
+      "message": "designator 'R31036' is rotated 90° (sideways (侧向)) — not upright (放反/朝向不正) [规范 §11.2 位号清晰可辨 — pcb-design-rules.md]",
+      "at": {
+        "x": 3494.63,
+        "y": -1216.18
+      }
+    },
+    {
+      "type": "silkscreen-flipped",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "R31037",
+      "primitives": [
+        "dbadadfaaf3ea6c4e16"
+      ],
+      "message": "designator 'R31037' is rotated 90° (sideways (侧向)) — not upright (放反/朝向不正) [规范 §11.2 位号清晰可辨 — pcb-design-rules.md]",
+      "at": {
+        "x": 3630.63,
+        "y": -1094.18
+      }
+    },
+    {
+      "type": "silkscreen-flipped",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "R31038",
+      "primitives": [
+        "3aa1fbe127358463e16"
+      ],
+      "message": "designator 'R31038' is rotated 90° (sideways (侧向)) — not upright (放反/朝向不正) [规范 §11.2 位号清晰可辨 — pcb-design-rules.md]",
+      "at": {
+        "x": 3494.63,
+        "y": -1094.18
+      }
+    },
+    {
+      "type": "silkscreen-flipped",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "R31039",
+      "primitives": [
+        "2b95d1e739142db4e16"
+      ],
+      "message": "designator 'R31039' is rotated 90° (sideways (侧向)) — not upright (放反/朝向不正) [规范 §11.2 位号清晰可辨 — pcb-design-rules.md]",
+      "at": {
+        "x": 3630.63,
+        "y": -972.18
+      }
+    },
+    {
+      "type": "silkscreen-flipped",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "R31040",
+      "primitives": [
+        "9837608cfc016ea9e16"
+      ],
+      "message": "designator 'R31040' is rotated 90° (sideways (侧向)) — not upright (放反/朝向不正) [规范 §11.2 位号清晰可辨 — pcb-design-rules.md]",
+      "at": {
+        "x": 3494.63,
+        "y": -972.18
+      }
+    },
+    {
+      "type": "silkscreen-flipped",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "RP1",
+      "primitives": [
+        "02c3810ad7724f63e16"
+      ],
+      "message": "designator 'RP1' is rotated 90° (sideways (侧向)) — not upright (放反/朝向不正) [规范 §11.2 位号清晰可辨 — pcb-design-rules.md]",
+      "at": {
+        "x": 3562.63,
+        "y": -3186.18
+      }
+    },
+    {
+      "type": "silkscreen-flipped",
+      "level": "WARN",
+      "layer": 3,
+      "designator": "U7050",
+      "primitives": [
+        "a193a5bd833ccfafe60"
+      ],
+      "message": "designator 'U7050' is rotated 90° (sideways (侧向)) — not upright (放反/朝向不正) [规范 §11.2 位号清晰可辨 — pcb-design-rules.md]",
+      "at": {
+        "x": 2573.62,
+        "y": -1614.21
+      }
+    },
+    {
+      "type": "silkscreen-flipped",
+      "level": "WARN",
+      "layer": 3,
+      "designator": "U7091",
+      "primitives": [
+        "380bf6e63f8908b4e59"
+      ],
+      "message": "designator 'U7091' is rotated 90° (sideways (侧向)) — not upright (放反/朝向不正) [规范 §11.2 位号清晰可辨 — pcb-design-rules.md]",
+      "at": {
+        "x": 658.5,
+        "y": -2411.8
+      }
+    },
+    {
+      "type": "silkscreen-flipped",
+      "level": "WARN",
+      "layer": 3,
+      "designator": "U7092",
+      "primitives": [
+        "ddc31e5dbc6afbdce59"
+      ],
+      "message": "designator 'U7092' is rotated 90° (sideways (侧向)) — not upright (放反/朝向不正) [规范 §11.2 位号清晰可辨 — pcb-design-rules.md]",
+      "at": {
+        "x": 263.5,
+        "y": -2384.8
+      }
+    },
+    {
+      "type": "silkscreen-flipped",
+      "level": "WARN",
+      "layer": 3,
+      "designator": "U7095",
+      "primitives": [
+        "8b88e29c3ee09611e59"
+      ],
+      "message": "designator 'U7095' is rotated 90° (sideways (侧向)) — not upright (放反/朝向不正) [规范 §11.2 位号清晰可辨 — pcb-design-rules.md]",
+      "at": {
+        "x": 1033.5,
+        "y": -1608.6
+      }
+    },
+    {
+      "type": "silkscreen-flipped",
+      "level": "WARN",
+      "layer": 3,
+      "designator": "U7096",
+      "primitives": [
+        "2d0787f6d6b9518de59"
+      ],
+      "message": "designator 'U7096' is rotated 90° (sideways (侧向)) — not upright (放反/朝向不正) [规范 §11.2 位号清晰可辨 — pcb-design-rules.md]",
+      "at": {
+        "x": 263.5,
+        "y": -1593.3
+      }
+    },
+    {
+      "type": "silkscreen-flipped",
+      "level": "WARN",
+      "layer": 3,
+      "designator": "U7097",
+      "primitives": [
+        "999dfa36dd239e5ee59"
+      ],
+      "message": "designator 'U7097' is rotated 90° (sideways (侧向)) — not upright (放反/朝向不正) [规范 §11.2 位号清晰可辨 — pcb-design-rules.md]",
+      "at": {
+        "x": 658.5,
+        "y": -3203.4
+      }
+    },
+    {
+      "type": "silkscreen-flipped",
+      "level": "WARN",
+      "layer": 3,
+      "designator": "U7100",
+      "primitives": [
+        "153cddbcad81ae08e60"
+      ],
+      "message": "designator 'U7100' is rotated 90° (sideways (侧向)) — not upright (放反/朝向不正) [规范 §11.2 位号清晰可辨 — pcb-design-rules.md]",
+      "at": {
+        "x": 1037.62,
+        "y": -2422.21
+      }
+    },
+    {
+      "type": "silkscreen-flipped",
+      "level": "WARN",
+      "layer": 3,
+      "designator": "U7101",
+      "primitives": [
+        "da9fc1f1d07a06f9e60"
+      ],
+      "message": "designator 'U7101' is rotated 90° (sideways (侧向)) — not upright (放反/朝向不正) [规范 §11.2 位号清晰可辨 — pcb-design-rules.md]",
+      "at": {
+        "x": 662.62,
+        "y": -1621.71
+      }
+    },
+    {
+      "type": "silkscreen-flipped",
+      "level": "WARN",
+      "layer": 3,
+      "designator": "U7102",
+      "primitives": [
+        "875cd0ff6f3a8a67e60"
+      ],
+      "message": "designator 'U7102' is rotated 90° (sideways (侧向)) — not upright (放反/朝向不正) [规范 §11.2 位号清晰可辨 — pcb-design-rules.md]",
+      "at": {
+        "x": 1037.62,
+        "y": -3234.31
+      }
+    },
+    {
+      "type": "silkscreen-flipped",
+      "level": "WARN",
+      "layer": 3,
+      "designator": "U7105",
+      "primitives": [
+        "42e6c1f29a9217bbe59"
+      ],
+      "message": "designator 'U7105' is rotated 90° (sideways (侧向)) — not upright (放反/朝向不正) [规范 §11.2 位号清晰可辨 — pcb-design-rules.md]",
+      "at": {
+        "x": 1413.5,
+        "y": -2398.6
+      }
+    },
+    {
+      "type": "silkscreen-flipped",
+      "level": "WARN",
+      "layer": 3,
+      "designator": "U7106",
+      "primitives": [
+        "ca3f5886f5758959e59"
+      ],
+      "message": "designator 'U7106' is rotated 90° (sideways (侧向)) — not upright (放反/朝向不正) [规范 §11.2 位号清晰可辨 — pcb-design-rules.md]",
+      "at": {
+        "x": 1413.5,
+        "y": -1607.1
+      }
+    },
+    {
+      "type": "silkscreen-flipped",
+      "level": "WARN",
+      "layer": 3,
+      "designator": "U7107",
+      "primitives": [
+        "a2c5d21327db9365e59"
+      ],
+      "message": "designator 'U7107' is rotated 90° (sideways (侧向)) — not upright (放反/朝向不正) [规范 §11.2 位号清晰可辨 — pcb-design-rules.md]",
+      "at": {
+        "x": 2569.5,
+        "y": -3219.5
+      }
+    },
+    {
+      "type": "silkscreen-flipped",
+      "level": "WARN",
+      "layer": 3,
+      "designator": "U7108",
+      "primitives": [
+        "d994cd5513c9775ce59"
+      ],
+      "message": "designator 'U7108' is rotated 90° (sideways (侧向)) — not upright (放反/朝向不正) [规范 §11.2 位号清晰可辨 — pcb-design-rules.md]",
+      "at": {
+        "x": 1793.5,
+        "y": -2914.4
+      }
+    },
+    {
+      "type": "silkscreen-flipped",
+      "level": "WARN",
+      "layer": 3,
+      "designator": "U7109",
+      "primitives": [
+        "8d6f1fe4af7f02c6e59"
+      ],
+      "message": "designator 'U7109' is rotated 90° (sideways (侧向)) — not upright (放反/朝向不正) [规范 §11.2 位号清晰可辨 — pcb-design-rules.md]",
+      "at": {
+        "x": 2179.5,
+        "y": -2022.6
+      }
+    },
+    {
+      "type": "silkscreen-flipped",
+      "level": "WARN",
+      "layer": 3,
+      "designator": "U7110",
+      "primitives": [
+        "a6bf8963b0851b79e59"
+      ],
+      "message": "designator 'U7110' is rotated 90° (sideways (侧向)) — not upright (放反/朝向不正) [规范 §11.2 位号清晰可辨 — pcb-design-rules.md]",
+      "at": {
+        "x": 1793.5,
+        "y": -1110.9
+      }
+    },
+    {
+      "type": "silkscreen-flipped",
+      "level": "WARN",
+      "layer": 3,
+      "designator": "U7113",
+      "primitives": [
+        "c379b5be350d27b6e89"
+      ],
+      "message": "designator 'U7113' is rotated 90° (sideways (侧向)) — not upright (放反/朝向不正) [规范 §11.2 位号清晰可辨 — pcb-design-rules.md]",
+      "at": {
+        "x": 1789.57,
+        "y": -2116.46
+      }
+    },
+    {
+      "type": "silkscreen-flipped",
+      "level": "WARN",
+      "layer": 3,
+      "designator": "U7114",
+      "primitives": [
+        "7ff97bafd8712ef2e89"
+      ],
+      "message": "designator 'U7114' is rotated 90° (sideways (侧向)) — not upright (放反/朝向不正) [规范 §11.2 位号清晰可辨 — pcb-design-rules.md]",
+      "at": {
+        "x": 2175.57,
+        "y": -3028.06
+      }
+    },
+    {
+      "type": "silkscreen-flipped",
+      "level": "WARN",
+      "layer": 3,
+      "designator": "U7115",
+      "primitives": [
+        "17982a1f67b2399ce89"
+      ],
+      "message": "designator 'U7115' is rotated 90° (sideways (侧向)) — not upright (放反/朝向不正) [规范 §11.2 位号清晰可辨 — pcb-design-rules.md]",
+      "at": {
+        "x": 2175.57,
+        "y": -1224.56
+      }
+    },
+    {
+      "type": "silkscreen-flipped",
+      "level": "WARN",
+      "layer": 3,
+      "designator": "U7120",
+      "primitives": [
+        "9e2d29034a0d85c1e60"
+      ],
+      "message": "designator 'U7120' is rotated 90° (sideways (侧向)) — not upright (放反/朝向不正) [规范 §11.2 位号清晰可辨 — pcb-design-rules.md]",
+      "at": {
+        "x": 2958.62,
+        "y": -1625.81
+      }
+    },
+    {
+      "type": "silkscreen-flipped",
+      "level": "WARN",
+      "layer": 3,
+      "designator": "U7121",
+      "primitives": [
+        "437c141f63fa2d63e60"
+      ],
+      "message": "designator 'U7121' is rotated 90° (sideways (侧向)) — not upright (放反/朝向不正) [规范 §11.2 位号清晰可辨 — pcb-design-rules.md]",
+      "at": {
+        "x": 2958.62,
+        "y": -2430.01
+      }
+    },
+    {
+      "type": "silkscreen-flipped",
+      "level": "WARN",
+      "layer": 3,
+      "designator": "U7122",
+      "primitives": [
+        "578709976217cceae72"
+      ],
+      "message": "designator 'U7122' is rotated 90° (sideways (侧向)) — not upright (放反/朝向不正) [规范 §11.2 位号清晰可辨 — pcb-design-rules.md]",
+      "at": {
+        "x": 3337.73,
+        "y": -2129.84
+      }
+    },
+    {
+      "type": "silkscreen-flipped",
+      "level": "WARN",
+      "layer": 3,
+      "designator": "U7123",
+      "primitives": [
+        "e7d27c803ab16ccae72"
+      ],
+      "message": "designator 'U7123' is rotated 90° (sideways (侧向)) — not upright (放反/朝向不正) [规范 §11.2 位号清晰可辨 — pcb-design-rules.md]",
+      "at": {
+        "x": 3337.73,
+        "y": -1098.14
+      }
+    },
+    {
+      "type": "silkscreen-flipped",
+      "level": "WARN",
+      "layer": 3,
+      "designator": "U14001",
+      "primitives": [
+        "77a3ea5d6eaebe3be67"
+      ],
+      "message": "designator 'U14001' is rotated 90° (sideways (侧向)) — not upright (放反/朝向不正) [规范 §11.2 位号清晰可辨 — pcb-design-rules.md]",
+      "at": {
+        "x": 1405.63,
+        "y": -3164.08
+      }
+    },
+    {
+      "type": "silkscreen-flipped",
+      "level": "WARN",
+      "layer": 3,
+      "designator": "U14002",
+      "primitives": [
+        "db3b5a06bc92b90ce67"
+      ],
+      "message": "designator 'U14002' is rotated 90° (sideways (侧向)) — not upright (放反/朝向不正) [规范 §11.2 位号清晰可辨 — pcb-design-rules.md]",
+      "at": {
+        "x": 2561.63,
+        "y": -791.28
+      }
+    },
+    {
+      "type": "silkscreen-flipped",
+      "level": "WARN",
+      "layer": 3,
+      "designator": "U14003",
+      "primitives": [
+        "41fc5bea57975a03e67"
+      ],
+      "message": "designator 'U14003' is rotated 90° (sideways (侧向)) — not upright (放反/朝向不正) [规范 §11.2 位号清晰可辨 — pcb-design-rules.md]",
+      "at": {
+        "x": 1405.63,
+        "y": -809.18
+      }
+    },
+    {
+      "type": "silkscreen-flipped",
+      "level": "WARN",
+      "layer": 3,
+      "designator": "U14004",
+      "primitives": [
+        "bd1db69ab920323fe67"
+      ],
+      "message": "designator 'U14004' is rotated 90° (sideways (侧向)) — not upright (放反/朝向不正) [规范 §11.2 位号清晰可辨 — pcb-design-rules.md]",
+      "at": {
+        "x": 650.63,
+        "y": -798.78
+      }
+    },
+    {
+      "type": "silkscreen-flipped",
+      "level": "WARN",
+      "layer": 3,
+      "designator": "U14006",
+      "primitives": [
+        "5f1d364a9a07f716e68"
+      ],
+      "message": "designator 'U14006' is rotated 90° (sideways (侧向)) — not upright (放反/朝向不正) [规范 §11.2 位号清晰可辨 — pcb-design-rules.md]",
+      "at": {
+        "x": 248.15,
+        "y": -800.31
+      }
+    },
+    {
+      "type": "silkscreen-flipped",
+      "level": "WARN",
+      "layer": 3,
+      "designator": "U14007",
+      "primitives": [
+        "55ea9acdd923445ee60"
+      ],
+      "message": "designator 'U14007' is rotated 90° (sideways (侧向)) — not upright (放反/朝向不正) [规范 §11.2 位号清晰可辨 — pcb-design-rules.md]",
+      "at": {
+        "x": 2573.62,
+        "y": -2429.31
+      }
+    },
+    {
+      "type": "silkscreen-flipped",
+      "level": "WARN",
+      "layer": 3,
+      "designator": "U14008",
+      "primitives": [
+        "ae323317af5de519e60"
+      ],
+      "message": "designator 'U14008' is rotated 90° (sideways (侧向)) — not upright (放反/朝向不正) [规范 §11.2 位号清晰可辨 — pcb-design-rules.md]",
+      "at": {
+        "x": 1037.62,
+        "y": -821.51
+      }
+    },
+    {
+      "type": "silkscreen-flipped",
+      "level": "WARN",
+      "layer": 3,
+      "designator": "U14009",
+      "primitives": [
+        "a6e003ee3999d0b4e60"
+      ],
+      "message": "designator 'U14009' is rotated 90° (sideways (侧向)) — not upright (放反/朝向不正) [规范 §11.2 位号清晰可辨 — pcb-design-rules.md]",
+      "at": {
+        "x": 2958.62,
+        "y": -3234.31
+      }
+    },
+    {
+      "type": "silkscreen-flipped",
+      "level": "WARN",
+      "layer": 3,
+      "designator": "U14010",
+      "primitives": [
+        "7317f277d722abd0e60"
+      ],
+      "message": "designator 'U14010' is rotated 90° (sideways (侧向)) — not upright (放反/朝向不正) [规范 §11.2 位号清晰可辨 — pcb-design-rules.md]",
+      "at": {
+        "x": 2958.62,
+        "y": -821.51
+      }
+    },
+    {
+      "type": "silkscreen-flipped",
+      "level": "WARN",
+      "layer": 3,
+      "designator": "U14011",
+      "primitives": [
+        "6a02bf1864e7fbb9e72"
+      ],
+      "message": "designator 'U14011' is rotated 90° (sideways (侧向)) — not upright (放反/朝向不正) [规范 §11.2 位号清晰可辨 — pcb-design-rules.md]",
+      "at": {
+        "x": 3337.73,
+        "y": -3161.54
+      }
+    },
+    {
+      "type": "silkscreen-flipped",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "Q21021",
+      "primitives": [
+        "7384d5b40a37d4c5e19"
+      ],
+      "message": "designator 'Q21021' is rotated 90° (sideways (侧向)) — not upright (放反/朝向不正) [规范 §11.2 位号清晰可辨 — pcb-design-rules.md]",
+      "at": {
+        "x": 3603.09,
+        "y": -3013.06
+      }
+    },
+    {
+      "type": "silkscreen-flipped",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "Q21022",
+      "primitives": [
+        "16ae649b13a4c71de19"
+      ],
+      "message": "designator 'Q21022' is rotated 90° (sideways (侧向)) — not upright (放反/朝向不正) [规范 §11.2 位号清晰可辨 — pcb-design-rules.md]",
+      "at": {
+        "x": 3603.09,
+        "y": -2891.06
+      }
+    },
+    {
+      "type": "silkscreen-flipped",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "Q21023",
+      "primitives": [
+        "461dd3586198d42be19"
+      ],
+      "message": "designator 'Q21023' is rotated 90° (sideways (侧向)) — not upright (放反/朝向不正) [规范 §11.2 位号清晰可辨 — pcb-design-rules.md]",
+      "at": {
+        "x": 3603.09,
+        "y": -2769.05
+      }
+    },
+    {
+      "type": "silkscreen-flipped",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "Q21024",
+      "primitives": [
+        "6238a6310b020ea6e19"
+      ],
+      "message": "designator 'Q21024' is rotated 90° (sideways (侧向)) — not upright (放反/朝向不正) [规范 §11.2 位号清晰可辨 — pcb-design-rules.md]",
+      "at": {
+        "x": 3603.09,
+        "y": -2647.06
+      }
+    },
+    {
+      "type": "silkscreen-flipped",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "Q21025",
+      "primitives": [
+        "b017f319907dbd11e19"
+      ],
+      "message": "designator 'Q21025' is rotated 90° (sideways (侧向)) — not upright (放反/朝向不正) [规范 §11.2 位号清晰可辨 — pcb-design-rules.md]",
+      "at": {
+        "x": 3603.09,
+        "y": -2525.05
+      }
+    },
+    {
+      "type": "silkscreen-flipped",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "R31041",
+      "primitives": [
+        "9a4f3eeed566b074e16"
+      ],
+      "message": "designator 'R31041' is rotated 90° (sideways (侧向)) — not upright (放反/朝向不正) [规范 §11.2 位号清晰可辨 — pcb-design-rules.md]",
+      "at": {
+        "x": 3630.63,
+        "y": -2994.18
+      }
+    },
+    {
+      "type": "silkscreen-flipped",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "R31042",
+      "primitives": [
+        "057903fa026d86a2e16"
+      ],
+      "message": "designator 'R31042' is rotated 90° (sideways (侧向)) — not upright (放反/朝向不正) [规范 §11.2 位号清晰可辨 — pcb-design-rules.md]",
+      "at": {
+        "x": 3494.63,
+        "y": -2994.18
+      }
+    },
+    {
+      "type": "silkscreen-flipped",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "R31043",
+      "primitives": [
+        "14e91e348ada3fc5e16"
+      ],
+      "message": "designator 'R31043' is rotated 90° (sideways (侧向)) — not upright (放反/朝向不正) [规范 §11.2 位号清晰可辨 — pcb-design-rules.md]",
+      "at": {
+        "x": 3630.63,
+        "y": -2872.18
+      }
+    },
+    {
+      "type": "silkscreen-flipped",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "R31044",
+      "primitives": [
+        "84308e754c4b00dae16"
+      ],
+      "message": "designator 'R31044' is rotated 90° (sideways (侧向)) — not upright (放反/朝向不正) [规范 §11.2 位号清晰可辨 — pcb-design-rules.md]",
+      "at": {
+        "x": 3494.63,
+        "y": -2872.18
+      }
+    },
+    {
+      "type": "silkscreen-flipped",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "R31045",
+      "primitives": [
+        "d5d023ee91ee047ae16"
+      ],
+      "message": "designator 'R31045' is rotated 90° (sideways (侧向)) — not upright (放反/朝向不正) [规范 §11.2 位号清晰可辨 — pcb-design-rules.md]",
+      "at": {
+        "x": 3630.63,
+        "y": -2750.18
+      }
+    },
+    {
+      "type": "silkscreen-flipped",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "R31046",
+      "primitives": [
+        "bcce554876c3dccfe16"
+      ],
+      "message": "designator 'R31046' is rotated 90° (sideways (侧向)) — not upright (放反/朝向不正) [规范 §11.2 位号清晰可辨 — pcb-design-rules.md]",
+      "at": {
+        "x": 3494.63,
+        "y": -2750.18
+      }
+    },
+    {
+      "type": "silkscreen-flipped",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "R31047",
+      "primitives": [
+        "4776a140fe5d91c5e16"
+      ],
+      "message": "designator 'R31047' is rotated 90° (sideways (侧向)) — not upright (放反/朝向不正) [规范 §11.2 位号清晰可辨 — pcb-design-rules.md]",
+      "at": {
+        "x": 3630.63,
+        "y": -2628.18
+      }
+    },
+    {
+      "type": "silkscreen-flipped",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "R31048",
+      "primitives": [
+        "641146abcf7ecda8e16"
+      ],
+      "message": "designator 'R31048' is rotated 90° (sideways (侧向)) — not upright (放反/朝向不正) [规范 §11.2 位号清晰可辨 — pcb-design-rules.md]",
+      "at": {
+        "x": 3494.63,
+        "y": -2628.18
+      }
+    },
+    {
+      "type": "silkscreen-flipped",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "R31049",
+      "primitives": [
+        "7267cb02d7371f4ae16"
+      ],
+      "message": "designator 'R31049' is rotated 90° (sideways (侧向)) — not upright (放反/朝向不正) [规范 §11.2 位号清晰可辨 — pcb-design-rules.md]",
+      "at": {
+        "x": 3630.63,
+        "y": -2506.18
+      }
+    },
+    {
+      "type": "silkscreen-flipped",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "R31050",
+      "primitives": [
+        "d195e00705913208e16"
+      ],
+      "message": "designator 'R31050' is rotated 90° (sideways (侧向)) — not upright (放反/朝向不正) [规范 §11.2 位号清晰可辨 — pcb-design-rules.md]",
+      "at": {
+        "x": 3494.63,
+        "y": -2506.18
+      }
+    },
+    {
+      "type": "silkscreen-flipped",
+      "level": "WARN",
+      "layer": 3,
+      "designator": "U7187",
+      "primitives": [
+        "5e97d93281e01ee6e52"
+      ],
+      "message": "designator 'U7187' is rotated 90° (sideways (侧向)) — not upright (放反/朝向不正) [规范 §11.2 位号清晰可辨 — pcb-design-rules.md]",
+      "at": {
+        "x": 262.5,
+        "y": -3179.06
+      }
+    },
+    {
+      "type": "silk-over-pad",
+      "level": "WARN",
+      "layer": 3,
+      "designator": "LED_DATA1",
+      "primitives": [
+        "23a685de9f76ec80e19"
+      ],
+      "message": "silk text Designator \"LED_DATA0\" overlaps pad LED_DATA1.1 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+      "at": {
+        "x": 3797,
+        "y": -688
+      }
+    },
+    {
+      "type": "silk-over-pad",
+      "level": "WARN",
+      "layer": 3,
+      "designator": "LED_DATA5",
+      "primitives": [
+        "c17884bc22f778d0e19"
+      ],
+      "message": "silk text Designator \"LED_DATA1\" overlaps pad LED_DATA5.1 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+      "at": {
+        "x": 3797,
+        "y": -566
+      }
+    },
+    {
+      "type": "silk-over-pad",
+      "level": "WARN",
+      "layer": 3,
+      "designator": "U7123",
+      "primitives": [
+        "c210dec361adadafe19"
+      ],
+      "message": "silk text Designator \"LED_DATA5\" overlaps pad U7123.6 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+      "at": {
+        "x": 3691.3,
+        "y": -532.3
+      }
+    },
+    {
+      "type": "silk-over-pad",
+      "level": "WARN",
+      "layer": 3,
+      "designator": "LED_ACC11",
+      "primitives": [
+        "6f56daddd5194591e19"
+      ],
+      "message": "silk text Designator \"LED_ACC10\" overlaps pad LED_ACC11.1 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+      "at": {
+        "x": 3797,
+        "y": -2152
+      }
+    },
+    {
+      "type": "silk-over-pad",
+      "level": "WARN",
+      "layer": 3,
+      "designator": "LED_ACC13",
+      "primitives": [
+        "b9a43aaaf886ef4fe19"
+      ],
+      "message": "silk text Designator \"LED_ACC11\" overlaps pad LED_ACC13.1 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+      "at": {
+        "x": 3797,
+        "y": -2030
+      }
+    },
+    {
+      "type": "silk-over-pad",
+      "level": "WARN",
+      "layer": 3,
+      "designator": "LED_ACC14",
+      "primitives": [
+        "5f1afbcdfbd73832e19"
+      ],
+      "message": "silk text Designator \"LED_ACC13\" overlaps pad LED_ACC14.1 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+      "at": {
+        "x": 3797,
+        "y": -1908
+      }
+    },
+    {
+      "type": "silk-over-pad",
+      "level": "WARN",
+      "layer": 3,
+      "designator": "LED_ACC17",
+      "primitives": [
+        "652af87218b09489e19"
+      ],
+      "message": "silk text Designator \"LED_ACC14\" overlaps pad LED_ACC17.1 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+      "at": {
+        "x": 3797,
+        "y": -1786
+      }
+    },
+    {
+      "type": "silk-over-pad",
+      "level": "WARN",
+      "layer": 3,
+      "designator": "LED_ACC18",
+      "primitives": [
+        "7466c8df0f34096ee19"
+      ],
+      "message": "silk text Designator \"LED_ACC17\" overlaps pad LED_ACC18.1 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+      "at": {
+        "x": 3797,
+        "y": -1664
+      }
+    },
+    {
+      "type": "silk-over-pad",
+      "level": "WARN",
+      "layer": 3,
+      "designator": "LED_ACC19",
+      "primitives": [
+        "6d9b40de67a95bdbe19"
+      ],
+      "message": "silk text Designator \"LED_ACC18\" overlaps pad LED_ACC19.1 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+      "at": {
+        "x": 3797,
+        "y": -1542
+      }
+    },
+    {
+      "type": "silk-over-pad",
+      "level": "WARN",
+      "layer": 3,
+      "designator": "LED_ACC20",
+      "primitives": [
+        "2fb405b2147a2300e19"
+      ],
+      "message": "silk text Designator \"LED_ACC19\" overlaps pad LED_ACC20.1 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+      "at": {
+        "x": 3797,
+        "y": -1420
+      }
+    },
+    {
+      "type": "silk-over-pad",
+      "level": "WARN",
+      "layer": 3,
+      "designator": "LED_ACC21",
+      "primitives": [
+        "94c1f2dc84ba076de19"
+      ],
+      "message": "silk text Designator \"LED_ACC20\" overlaps pad LED_ACC21.1 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+      "at": {
+        "x": 3797,
+        "y": -1298
+      }
+    },
+    {
+      "type": "silk-over-pad",
+      "level": "WARN",
+      "layer": 3,
+      "designator": "LED_ACC22",
+      "primitives": [
+        "4151850a462c6cc6e19"
+      ],
+      "message": "silk text Designator \"LED_ACC21\" overlaps pad LED_ACC22.1 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+      "at": {
+        "x": 3797,
+        "y": -1176
+      }
+    },
+    {
+      "type": "silk-over-pad",
+      "level": "WARN",
+      "layer": 3,
+      "designator": "LED_ACC23",
+      "primitives": [
+        "551958d620c31077e19"
+      ],
+      "message": "silk text Designator \"LED_ACC22\" overlaps pad LED_ACC23.1 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+      "at": {
+        "x": 3797,
+        "y": -1054
+      }
+    },
+    {
+      "type": "silk-over-pad",
+      "level": "WARN",
+      "layer": 3,
+      "designator": "U14011",
+      "primitives": [
+        "8ff95a5f68187650e19"
+      ],
+      "message": "silk text Designator \"LEDP1\" overlaps pad U14011.1 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+      "at": {
+        "x": 3691.3,
+        "y": -3095.7
+      }
+    },
+    {
+      "type": "silk-over-pad",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "R4001",
+      "primitives": [
+        "a371ad6d5377f84de19"
+      ],
+      "message": "silk text Designator \"Q4001\" overlaps pad R4001.2 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+      "at": {
+        "x": 3603,
+        "y": -793
+      }
+    },
+    {
+      "type": "silk-over-pad",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "R4003",
+      "primitives": [
+        "e32e7c3afdbbe0fde19"
+      ],
+      "message": "silk text Designator \"Q4002\" overlaps pad R4003.2 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+      "at": {
+        "x": 3603,
+        "y": -671
+      }
+    },
+    {
+      "type": "silk-over-pad",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "R31003",
+      "primitives": [
+        "f5aa6d56d0d58d4fe19"
+      ],
+      "message": "silk text Designator \"Q21002\" overlaps pad R31003.2 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+      "at": {
+        "x": 3603,
+        "y": -549
+      }
+    },
+    {
+      "type": "silk-over-pad",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "R31011",
+      "primitives": [
+        "b276bf88e2229af2e19"
+      ],
+      "message": "silk text Designator \"Q21006\" overlaps pad R31011.2 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+      "at": {
+        "x": 3603,
+        "y": -2257
+      }
+    },
+    {
+      "type": "silk-over-pad",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "R31013",
+      "primitives": [
+        "80dbe57a7c6f8513e19"
+      ],
+      "message": "silk text Designator \"Q21007\" overlaps pad R31013.2 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+      "at": {
+        "x": 3603,
+        "y": -2135
+      }
+    },
+    {
+      "type": "silk-over-pad",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "R31017",
+      "primitives": [
+        "95972ef7069ffc0be19"
+      ],
+      "message": "silk text Designator \"Q21009\" overlaps pad R31017.2 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+      "at": {
+        "x": 3603,
+        "y": -2013
+      }
+    },
+    {
+      "type": "silk-over-pad",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "R31019",
+      "primitives": [
+        "0bdc7e067f533e88e19"
+      ],
+      "message": "silk text Designator \"Q21010\" overlaps pad R31019.2 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+      "at": {
+        "x": 3603,
+        "y": -1891
+      }
+    },
+    {
+      "type": "silk-over-pad",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "R31025",
+      "primitives": [
+        "9d67aac75ae1d1c1e19"
+      ],
+      "message": "silk text Designator \"Q21013\" overlaps pad R31025.2 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+      "at": {
+        "x": 3603,
+        "y": -1769
+      }
+    },
+    {
+      "type": "silk-over-pad",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "R31027",
+      "primitives": [
+        "c9e3bef4b86bb219e19"
+      ],
+      "message": "silk text Designator \"Q21014\" overlaps pad R31027.2 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+      "at": {
+        "x": 3603,
+        "y": -1647
+      }
+    },
+    {
+      "type": "silk-over-pad",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "R31029",
+      "primitives": [
+        "7868e9b7e862844ae19"
+      ],
+      "message": "silk text Designator \"Q21015\" overlaps pad R31029.2 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+      "at": {
+        "x": 3603,
+        "y": -1525
+      }
+    },
+    {
+      "type": "silk-over-pad",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "R31031",
+      "primitives": [
+        "e1c6bfdcb328855ae19"
+      ],
+      "message": "silk text Designator \"Q21016\" overlaps pad R31031.2 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+      "at": {
+        "x": 3603,
+        "y": -1403
+      }
+    },
+    {
+      "type": "silk-over-pad",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "R31033",
+      "primitives": [
+        "f0d8510c560fa3d8e19"
+      ],
+      "message": "silk text Designator \"Q21017\" overlaps pad R31033.2 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+      "at": {
+        "x": 3603,
+        "y": -1281
+      }
+    },
+    {
+      "type": "silk-over-pad",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "R31035",
+      "primitives": [
+        "8c20d7d6822dba70e19"
+      ],
+      "message": "silk text Designator \"Q21018\" overlaps pad R31035.2 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+      "at": {
+        "x": 3603,
+        "y": -1159
+      }
+    },
+    {
+      "type": "silk-over-pad",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "R31037",
+      "primitives": [
+        "2993a4f64add2709e19"
+      ],
+      "message": "silk text Designator \"Q21019\" overlaps pad R31037.2 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+      "at": {
+        "x": 3603,
+        "y": -1037
+      }
+    },
+    {
+      "type": "silk-over-pad",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "R4001",
+      "primitives": [
+        "c20313f6cd8bf13ae19"
+      ],
+      "message": "silk text Designator \"Q21020\" overlaps pad R4001.1 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+      "at": {
+        "x": 3603,
+        "y": -827
+      }
+    },
+    {
+      "type": "silk-over-pad",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "U7123",
+      "primitives": [
+        "b5d30c7bf39d751de16"
+      ],
+      "message": "silk text Designator \"R4001\" overlaps pad U7123.3 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+      "at": {
+        "x": 3691.3,
+        "y": -832.3
+      }
+    },
+    {
+      "type": "silk-over-pad",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "Q4001",
+      "primitives": [
+        "0fc04162311e1662e16"
+      ],
+      "message": "silk text Designator \"R4002\" overlaps pad Q4001.1 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+      "at": {
+        "x": 3497.6,
+        "y": -770.6
+      }
+    },
+    {
+      "type": "silk-over-pad",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "U7123",
+      "primitives": [
+        "0ff95f0221ebc339e16"
+      ],
+      "message": "silk text Designator \"R4003\" overlaps pad U7123.4 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+      "at": {
+        "x": 3691.3,
+        "y": -732.3
+      }
+    },
+    {
+      "type": "silk-over-pad",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "Q4002",
+      "primitives": [
+        "4e0df543e58aa786e16"
+      ],
+      "message": "silk text Designator \"R4004\" overlaps pad Q4002.1 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+      "at": {
+        "x": 3497.6,
+        "y": -648.6
+      }
+    },
+    {
+      "type": "silk-over-pad",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "U7123",
+      "primitives": [
+        "9dd36756c0d56d2ae16"
+      ],
+      "message": "silk text Designator \"R31003\" overlaps pad U7123.5 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+      "at": {
+        "x": 3691.3,
+        "y": -632.3
+      }
+    },
+    {
+      "type": "silk-over-pad",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "Q21002",
+      "primitives": [
+        "75ff38178d0f84f3e16"
+      ],
+      "message": "silk text Designator \"R31004\" overlaps pad Q21002.1 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+      "at": {
+        "x": 3497.6,
+        "y": -526.6
+      }
+    },
+    {
+      "type": "silk-over-pad",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "U14011",
+      "primitives": [
+        "cc4939d0b65e33e6e16"
+      ],
+      "message": "silk text Designator \"R31011\" overlaps pad U14011.9 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+      "at": {
+        "x": 3691.3,
+        "y": -2295.7
+      }
+    },
+    {
+      "type": "silk-over-pad",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "Q21006",
+      "primitives": [
+        "0bc560e1f6ac5e08e16"
+      ],
+      "message": "silk text Designator \"R31012\" overlaps pad Q21006.1 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+      "at": {
+        "x": 3497.6,
+        "y": -2234.6
+      }
+    },
+    {
+      "type": "silk-over-pad",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "U7122",
+      "primitives": [
+        "b24a8ab508d68edce16"
+      ],
+      "message": "silk text Designator \"R31013\" overlaps pad U7122.1 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+      "at": {
+        "x": 3691.3,
+        "y": -2064
+      }
+    },
+    {
+      "type": "silk-over-pad",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "Q21007",
+      "primitives": [
+        "0fac78543200d8f2e16"
+      ],
+      "message": "silk text Designator \"R31014\" overlaps pad Q21007.1 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+      "at": {
+        "x": 3497.6,
+        "y": -2112.6
+      }
+    },
+    {
+      "type": "silk-over-pad",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "U7122",
+      "primitives": [
+        "8b76bda29b90a9ebe16"
+      ],
+      "message": "silk text Designator \"R31017\" overlaps pad U7122.1 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+      "at": {
+        "x": 3691.3,
+        "y": -2064
+      }
+    },
+    {
+      "type": "silk-over-pad",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "Q21009",
+      "primitives": [
+        "2f77da2475210f35e16"
+      ],
+      "message": "silk text Designator \"R31018\" overlaps pad Q21009.1 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+      "at": {
+        "x": 3497.6,
+        "y": -1990.6
+      }
+    },
+    {
+      "type": "silk-over-pad",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "U7122",
+      "primitives": [
+        "f75086cddb18cd7ce16"
+      ],
+      "message": "silk text Designator \"R31019\" overlaps pad U7122.2 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+      "at": {
+        "x": 3691.3,
+        "y": -1964
+      }
+    },
+    {
+      "type": "silk-over-pad",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "Q21010",
+      "primitives": [
+        "a7fda3390831b981e16"
+      ],
+      "message": "silk text Designator \"R31020\" overlaps pad Q21010.1 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+      "at": {
+        "x": 3497.6,
+        "y": -1868.6
+      }
+    },
+    {
+      "type": "silk-over-pad",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "U7122",
+      "primitives": [
+        "f8b12271cbdadd5ee16"
+      ],
+      "message": "silk text Designator \"R31025\" overlaps pad U7122.4 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+      "at": {
+        "x": 3691.3,
+        "y": -1764
+      }
+    },
+    {
+      "type": "silk-over-pad",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "Q21013",
+      "primitives": [
+        "45f8983b07173f3be16"
+      ],
+      "message": "silk text Designator \"R31026\" overlaps pad Q21013.1 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+      "at": {
+        "x": 3497.6,
+        "y": -1746.6
+      }
+    },
+    {
+      "type": "silk-over-pad",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "U7122",
+      "primitives": [
+        "b2e4d10d298583f3e16"
+      ],
+      "message": "silk text Designator \"R31027\" overlaps pad U7122.5 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+      "at": {
+        "x": 3691.3,
+        "y": -1664
+      }
+    },
+    {
+      "type": "silk-over-pad",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "Q21014",
+      "primitives": [
+        "9af1e7f6e628c57fe16"
+      ],
+      "message": "silk text Designator \"R31028\" overlaps pad Q21014.1 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+      "at": {
+        "x": 3497.6,
+        "y": -1624.6
+      }
+    },
+    {
+      "type": "silk-over-pad",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "U7122",
+      "primitives": [
+        "bf21377ceaee8b69e16"
+      ],
+      "message": "silk text Designator \"R31029\" overlaps pad U7122.6 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+      "at": {
+        "x": 3691.3,
+        "y": -1564
+      }
+    },
+    {
+      "type": "silk-over-pad",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "Q21015",
+      "primitives": [
+        "2618b16acc179a5ce16"
+      ],
+      "message": "silk text Designator \"R31030\" overlaps pad Q21015.1 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+      "at": {
+        "x": 3497.6,
+        "y": -1502.6
+      }
+    },
+    {
+      "type": "silk-over-pad",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "U7122",
+      "primitives": [
+        "6bf9a250973d67e0e16"
+      ],
+      "message": "silk text Designator \"R31031\" overlaps pad U7122.7 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+      "at": {
+        "x": 3691.3,
+        "y": -1464
+      }
+    },
+    {
+      "type": "silk-over-pad",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "Q21016",
+      "primitives": [
+        "bd3ce48ae194e421e16"
+      ],
+      "message": "silk text Designator \"R31032\" overlaps pad Q21016.1 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+      "at": {
+        "x": 3497.6,
+        "y": -1380.6
+      }
+    },
+    {
+      "type": "silk-over-pad",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "U7122",
+      "primitives": [
+        "bdd0beb499993f30e16"
+      ],
+      "message": "silk text Designator \"R31033\" overlaps pad U7122.8 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+      "at": {
+        "x": 3691.3,
+        "y": -1364
+      }
+    },
+    {
+      "type": "silk-over-pad",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "Q21017",
+      "primitives": [
+        "5131fc5cc24173c2e16"
+      ],
+      "message": "silk text Designator \"R31034\" overlaps pad Q21017.1 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+      "at": {
+        "x": 3497.6,
+        "y": -1258.6
+      }
+    },
+    {
+      "type": "silk-over-pad",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "U7122",
+      "primitives": [
+        "555890c0e9a2eeede16"
+      ],
+      "message": "silk text Designator \"R31035\" overlaps pad U7122.10 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+      "at": {
+        "x": 3691.3,
+        "y": -1164
+      }
+    },
+    {
+      "type": "silk-over-pad",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "Q21018",
+      "primitives": [
+        "6d9955be6f6c6545e16"
+      ],
+      "message": "silk text Designator \"R31036\" overlaps pad Q21018.1 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+      "at": {
+        "x": 3497.6,
+        "y": -1136.6
+      }
+    },
+    {
+      "type": "silk-over-pad",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "U7123",
+      "primitives": [
+        "dbadadfaaf3ea6c4e16"
+      ],
+      "message": "silk text Designator \"R31037\" overlaps pad U7123.1 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+      "at": {
+        "x": 3691.3,
+        "y": -1032.3
+      }
+    },
+    {
+      "type": "silk-over-pad",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "Q21019",
+      "primitives": [
+        "3aa1fbe127358463e16"
+      ],
+      "message": "silk text Designator \"R31038\" overlaps pad Q21019.1 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+      "at": {
+        "x": 3497.6,
+        "y": -1014.6
+      }
+    },
+    {
+      "type": "silk-over-pad",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "U7123",
+      "primitives": [
+        "2b95d1e739142db4e16"
+      ],
+      "message": "silk text Designator \"R31039\" overlaps pad U7123.2 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+      "at": {
+        "x": 3691.3,
+        "y": -932.3
+      }
+    },
+    {
+      "type": "silk-over-pad",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "Q4001",
+      "primitives": [
+        "9837608cfc016ea9e16"
+      ],
+      "message": "silk text Designator \"R31040\" overlaps pad Q4001.3 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+      "at": {
+        "x": 3535,
+        "y": -849.4
+      }
+    },
+    {
+      "type": "silk-over-pad",
+      "level": "WARN",
+      "layer": 3,
+      "designator": "U7050",
+      "primitives": [
+        "a193a5bd833ccfafe60"
+      ],
+      "message": "silk text Designator \"U7050\" overlaps pad U7050.15 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+      "at": {
+        "x": 2611.1,
+        "y": -1452.3
+      }
+    },
+    {
+      "type": "silk-over-pad",
+      "level": "WARN",
+      "layer": 3,
+      "designator": "U7091",
+      "primitives": [
+        "380bf6e63f8908b4e59"
+      ],
+      "message": "silk text Designator \"U7091\" overlaps pad U7091.16 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+      "at": {
+        "x": 695,
+        "y": -2363.1
+      }
+    },
+    {
+      "type": "silk-over-pad",
+      "level": "WARN",
+      "layer": 3,
+      "designator": "U7092",
+      "primitives": [
+        "ddc31e5dbc6afbdce59"
+      ],
+      "message": "silk text Designator \"U7092\" overlaps pad U7092.16 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+      "at": {
+        "x": 300,
+        "y": -2336.1
+      }
+    },
+    {
+      "type": "silk-over-pad",
+      "level": "WARN",
+      "layer": 3,
+      "designator": "U7095",
+      "primitives": [
+        "8b88e29c3ee09611e59"
+      ],
+      "message": "silk text Designator \"U7095\" overlaps pad U7095.16 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+      "at": {
+        "x": 1070,
+        "y": -1559.9
+      }
+    },
+    {
+      "type": "silk-over-pad",
+      "level": "WARN",
+      "layer": 3,
+      "designator": "U7096",
+      "primitives": [
+        "2d0787f6d6b9518de59"
+      ],
+      "message": "silk text Designator \"U7096\" overlaps pad U7096.16 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+      "at": {
+        "x": 300,
+        "y": -1544.6
+      }
+    },
+    {
+      "type": "silk-over-pad",
+      "level": "WARN",
+      "layer": 3,
+      "designator": "U7097",
+      "primitives": [
+        "999dfa36dd239e5ee59"
+      ],
+      "message": "silk text Designator \"U7097\" overlaps pad U7097.16 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+      "at": {
+        "x": 695,
+        "y": -3154.7
+      }
+    },
+    {
+      "type": "silk-over-pad",
+      "level": "WARN",
+      "layer": 3,
+      "designator": "U7091",
+      "primitives": [
+        "153cddbcad81ae08e60"
+      ],
+      "message": "silk text Designator \"U7100\" overlaps pad U7091.2 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+      "at": {
+        "x": 995,
+        "y": -2263.1
+      }
+    },
+    {
+      "type": "silk-over-pad",
+      "level": "WARN",
+      "layer": 3,
+      "designator": "U7092",
+      "primitives": [
+        "da9fc1f1d07a06f9e60"
+      ],
+      "message": "silk text Designator \"U7101\" overlaps pad U7092.8 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+      "at": {
+        "x": 600,
+        "y": -1636.1
+      }
+    },
+    {
+      "type": "silk-over-pad",
+      "level": "WARN",
+      "layer": 3,
+      "designator": "U7097",
+      "primitives": [
+        "875cd0ff6f3a8a67e60"
+      ],
+      "message": "silk text Designator \"U7102\" overlaps pad U7097.1 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+      "at": {
+        "x": 995,
+        "y": -3154.7
+      }
+    },
+    {
+      "type": "silk-over-pad",
+      "level": "WARN",
+      "layer": 3,
+      "designator": "U7100",
+      "primitives": [
+        "42e6c1f29a9217bbe59"
+      ],
+      "message": "silk text Designator \"U7105\" overlaps pad U7100.2 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+      "at": {
+        "x": 1364.9,
+        "y": -2260.3
+      }
+    },
+    {
+      "type": "silk-over-pad",
+      "level": "WARN",
+      "layer": 3,
+      "designator": "U7095",
+      "primitives": [
+        "ca3f5886f5758959e59"
+      ],
+      "message": "silk text Designator \"U7106\" overlaps pad U7095.2 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+      "at": {
+        "x": 1370,
+        "y": -1459.9
+      }
+    },
+    {
+      "type": "silk-over-pad",
+      "level": "WARN",
+      "layer": 3,
+      "designator": "U7107",
+      "primitives": [
+        "a2c5d21327db9365e59"
+      ],
+      "message": "silk text Designator \"U7107\" overlaps pad U7107.16 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+      "at": {
+        "x": 2606,
+        "y": -3170.8
+      }
+    },
+    {
+      "type": "silk-over-pad",
+      "level": "WARN",
+      "layer": 3,
+      "designator": "U7108",
+      "primitives": [
+        "d994cd5513c9775ce59"
+      ],
+      "message": "silk text Designator \"U7108\" overlaps pad U7108.16 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+      "at": {
+        "x": 1830,
+        "y": -2865.7
+      }
+    },
+    {
+      "type": "silk-over-pad",
+      "level": "WARN",
+      "layer": 3,
+      "designator": "U7109",
+      "primitives": [
+        "8d6f1fe4af7f02c6e59"
+      ],
+      "message": "silk text Designator \"U7109\" overlaps pad U7109.16 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+      "at": {
+        "x": 2216,
+        "y": -1973.9
+      }
+    },
+    {
+      "type": "silk-over-pad",
+      "level": "WARN",
+      "layer": 3,
+      "designator": "U7106",
+      "primitives": [
+        "a6bf8963b0851b79e59"
+      ],
+      "message": "silk text Designator \"U7110\" overlaps pad U7106.7 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+      "at": {
+        "x": 1750,
+        "y": -958.4
+      }
+    },
+    {
+      "type": "silk-over-pad",
+      "level": "WARN",
+      "layer": 3,
+      "designator": "U7105",
+      "primitives": [
+        "c379b5be350d27b6e89"
+      ],
+      "message": "silk text Designator \"U7113\" overlaps pad U7105.4 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+      "at": {
+        "x": 1750,
+        "y": -2049.9
+      }
+    },
+    {
+      "type": "silk-over-pad",
+      "level": "WARN",
+      "layer": 3,
+      "designator": "U7114",
+      "primitives": [
+        "7ff97bafd8712ef2e89"
+      ],
+      "message": "silk text Designator \"U7114\" overlaps pad U7114.20 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+      "at": {
+        "x": 2216,
+        "y": -2975.6
+      }
+    },
+    {
+      "type": "silk-over-pad",
+      "level": "WARN",
+      "layer": 3,
+      "designator": "U7113",
+      "primitives": [
+        "17982a1f67b2399ce89"
+      ],
+      "message": "silk text Designator \"U7115\" overlaps pad U7113.10 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+      "at": {
+        "x": 2130,
+        "y": -1164
+      }
+    },
+    {
+      "type": "silk-over-pad",
+      "level": "WARN",
+      "layer": 3,
+      "designator": "U7050",
+      "primitives": [
+        "9e2d29034a0d85c1e60"
+      ],
+      "message": "silk text Designator \"U7120\" overlaps pad U7050.1 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+      "at": {
+        "x": 2900.9,
+        "y": -1552.3
+      }
+    },
+    {
+      "type": "silk-over-pad",
+      "level": "WARN",
+      "layer": 3,
+      "designator": "U7121",
+      "primitives": [
+        "437c141f63fa2d63e60"
+      ],
+      "message": "silk text Designator \"U7121\" overlaps pad U7121.16 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+      "at": {
+        "x": 2996.1,
+        "y": -2368.1
+      }
+    },
+    {
+      "type": "silk-over-pad",
+      "level": "WARN",
+      "layer": 3,
+      "designator": "U7121",
+      "primitives": [
+        "578709976217cceae72"
+      ],
+      "message": "silk text Designator \"U7122\" overlaps pad U7121.5 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+      "at": {
+        "x": 3285.9,
+        "y": -1968.1
+      }
+    },
+    {
+      "type": "silk-over-pad",
+      "level": "WARN",
+      "layer": 3,
+      "designator": "U7120",
+      "primitives": [
+        "e7d27c803ab16ccae72"
+      ],
+      "message": "silk text Designator \"U7123\" overlaps pad U7120.7 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+      "at": {
+        "x": 3285.9,
+        "y": -963.9
+      }
+    },
+    {
+      "type": "silk-over-pad",
+      "level": "WARN",
+      "layer": 3,
+      "designator": "U7102",
+      "primitives": [
+        "77a3ea5d6eaebe3be67"
+      ],
+      "message": "silk text Designator \"U14001\" overlaps pad U7102.2 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+      "at": {
+        "x": 1364.9,
+        "y": -3072.4
+      }
+    },
+    {
+      "type": "silk-over-pad",
+      "level": "WARN",
+      "layer": 3,
+      "designator": "U7115",
+      "primitives": [
+        "db3b5a06bc92b90ce67"
+      ],
+      "message": "silk text Designator \"U14002\" overlaps pad U7115.6 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+      "at": {
+        "x": 2516,
+        "y": -672.1
+      }
+    },
+    {
+      "type": "silk-over-pad",
+      "level": "WARN",
+      "layer": 3,
+      "designator": "U14003",
+      "primitives": [
+        "41fc5bea57975a03e67"
+      ],
+      "message": "silk text Designator \"U14003\" overlaps pad U14003.14 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+      "at": {
+        "x": 1450,
+        "y": -726.7
+      }
+    },
+    {
+      "type": "silk-over-pad",
+      "level": "WARN",
+      "layer": 3,
+      "designator": "U14004",
+      "primitives": [
+        "bd1db69ab920323fe67"
+      ],
+      "message": "silk text Designator \"U14004\" overlaps pad U14004.14 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+      "at": {
+        "x": 695,
+        "y": -716.3
+      }
+    },
+    {
+      "type": "silk-over-pad",
+      "level": "WARN",
+      "layer": 3,
+      "designator": "U14006",
+      "primitives": [
+        "5f1d364a9a07f716e68"
+      ],
+      "message": "silk text Designator \"U14006\" overlaps pad U14006.13 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+      "at": {
+        "x": 284.7,
+        "y": -614.9
+      }
+    },
+    {
+      "type": "silk-over-pad",
+      "level": "WARN",
+      "layer": 3,
+      "designator": "U7114",
+      "primitives": [
+        "55ea9acdd923445ee60"
+      ],
+      "message": "silk text Designator \"U14007\" overlaps pad U7114.8 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+      "at": {
+        "x": 2516,
+        "y": -2275.6
+      }
+    },
+    {
+      "type": "silk-over-pad",
+      "level": "WARN",
+      "layer": 3,
+      "designator": "U14004",
+      "primitives": [
+        "ae323317af5de519e60"
+      ],
+      "message": "silk text Designator \"U14008\" overlaps pad U14004.1 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+      "at": {
+        "x": 995,
+        "y": -716.3
+      }
+    },
+    {
+      "type": "silk-over-pad",
+      "level": "WARN",
+      "layer": 3,
+      "designator": "U7107",
+      "primitives": [
+        "a6e003ee3999d0b4e60"
+      ],
+      "message": "silk text Designator \"U14009\" overlaps pad U7107.2 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+      "at": {
+        "x": 2906,
+        "y": -3070.8
+      }
+    },
+    {
+      "type": "silk-over-pad",
+      "level": "WARN",
+      "layer": 3,
+      "designator": "U7050",
+      "primitives": [
+        "7317f277d722abd0e60"
+      ],
+      "message": "silk text Designator \"U14010\" overlaps pad U7050.8 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+      "at": {
+        "x": 2900.9,
+        "y": -852.3
+      }
+    },
+    {
+      "type": "silk-over-pad",
+      "level": "WARN",
+      "layer": 3,
+      "designator": "U14009",
+      "primitives": [
+        "6a02bf1864e7fbb9e72"
+      ],
+      "message": "silk text Designator \"U14011\" overlaps pad U14009.2 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+      "at": {
+        "x": 3285.9,
+        "y": -3072.4
+      }
+    },
+    {
+      "type": "silk-over-pad",
+      "level": "WARN",
+      "layer": 3,
+      "designator": "U14011",
+      "primitives": [
+        "3566b3149e7904b9e19"
+      ],
+      "message": "silk text Designator \"LED_RQ_HIGH\" overlaps pad U14011.3 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+      "at": {
+        "x": 3691.3,
+        "y": -2895.7
+      }
+    },
+    {
+      "type": "silk-over-pad",
+      "level": "WARN",
+      "layer": 3,
+      "designator": "U14011",
+      "primitives": [
+        "a9d9b191d20ccf0fe19"
+      ],
+      "message": "silk text Designator \"LED_RQ_HIGH_L0_0\" overlaps pad U14011.4 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+      "at": {
+        "x": 3691.3,
+        "y": -2795.7
+      }
+    },
+    {
+      "type": "silk-over-pad",
+      "level": "WARN",
+      "layer": 3,
+      "designator": "U14011",
+      "primitives": [
+        "42dd6ee039cd9621e19"
+      ],
+      "message": "silk text Designator \"LED_RQ_HIGH_L0_1\" overlaps pad U14011.6 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+      "at": {
+        "x": 3691.3,
+        "y": -2595.7
+      }
+    },
+    {
+      "type": "silk-over-pad",
+      "level": "WARN",
+      "layer": 3,
+      "designator": "U14011",
+      "primitives": [
+        "b189264762835265e19"
+      ],
+      "message": "silk text Designator \"LED_RQ_HIGH_L0_2\" overlaps pad U14011.7 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+      "at": {
+        "x": 3691.3,
+        "y": -2495.7
+      }
+    },
+    {
+      "type": "silk-over-pad",
+      "level": "WARN",
+      "layer": 3,
+      "designator": "U14011",
+      "primitives": [
+        "0f3e8dca339272aae19"
+      ],
+      "message": "silk text Designator \"LED_RQ_HIGH_L0_3\" overlaps pad U14011.8 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+      "at": {
+        "x": 3691.3,
+        "y": -2395.7
+      }
+    },
+    {
+      "type": "silk-over-pad",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "R31041",
+      "primitives": [
+        "7384d5b40a37d4c5e19"
+      ],
+      "message": "silk text Designator \"Q21021\" overlaps pad R31041.2 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+      "at": {
+        "x": 3603,
+        "y": -2937
+      }
+    },
+    {
+      "type": "silk-over-pad",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "R31043",
+      "primitives": [
+        "16ae649b13a4c71de19"
+      ],
+      "message": "silk text Designator \"Q21022\" overlaps pad R31043.2 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+      "at": {
+        "x": 3603,
+        "y": -2815
+      }
+    },
+    {
+      "type": "silk-over-pad",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "R31045",
+      "primitives": [
+        "461dd3586198d42be19"
+      ],
+      "message": "silk text Designator \"Q21023\" overlaps pad R31045.2 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+      "at": {
+        "x": 3603,
+        "y": -2693
+      }
+    },
+    {
+      "type": "silk-over-pad",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "R31047",
+      "primitives": [
+        "6238a6310b020ea6e19"
+      ],
+      "message": "silk text Designator \"Q21024\" overlaps pad R31047.2 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+      "at": {
+        "x": 3603,
+        "y": -2571
+      }
+    },
+    {
+      "type": "silk-over-pad",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "R31049",
+      "primitives": [
+        "b017f319907dbd11e19"
+      ],
+      "message": "silk text Designator \"Q21025\" overlaps pad R31049.2 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+      "at": {
+        "x": 3603,
+        "y": -2449
+      }
+    },
+    {
+      "type": "silk-over-pad",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "U14011",
+      "primitives": [
+        "9a4f3eeed566b074e16"
+      ],
+      "message": "silk text Designator \"R31041\" overlaps pad U14011.2 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+      "at": {
+        "x": 3691.3,
+        "y": -2995.7
+      }
+    },
+    {
+      "type": "silk-over-pad",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "Q21021",
+      "primitives": [
+        "057903fa026d86a2e16"
+      ],
+      "message": "silk text Designator \"R31042\" overlaps pad Q21021.1 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+      "at": {
+        "x": 3497.6,
+        "y": -2914.6
+      }
+    },
+    {
+      "type": "silk-over-pad",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "U14011",
+      "primitives": [
+        "14e91e348ada3fc5e16"
+      ],
+      "message": "silk text Designator \"R31043\" overlaps pad U14011.3 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+      "at": {
+        "x": 3691.3,
+        "y": -2895.7
+      }
+    },
+    {
+      "type": "silk-over-pad",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "Q21022",
+      "primitives": [
+        "84308e754c4b00dae16"
+      ],
+      "message": "silk text Designator \"R31044\" overlaps pad Q21022.1 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+      "at": {
+        "x": 3497.6,
+        "y": -2792.6
+      }
+    },
+    {
+      "type": "silk-over-pad",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "U14011",
+      "primitives": [
+        "d5d023ee91ee047ae16"
+      ],
+      "message": "silk text Designator \"R31045\" overlaps pad U14011.5 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+      "at": {
+        "x": 3691.3,
+        "y": -2695.7
+      }
+    },
+    {
+      "type": "silk-over-pad",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "Q21023",
+      "primitives": [
+        "bcce554876c3dccfe16"
+      ],
+      "message": "silk text Designator \"R31046\" overlaps pad Q21023.1 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+      "at": {
+        "x": 3497.6,
+        "y": -2670.6
+      }
+    },
+    {
+      "type": "silk-over-pad",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "U14011",
+      "primitives": [
+        "4776a140fe5d91c5e16"
+      ],
+      "message": "silk text Designator \"R31047\" overlaps pad U14011.6 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+      "at": {
+        "x": 3691.3,
+        "y": -2595.7
+      }
+    },
+    {
+      "type": "silk-over-pad",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "Q21024",
+      "primitives": [
+        "641146abcf7ecda8e16"
+      ],
+      "message": "silk text Designator \"R31048\" overlaps pad Q21024.1 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+      "at": {
+        "x": 3497.6,
+        "y": -2548.6
+      }
+    },
+    {
+      "type": "silk-over-pad",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "U14011",
+      "primitives": [
+        "7267cb02d7371f4ae16"
+      ],
+      "message": "silk text Designator \"R31049\" overlaps pad U14011.7 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+      "at": {
+        "x": 3691.3,
+        "y": -2495.7
+      }
+    },
+    {
+      "type": "silk-over-pad",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "Q21025",
+      "primitives": [
+        "d195e00705913208e16"
+      ],
+      "message": "silk text Designator \"R31050\" overlaps pad Q21025.1 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+      "at": {
+        "x": 3497.6,
+        "y": -2426.6
+      }
+    },
+    {
+      "type": "silk-over-pad",
+      "level": "WARN",
+      "layer": 3,
+      "designator": "U7187",
+      "primitives": [
+        "5e97d93281e01ee6e52"
+      ],
+      "message": "silk text Designator \"U7187\" overlaps pad U7187.14 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+      "at": {
+        "x": 300,
+        "y": -3081.6
+      }
+    },
+    {
+      "type": "clearance",
+      "level": "ERROR",
+      "nets": [
+        "/B04_S13_REQUANT_C1/C1_RQ_HIGH_L0_1",
+        "GND"
+      ],
+      "designator": "U14009",
+      "primitives": [
+        "987bf61e2134bfb1"
+      ],
+      "message": "via (net /B04_S13_REQUANT_C1/C1_RQ_HIGH_L0_1) sits ~0.0mil from pad U14009.6 (net GND) — under the 6mil spacing rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
+      "at": {
+        "x": 3259.01,
+        "y": -2629.05
+      }
+    },
+    {
+      "type": "clearance",
+      "level": "ERROR",
+      "nets": [
+        "/B04_S13_REQUANT_C1/C1_RQ_HIGH_L0_0",
+        "/B04_S13_REQUANT_C1/C1_RQ_QVAL0"
+      ],
+      "designator": "U14009",
+      "primitives": [
+        "5a3cc758517f2759"
+      ],
+      "message": "via (net /B04_S13_REQUANT_C1/C1_RQ_HIGH_L0_0) sits ~0.0mil from pad U14009.4 (net /B04_S13_REQUANT_C1/C1_RQ_QVAL0) — under the 6mil spacing rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
+      "at": {
+        "x": 3258.31,
+        "y": -2829.76
+      }
+    },
+    {
+      "type": "clearance",
+      "level": "ERROR",
+      "nets": [
+        "/B04_S13_REQUANT_C1/C1_RQ_HIGH_L0_3",
+        "C1_ACC9"
+      ],
+      "designator": "U7113",
+      "primitives": [
+        "a2ccd4a3bc7a7107"
+      ],
+      "message": "via (net /B04_S13_REQUANT_C1/C1_RQ_HIGH_L0_3) sits ~0.0mil from pad U7113.5 (net C1_ACC9) — under the 6mil spacing rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
+      "at": {
+        "x": 2095.7,
+        "y": -1622.52
+      }
+    },
+    {
+      "type": "clearance",
+      "level": "ERROR",
+      "nets": [
+        "C1_ACC23",
+        "+5V"
+      ],
+      "designator": "U7123",
+      "primitives": [
+        "0ab5d52053b06edb"
+      ],
+      "message": "via (net C1_ACC23) sits ~0.0mil from pad U7123.20 (net +5V) — under the 6mil spacing rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
+      "at": {
+        "x": 3420.5,
+        "y": -1067.4
+      }
+    },
+    {
+      "type": "clearance",
+      "level": "ERROR",
+      "nets": [
+        "C1_ACC24",
+        "DATA3"
+      ],
+      "designator": "U7050",
+      "primitives": [
+        "6059de5b9e2372e4"
+      ],
+      "message": "via (net C1_ACC24) sits ~5.8mil from pad U7050.14 (net DATA3) — under the 6mil spacing rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
+      "at": {
+        "x": 2563.56,
+        "y": -1313.1
+      }
+    },
+    {
+      "type": "clearance",
+      "level": "ERROR",
+      "nets": [
+        "C1_ACC24",
+        "GND"
+      ],
+      "designator": "U7109",
+      "primitives": [
+        "6059de5b9e2372e4"
+      ],
+      "message": "via (net C1_ACC24) sits ~5.8mil from pad U7109.8 (net GND) — under the 6mil spacing rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
+      "at": {
+        "x": 2563.56,
+        "y": -1313.1
+      }
+    },
+    {
+      "type": "clearance",
+      "level": "ERROR",
+      "nets": [
+        "DATA2",
+        "GND"
+      ],
+      "designator": "U7050",
+      "primitives": [
+        "b04f5ba4e9f40c3f"
+      ],
+      "message": "via (net DATA2) sits ~5.3mil from pad U7050.8 (net GND) — under the 6mil spacing rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
+      "at": {
+        "x": 2852.05,
+        "y": -825.67
+      }
+    },
+    {
+      "type": "silk-off-board",
+      "level": "WARN",
+      "layer": 3,
+      "designator": "LED_DATA0",
+      "primitives": [
+        "23a685de9f76ec80e19"
+      ],
+      "message": "silkscreen text 'LED_DATA0' extends outside the board outline (text 3707..3967 × -745..-700 mil, board -5..3942 × -3233..5) — it will not be printed; move it with `pcb silk-set --ids 23a685de9f76ec80e19 --x … --y …`",
+      "at": {
+        "x": 3706.9,
+        "y": -745
+      }
+    },
+    {
+      "type": "silk-off-board",
+      "level": "WARN",
+      "layer": 3,
+      "designator": "LED_DATA1",
+      "primitives": [
+        "c17884bc22f778d0e19"
+      ],
+      "message": "silkscreen text 'LED_DATA1' extends outside the board outline (text 3707..3956 × -623..-578 mil, board -5..3942 × -3233..5) — it will not be printed; move it with `pcb silk-set --ids c17884bc22f778d0e19 --x … --y …`",
+      "at": {
+        "x": 3706.9,
+        "y": -623
+      }
+    },
+    {
+      "type": "silk-off-board",
+      "level": "WARN",
+      "layer": 3,
+      "designator": "LED_DATA5",
+      "primitives": [
+        "c210dec361adadafe19"
+      ],
+      "message": "silkscreen text 'LED_DATA5' extends outside the board outline (text 3707..3967 × -501..-456 mil, board -5..3942 × -3233..5) — it will not be printed; move it with `pcb silk-set --ids c210dec361adadafe19 --x … --y …`",
+      "at": {
+        "x": 3706.9,
+        "y": -501
+      }
+    },
+    {
+      "type": "silk-off-board",
+      "level": "WARN",
+      "layer": 3,
+      "designator": "LED_ACC10",
+      "primitives": [
+        "6f56daddd5194591e19"
+      ],
+      "message": "silkscreen text 'LED_ACC10' extends outside the board outline (text 3707..3956 × -2209..-2164 mil, board -5..3942 × -3233..5) — it will not be printed; move it with `pcb silk-set --ids 6f56daddd5194591e19 --x … --y …`",
+      "at": {
+        "x": 3706.9,
+        "y": -2209
+      }
+    },
+    {
+      "type": "silk-off-board",
+      "level": "WARN",
+      "layer": 3,
+      "designator": "LED_ACC11",
+      "primitives": [
+        "b9a43aaaf886ef4fe19"
+      ],
+      "message": "silkscreen text 'LED_ACC11' extends outside the board outline (text 3707..3945 × -2087..-2042 mil, board -5..3942 × -3233..5) — it will not be printed; move it with `pcb silk-set --ids b9a43aaaf886ef4fe19 --x … --y …`",
+      "at": {
+        "x": 3706.9,
+        "y": -2087
+      }
+    },
+    {
+      "type": "silk-off-board",
+      "level": "WARN",
+      "layer": 3,
+      "designator": "LED_ACC13",
+      "primitives": [
+        "5f1afbcdfbd73832e19"
+      ],
+      "message": "silkscreen text 'LED_ACC13' extends outside the board outline (text 3707..3956 × -1965..-1920 mil, board -5..3942 × -3233..5) — it will not be printed; move it with `pcb silk-set --ids 5f1afbcdfbd73832e19 --x … --y …`",
+      "at": {
+        "x": 3706.9,
+        "y": -1965
+      }
+    },
+    {
+      "type": "silk-off-board",
+      "level": "WARN",
+      "layer": 3,
+      "designator": "LED_ACC14",
+      "primitives": [
+        "652af87218b09489e19"
+      ],
+      "message": "silkscreen text 'LED_ACC14' extends outside the board outline (text 3707..3958 × -1843..-1798 mil, board -5..3942 × -3233..5) — it will not be printed; move it with `pcb silk-set --ids 652af87218b09489e19 --x … --y …`",
+      "at": {
+        "x": 3706.9,
+        "y": -1843
+      }
+    },
+    {
+      "type": "silk-off-board",
+      "level": "WARN",
+      "layer": 3,
+      "designator": "LED_ACC17",
+      "primitives": [
+        "7466c8df0f34096ee19"
+      ],
+      "message": "silkscreen text 'LED_ACC17' extends outside the board outline (text 3707..3956 × -1721..-1676 mil, board -5..3942 × -3233..5) — it will not be printed; move it with `pcb silk-set --ids 7466c8df0f34096ee19 --x … --y …`",
+      "at": {
+        "x": 3706.9,
+        "y": -1721
+      }
+    },
+    {
+      "type": "silk-off-board",
+      "level": "WARN",
+      "layer": 3,
+      "designator": "LED_ACC18",
+      "primitives": [
+        "6d9b40de67a95bdbe19"
+      ],
+      "message": "silkscreen text 'LED_ACC18' extends outside the board outline (text 3707..3956 × -1599..-1554 mil, board -5..3942 × -3233..5) — it will not be printed; move it with `pcb silk-set --ids 6d9b40de67a95bdbe19 --x … --y …`",
+      "at": {
+        "x": 3706.9,
+        "y": -1599
+      }
+    },
+    {
+      "type": "silk-off-board",
+      "level": "WARN",
+      "layer": 3,
+      "designator": "LED_ACC19",
+      "primitives": [
+        "2fb405b2147a2300e19"
+      ],
+      "message": "silkscreen text 'LED_ACC19' extends outside the board outline (text 3707..3955 × -1477..-1432 mil, board -5..3942 × -3233..5) — it will not be printed; move it with `pcb silk-set --ids 2fb405b2147a2300e19 --x … --y …`",
+      "at": {
+        "x": 3706.9,
+        "y": -1477
+      }
+    },
+    {
+      "type": "silk-off-board",
+      "level": "WARN",
+      "layer": 3,
+      "designator": "LED_ACC20",
+      "primitives": [
+        "94c1f2dc84ba076de19"
+      ],
+      "message": "silkscreen text 'LED_ACC20' extends outside the board outline (text 3707..3967 × -1355..-1310 mil, board -5..3942 × -3233..5) — it will not be printed; move it with `pcb silk-set --ids 94c1f2dc84ba076de19 --x … --y …`",
+      "at": {
+        "x": 3706.9,
+        "y": -1355
+      }
+    },
+    {
+      "type": "silk-off-board",
+      "level": "WARN",
+      "layer": 3,
+      "designator": "LED_ACC21",
+      "primitives": [
+        "4151850a462c6cc6e19"
+      ],
+      "message": "silkscreen text 'LED_ACC21' extends outside the board outline (text 3707..3956 × -1233..-1188 mil, board -5..3942 × -3233..5) — it will not be printed; move it with `pcb silk-set --ids 4151850a462c6cc6e19 --x … --y …`",
+      "at": {
+        "x": 3706.9,
+        "y": -1233
+      }
+    },
+    {
+      "type": "silk-off-board",
+      "level": "WARN",
+      "layer": 3,
+      "designator": "LED_ACC22",
+      "primitives": [
+        "551958d620c31077e19"
+      ],
+      "message": "silkscreen text 'LED_ACC22' extends outside the board outline (text 3707..3967 × -1111..-1066 mil, board -5..3942 × -3233..5) — it will not be printed; move it with `pcb silk-set --ids 551958d620c31077e19 --x … --y …`",
+      "at": {
+        "x": 3706.9,
+        "y": -1111
+      }
+    },
+    {
+      "type": "silk-off-board",
+      "level": "WARN",
+      "layer": 3,
+      "designator": "U7102",
+      "primitives": [
+        "875cd0ff6f3a8a67e60"
+      ],
+      "message": "silkscreen text 'U7102' extends outside the board outline (text 993..1038 × -3234..-3107 mil, board -5..3942 × -3233..5) — it will not be printed; move it with `pcb silk-set --ids 875cd0ff6f3a8a67e60 --x … --y …`",
+      "at": {
+        "x": 1037.62,
+        "y": -3234.31
+      }
+    },
+    {
+      "type": "silk-off-board",
+      "level": "WARN",
+      "layer": 3,
+      "designator": "U14009",
+      "primitives": [
+        "a6e003ee3999d0b4e60"
+      ],
+      "message": "silkscreen text 'U14009' extends outside the board outline (text 2914..2959 × -3234..-3078 mil, board -5..3942 × -3233..5) — it will not be printed; move it with `pcb silk-set --ids a6e003ee3999d0b4e60 --x … --y …`",
+      "at": {
+        "x": 2958.62,
+        "y": -3234.31
+      }
+    },
+    {
+      "type": "silk-off-board",
+      "level": "WARN",
+      "layer": 3,
+      "designator": "LED_RQ_HIGH",
+      "primitives": [
+        "3566b3149e7904b9e19"
+      ],
+      "message": "silkscreen text 'LED_RQ_HIGH' extends outside the board outline (text 3707..4012 × -2889..-2844 mil, board -5..3942 × -3233..5) — it will not be printed; move it with `pcb silk-set --ids 3566b3149e7904b9e19 --x … --y …`",
+      "at": {
+        "x": 3706.9,
+        "y": -2889
+      }
+    },
+    {
+      "type": "silk-off-board",
+      "level": "WARN",
+      "layer": 3,
+      "designator": "LED_RQ_HIGH_L0_0",
+      "primitives": [
+        "a9d9b191d20ccf0fe19"
+      ],
+      "message": "silkscreen text 'LED_RQ_HIGH_L0_0' extends outside the board outline (text 3707..4164 × -2767..-2722 mil, board -5..3942 × -3233..5) — it will not be printed; move it with `pcb silk-set --ids a9d9b191d20ccf0fe19 --x … --y …`",
+      "at": {
+        "x": 3706.9,
+        "y": -2767
+      }
+    },
+    {
+      "type": "silk-off-board",
+      "level": "WARN",
+      "layer": 3,
+      "designator": "LED_RQ_HIGH_L0_1",
+      "primitives": [
+        "42dd6ee039cd9621e19"
+      ],
+      "message": "silkscreen text 'LED_RQ_HIGH_L0_1' extends outside the board outline (text 3707..4153 × -2645..-2600 mil, board -5..3942 × -3233..5) — it will not be printed; move it with `pcb silk-set --ids 42dd6ee039cd9621e19 --x … --y …`",
+      "at": {
+        "x": 3706.9,
+        "y": -2645
+      }
+    },
+    {
+      "type": "silk-off-board",
+      "level": "WARN",
+      "layer": 3,
+      "designator": "LED_RQ_HIGH_L0_2",
+      "primitives": [
+        "b189264762835265e19"
+      ],
+      "message": "silkscreen text 'LED_RQ_HIGH_L0_2' extends outside the board outline (text 3707..4164 × -2523..-2478 mil, board -5..3942 × -3233..5) — it will not be printed; move it with `pcb silk-set --ids b189264762835265e19 --x … --y …`",
+      "at": {
+        "x": 3706.9,
+        "y": -2523
+      }
+    },
+    {
+      "type": "silk-off-board",
+      "level": "WARN",
+      "layer": 3,
+      "designator": "LED_RQ_HIGH_L0_3",
+      "primitives": [
+        "0f3e8dca339272aae19"
+      ],
+      "message": "silkscreen text 'LED_RQ_HIGH_L0_3' extends outside the board outline (text 3707..4164 × -2401..-2356 mil, board -5..3942 × -3233..5) — it will not be printed; move it with `pcb silk-set --ids 0f3e8dca339272aae19 --x … --y …`",
+      "at": {
+        "x": 3706.9,
+        "y": -2401
+      }
+    },
+    {
+      "type": "power-not-poured",
+      "level": "WARN",
+      "net": "+5V",
+      "message": "power net +5V (51 pads) has no copper pour/plane — power should be poured, not carried by thin tracks: `pcb pour-fit --net +5V` (2-layer) or `pcb power-planes` (4-layer) [规范 §5.2 铺铜策略 — pcb-design-rules.md]"
+    },
+    {
+      "type": "power-not-poured",
+      "level": "WARN",
+      "net": "+VLED",
+      "message": "power net +VLED (22 pads) has no copper pour/plane — power should be poured, not carried by thin tracks: `pcb pour-fit --net +VLED` (2-layer) or `pcb power-planes` (4-layer) [规范 §5.2 铺铜策略 — pcb-design-rules.md]"
+    },
+    {
+      "type": "power-not-poured",
+      "level": "WARN",
+      "net": "GND",
+      "message": "power net GND (100 pads) has no copper pour/plane — power should be poured, not carried by thin tracks: `pcb pour-fit --net GND` (2-layer) or `pcb power-planes` (4-layer) [规范 §5.2 铺铜策略 — pcb-design-rules.md]"
+    }
+  ],
+  "incomplete": false,
+  "coverage": {
+    "complete": true,
+    "componentsInventoryKnown": true,
+    "padsInventoryKnown": true,
+    "componentCount": 116,
+    "totalPads": 788,
+    "knownGeometryPads": 788,
+    "unsupportedGeometryPads": 0,
+    "unknownGeometryPads": 0,
+    "legacyGeometryPads": 0
+  }
+}
+pcb check: 337 issue(s) (--strict)

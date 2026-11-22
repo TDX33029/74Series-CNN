@@ -1,0 +1,50 @@
+⚠ connector looks DEGRADED under load (recent EFFECT failure rate 15%, 1 consecutive failures) — this write may have LANDED despite the failure (假失败定律): verify with a light read before resending, and do NOT blind-retry. Worst road(s): pcb.save
+{
+  "id": "req_2579",
+  "type": "response",
+  "version": "v1",
+  "windowId": "7401d5ca-5dc4-42f9-b64c-0244f4b49641",
+  "createdAt": "2026-11-22T05:08:06.0887882Z",
+  "ok": false,
+  "result": {
+    "degraded": {
+      "consecutiveFailures": 1,
+      "degraded": true,
+      "degradedActions": [
+        "pcb.save"
+      ],
+      "fakeFailures": 0,
+      "fakeSuccesses": 0,
+      "recentFailureRate": 0.15,
+      "recentSamples": 20,
+      "verifiedSamples": 0
+    },
+    "saved": false
+  },
+  "context": {
+    "projectUuid": "86c1d8c59be2462ebb49fab075a5c297",
+    "projectName": "74CNN-BRD",
+    "documentUuid": "a8a7bb9eb952a5f7",
+    "documentType": "pcb",
+    "tabId": "a8a7bb9eb952a5f7@86c1d8c59be2462ebb49fab075a5c297",
+    "pageVisibility": "visible"
+  },
+  "mutationContext": {
+    "projectUuid": "86c1d8c59be2462ebb49fab075a5c297",
+    "projectName": "74CNN-BRD",
+    "documentUuid": "a8a7bb9eb952a5f7",
+    "documentType": "pcb",
+    "tabId": "a8a7bb9eb952a5f7@86c1d8c59be2462ebb49fab075a5c297",
+    "pageVisibility": "visible"
+  },
+  "mutationContextAvailable": true,
+  "warnings": [
+    "connector looks DEGRADED under load (recent EFFECT failure rate 15%, 1 consecutive failures) — this write may have LANDED despite the failure (假失败定律): verify with a light read before resending, and do NOT blind-retry. Worst road(s): pcb.save"
+  ],
+  "error": {
+    "code": "SAVE_UNCONFIRMED",
+    "message": "save did not confirm boolean saved:true"
+  },
+  "seq": 302,
+  "seqAbandoned": 0
+}

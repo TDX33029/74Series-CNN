@@ -1,0 +1,47 @@
+official auto-route (existing copper kept): map[cornerStyle:45 layers:[1 2 15 16 17 18] nets:[/B02_S02_TIMING/CNT0] optimization:completion] — may take minutes
+{
+  "after": {
+    "arcs": 0,
+    "tracks": 713,
+    "vias": 50
+  },
+  "before": {
+    "arcs": 0,
+    "tracks": 701,
+    "vias": 49
+  },
+  "created": {
+    "arcs": 0,
+    "tracks": 12,
+    "vias": 1
+  },
+  "lockedBefore": 0,
+  "lockedLost": [],
+  "props": {
+    "RoutingNets": [
+      "/B02_S02_TIMING/CNT0"
+    ],
+    "cornerStyle": 0,
+    "existingPrimitiveMode": "keep",
+    "layers": [
+      1,
+      2,
+      15,
+      16,
+      17,
+      18
+    ],
+    "optimization": 1
+  },
+  "removedPrimitiveIds": [],
+  "router": {
+    "duration": 4444,
+    "failedNets": [],
+    "success": true,
+    "successNetsCount": 1,
+    "totalNetsCount": 1
+  }
+}
+router: success=true nets 1/1 routed, failed=[], 4444ms
+created: map[arcs:0 tracks:12 vias:1]; removed: []
+next: pcb save → doc reload → pcb drc / pcb check (routing results read before a reload may be stale)

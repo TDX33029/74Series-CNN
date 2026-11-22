@@ -1,0 +1,9 @@
+CMD: easyeda pcb autoroute --project 74CNN-BRD --doc a8a7bb9eb952a5f7 --timeout 10m --optimize completion --layers 1,2,15,16,17,18 --ignore-net GND --ignore-net +5V --ignore-net +VLED --net $1N988 --net $1N989 --net $1N994 --net $1N995 --net $1N1000 --net $1N1001 --net $1N1006 --net $1N1007 --net $1N1012 --net $1N1013 --net $1N1018 --net $1N1019 --net $1N1024 --net $1N1025 --net $1N1030
+NETS: ["$1N988", "$1N989", "$1N994", "$1N995", "$1N1000", "$1N1001", "$1N1006", "$1N1007", "$1N1012", "$1N1013", "$1N1018", "$1N1019", "$1N1024", "$1N1025", "$1N1030"]
+
+official auto-route (existing copper kept): map[cornerStyle:45 ignoreNets:[GND +5V +VLED] layers:[1 2 15 16 17 18] nets:[$1N988 $1N989 $1N994 $1N995 $1N1000 $1N1001 $1N1006 $1N1007 $1N1012 $1N1013 $1N1018 $1N1019 $1N1024 $1N1025 $1N1030] optimization:completion] — may take minutes
+pcb.route.auto failed: autoRouting changed nothing (router report: {"success":true,"totalNetsCount":15,"successNetsCount":0,"failedNets":["$1N988","$1N989","$1N994","$1N995","$1N1000","$1N1001","$1N1006","$1N1007","$1N1012","$1N1013","$1N1018","$1N1019","$1N1024","$1N1025","$1N1030"],"duration":261}).
+
+EXIT=1
+
+[LIGHT VERIFY] track=0 via=0 after error

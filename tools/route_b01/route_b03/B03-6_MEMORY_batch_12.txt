@@ -1,0 +1,63 @@
+NETS: ["C2_BUSY_N", "DATA7", "IMAGE_DONE_N", "POOL1_IN_ADDR10", "POOL1_IN_ADDR11", "POOL1_IN_ADDR12", "POOL1_IN_ADDR8", "POOL1_IN_ADDR9"]
+RC=0 TIMEOUT=False SUCCESS=None FAILED=None
+
+official auto-route (existing copper kept): map[cornerStyle:45 ignoreNets:[GND +5V +VLED] layers:[1 2 15 16 17 18] nets:[C2_BUSY_N DATA7 IMAGE_DONE_N POOL1_IN_ADDR10 POOL1_IN_ADDR11 POOL1_IN_ADDR12 POOL1_IN_ADDR8 POOL1_IN_ADDR9] optimization:completion] — may take minutes
+{
+  "after": {
+    "arcs": 0,
+    "tracks": 803,
+    "vias": 44
+  },
+  "before": {
+    "arcs": 0,
+    "tracks": 713,
+    "vias": 36
+  },
+  "created": {
+    "arcs": 0,
+    "tracks": 90,
+    "vias": 8
+  },
+  "lockedBefore": 0,
+  "lockedLost": [],
+  "props": {
+    "RoutingNets": [
+      "C2_BUSY_N",
+      "DATA7",
+      "IMAGE_DONE_N",
+      "POOL1_IN_ADDR10",
+      "POOL1_IN_ADDR11",
+      "POOL1_IN_ADDR12",
+      "POOL1_IN_ADDR8",
+      "POOL1_IN_ADDR9"
+    ],
+    "cornerStyle": 0,
+    "existingPrimitiveMode": "keep",
+    "ignoreNets": [
+      "GND",
+      "+5V",
+      "+VLED"
+    ],
+    "layers": [
+      1,
+      2,
+      15,
+      16,
+      17,
+      18
+    ],
+    "optimization": 1
+  },
+  "removedPrimitiveIds": [],
+  "router": {
+    "duration": 97565,
+    "failedNets": [],
+    "success": true,
+    "successNetsCount": 8,
+    "totalNetsCount": 8
+  }
+}
+router: success=true nets 8/8 routed, failed=[], 97565ms
+created: map[arcs:0 tracks:90 vias:8]; removed: []
+next: pcb save → doc reload → pcb drc / pcb check (routing results read before a reload may be stale)
+

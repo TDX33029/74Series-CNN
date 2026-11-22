@@ -1,0 +1,63 @@
+CMD: easyeda pcb autoroute --project 74CNN-BRD --doc 564310954c577de3 --timeout 15m --optimize completion --ignore-net GND --ignore-net +5V --ignore-net +VLED --net /B01_S01_SUPERVISOR/TC16 --net /B01_S01_SUPERVISOR/TC_CARRY4 --net /B01_S01_SUPERVISOR/TC23 --net /B01_S01_SUPERVISOR/TC22 --net /B01_S01_SUPERVISOR/TC21 --net /B01_S01_SUPERVISOR/TC20 --net $1N2143 --net $1N2150 --net $1N2157 --net $1N2164 --net $1N2171 --net $1N2178 --net $1N2185 --net $1N2310 --net $1N2311
+LAYERS: 
+NETS: ["/B01_S01_SUPERVISOR/TC16", "/B01_S01_SUPERVISOR/TC_CARRY4", "/B01_S01_SUPERVISOR/TC23", "/B01_S01_SUPERVISOR/TC22", "/B01_S01_SUPERVISOR/TC21", "/B01_S01_SUPERVISOR/TC20", "$1N2143", "$1N2150", "$1N2157", "$1N2164", "$1N2171", "$1N2178", "$1N2185", "$1N2310", "$1N2311"]
+official auto-route (existing copper kept): map[cornerStyle:45 ignoreNets:[GND +5V +VLED] nets:[/B01_S01_SUPERVISOR/TC16 /B01_S01_SUPERVISOR/TC_CARRY4 /B01_S01_SUPERVISOR/TC23 /B01_S01_SUPERVISOR/TC22 /B01_S01_SUPERVISOR/TC21 /B01_S01_SUPERVISOR/TC20 $1N2143 $1N2150 $1N2157 $1N2164 $1N2171 $1N2178 $1N2185 $1N2310 $1N2311] optimization:completion] — may take minutes
+{
+  "after": {
+    "arcs": 0,
+    "tracks": 856,
+    "vias": 44
+  },
+  "before": {
+    "arcs": 0,
+    "tracks": 758,
+    "vias": 36
+  },
+  "created": {
+    "arcs": 0,
+    "tracks": 98,
+    "vias": 8
+  },
+  "lockedBefore": 0,
+  "lockedLost": [],
+  "props": {
+    "RoutingNets": [
+      "/B01_S01_SUPERVISOR/TC16",
+      "/B01_S01_SUPERVISOR/TC_CARRY4",
+      "/B01_S01_SUPERVISOR/TC23",
+      "/B01_S01_SUPERVISOR/TC22",
+      "/B01_S01_SUPERVISOR/TC21",
+      "/B01_S01_SUPERVISOR/TC20",
+      "$1N2143",
+      "$1N2150",
+      "$1N2157",
+      "$1N2164",
+      "$1N2171",
+      "$1N2178",
+      "$1N2185",
+      "$1N2310",
+      "$1N2311"
+    ],
+    "cornerStyle": 0,
+    "existingPrimitiveMode": "keep",
+    "ignoreNets": [
+      "GND",
+      "+5V",
+      "+VLED"
+    ],
+    "optimization": 1
+  },
+  "removedPrimitiveIds": [],
+  "router": {
+    "duration": 63363,
+    "failedNets": [],
+    "success": true,
+    "successNetsCount": 15,
+    "totalNetsCount": 15
+  }
+}
+router: success=true nets 15/15 routed, failed=[], 63363ms
+created: map[arcs:0 tracks:98 vias:8]; removed: []
+next: pcb save → doc reload → pcb drc / pcb check (routing results read before a reload may be stale)
+
+EXIT=0

@@ -1,0 +1,62 @@
+CMD: easyeda pcb autoroute --timeout 6m --optimize completion --layers 1,2,15,16,17,18 --net /B03_S04_MEMORIES/MADDR3 --net /B03_S04_MEMORIES/MADDR4 --net /B03_S04_MEMORIES/MADDR5 --net /B03_S04_MEMORIES/MADDR6 --net /B03_S04_MEMORIES/MADDR7 --net /B03_S04_MEMORIES/MADDR8 --net /B03_S04_MEMORIES/MADDR9 --net /B03_S04_MEMORIES/MEM_D0 --ignore-net GND --ignore-net +5V --ignore-net +VLED --window 5f9bd39e-f5b5-4f99-a343-c37a86c1dc0e --doc d760df1fa8af5bfc
+NETS: ["/B03_S04_MEMORIES/MADDR3", "/B03_S04_MEMORIES/MADDR4", "/B03_S04_MEMORIES/MADDR5", "/B03_S04_MEMORIES/MADDR6", "/B03_S04_MEMORIES/MADDR7", "/B03_S04_MEMORIES/MADDR8", "/B03_S04_MEMORIES/MADDR9", "/B03_S04_MEMORIES/MEM_D0"]
+
+official auto-route (existing copper kept): map[cornerStyle:45 ignoreNets:[GND +5V +VLED] layers:[1 2 15 16 17 18] nets:[/B03_S04_MEMORIES/MADDR3 /B03_S04_MEMORIES/MADDR4 /B03_S04_MEMORIES/MADDR5 /B03_S04_MEMORIES/MADDR6 /B03_S04_MEMORIES/MADDR7 /B03_S04_MEMORIES/MADDR8 /B03_S04_MEMORIES/MADDR9 /B03_S04_MEMORIES/MEM_D0] optimization:completion] — may take minutes
+{
+  "after": {
+    "arcs": 0,
+    "tracks": 586,
+    "vias": 24
+  },
+  "before": {
+    "arcs": 0,
+    "tracks": 402,
+    "vias": 18
+  },
+  "created": {
+    "arcs": 0,
+    "tracks": 184,
+    "vias": 6
+  },
+  "lockedBefore": 0,
+  "lockedLost": [],
+  "props": {
+    "RoutingNets": [
+      "/B03_S04_MEMORIES/MADDR3",
+      "/B03_S04_MEMORIES/MADDR4",
+      "/B03_S04_MEMORIES/MADDR5",
+      "/B03_S04_MEMORIES/MADDR6",
+      "/B03_S04_MEMORIES/MADDR7",
+      "/B03_S04_MEMORIES/MADDR8",
+      "/B03_S04_MEMORIES/MADDR9",
+      "/B03_S04_MEMORIES/MEM_D0"
+    ],
+    "cornerStyle": 0,
+    "existingPrimitiveMode": "keep",
+    "ignoreNets": [
+      "GND",
+      "+5V",
+      "+VLED"
+    ],
+    "layers": [
+      1,
+      2,
+      15,
+      16,
+      17,
+      18
+    ],
+    "optimization": 1
+  },
+  "removedPrimitiveIds": [],
+  "router": {
+    "duration": 97137,
+    "failedNets": [],
+    "success": true,
+    "successNetsCount": 8,
+    "totalNetsCount": 8
+  }
+}
+router: success=true nets 8/8 routed, failed=[], 97137ms
+created: map[arcs:0 tracks:184 vias:6]; removed: []
+next: pcb save → doc reload → pcb drc / pcb check (routing results read before a reload may be stale)

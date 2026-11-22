@@ -1,0 +1,592 @@
+{
+  "report": {
+    "ok": true,
+    "incomplete": false,
+    "coverage": {
+      "complete": true,
+      "componentsInventoryKnown": true,
+      "padsInventoryKnown": true,
+      "componentCount": 125,
+      "totalPads": 752,
+      "knownGeometryPads": 752,
+      "unsupportedGeometryPads": 0,
+      "unknownGeometryPads": 0,
+      "legacyGeometryPads": 0
+    },
+    "overall": 62.3,
+    "verdict": "fair",
+    "dimensions": [
+      {
+        "id": "partition",
+        "title": "功能分区",
+        "status": "degraded",
+        "score": 38.5,
+        "weight": 1.2,
+        "reason": "modules inferred from signal-net connectivity (no spec modules[].parts) — cluster boundaries are a heuristic, not the designer's declared intent; 4 cluster(s) formed",
+        "contributors": [
+          {
+            "designator": "LED_BUSY_I",
+            "penalty": 7.79,
+            "detail": "straddles the net:J20001 ↔ net:LED_BUSY_I module boundary; 450mil from the net:LED_BUSY_I centroid"
+          },
+          {
+            "designator": "LED_RESET_N",
+            "penalty": 7.79,
+            "detail": "straddles the net:J20001 ↔ net:LED_RESET_N module boundary; 450mil from the net:LED_RESET_N centroid"
+          },
+          {
+            "designator": "R1004",
+            "penalty": 7.71,
+            "detail": "straddles the net:J20001 ↔ net:LED_RESET_N module boundary; 325mil from the net:LED_RESET_N centroid"
+          },
+          {
+            "designator": "R1016",
+            "penalty": 7.71,
+            "detail": "straddles the net:J20001 ↔ net:LED_BUSY_I module boundary; 325mil from the net:LED_BUSY_I centroid"
+          },
+          {
+            "designator": "Q1002",
+            "penalty": 7.5,
+            "detail": "straddles the net:J20001 ↔ net:LED_RESET_N module boundary"
+          },
+          {
+            "designator": "Q1008",
+            "penalty": 7.5,
+            "detail": "straddles the net:J20001 ↔ net:LED_BUSY_I module boundary"
+          },
+          {
+            "designator": "R1003",
+            "penalty": 7.5,
+            "detail": "straddles the net:J20001 ↔ net:LED_RESET_N module boundary"
+          },
+          {
+            "designator": "R1015",
+            "penalty": 7.5,
+            "detail": "straddles the net:J20001 ↔ net:LED_BUSY_I module boundary"
+          },
+          {
+            "designator": "LED_CLK",
+            "penalty": 0.29,
+            "detail": "450mil from the net:LED_CLK centroid"
+          },
+          {
+            "designator": "R1002",
+            "penalty": 0.21,
+            "detail": "325mil from the net:LED_CLK centroid"
+          }
+        ],
+        "findings": [
+          {
+            "type": "module-interleave",
+            "level": "WARN",
+            "designator": "LED_BUSY_I",
+            "primitives": [
+              "LED_BUSY_I",
+              "Q1008",
+              "R1015",
+              "R1016"
+            ],
+            "message": "modules net:J20001 and net:LED_BUSY_I interleave: their member envelopes overlap by 100% of the smaller one (offenders: LED_BUSY_I, Q1008, R1015, R1016) — keep each functional block in its own territory [规范 §3.3 模拟 / 数字分区 — pcb-design-rules.md]",
+            "at": {
+              "x": 3462.5,
+              "y": -1708.42
+            }
+          },
+          {
+            "type": "module-interleave",
+            "level": "WARN",
+            "designator": "LED_RESET_N",
+            "primitives": [
+              "LED_RESET_N",
+              "Q1002",
+              "R1003",
+              "R1004"
+            ],
+            "message": "modules net:J20001 and net:LED_RESET_N interleave: their member envelopes overlap by 100% of the smaller one (offenders: LED_RESET_N, Q1002, R1003, R1004) — keep each functional block in its own territory [规范 §3.3 模拟 / 数字分区 — pcb-design-rules.md]",
+            "at": {
+              "x": 3462.5,
+              "y": -2458.42
+            }
+          },
+          {
+            "type": "module-spread",
+            "level": "WARN",
+            "designator": "net:LED_BUSY_I",
+            "message": "module net:LED_BUSY_I is smeared: its 4 members sit 283mil from the centroid on average, 2.1× the radius their own footprints need — pull the block together [规范 §3.3 模拟 / 数字分区 — pcb-design-rules.md]",
+            "at": {
+              "x": 3400,
+              "y": -1709.21
+            }
+          },
+          {
+            "type": "module-spread",
+            "level": "WARN",
+            "designator": "net:LED_CLK",
+            "message": "module net:LED_CLK is smeared: its 4 members sit 283mil from the centroid on average, 2.1× the radius their own footprints need — pull the block together [规范 §3.3 模拟 / 数字分区 — pcb-design-rules.md]",
+            "at": {
+              "x": 3400,
+              "y": -2959.21
+            }
+          },
+          {
+            "type": "module-spread",
+            "level": "WARN",
+            "designator": "net:LED_RESET_N",
+            "message": "module net:LED_RESET_N is smeared: its 4 members sit 283mil from the centroid on average, 2.1× the radius their own footprints need — pull the block together [规范 §3.3 模拟 / 数字分区 — pcb-design-rules.md]",
+            "at": {
+              "x": 3400,
+              "y": -2459.21
+            }
+          }
+        ],
+        "metrics": {
+          "interleavePenalty": 60,
+          "interleavedPairs": 2,
+          "judgedParts": 123,
+          "looseParts": 2,
+          "meanSpreadMil": 459.96,
+          "meanSpreadRatio": 1.69,
+          "moduleCount": 4,
+          "singletonModules": 2,
+          "specDriven": 0,
+          "specMissingParts": 0,
+          "spreadPenalty": 1.52,
+          "worstOverlapRatio": 1
+        }
+      },
+      {
+        "id": "flow-order",
+        "title": "信号流向",
+        "status": "skipped",
+        "score": 0,
+        "weight": 0.8,
+        "reason": "no S0 spec supplied (--spec) — without a declared flow there is no intent to score the layout against"
+      },
+      {
+        "id": "edge-io",
+        "title": "对外接口与板沿",
+        "status": "degraded",
+        "score": 100,
+        "weight": 1.2,
+        "reason": "board outline is an AABB approximation (no polygon from the connector) — on a non-rectangular board the distance-to-rim is wrong exactly where it matters (a part on a Type-C notch reads as far from the edge); 1 connector(s) have no plug-envelope table entry — their envelope is the rendered bbox + 79mil, an estimate (add a row to internal/blocks/data/_plug_envelope.json to make it real); 1 on-edge connector(s) have no block-declared opening direction — \"opening faces out\" could not be checked for them (a symmetric 2P terminal's opening is not in its copper)",
+        "metrics": {
+          "connectors": 1,
+          "edgeBandMil": 300,
+          "edgeConcentration": 1,
+          "external": 1,
+          "groupingCandidates": 1,
+          "internal": 0,
+          "internalOnEdge": 0,
+          "internalOnEdgeSpec": 0,
+          "matingBlocked": 0,
+          "offEdge": 0,
+          "onDominantEdge": 1,
+          "openingInward": 0,
+          "openingSideways": 0,
+          "openingUnknown": 1,
+          "outlinePolygon": 0,
+          "plugConflicts": 0,
+          "plugWidthFallback": 1,
+          "plugWidthUnknown": 0,
+          "strayEdge": 0
+        }
+      },
+      {
+        "id": "protection",
+        "title": "保护件/去耦就近",
+        "status": "skipped",
+        "score": 0,
+        "weight": 1,
+        "reason": "board has no protection part (F*/TVS/ESD/RV*) and no rail-to-GND decoupling cap sitting on an IC rail — nothing to measure"
+      },
+      {
+        "id": "tidy",
+        "title": "齐整度",
+        "status": "scored",
+        "score": 99.3,
+        "weight": 0.5,
+        "contributors": [
+          {
+            "designator": "LED_NOT_RESULT_VALID_SET",
+            "penalty": 0.16,
+            "detail": "位号在本体 right 侧，LED@top 组多数派是 top"
+          },
+          {
+            "designator": "LED_RESULT_VALID_CLEAR_N",
+            "penalty": 0.16,
+            "detail": "位号在本体 right 侧，LED@top 组多数派是 top"
+          },
+          {
+            "designator": "LED_RESULT_VALID_I",
+            "penalty": 0.16,
+            "detail": "位号在本体 right 侧，LED@top 组多数派是 top"
+          },
+          {
+            "designator": "LED_RESULT_VALID_SET",
+            "penalty": 0.16,
+            "detail": "位号在本体 right 侧，LED@top 组多数派是 top"
+          }
+        ],
+        "findings": [
+          {
+            "type": "silk-side-inconsistent",
+            "level": "WARN",
+            "layer": 3,
+            "message": "LED@top group (n=24): 4 designator(s) sit on a different side than the majority \"top\" — LED_NOT_RESULT_VALID_SET(right), LED_RESULT_VALID_CLEAR_N(right), LED_RESULT_VALID_I(right), LED_RESULT_VALID_SET(right). NOTE: `pcb silk-align --side` is a COLLISION-AVOIDANCE tool and its --side is a soft hint (#153 measured 69 parts in, only 10 moved, side distribution unchanged), so this needs `pcb silk-set` per part; re-run `pcb check` afterwards — silk-align has been observed creating fresh silk-over-pad findings [约定 §9.4 丝印——同类件位号放同一相对侧 — pcb-layout-conventions.md]"
+          }
+        ],
+        "metrics": {
+          "arrayIrregularCount": 0,
+          "arrayMembers": 96,
+          "arrayRuns": 4,
+          "fontSizeOutliers": 0,
+          "gridEligible": 125,
+          "gridMil": 5,
+          "offGridCount": 0,
+          "onGridRatio": 1,
+          "rotationKinds": 1,
+          "rotationOddCount": 0,
+          "rotationOutliers": 0,
+          "rotationPopulation": 122,
+          "scoreArrayIrregular": 100,
+          "scoreOffGrid": 100,
+          "scoreRotationInconsistent": 100,
+          "scoreSilkSideInconsistent": 96.7,
+          "scoreSilkStyleInconsistent": 100,
+          "silkSideBottom": 76,
+          "silkSideLeft": 0,
+          "silkSideMajorityRatio": 0.967,
+          "silkSideResolved": 122,
+          "silkSideRight": 28,
+          "silkSideTop": 21,
+          "silkTextsStyled": 375
+        }
+      },
+      {
+        "id": "compact",
+        "title": "紧凑度",
+        "status": "degraded",
+        "score": 10,
+        "weight": 0.8,
+        "reason": "无 courtyard 数据：用渲染 bbox（含丝印，实测比本体大 40%+）当包络，利用率系统性偏高，拐点为待校准初值；板框只有 AABB 近似（无多边形点列），异形板的板面积偏大、利用率偏低",
+        "contributors": [
+          {
+            "designator": "U1001",
+            "penalty": 8.38,
+            "detail": "占板面 7.9%（1005667 mil²，685×1468 mil）——板面利用率已达 91%，先考虑放大板框或换小封装"
+          },
+          {
+            "designator": "U1002",
+            "penalty": 8.38,
+            "detail": "占板面 7.9%（1005667 mil²，685×1468 mil）——板面利用率已达 91%，先考虑放大板框或换小封装"
+          },
+          {
+            "designator": "J20001",
+            "penalty": 5.51,
+            "detail": "占板面 5.2%（661447 mil²，205×3227 mil）——板面利用率已达 91%，先考虑放大板框或换小封装"
+          },
+          {
+            "designator": "U1003",
+            "penalty": 3.4,
+            "detail": "占板面 3.2%（408138 mil²，405×1007 mil）——板面利用率已达 91%，先考虑放大板框或换小封装"
+          },
+          {
+            "designator": "U1004",
+            "penalty": 3.3,
+            "detail": "占板面 3.1%（396733 mil²，385×1032 mil）——板面利用率已达 91%，先考虑放大板框或换小封装"
+          },
+          {
+            "designator": "U1005",
+            "penalty": 3.3,
+            "detail": "占板面 3.1%（396733 mil²，385×1032 mil）——板面利用率已达 91%，先考虑放大板框或换小封装"
+          },
+          {
+            "designator": "U1008",
+            "penalty": 3.3,
+            "detail": "占板面 3.1%（396513 mil²，372×1066 mil）——板面利用率已达 91%，先考虑放大板框或换小封装"
+          },
+          {
+            "designator": "U1009",
+            "penalty": 3.3,
+            "detail": "占板面 3.1%（396513 mil²，372×1066 mil）——板面利用率已达 91%，先考虑放大板框或换小封装"
+          }
+        ],
+        "findings": [
+          {
+            "type": "board-overcrowded",
+            "level": "WARN",
+            "message": "板面利用率 91%（渲染 bbox 口径，含丝印偏大）——超过 60% 后布线通道紧张，建议放大板框或改用更小封装 [规范 §3 布局原则 — pcb-design-rules.md]"
+          }
+        ],
+        "metrics": {
+          "boardAreaMil2": 12781779.22,
+          "compAreaMil2": 12230805.2,
+          "componentsUnknownSide": 0,
+          "componentsWithoutBBox": 0,
+          "hardCollisions": 0,
+          "medianNeighborGapMil": 0.59,
+          "utilization": 0.91,
+          "utilizationBottom": 0.04,
+          "utilizationTop": 0.91
+        }
+      },
+      {
+        "id": "rf",
+        "title": "射频",
+        "status": "skipped",
+        "score": 0,
+        "weight": 1,
+        "reason": "no antenna/RF part on the board (device keywords WROOM/WROVER/ANTENNA/2450AT/ANT-SMD or an ANT* designator)"
+      },
+      {
+        "id": "routable",
+        "title": "可布性",
+        "status": "degraded",
+        "score": 29.1,
+        "weight": 1.5,
+        "reason": "board is already routed (1938 track segment(s)) — ratsnest crossings overstate difficulty on a finished board; treat this dimension as relative, not absolute; contributors truncated to the worst 12 (82 more not shown)",
+        "contributors": [
+          {
+            "designator": "J20001",
+            "penalty": 6.75,
+            "detail": "靠近 871 处跨网飞线交叉（如 /B01_S01_SUPERVISOR/BUSY_I↔BUSY @(1506,-2383)）；离所属信号网重心共 33787mil（最远 RESET_N 2294mil）"
+          },
+          {
+            "designator": "U1001",
+            "penalty": 4.31,
+            "detail": "靠近 561 处跨网飞线交叉（如 /B01_S01_SUPERVISOR/DONE_I↔/B01_S01_SUPERVISOR/MC5 @(1455,-2277)）；离所属信号网重心共 20831mil（最远 /B01_S01_SUPERVISOR/START_S 1530mil）"
+          },
+          {
+            "designator": "U1002",
+            "penalty": 4.11,
+            "detail": "靠近 526 处跨网飞线交叉（如 /B01_S01_SUPERVISOR/IMG_RDY_S↔/B01_S01_SUPERVISOR/MC10 @(1113,-1094)）；离所属信号网重心共 21475mil（最远 /B01_S01_SUPERVISOR/IMG_RDY_S 1672mil）"
+          },
+          {
+            "designator": "U1009",
+            "penalty": 3.94,
+            "detail": "靠近 539 处跨网飞线交叉（如 /B01_S01_SUPERVISOR/ACCEPT_A↔/B01_S01_SUPERVISOR/ERROR_I @(2873,-915)）；离所属信号网重心共 14174mil（最远 /B01_S01_SUPERVISOR/ERRCODE2 1465mil）"
+          },
+          {
+            "designator": "U1005",
+            "penalty": 3.51,
+            "detail": "靠近 481 处跨网飞线交叉（如 /B01_S01_SUPERVISOR/BUSY_I↔/B01_S01_SUPERVISOR/MCR10 @(1820,-2422)）；离所属信号网重心共 12465mil（最远 /B01_S01_SUPERVISOR/MCR9 1073mil）"
+          },
+          {
+            "designator": "U1003",
+            "penalty": 3.31,
+            "detail": "靠近 485 处跨网飞线交叉（如 /B01_S01_SUPERVISOR/BUSY_I↔/B01_S01_SUPERVISOR/MC0 @(1664,-2403)）；离所属信号网重心共 6353mil（最远 RESET_N 874mil）"
+          },
+          {
+            "designator": "U1022",
+            "penalty": 2.45,
+            "detail": "靠近 328 处跨网飞线交叉（如 $1N2153↔/B01_S01_SUPERVISOR/TC16 @(3567,-2492)）；离所属信号网重心共 10240mil（最远 CLK 1503mil）"
+          },
+          {
+            "designator": "U1026",
+            "penalty": 2.4,
+            "detail": "靠近 332 处跨网飞线交叉（如 $1N2150↔/B01_S01_SUPERVISOR/TC22 @(3307,-2437)）；离所属信号网重心共 7997mil（最远 /B01_S01_SUPERVISOR/TC19 1364mil）"
+          },
+          {
+            "designator": "U1023",
+            "penalty": 2.29,
+            "detail": "靠近 327 处跨网飞线交叉（如 $1N2150↔/B01_S01_SUPERVISOR/TC22 @(3307,-2437)）；离所属信号网重心共 5941mil（最远 CLK 1007mil）"
+          },
+          {
+            "designator": "U1021",
+            "penalty": 2.27,
+            "detail": "靠近 328 处跨网飞线交叉（如 $1N2164↔RESET_N @(3133,-1828)）；离所属信号网重心共 5112mil（最远 /B01_S01_SUPERVISOR/NOT_TIMEOUT_CLR 987mil）"
+          },
+          {
+            "designator": "U1004",
+            "penalty": 2.23,
+            "detail": "靠近 294 处跨网飞线交叉（如 /B01_S01_SUPERVISOR/BUSY_I↔/B01_S01_SUPERVISOR/MC0 @(1664,-2403)）；离所属信号网重心共 10189mil（最远 /B01_S01_SUPERVISOR/BUSY_I 1570mil）"
+          },
+          {
+            "designator": "U1016",
+            "penalty": 2.18,
+            "detail": "靠近 283 处跨网飞线交叉（如 $1N2150↔/B01_S01_SUPERVISOR/TIMEOUT_N @(3213,-2445)）；离所属信号网重心共 10498mil（最远 /B01_S01_SUPERVISOR/TIMEOUT_I 1487mil）"
+          }
+        ],
+        "findings": [
+          {
+            "type": "ratline-crossing",
+            "level": "WARN",
+            "nets": [
+              "CLK",
+              "RESET_N"
+            ],
+            "message": "CLK ↔ RESET_N ratlines cross 8× — each crossing costs a via or a detour to route",
+            "at": {
+              "x": 2541.8,
+              "y": -1295.32
+            }
+          },
+          {
+            "type": "ratline-crossing",
+            "level": "WARN",
+            "nets": [
+              "CLK",
+              "START"
+            ],
+            "message": "CLK ↔ START ratlines cross 7× — each crossing costs a via or a detour to route",
+            "at": {
+              "x": 2060.4,
+              "y": -1283.51
+            }
+          },
+          {
+            "type": "ratline-crossing",
+            "level": "WARN",
+            "nets": [
+              "/B01_S01_SUPERVISOR/ST2",
+              "CLK"
+            ],
+            "message": "/B01_S01_SUPERVISOR/ST2 ↔ CLK ratlines cross 6× — each crossing costs a via or a detour to route",
+            "at": {
+              "x": 1621.61,
+              "y": -1480.83
+            }
+          },
+          {
+            "type": "ratline-crossing",
+            "level": "WARN",
+            "nets": [
+              "/B01_S01_SUPERVISOR/START_S",
+              "RESET_N"
+            ],
+            "message": "/B01_S01_SUPERVISOR/START_S ↔ RESET_N ratlines cross 6× — each crossing costs a via or a detour to route",
+            "at": {
+              "x": 872.1,
+              "y": -1376.25
+            }
+          },
+          {
+            "type": "ratline-crossing",
+            "level": "WARN",
+            "nets": [
+              "/B01_S01_SUPERVISOR/IMG_RDY_S",
+              "CLK"
+            ],
+            "message": "/B01_S01_SUPERVISOR/IMG_RDY_S ↔ CLK ratlines cross 5× — each crossing costs a via or a detour to route",
+            "at": {
+              "x": 872.1,
+              "y": -2175.8
+            }
+          },
+          {
+            "type": "ratline-crossing",
+            "level": "WARN",
+            "nets": [
+              "/B01_S01_SUPERVISOR/ST2",
+              "/B01_S01_SUPERVISOR/ST4"
+            ],
+            "message": "/B01_S01_SUPERVISOR/ST2 ↔ /B01_S01_SUPERVISOR/ST4 ratlines cross 5× — each crossing costs a via or a detour to route",
+            "at": {
+              "x": 952.22,
+              "y": -771.27
+            }
+          },
+          {
+            "type": "ratline-crossing",
+            "level": "WARN",
+            "nets": [
+              "/B01_S01_SUPERVISOR/START_S",
+              "CLK"
+            ],
+            "message": "/B01_S01_SUPERVISOR/START_S ↔ CLK ratlines cross 5× — each crossing costs a via or a detour to route",
+            "at": {
+              "x": 2925.55,
+              "y": -1407.46
+            }
+          },
+          {
+            "type": "ratline-crossing",
+            "level": "WARN",
+            "nets": [
+              "/B01_S01_SUPERVISOR/IMG_RDY_S",
+              "RESET_N"
+            ],
+            "message": "/B01_S01_SUPERVISOR/IMG_RDY_S ↔ RESET_N ratlines cross 4× — each crossing costs a via or a detour to route",
+            "at": {
+              "x": 2539.84,
+              "y": -1282.09
+            }
+          },
+          {
+            "type": "ratline-crossing",
+            "level": "WARN",
+            "nets": [
+              "/B01_S01_SUPERVISOR/MDL_RDY_S",
+              "CLK"
+            ],
+            "message": "/B01_S01_SUPERVISOR/MDL_RDY_S ↔ CLK ratlines cross 4× — each crossing costs a via or a detour to route",
+            "at": {
+              "x": 872.1,
+              "y": -2175.8
+            }
+          },
+          {
+            "type": "ratline-crossing",
+            "level": "WARN",
+            "nets": [
+              "/B01_S01_SUPERVISOR/MDL_RDY_S",
+              "RESET_N"
+            ],
+            "message": "/B01_S01_SUPERVISOR/MDL_RDY_S ↔ RESET_N ratlines cross 4× — each crossing costs a via or a detour to route",
+            "at": {
+              "x": 872.1,
+              "y": -1376.25
+            }
+          },
+          {
+            "type": "ratsnest-sprawl",
+            "level": "WARN",
+            "message": "ratsnest averages 27% of the board span per signal net (15% is tidy) — related parts are not grouped"
+          }
+        ],
+        "metrics": {
+          "crossPenalty": 60,
+          "crossPerNet": 11.84,
+          "crossings": 2356,
+          "ratsnestLenMil": 277153.09,
+          "ratsnestPenalty": 10.91,
+          "ratsnestPerNetSpan": 0.27,
+          "referenceSpanMil": 5105.46,
+          "signalNets": 199
+        }
+      },
+      {
+        "id": "clearance",
+        "title": "装配间距",
+        "status": "degraded",
+        "score": 100,
+        "weight": 1.5,
+        "reason": "hand-solder iron-access corridor NOT checked (needs a hand-solder assembly profile) — this score covers pairwise spacing only; gap threshold 6.0mil is below the 7.9mil SMD-to-SMD assembly minimum — only near-touching pairs were caught; pass --min-gap or set a hand-solder profile [规范 §3.4 元件间距 — pcb-design-rules.md]",
+        "metrics": {
+          "accessBlocked": 0,
+          "accessMil": 0,
+          "accessPenalty": 0,
+          "minGapMil": 5.98,
+          "tightPairs": 0,
+          "tightPenalty": 0,
+          "worstGapMil": 0
+        }
+      }
+    ],
+    "dimensionScores": {
+      "clearance": 100,
+      "compact": 10,
+      "edge-io": 100,
+      "partition": 38.5,
+      "routable": 29.1,
+      "tidy": 99.3
+    },
+    "componentCount": 125,
+    "scoredDims": 6,
+    "skippedDims": 3,
+    "partial": [
+      "board outline is an AABB approximation (connector reported outline format unexpected-start:R) — edge distances on a non-rectangular board are approximate"
+    ],
+    "summary": "overall 62.3/100 over 6 dimension(s), 3 skipped (not scored — see reasons)"
+  }
+}

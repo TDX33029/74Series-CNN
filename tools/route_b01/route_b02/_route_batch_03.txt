@@ -1,0 +1,65 @@
+CMD: easyeda pcb autoroute --window 5f9bd39e-f5b5-4f99-a343-c37a86c1dc0e --doc a8a7bb9eb952a5f7 --timeout 4m --optimize completion --layers 1,2,15,16,17,18 --ignore-net GND --ignore-net +5V --ignore-net +VLED --net $1N1096 --net $1N1097 --net $1N1102 --net $1N1103 --net $1N1108 --net $1N1109 --net /B02_S02_TIMING/MC7 --net /B02_S02_TIMING/MC6 --net /B02_S02_TIMING/MC5 --net /B02_S02_TIMING/MC4 --net /B02_S02_TIMING/MC3 --net /B02_S02_TIMING/MC2
+
+official auto-route (existing copper kept): map[cornerStyle:45 ignoreNets:[GND +5V +VLED] layers:[1 2 15 16 17 18] nets:[$1N1096 $1N1097 $1N1102 $1N1103 $1N1108 $1N1109 /B02_S02_TIMING/MC7 /B02_S02_TIMING/MC6 /B02_S02_TIMING/MC5 /B02_S02_TIMING/MC4 /B02_S02_TIMING/MC3 /B02_S02_TIMING/MC2] optimization:completion] — may take minutes
+{
+  "after": {
+    "arcs": 0,
+    "tracks": 188,
+    "vias": 8
+  },
+  "before": {
+    "arcs": 0,
+    "tracks": 124,
+    "vias": 6
+  },
+  "created": {
+    "arcs": 0,
+    "tracks": 64,
+    "vias": 2
+  },
+  "lockedBefore": 0,
+  "lockedLost": [],
+  "props": {
+    "RoutingNets": [
+      "$1N1096",
+      "$1N1097",
+      "$1N1102",
+      "$1N1103",
+      "$1N1108",
+      "$1N1109",
+      "/B02_S02_TIMING/MC7",
+      "/B02_S02_TIMING/MC6",
+      "/B02_S02_TIMING/MC5",
+      "/B02_S02_TIMING/MC4",
+      "/B02_S02_TIMING/MC3",
+      "/B02_S02_TIMING/MC2"
+    ],
+    "cornerStyle": 0,
+    "existingPrimitiveMode": "keep",
+    "ignoreNets": [
+      "GND",
+      "+5V",
+      "+VLED"
+    ],
+    "layers": [
+      1,
+      2,
+      15,
+      16,
+      17,
+      18
+    ],
+    "optimization": 1
+  },
+  "removedPrimitiveIds": [],
+  "router": {
+    "duration": 11455,
+    "failedNets": [],
+    "success": true,
+    "successNetsCount": 12,
+    "totalNetsCount": 12
+  }
+}
+router: success=true nets 12/12 routed, failed=[], 11455ms
+created: map[arcs:0 tracks:64 vias:2]; removed: []
+next: pcb save → doc reload → pcb drc / pcb check (routing results read before a reload may be stale)

@@ -1,0 +1,329 @@
+{
+  "measurementPathKind": "copper-contact-fallback",
+  "connected": false,
+  "reason": "no single continuous listed-copper path visits the requested pads in order without reusing copper primitives",
+  "net": "/B02_S02_TIMING/CNT0",
+  "from": "U2008.3",
+  "to": "U2006.14",
+  "through": [
+    "R2026.2"
+  ],
+  "waypointOrder": [
+    "U2008.3",
+    "R2026.2",
+    "U2006.14"
+  ],
+  "viaCount": 0,
+  "primitiveCount": 0,
+  "lengthMil": 0,
+  "turnCount": 0,
+  "legs": [
+    {
+      "from": "U2008.3",
+      "to": "R2026.2",
+      "connected": true,
+      "reason": "this leg is individually reachable, but the full waypoint order has no single non-repeating copper path",
+      "layers": [
+        2,
+        15
+      ],
+      "widthsMil": [
+        10
+      ],
+      "minWidthMil": 10,
+      "maxWidthMil": 10,
+      "viaCount": 1,
+      "primitiveCount": 6,
+      "lengthMil": 591.9025,
+      "turnCount": 3,
+      "path": [
+        {
+          "kind": "pad",
+          "primitiveId": "d5f55ec9039fff2ae55",
+          "ref": "U2008.3",
+          "layer": 12,
+          "at": {
+            "x": 3145.5,
+            "y": -1622.2
+          }
+        },
+        {
+          "kind": "track",
+          "primitiveId": "6b9be94e06a7c696",
+          "layer": 15,
+          "widthMil": 10,
+          "start": {
+            "x": 3145.51,
+            "y": -1622.2
+          },
+          "end": {
+            "x": 3261.99,
+            "y": -1505.72
+          }
+        },
+        {
+          "kind": "track",
+          "primitiveId": "2524838c2f96b6a2",
+          "layer": 15,
+          "widthMil": 10,
+          "start": {
+            "x": 3261.99,
+            "y": -1505.72
+          },
+          "end": {
+            "x": 3261.99,
+            "y": -1140.58
+          }
+        },
+        {
+          "kind": "track",
+          "primitiveId": "bf85799db25d05da",
+          "layer": 15,
+          "widthMil": 10,
+          "start": {
+            "x": 3261.99,
+            "y": -1140.58
+          },
+          "end": {
+            "x": 3277.37,
+            "y": -1125.2
+          }
+        },
+        {
+          "kind": "via",
+          "primitiveId": "2f2e31397f404426",
+          "at": {
+            "x": 3277.37,
+            "y": -1125.2
+          }
+        },
+        {
+          "kind": "track",
+          "primitiveId": "08693dd2f15afdcc",
+          "layer": 2,
+          "widthMil": 10,
+          "start": {
+            "x": 3263.04,
+            "y": -1110.87
+          },
+          "end": {
+            "x": 3277.37,
+            "y": -1125.2
+          }
+        },
+        {
+          "kind": "track",
+          "primitiveId": "0c88454a862ceef3",
+          "layer": 2,
+          "widthMil": 10,
+          "start": {
+            "x": 3263.04,
+            "y": -1090.85
+          },
+          "end": {
+            "x": 3263.04,
+            "y": -1110.87
+          }
+        },
+        {
+          "kind": "pad",
+          "primitiveId": "acc703c1e67d2109e12",
+          "ref": "R2026.2",
+          "layer": 2,
+          "at": {
+            "x": 3263,
+            "y": -1090.8
+          }
+        }
+      ]
+    },
+    {
+      "from": "R2026.2",
+      "to": "U2006.14",
+      "connected": true,
+      "reason": "this leg is individually reachable, but the full waypoint order has no single non-repeating copper path",
+      "layers": [
+        2,
+        18
+      ],
+      "widthsMil": [
+        10
+      ],
+      "minWidthMil": 10,
+      "maxWidthMil": 10,
+      "viaCount": 1,
+      "primitiveCount": 10,
+      "lengthMil": 1350.7866,
+      "turnCount": 7,
+      "path": [
+        {
+          "kind": "pad",
+          "primitiveId": "acc703c1e67d2109e12",
+          "ref": "R2026.2",
+          "layer": 2,
+          "at": {
+            "x": 3263,
+            "y": -1090.8
+          }
+        },
+        {
+          "kind": "track",
+          "primitiveId": "0c88454a862ceef3",
+          "layer": 2,
+          "widthMil": 10,
+          "start": {
+            "x": 3263.04,
+            "y": -1090.85
+          },
+          "end": {
+            "x": 3263.04,
+            "y": -1110.87
+          }
+        },
+        {
+          "kind": "track",
+          "primitiveId": "08693dd2f15afdcc",
+          "layer": 2,
+          "widthMil": 10,
+          "start": {
+            "x": 3263.04,
+            "y": -1110.87
+          },
+          "end": {
+            "x": 3277.37,
+            "y": -1125.2
+          }
+        },
+        {
+          "kind": "via",
+          "primitiveId": "2f2e31397f404426",
+          "at": {
+            "x": 3277.37,
+            "y": -1125.2
+          }
+        },
+        {
+          "kind": "track",
+          "primitiveId": "91f54b2e2d4984a0",
+          "layer": 18,
+          "widthMil": 10,
+          "start": {
+            "x": 3277.37,
+            "y": -1125.2
+          },
+          "end": {
+            "x": 3224.37,
+            "y": -1072.2
+          }
+        },
+        {
+          "kind": "track",
+          "primitiveId": "746a9468734c2fc3",
+          "layer": 18,
+          "widthMil": 10,
+          "start": {
+            "x": 3224.37,
+            "y": -1072.2
+          },
+          "end": {
+            "x": 3014.83,
+            "y": -1072.2
+          }
+        },
+        {
+          "kind": "track",
+          "primitiveId": "ea9592c997614627",
+          "layer": 18,
+          "widthMil": 10,
+          "start": {
+            "x": 3014.83,
+            "y": -1072.2
+          },
+          "end": {
+            "x": 2914.83,
+            "y": -972.2
+          }
+        },
+        {
+          "kind": "track",
+          "primitiveId": "b121dda0457bec10",
+          "layer": 18,
+          "widthMil": 10,
+          "start": {
+            "x": 2914.83,
+            "y": -972.2
+          },
+          "end": {
+            "x": 2812.35,
+            "y": -972.2
+          }
+        },
+        {
+          "kind": "track",
+          "primitiveId": "5beeb27fa0aa772f",
+          "layer": 18,
+          "widthMil": 10,
+          "start": {
+            "x": 2812.35,
+            "y": -972.2
+          },
+          "end": {
+            "x": 2540.15,
+            "y": -700
+          }
+        },
+        {
+          "kind": "track",
+          "primitiveId": "92e23c4843f3eb16",
+          "layer": 18,
+          "widthMil": 10,
+          "start": {
+            "x": 2540.15,
+            "y": -700
+          },
+          "end": {
+            "x": 2213.7,
+            "y": -700
+          }
+        },
+        {
+          "kind": "track",
+          "primitiveId": "d4577c79382e7368",
+          "layer": 18,
+          "widthMil": 10,
+          "start": {
+            "x": 2213.7,
+            "y": -700
+          },
+          "end": {
+            "x": 2163.7,
+            "y": -650
+          }
+        },
+        {
+          "kind": "pad",
+          "primitiveId": "f43d852434ffbfd5e52",
+          "ref": "U2006.14",
+          "layer": 12,
+          "at": {
+            "x": 2163.7,
+            "y": -650
+          }
+        }
+      ]
+    }
+  ],
+  "scope": "placed pad copper + listed tracks/arcs/vias; copper pours, fills, and PLANE connectivity excluded",
+  "excludedCopper": [
+    "pours",
+    "filled regions",
+    "PLANE layers"
+  ],
+  "limitations": [
+    "does not infer connectivity through copper pours, filled regions, or PLANE layers",
+    "arc primitives are measured on their reconstructed centerlines; ambiguous or unsupported interior contacts make path measurement unknown",
+    "rotated RECT/rounded RECT and OVAL contacts use shape geometry; ELLIPSE, NGON, and pad-to-pad contacts use conservative inscribed geometry that may miss edge landings but cannot invent them",
+    "vias are modeled as through vias because pcb.via.list exposes no blind/buried layer pair",
+    "direct via-on-pad overlap is not treated as connected; a listed track/arc stub must bridge the pad and via"
+  ]
+}

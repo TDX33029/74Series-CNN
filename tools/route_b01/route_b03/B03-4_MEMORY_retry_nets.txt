@@ -1,0 +1,1052 @@
+ROUND 0 NET C1_BUSY_N rc=0 timeout=False
+official auto-route (existing copper kept): map[cornerStyle:45 ignoreNets:[GND +5V +VLED] layers:[1 2 15 16 17 18] nets:[C1_BUSY_N] optimization:completion] — may take minutes
+{
+  "after": {
+    "arcs": 0,
+    "tracks": 696,
+    "vias": 43
+  },
+  "before": {
+    "arcs": 0,
+    "tracks": 721,
+    "vias": 40
+  },
+  "created": {
+    "arcs": 0,
+    "tracks": 18,
+    "vias": 3
+  },
+  "lockedBefore": 0,
+  "lockedLost": [],
+  "props": {
+    "RoutingNets": [
+      "C1_BUSY_N"
+    ],
+    "cornerStyle": 0,
+    "existingPrimitiveMode": "keep",
+    "ignoreNets": [
+      "GND",
+      "+5V",
+      "+VLED"
+    ],
+    "layers": [
+      1,
+      2,
+      15,
+      16,
+      17,
+      18
+    ],
+    "optimization": 1
+  },
+  "removedPrimitiveIds": [
+    "fd8f73e9417fe81d",
+    "ec80d9b064fb096e",
+    "b80b85e4e54e63bc",
+    "294a3f033d99af62",
+    "a121ed057330fce0",
+    "4ac64f9489cd3fec",
+    "0a2e232597f7bf6c",
+    "c96466c1f4e29554",
+    "52462aabadcfef2a",
+    "bf803b64e59826a5",
+    "9a483193c1ee4ba4",
+    "aa30d0cc9ec75350",
+    "9f1576e82c59e793",
+    "09e5c9294dee0cea",
+    "a93db73b06ed5657",
+    "14778730fbf44b8a",
+    "4adcbfbe64a8296d",
+    "6d602d1c43cbb882",
+    "0bfb2ef12f16219e",
+    "6d86355b467f102b",
+    "6821a07e20663146",
+    "b56ef3e561a11d63",
+    "9e61a3a5cba445ba",
+    "7b0b09c804d54dd1",
+    "5694c93a7813d882",
+    "3727f14b9e31fb9a",
+    "744349b05b02a394",
+    "b1a2d5a9387a2422",
+    "7f4e70ca278e86e7",
+    "e913689625e1ca6d",
+    "b87bf4d01acd2f63",
+    "de2695003aa1f768",
+    "cef667860f78017b",
+    "6f6a862be37f994b",
+    "f3f2cfcc6776cb3d",
+    "bb207a050ea9b9ea",
+    "2c779cdb9f0832c6",
+    "8fe1f0e08f20397a",
+    "5cb5b67a1f6fd889",
+    "e28e0648c1755f79",
+    "d69866dbc5acfc47",
+    "e6f32d46768765ca",
+    "c7a3ca076e1ab3cc"
+  ],
+  "router": {
+    "duration": 344259,
+    "failedNets": [
+      "POOL2_MEM_NCE_OUT",
+      "POOL2_OUT_ADDR10",
+      "POOL2_OUT_ADDR11",
+      "POOL2_OUT_ADDR8",
+      "POOL2_OUT_ADDR9"
+    ],
+    "success": true,
+    "successNetsCount": 1,
+    "totalNetsCount": 5
+  }
+}
+router: success=true nets 1/5 routed, failed=[POOL2_MEM_NCE_OUT POOL2_OUT_ADDR10 POOL2_OUT_ADDR11 POOL2_OUT_ADDR8 POOL2_OUT_ADDR9], 344259ms
+created: map[arcs:0 tracks:18 vias:3]; removed: [fd8f73e9417fe81d ec80d9b064fb096e b80b85e4e54e63bc 294a3f033d99af62 a121ed057330fce0 4ac64f9489cd3fec 0a2e232597f7bf6c c96466c1f4e29554 52462aabadcfef2a bf803b64e59826a5 9a483193c1ee4ba4 aa30d0cc9ec75350 9f1576e82c59e793 09e5c9294dee0cea a93db73b06ed5657 14778730fbf44b8a 4adcbfbe64a8296d 6d602d1c43cbb882 0bfb2ef12f16219e 6d86355b467f102b 6821a07e20663146 b56ef3e561a11d63 9e61a3a5cba445ba 7b0b09c804d54dd1 5694c93a7813d882 3727f14b9e31fb9a 744349b05b02a394 b1a2d5a9387a2422 7f4e70ca278e86e7 e913689625e1ca6d b87bf4d01acd2f63 de2695003aa1f768 cef667860f78017b 6f6a862be37f994b f3f2cfcc6776cb3d bb207a050ea9b9ea 2c779cdb9f0832c6 8fe1f0e08f20397a 5cb5b67a1f6fd889 e28e0648c1755f79 d69866dbc5acfc47 e6f32d46768765ca c7a3ca076e1ab3cc]
+next: pcb save → doc reload → pcb drc / pcb check (routing results read before a reload may be stale)
+
+ROUND 0 NET POOL2_MEM_NCE_OUT rc=1 timeout=False
+official auto-route (existing copper kept): map[cornerStyle:45 ignoreNets:[GND +5V +VLED] layers:[1 2 15 16 17 18] nets:[POOL2_MEM_NCE_OUT] optimization:completion] — may take minutes
+⚠ pcb.route.auto got no answer within 98000ms; write state is UNKNOWN (it may still land) — read back before any retry
+pcb.route.auto failed: connector did not respond — context deadline exceeded
+
+ROUND 0 NET /B03_S04_MEMORIES/DIR_SEL rc=0 timeout=False
+official auto-route (existing copper kept): map[cornerStyle:45 ignoreNets:[GND +5V +VLED] layers:[1 2 15 16 17 18] nets:[/B03_S04_MEMORIES/DIR_SEL] optimization:completion] — may take minutes
+{
+  "after": {
+    "arcs": 0,
+    "tracks": 714,
+    "vias": 46
+  },
+  "before": {
+    "arcs": 0,
+    "tracks": 696,
+    "vias": 43
+  },
+  "created": {
+    "arcs": 0,
+    "tracks": 18,
+    "vias": 3
+  },
+  "lockedBefore": 0,
+  "lockedLost": [],
+  "props": {
+    "RoutingNets": [
+      "/B03_S04_MEMORIES/DIR_SEL"
+    ],
+    "cornerStyle": 0,
+    "existingPrimitiveMode": "keep",
+    "ignoreNets": [
+      "GND",
+      "+5V",
+      "+VLED"
+    ],
+    "layers": [
+      1,
+      2,
+      15,
+      16,
+      17,
+      18
+    ],
+    "optimization": 1
+  },
+  "removedPrimitiveIds": [],
+  "router": {
+    "duration": 22551,
+    "failedNets": [],
+    "success": true,
+    "successNetsCount": 1,
+    "totalNetsCount": 1
+  }
+}
+router: success=true nets 1/1 routed, failed=[], 22551ms
+created: map[arcs:0 tracks:18 vias:3]; removed: []
+next: pcb save → doc reload → pcb drc / pcb check (routing results read before a reload may be stale)
+
+ROUND 0 NET /B03_S04_MEMORIES/MADDR16 rc=1 timeout=False
+official auto-route (existing copper kept): map[cornerStyle:45 ignoreNets:[GND +5V +VLED] layers:[1 2 15 16 17 18] nets:[/B03_S04_MEMORIES/MADDR16] optimization:completion] — may take minutes
+⚠ pcb.route.auto got no answer within 98000ms; write state is UNKNOWN (it may still land) — read back before any retry
+pcb.route.auto failed: connector did not respond — context deadline exceeded
+
+ROUND 0 NET /B03_S04_MEMORIES/MADDR17 rc=1 timeout=False
+official auto-route (existing copper kept): map[cornerStyle:45 ignoreNets:[GND +5V +VLED] layers:[1 2 15 16 17 18] nets:[/B03_S04_MEMORIES/MADDR17] optimization:completion] — may take minutes
+⚠ 2 consecutive writes timed out while 7 read(s) answered: the EasyEDA host write path looks STALLED. Stop writing, save if possible, restart EasyEDA Pro, read back, then resume — pcb.route.auto got no answer within 98000ms; write state is UNKNOWN (it may still land) — read back before any retry
+pcb.route.auto failed: connector did not respond — context deadline exceeded
+
+ROUND 0 NET POOL2_MEM_NCE_OUT rc=1 timeout=False
+official auto-route (existing copper kept): map[cornerStyle:45 ignoreNets:[GND +5V +VLED] layers:[1 2 15 16 17 18] nets:[POOL2_MEM_NCE_OUT] optimization:completion] — may take minutes
+⚠ pcb.route.auto got no answer within 98000ms; write state is UNKNOWN (it may still land) — read back before any retry
+pcb.route.auto failed: connector did not respond — context deadline exceeded
+
+ROUND 0 NET /B03_S04_MEMORIES/MADDR16 rc=1 timeout=False
+official auto-route (existing copper kept): map[cornerStyle:45 ignoreNets:[GND +5V +VLED] layers:[1 2 15 16 17 18] nets:[/B03_S04_MEMORIES/MADDR16] optimization:completion] — may take minutes
+⚠ pcb.route.auto got no answer within 98000ms; write state is UNKNOWN (it may still land) — read back before any retry
+pcb.route.auto failed: connector did not respond — context deadline exceeded
+
+ROUND 0 NET /B03_S04_MEMORIES/MADDR17 rc=1 timeout=False
+official auto-route (existing copper kept): map[cornerStyle:45 ignoreNets:[GND +5V +VLED] layers:[1 2 15 16 17 18] nets:[/B03_S04_MEMORIES/MADDR17] optimization:completion] — may take minutes
+⚠ pcb.route.auto got no answer within 98000ms; write state is UNKNOWN (it may still land) — read back before any retry
+pcb.route.auto failed: connector did not respond — context deadline exceeded
+
+ROUND 0 NET /B03_S04_MEMORIES/DEC_EN rc=0 timeout=False
+official auto-route (existing copper kept): map[cornerStyle:45 ignoreNets:[GND +5V +VLED] layers:[1 2 15 16 17 18] nets:[/B03_S04_MEMORIES/DEC_EN] optimization:completion] — may take minutes
+{
+  "after": {
+    "arcs": 0,
+    "tracks": 719,
+    "vias": 47
+  },
+  "before": {
+    "arcs": 0,
+    "tracks": 714,
+    "vias": 46
+  },
+  "created": {
+    "arcs": 0,
+    "tracks": 5,
+    "vias": 1
+  },
+  "lockedBefore": 0,
+  "lockedLost": [],
+  "props": {
+    "RoutingNets": [
+      "/B03_S04_MEMORIES/DEC_EN"
+    ],
+    "cornerStyle": 0,
+    "existingPrimitiveMode": "keep",
+    "ignoreNets": [
+      "GND",
+      "+5V",
+      "+VLED"
+    ],
+    "layers": [
+      1,
+      2,
+      15,
+      16,
+      17,
+      18
+    ],
+    "optimization": 1
+  },
+  "removedPrimitiveIds": [],
+  "router": {
+    "duration": 14093,
+    "failedNets": [],
+    "success": true,
+    "successNetsCount": 1,
+    "totalNetsCount": 1
+  }
+}
+router: success=true nets 1/1 routed, failed=[], 14093ms
+created: map[arcs:0 tracks:5 vias:1]; removed: []
+next: pcb save → doc reload → pcb drc / pcb check (routing results read before a reload may be stale)
+
+ROUND 0 NET /B03_S04_MEMORIES/MADDR18 rc=0 timeout=False
+official auto-route (existing copper kept): map[cornerStyle:45 ignoreNets:[GND +5V +VLED] layers:[1 2 15 16 17 18] nets:[/B03_S04_MEMORIES/MADDR18] optimization:completion] — may take minutes
+{
+  "after": {
+    "arcs": 0,
+    "tracks": 726,
+    "vias": 47
+  },
+  "before": {
+    "arcs": 0,
+    "tracks": 719,
+    "vias": 47
+  },
+  "created": {
+    "arcs": 0,
+    "tracks": 7,
+    "vias": 0
+  },
+  "lockedBefore": 0,
+  "lockedLost": [],
+  "props": {
+    "RoutingNets": [
+      "/B03_S04_MEMORIES/MADDR18"
+    ],
+    "cornerStyle": 0,
+    "existingPrimitiveMode": "keep",
+    "ignoreNets": [
+      "GND",
+      "+5V",
+      "+VLED"
+    ],
+    "layers": [
+      1,
+      2,
+      15,
+      16,
+      17,
+      18
+    ],
+    "optimization": 1
+  },
+  "removedPrimitiveIds": [],
+  "router": {
+    "duration": 3409,
+    "failedNets": [],
+    "success": true,
+    "successNetsCount": 1,
+    "totalNetsCount": 1
+  }
+}
+router: success=true nets 1/1 routed, failed=[], 3409ms
+created: map[arcs:0 tracks:7 vias:0]; removed: []
+next: pcb save → doc reload → pcb drc / pcb check (routing results read before a reload may be stale)
+
+ROUND 0 NET /B03_S04_MEMORIES/MADDR19 rc=0 timeout=False
+official auto-route (existing copper kept): map[cornerStyle:45 ignoreNets:[GND +5V +VLED] layers:[1 2 15 16 17 18] nets:[/B03_S04_MEMORIES/MADDR19] optimization:completion] — may take minutes
+{
+  "after": {
+    "arcs": 0,
+    "tracks": 733,
+    "vias": 47
+  },
+  "before": {
+    "arcs": 0,
+    "tracks": 726,
+    "vias": 47
+  },
+  "created": {
+    "arcs": 0,
+    "tracks": 7,
+    "vias": 0
+  },
+  "lockedBefore": 0,
+  "lockedLost": [],
+  "props": {
+    "RoutingNets": [
+      "/B03_S04_MEMORIES/MADDR19"
+    ],
+    "cornerStyle": 0,
+    "existingPrimitiveMode": "keep",
+    "ignoreNets": [
+      "GND",
+      "+5V",
+      "+VLED"
+    ],
+    "layers": [
+      1,
+      2,
+      15,
+      16,
+      17,
+      18
+    ],
+    "optimization": 1
+  },
+  "removedPrimitiveIds": [],
+  "router": {
+    "duration": 2738,
+    "failedNets": [],
+    "success": true,
+    "successNetsCount": 1,
+    "totalNetsCount": 1
+  }
+}
+router: success=true nets 1/1 routed, failed=[], 2738ms
+created: map[arcs:0 tracks:7 vias:0]; removed: []
+next: pcb save → doc reload → pcb drc / pcb check (routing results read before a reload may be stale)
+
+ROUND 0 NET /B03_S04_MEMORIES/MADDR20 rc=0 timeout=False
+official auto-route (existing copper kept): map[cornerStyle:45 ignoreNets:[GND +5V +VLED] layers:[1 2 15 16 17 18] nets:[/B03_S04_MEMORIES/MADDR20] optimization:completion] — may take minutes
+{
+  "after": {
+    "arcs": 0,
+    "tracks": 743,
+    "vias": 47
+  },
+  "before": {
+    "arcs": 0,
+    "tracks": 733,
+    "vias": 47
+  },
+  "created": {
+    "arcs": 0,
+    "tracks": 10,
+    "vias": 0
+  },
+  "lockedBefore": 0,
+  "lockedLost": [],
+  "props": {
+    "RoutingNets": [
+      "/B03_S04_MEMORIES/MADDR20"
+    ],
+    "cornerStyle": 0,
+    "existingPrimitiveMode": "keep",
+    "ignoreNets": [
+      "GND",
+      "+5V",
+      "+VLED"
+    ],
+    "layers": [
+      1,
+      2,
+      15,
+      16,
+      17,
+      18
+    ],
+    "optimization": 1
+  },
+  "removedPrimitiveIds": [],
+  "router": {
+    "duration": 21958,
+    "failedNets": [],
+    "success": true,
+    "successNetsCount": 1,
+    "totalNetsCount": 1
+  }
+}
+router: success=true nets 1/1 routed, failed=[], 21958ms
+created: map[arcs:0 tracks:10 vias:0]; removed: []
+next: pcb save → doc reload → pcb drc / pcb check (routing results read before a reload may be stale)
+
+ROUND 0 NET /B03_S04_MEMORIES/MADDR21 rc=0 timeout=False
+official auto-route (existing copper kept): map[cornerStyle:45 ignoreNets:[GND +5V +VLED] layers:[1 2 15 16 17 18] nets:[/B03_S04_MEMORIES/MADDR21] optimization:completion] — may take minutes
+{
+  "after": {
+    "arcs": 0,
+    "tracks": 753,
+    "vias": 48
+  },
+  "before": {
+    "arcs": 0,
+    "tracks": 743,
+    "vias": 47
+  },
+  "created": {
+    "arcs": 0,
+    "tracks": 10,
+    "vias": 1
+  },
+  "lockedBefore": 0,
+  "lockedLost": [],
+  "props": {
+    "RoutingNets": [
+      "/B03_S04_MEMORIES/MADDR21"
+    ],
+    "cornerStyle": 0,
+    "existingPrimitiveMode": "keep",
+    "ignoreNets": [
+      "GND",
+      "+5V",
+      "+VLED"
+    ],
+    "layers": [
+      1,
+      2,
+      15,
+      16,
+      17,
+      18
+    ],
+    "optimization": 1
+  },
+  "removedPrimitiveIds": [],
+  "router": {
+    "duration": 18632,
+    "failedNets": [],
+    "success": true,
+    "successNetsCount": 1,
+    "totalNetsCount": 1
+  }
+}
+router: success=true nets 1/1 routed, failed=[], 18632ms
+created: map[arcs:0 tracks:10 vias:1]; removed: []
+next: pcb save → doc reload → pcb drc / pcb check (routing results read before a reload may be stale)
+
+ROUND 0 NET C1_ADDR14 rc=0 timeout=False
+official auto-route (existing copper kept): map[cornerStyle:45 ignoreNets:[GND +5V +VLED] layers:[1 2 15 16 17 18] nets:[C1_ADDR14] optimization:completion] — may take minutes
+{
+  "after": {
+    "arcs": 0,
+    "tracks": 761,
+    "vias": 48
+  },
+  "before": {
+    "arcs": 0,
+    "tracks": 753,
+    "vias": 48
+  },
+  "created": {
+    "arcs": 0,
+    "tracks": 8,
+    "vias": 0
+  },
+  "lockedBefore": 0,
+  "lockedLost": [],
+  "props": {
+    "RoutingNets": [
+      "C1_ADDR14"
+    ],
+    "cornerStyle": 0,
+    "existingPrimitiveMode": "keep",
+    "ignoreNets": [
+      "GND",
+      "+5V",
+      "+VLED"
+    ],
+    "layers": [
+      1,
+      2,
+      15,
+      16,
+      17,
+      18
+    ],
+    "optimization": 1
+  },
+  "removedPrimitiveIds": [],
+  "router": {
+    "duration": 2264,
+    "failedNets": [],
+    "success": true,
+    "successNetsCount": 1,
+    "totalNetsCount": 1
+  }
+}
+router: success=true nets 1/1 routed, failed=[], 2264ms
+created: map[arcs:0 tracks:8 vias:0]; removed: []
+next: pcb save → doc reload → pcb drc / pcb check (routing results read before a reload may be stale)
+
+ROUND 0 NET C1_ADDR15 rc=0 timeout=False
+official auto-route (existing copper kept): map[cornerStyle:45 ignoreNets:[GND +5V +VLED] layers:[1 2 15 16 17 18] nets:[C1_ADDR15] optimization:completion] — may take minutes
+{
+  "after": {
+    "arcs": 0,
+    "tracks": 767,
+    "vias": 48
+  },
+  "before": {
+    "arcs": 0,
+    "tracks": 761,
+    "vias": 48
+  },
+  "created": {
+    "arcs": 0,
+    "tracks": 6,
+    "vias": 0
+  },
+  "lockedBefore": 0,
+  "lockedLost": [],
+  "props": {
+    "RoutingNets": [
+      "C1_ADDR15"
+    ],
+    "cornerStyle": 0,
+    "existingPrimitiveMode": "keep",
+    "ignoreNets": [
+      "GND",
+      "+5V",
+      "+VLED"
+    ],
+    "layers": [
+      1,
+      2,
+      15,
+      16,
+      17,
+      18
+    ],
+    "optimization": 1
+  },
+  "removedPrimitiveIds": [],
+  "router": {
+    "duration": 1811,
+    "failedNets": [],
+    "success": true,
+    "successNetsCount": 1,
+    "totalNetsCount": 1
+  }
+}
+router: success=true nets 1/1 routed, failed=[], 1811ms
+created: map[arcs:0 tracks:6 vias:0]; removed: []
+next: pcb save → doc reload → pcb drc / pcb check (routing results read before a reload may be stale)
+
+ROUND 0 NET C1_ADDR8 rc=0 timeout=False
+official auto-route (existing copper kept): map[cornerStyle:45 ignoreNets:[GND +5V +VLED] layers:[1 2 15 16 17 18] nets:[C1_ADDR8] optimization:completion] — may take minutes
+{
+  "after": {
+    "arcs": 0,
+    "tracks": 778,
+    "vias": 49
+  },
+  "before": {
+    "arcs": 0,
+    "tracks": 767,
+    "vias": 48
+  },
+  "created": {
+    "arcs": 0,
+    "tracks": 11,
+    "vias": 1
+  },
+  "lockedBefore": 0,
+  "lockedLost": [],
+  "props": {
+    "RoutingNets": [
+      "C1_ADDR8"
+    ],
+    "cornerStyle": 0,
+    "existingPrimitiveMode": "keep",
+    "ignoreNets": [
+      "GND",
+      "+5V",
+      "+VLED"
+    ],
+    "layers": [
+      1,
+      2,
+      15,
+      16,
+      17,
+      18
+    ],
+    "optimization": 1
+  },
+  "removedPrimitiveIds": [],
+  "router": {
+    "duration": 31675,
+    "failedNets": [],
+    "success": true,
+    "successNetsCount": 1,
+    "totalNetsCount": 1
+  }
+}
+router: success=true nets 1/1 routed, failed=[], 31675ms
+created: map[arcs:0 tracks:11 vias:1]; removed: []
+next: pcb save → doc reload → pcb drc / pcb check (routing results read before a reload may be stale)
+
+ROUND 0 NET C1_ADDR9 rc=0 timeout=False
+official auto-route (existing copper kept): map[cornerStyle:45 ignoreNets:[GND +5V +VLED] layers:[1 2 15 16 17 18] nets:[C1_ADDR9] optimization:completion] — may take minutes
+{
+  "after": {
+    "arcs": 0,
+    "tracks": 790,
+    "vias": 50
+  },
+  "before": {
+    "arcs": 0,
+    "tracks": 778,
+    "vias": 49
+  },
+  "created": {
+    "arcs": 0,
+    "tracks": 12,
+    "vias": 1
+  },
+  "lockedBefore": 0,
+  "lockedLost": [],
+  "props": {
+    "RoutingNets": [
+      "C1_ADDR9"
+    ],
+    "cornerStyle": 0,
+    "existingPrimitiveMode": "keep",
+    "ignoreNets": [
+      "GND",
+      "+5V",
+      "+VLED"
+    ],
+    "layers": [
+      1,
+      2,
+      15,
+      16,
+      17,
+      18
+    ],
+    "optimization": 1
+  },
+  "removedPrimitiveIds": [],
+  "router": {
+    "duration": 40022,
+    "failedNets": [],
+    "success": true,
+    "successNetsCount": 1,
+    "totalNetsCount": 1
+  }
+}
+router: success=true nets 1/1 routed, failed=[], 40022ms
+created: map[arcs:0 tracks:12 vias:1]; removed: []
+next: pcb save → doc reload → pcb drc / pcb check (routing results read before a reload may be stale)
+
+ROUND 0 NET FC1_ADDR10 rc=0 timeout=False
+official auto-route (existing copper kept): map[cornerStyle:45 ignoreNets:[GND +5V +VLED] layers:[1 2 15 16 17 18] nets:[FC1_ADDR10] optimization:completion] — may take minutes
+{
+  "after": {
+    "arcs": 0,
+    "tracks": 795,
+    "vias": 51
+  },
+  "before": {
+    "arcs": 0,
+    "tracks": 790,
+    "vias": 50
+  },
+  "created": {
+    "arcs": 0,
+    "tracks": 5,
+    "vias": 1
+  },
+  "lockedBefore": 0,
+  "lockedLost": [],
+  "props": {
+    "RoutingNets": [
+      "FC1_ADDR10"
+    ],
+    "cornerStyle": 0,
+    "existingPrimitiveMode": "keep",
+    "ignoreNets": [
+      "GND",
+      "+5V",
+      "+VLED"
+    ],
+    "layers": [
+      1,
+      2,
+      15,
+      16,
+      17,
+      18
+    ],
+    "optimization": 1
+  },
+  "removedPrimitiveIds": [],
+  "router": {
+    "duration": 5211,
+    "failedNets": [],
+    "success": true,
+    "successNetsCount": 1,
+    "totalNetsCount": 1
+  }
+}
+router: success=true nets 1/1 routed, failed=[], 5211ms
+created: map[arcs:0 tracks:5 vias:1]; removed: []
+next: pcb save → doc reload → pcb drc / pcb check (routing results read before a reload may be stale)
+
+ROUND 0 NET FC1_ADDR11 rc=0 timeout=False
+official auto-route (existing copper kept): map[cornerStyle:45 ignoreNets:[GND +5V +VLED] layers:[1 2 15 16 17 18] nets:[FC1_ADDR11] optimization:completion] — may take minutes
+{
+  "after": {
+    "arcs": 0,
+    "tracks": 803,
+    "vias": 52
+  },
+  "before": {
+    "arcs": 0,
+    "tracks": 795,
+    "vias": 51
+  },
+  "created": {
+    "arcs": 0,
+    "tracks": 8,
+    "vias": 1
+  },
+  "lockedBefore": 0,
+  "lockedLost": [],
+  "props": {
+    "RoutingNets": [
+      "FC1_ADDR11"
+    ],
+    "cornerStyle": 0,
+    "existingPrimitiveMode": "keep",
+    "ignoreNets": [
+      "GND",
+      "+5V",
+      "+VLED"
+    ],
+    "layers": [
+      1,
+      2,
+      15,
+      16,
+      17,
+      18
+    ],
+    "optimization": 1
+  },
+  "removedPrimitiveIds": [],
+  "router": {
+    "duration": 4470,
+    "failedNets": [],
+    "success": true,
+    "successNetsCount": 1,
+    "totalNetsCount": 1
+  }
+}
+router: success=true nets 1/1 routed, failed=[], 4470ms
+created: map[arcs:0 tracks:8 vias:1]; removed: []
+next: pcb save → doc reload → pcb drc / pcb check (routing results read before a reload may be stale)
+
+ROUND 0 NET FC1_ADDR12 rc=0 timeout=False
+official auto-route (existing copper kept): map[cornerStyle:45 ignoreNets:[GND +5V +VLED] layers:[1 2 15 16 17 18] nets:[FC1_ADDR12] optimization:completion] — may take minutes
+{
+  "after": {
+    "arcs": 0,
+    "tracks": 808,
+    "vias": 52
+  },
+  "before": {
+    "arcs": 0,
+    "tracks": 803,
+    "vias": 52
+  },
+  "created": {
+    "arcs": 0,
+    "tracks": 5,
+    "vias": 0
+  },
+  "lockedBefore": 0,
+  "lockedLost": [],
+  "props": {
+    "RoutingNets": [
+      "FC1_ADDR12"
+    ],
+    "cornerStyle": 0,
+    "existingPrimitiveMode": "keep",
+    "ignoreNets": [
+      "GND",
+      "+5V",
+      "+VLED"
+    ],
+    "layers": [
+      1,
+      2,
+      15,
+      16,
+      17,
+      18
+    ],
+    "optimization": 1
+  },
+  "removedPrimitiveIds": [],
+  "router": {
+    "duration": 6561,
+    "failedNets": [],
+    "success": true,
+    "successNetsCount": 1,
+    "totalNetsCount": 1
+  }
+}
+router: success=true nets 1/1 routed, failed=[], 6561ms
+created: map[arcs:0 tracks:5 vias:0]; removed: []
+next: pcb save → doc reload → pcb drc / pcb check (routing results read before a reload may be stale)
+
+ROUND 0 NET POOL2_OUT_ADDR10 rc=0 timeout=False
+official auto-route (existing copper kept): map[cornerStyle:45 ignoreNets:[GND +5V +VLED] layers:[1 2 15 16 17 18] nets:[POOL2_OUT_ADDR10] optimization:completion] — may take minutes
+{
+  "after": {
+    "arcs": 0,
+    "tracks": 815,
+    "vias": 52
+  },
+  "before": {
+    "arcs": 0,
+    "tracks": 808,
+    "vias": 52
+  },
+  "created": {
+    "arcs": 0,
+    "tracks": 7,
+    "vias": 0
+  },
+  "lockedBefore": 0,
+  "lockedLost": [],
+  "props": {
+    "RoutingNets": [
+      "POOL2_OUT_ADDR10"
+    ],
+    "cornerStyle": 0,
+    "existingPrimitiveMode": "keep",
+    "ignoreNets": [
+      "GND",
+      "+5V",
+      "+VLED"
+    ],
+    "layers": [
+      1,
+      2,
+      15,
+      16,
+      17,
+      18
+    ],
+    "optimization": 1
+  },
+  "removedPrimitiveIds": [],
+  "router": {
+    "duration": 2454,
+    "failedNets": [],
+    "success": true,
+    "successNetsCount": 1,
+    "totalNetsCount": 1
+  }
+}
+router: success=true nets 1/1 routed, failed=[], 2454ms
+created: map[arcs:0 tracks:7 vias:0]; removed: []
+next: pcb save → doc reload → pcb drc / pcb check (routing results read before a reload may be stale)
+
+ROUND 0 NET POOL2_OUT_ADDR11 rc=0 timeout=False
+official auto-route (existing copper kept): map[cornerStyle:45 ignoreNets:[GND +5V +VLED] layers:[1 2 15 16 17 18] nets:[POOL2_OUT_ADDR11] optimization:completion] — may take minutes
+{
+  "after": {
+    "arcs": 0,
+    "tracks": 830,
+    "vias": 52
+  },
+  "before": {
+    "arcs": 0,
+    "tracks": 815,
+    "vias": 52
+  },
+  "created": {
+    "arcs": 0,
+    "tracks": 15,
+    "vias": 0
+  },
+  "lockedBefore": 0,
+  "lockedLost": [],
+  "props": {
+    "RoutingNets": [
+      "POOL2_OUT_ADDR11"
+    ],
+    "cornerStyle": 0,
+    "existingPrimitiveMode": "keep",
+    "ignoreNets": [
+      "GND",
+      "+5V",
+      "+VLED"
+    ],
+    "layers": [
+      1,
+      2,
+      15,
+      16,
+      17,
+      18
+    ],
+    "optimization": 1
+  },
+  "removedPrimitiveIds": [],
+  "router": {
+    "duration": 3595,
+    "failedNets": [],
+    "success": true,
+    "successNetsCount": 1,
+    "totalNetsCount": 1
+  }
+}
+router: success=true nets 1/1 routed, failed=[], 3595ms
+created: map[arcs:0 tracks:15 vias:0]; removed: []
+next: pcb save → doc reload → pcb drc / pcb check (routing results read before a reload may be stale)
+
+ROUND 0 NET POOL2_OUT_ADDR8 rc=0 timeout=False
+official auto-route (existing copper kept): map[cornerStyle:45 ignoreNets:[GND +5V +VLED] layers:[1 2 15 16 17 18] nets:[POOL2_OUT_ADDR8] optimization:completion] — may take minutes
+{
+  "after": {
+    "arcs": 0,
+    "tracks": 834,
+    "vias": 53
+  },
+  "before": {
+    "arcs": 0,
+    "tracks": 830,
+    "vias": 52
+  },
+  "created": {
+    "arcs": 0,
+    "tracks": 4,
+    "vias": 1
+  },
+  "lockedBefore": 0,
+  "lockedLost": [],
+  "props": {
+    "RoutingNets": [
+      "POOL2_OUT_ADDR8"
+    ],
+    "cornerStyle": 0,
+    "existingPrimitiveMode": "keep",
+    "ignoreNets": [
+      "GND",
+      "+5V",
+      "+VLED"
+    ],
+    "layers": [
+      1,
+      2,
+      15,
+      16,
+      17,
+      18
+    ],
+    "optimization": 1
+  },
+  "removedPrimitiveIds": [],
+  "router": {
+    "duration": 17118,
+    "failedNets": [],
+    "success": true,
+    "successNetsCount": 1,
+    "totalNetsCount": 1
+  }
+}
+router: success=true nets 1/1 routed, failed=[], 17118ms
+created: map[arcs:0 tracks:4 vias:1]; removed: []
+next: pcb save → doc reload → pcb drc / pcb check (routing results read before a reload may be stale)
+
+ROUND 0 NET POOL2_OUT_ADDR9 rc=0 timeout=False
+official auto-route (existing copper kept): map[cornerStyle:45 ignoreNets:[GND +5V +VLED] layers:[1 2 15 16 17 18] nets:[POOL2_OUT_ADDR9] optimization:completion] — may take minutes
+{
+  "after": {
+    "arcs": 0,
+    "tracks": 845,
+    "vias": 53
+  },
+  "before": {
+    "arcs": 0,
+    "tracks": 834,
+    "vias": 53
+  },
+  "created": {
+    "arcs": 0,
+    "tracks": 11,
+    "vias": 0
+  },
+  "lockedBefore": 0,
+  "lockedLost": [],
+  "props": {
+    "RoutingNets": [
+      "POOL2_OUT_ADDR9"
+    ],
+    "cornerStyle": 0,
+    "existingPrimitiveMode": "keep",
+    "ignoreNets": [
+      "GND",
+      "+5V",
+      "+VLED"
+    ],
+    "layers": [
+      1,
+      2,
+      15,
+      16,
+      17,
+      18
+    ],
+    "optimization": 1
+  },
+  "removedPrimitiveIds": [],
+  "router": {
+    "duration": 4487,
+    "failedNets": [],
+    "success": true,
+    "successNetsCount": 1,
+    "totalNetsCount": 1
+  }
+}
+router: success=true nets 1/1 routed, failed=[], 4487ms
+created: map[arcs:0 tracks:11 vias:0]; removed: []
+next: pcb save → doc reload → pcb drc / pcb check (routing results read before a reload may be stale)
+

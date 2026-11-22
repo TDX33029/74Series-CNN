@@ -1,0 +1,20 @@
+BATCH 00 autoroute rc=0 timeout=False success=None failed=None secs=5.0
+BATCH 00 DRC clearance=0 connection=468 GATE_OK elapsed=17.9s total=17.9s
+BATCH 01 autoroute rc=0 timeout=False success=None failed=None secs=4.3
+BATCH 01 DRC clearance=0 connection=452 GATE_OK elapsed=19.3s total=39.2s
+BATCH 02 autoroute rc=0 timeout=False success=None failed=None secs=5.2
+BATCH 02 DRC clearance=0 connection=436 GATE_OK elapsed=20.7s total=61.9s
+BATCH 03 autoroute rc=0 timeout=False success=None failed=None secs=5.6
+BATCH 03 DRC clearance=0 connection=420 GATE_OK elapsed=21.1s total=84.9s
+BATCH 04 autoroute rc=0 timeout=False success=None failed=None secs=5.9
+BATCH 04 DRC clearance=0 connection=404 GATE_OK elapsed=20.6s total=107.5s
+BATCH 05 autoroute rc=0 timeout=False success=None failed=None secs=3.6
+BATCH 05 DRC clearance=0 connection=388 GATE_OK elapsed=18.8s total=128.3s
+BATCH 06 autoroute rc=0 timeout=False success=None failed=None secs=3.9
+BATCH 06 DRC clearance=0 connection=-1 GATE_OK elapsed=22.8s total=153.1s
+BATCH 07 autoroute rc=1 timeout=False success=None failed=None secs=0.1
+  FIX-CLEARANCE attempt=1 bad=[] targets=['$3N460', '$3N463', '$3N465', '$3N466', '$3N469', '/B03_S04_MEMORIES/MADDR0', '/B03_S04_MEMORIES/MADDR1', '/B03_S04_MEMORIES/MADDR10']
+  FIX-CLEARANCE attempt=2 bad=[] targets=['$3N460', '$3N463', '$3N465', '$3N466', '$3N469', '/B03_S04_MEMORIES/MADDR0', '/B03_S04_MEMORIES/MADDR1', '/B03_S04_MEMORIES/MADDR10']
+  FIX-CLEARANCE attempt=3 bad=[] targets=['$3N460', '$3N463', '$3N465', '$3N466', '$3N469', '/B03_S04_MEMORIES/MADDR0', '/B03_S04_MEMORIES/MADDR1', '/B03_S04_MEMORIES/MADDR10']
+BATCH 07 DRC clearance=-1 connection=-1 GATE_FAIL(escalate) elapsed=3.1s total=158.2s
+Clearance still != 0 after fix attempts at batch 07

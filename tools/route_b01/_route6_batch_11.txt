@@ -1,0 +1,9 @@
+CMD: easyeda pcb autoroute --project 74CNN-BRD --doc 564310954c577de3 --timeout 15m --optimize completion --layers 1,2,15,16,17,18 --ignore-net GND --ignore-net +5V --ignore-net +VLED --net $1N2367 --net $1N2373 --net $1N2374 --net $1N2380 --net $1N2381 --net $1N2387 --net $1N2388 --net $1N2394 --net $1N2395 --net $1N2401 --net $1N2402 --net $1N2408 --net $1N2409 --net $1N2415 --net $1N2416
+NETS: ["$1N2367", "$1N2373", "$1N2374", "$1N2380", "$1N2381", "$1N2387", "$1N2388", "$1N2394", "$1N2395", "$1N2401", "$1N2402", "$1N2408", "$1N2409", "$1N2415", "$1N2416"]
+
+official auto-route (existing copper kept): map[cornerStyle:45 ignoreNets:[GND +5V +VLED] layers:[1 2 15 16 17 18] nets:[$1N2367 $1N2373 $1N2374 $1N2380 $1N2381 $1N2387 $1N2388 $1N2394 $1N2395 $1N2401 $1N2402 $1N2408 $1N2409 $1N2415 $1N2416] optimization:completion] — may take minutes
+pcb.route.auto failed: autoRouting changed nothing (router report: undefined).
+
+EXIT=1
+
+[LIGHT VERIFY] track-list count after error = 934

@@ -1,0 +1,6 @@
+CMD: easyeda pcb autoroute --project 74CNN-BRD --doc 564310954c577de3 --timeout 10m --optimize completion --layers 1,2,15,16,17,18 --ignore-net GND --ignore-net +5V --ignore-net +VLED --net DONE --net RESULT_VALID --net ERROR
+
+official auto-route (existing copper kept): map[cornerStyle:45 ignoreNets:[GND +5V +VLED] layers:[1 2 15 16 17 18] nets:[DONE RESULT_VALID ERROR] optimization:completion] — may take minutes
+pcb.route.auto failed: autoRouting changed nothing (router report: undefined).
+
+EXIT=1

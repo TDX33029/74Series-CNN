@@ -1,0 +1,62 @@
+CMD: easyeda pcb autoroute --project 74CNN-BRD --doc 564310954c577de3 --timeout 15m --optimize completion --ignore-net GND --ignore-net +5V --ignore-net +VLED --net '$1N2332' --net '$1N2338' --net '$1N2339' --net '$1N2345' --net '$1N2346' --net '$1N2352' --net '$1N2353' --net '$1N2359' --net '$1N2360' --net '$1N2366' --net '$1N2367' --net '$1N2373' --net '$1N2374' --net '$1N2380' --net '$1N2381'
+NETS: ["$1N2332", "$1N2338", "$1N2339", "$1N2345", "$1N2346", "$1N2352", "$1N2353", "$1N2359", "$1N2360", "$1N2366", "$1N2367", "$1N2373", "$1N2374", "$1N2380", "$1N2381"]
+official auto-route (existing copper kept): map[cornerStyle:45 ignoreNets:[GND +5V +VLED] nets:[$1N2332 $1N2338 $1N2339 $1N2345 $1N2346 $1N2352 $1N2353 $1N2359 $1N2360 $1N2366 $1N2367 $1N2373 $1N2374 $1N2380 $1N2381] optimization:completion] — may take minutes
+{
+  "after": {
+    "arcs": 0,
+    "tracks": 933,
+    "vias": 49
+  },
+  "before": {
+    "arcs": 0,
+    "tracks": 856,
+    "vias": 42
+  },
+  "created": {
+    "arcs": 0,
+    "tracks": 77,
+    "vias": 7
+  },
+  "lockedBefore": 0,
+  "lockedLost": [],
+  "props": {
+    "RoutingNets": [
+      "$1N2332",
+      "$1N2338",
+      "$1N2339",
+      "$1N2345",
+      "$1N2346",
+      "$1N2352",
+      "$1N2353",
+      "$1N2359",
+      "$1N2360",
+      "$1N2366",
+      "$1N2367",
+      "$1N2373",
+      "$1N2374",
+      "$1N2380",
+      "$1N2381"
+    ],
+    "cornerStyle": 0,
+    "existingPrimitiveMode": "keep",
+    "ignoreNets": [
+      "GND",
+      "+5V",
+      "+VLED"
+    ],
+    "optimization": 1
+  },
+  "removedPrimitiveIds": [],
+  "router": {
+    "duration": 18492,
+    "failedNets": [],
+    "success": true,
+    "successNetsCount": 15,
+    "totalNetsCount": 15
+  }
+}
+router: success=true nets 15/15 routed, failed=[], 18492ms
+created: map[arcs:0 tracks:77 vias:7]; removed: []
+next: pcb save → doc reload → pcb drc / pcb check (routing results read before a reload may be stale)
+
+EXIT=0

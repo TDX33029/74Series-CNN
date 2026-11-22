@@ -1,0 +1,65 @@
+CMD: easyeda pcb autoroute --window 5f9bd39e-f5b5-4f99-a343-c37a86c1dc0e --doc a8a7bb9eb952a5f7 --timeout 4m --optimize completion --layers 1,2,15,16,17,18 --ignore-net GND --ignore-net +5V --ignore-net +VLED --net /B02_S02_TIMING/MC1 --net /B02_S02_TIMING/MC0 --net /B02_S02_TIMING/TS0 --net /B02_S02_TIMING/TS1 --net /B02_S02_TIMING/TS2 --net /B02_S02_TIMING/WAIT_MATCH --net /B02_S02_TIMING/WE_S --net /B02_S02_TIMING/REQ_S --net CLK --net RESET_N --net /B02_S02_TIMING/NCE_I --net /B02_S02_TIMING/NOE_I
+
+official auto-route (existing copper kept): map[cornerStyle:45 ignoreNets:[GND +5V +VLED] layers:[1 2 15 16 17 18] nets:[/B02_S02_TIMING/MC1 /B02_S02_TIMING/MC0 /B02_S02_TIMING/TS0 /B02_S02_TIMING/TS1 /B02_S02_TIMING/TS2 /B02_S02_TIMING/WAIT_MATCH /B02_S02_TIMING/WE_S /B02_S02_TIMING/REQ_S CLK RESET_N /B02_S02_TIMING/NCE_I /B02_S02_TIMING/NOE_I] optimization:completion] — may take minutes
+{
+  "after": {
+    "arcs": 0,
+    "tracks": 320,
+    "vias": 14
+  },
+  "before": {
+    "arcs": 0,
+    "tracks": 188,
+    "vias": 8
+  },
+  "created": {
+    "arcs": 0,
+    "tracks": 132,
+    "vias": 6
+  },
+  "lockedBefore": 0,
+  "lockedLost": [],
+  "props": {
+    "RoutingNets": [
+      "/B02_S02_TIMING/MC1",
+      "/B02_S02_TIMING/MC0",
+      "/B02_S02_TIMING/TS0",
+      "/B02_S02_TIMING/TS1",
+      "/B02_S02_TIMING/TS2",
+      "/B02_S02_TIMING/WAIT_MATCH",
+      "/B02_S02_TIMING/WE_S",
+      "/B02_S02_TIMING/REQ_S",
+      "CLK",
+      "RESET_N",
+      "/B02_S02_TIMING/NCE_I",
+      "/B02_S02_TIMING/NOE_I"
+    ],
+    "cornerStyle": 0,
+    "existingPrimitiveMode": "keep",
+    "ignoreNets": [
+      "GND",
+      "+5V",
+      "+VLED"
+    ],
+    "layers": [
+      1,
+      2,
+      15,
+      16,
+      17,
+      18
+    ],
+    "optimization": 1
+  },
+  "removedPrimitiveIds": [],
+  "router": {
+    "duration": 56650,
+    "failedNets": [],
+    "success": true,
+    "successNetsCount": 12,
+    "totalNetsCount": 12
+  }
+}
+router: success=true nets 12/12 routed, failed=[], 56650ms
+created: map[arcs:0 tracks:132 vias:6]; removed: []
+next: pcb save → doc reload → pcb drc / pcb check (routing results read before a reload may be stale)

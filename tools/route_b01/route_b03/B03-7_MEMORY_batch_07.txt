@@ -1,0 +1,63 @@
+NETS: ["$2N1456", "$2N1458", "$2N1461", "$2N1462", "$2N1464", "/B03_S04_MEMORIES/POOL1_READ_OE", "/B03_S04_MEMORIES/POOL2_READ_OE", "ADDR0"]
+RC=0 TIMEOUT=False SUCCESS=None FAILED=None
+
+official auto-route (existing copper kept): map[cornerStyle:45 ignoreNets:[GND +5V +VLED] layers:[1 2 15 16 17 18] nets:[$2N1456 $2N1458 $2N1461 $2N1462 $2N1464 /B03_S04_MEMORIES/POOL1_READ_OE /B03_S04_MEMORIES/POOL2_READ_OE ADDR0] optimization:completion] — may take minutes
+{
+  "after": {
+    "arcs": 0,
+    "tracks": 307,
+    "vias": 18
+  },
+  "before": {
+    "arcs": 0,
+    "tracks": 238,
+    "vias": 13
+  },
+  "created": {
+    "arcs": 0,
+    "tracks": 69,
+    "vias": 5
+  },
+  "lockedBefore": 0,
+  "lockedLost": [],
+  "props": {
+    "RoutingNets": [
+      "$2N1456",
+      "$2N1458",
+      "$2N1461",
+      "$2N1462",
+      "$2N1464",
+      "/B03_S04_MEMORIES/POOL1_READ_OE",
+      "/B03_S04_MEMORIES/POOL2_READ_OE",
+      "ADDR0"
+    ],
+    "cornerStyle": 0,
+    "existingPrimitiveMode": "keep",
+    "ignoreNets": [
+      "GND",
+      "+5V",
+      "+VLED"
+    ],
+    "layers": [
+      1,
+      2,
+      15,
+      16,
+      17,
+      18
+    ],
+    "optimization": 1
+  },
+  "removedPrimitiveIds": [],
+  "router": {
+    "duration": 12195,
+    "failedNets": [],
+    "success": true,
+    "successNetsCount": 8,
+    "totalNetsCount": 8
+  }
+}
+router: success=true nets 8/8 routed, failed=[], 12195ms
+created: map[arcs:0 tracks:69 vias:5]; removed: []
+next: pcb save → doc reload → pcb drc / pcb check (routing results read before a reload may be stale)
+

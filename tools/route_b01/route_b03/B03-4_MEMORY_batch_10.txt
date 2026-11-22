@@ -1,0 +1,63 @@
+NETS: ["/B03_S04_MEMORIES/NOT_LOAD_EN", "/B03_S04_MEMORIES/NOT_MSEL3", "/B03_S04_MEMORIES/NOT_MSEL4", "/B03_S04_MEMORIES/READ_DIR", "ADDR10", "ADDR11", "ADDR12", "ADDR13"]
+RC=0 TIMEOUT=False SUCCESS=None FAILED=None
+
+official auto-route (existing copper kept): map[cornerStyle:45 ignoreNets:[GND +5V +VLED] layers:[1 2 15 16 17 18] nets:[/B03_S04_MEMORIES/NOT_LOAD_EN /B03_S04_MEMORIES/NOT_MSEL3 /B03_S04_MEMORIES/NOT_MSEL4 /B03_S04_MEMORIES/READ_DIR ADDR10 ADDR11 ADDR12 ADDR13] optimization:completion] — may take minutes
+{
+  "after": {
+    "arcs": 0,
+    "tracks": 469,
+    "vias": 27
+  },
+  "before": {
+    "arcs": 0,
+    "tracks": 346,
+    "vias": 19
+  },
+  "created": {
+    "arcs": 0,
+    "tracks": 123,
+    "vias": 8
+  },
+  "lockedBefore": 0,
+  "lockedLost": [],
+  "props": {
+    "RoutingNets": [
+      "/B03_S04_MEMORIES/NOT_LOAD_EN",
+      "/B03_S04_MEMORIES/NOT_MSEL3",
+      "/B03_S04_MEMORIES/NOT_MSEL4",
+      "/B03_S04_MEMORIES/READ_DIR",
+      "ADDR10",
+      "ADDR11",
+      "ADDR12",
+      "ADDR13"
+    ],
+    "cornerStyle": 0,
+    "existingPrimitiveMode": "keep",
+    "ignoreNets": [
+      "GND",
+      "+5V",
+      "+VLED"
+    ],
+    "layers": [
+      1,
+      2,
+      15,
+      16,
+      17,
+      18
+    ],
+    "optimization": 1
+  },
+  "removedPrimitiveIds": [],
+  "router": {
+    "duration": 109687,
+    "failedNets": [],
+    "success": true,
+    "successNetsCount": 8,
+    "totalNetsCount": 8
+  }
+}
+router: success=true nets 8/8 routed, failed=[], 109687ms
+created: map[arcs:0 tracks:123 vias:8]; removed: []
+next: pcb save → doc reload → pcb drc / pcb check (routing results read before a reload may be stale)
+

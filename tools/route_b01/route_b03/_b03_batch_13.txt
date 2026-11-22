@@ -1,0 +1,6 @@
+CMD: easyeda pcb autoroute --timeout 6m --optimize completion --layers 1,2,15,16,17,18 --net DATA1 --net DATA2 --net DATA3 --net DATA4 --net DATA5 --net DATA6 --net DATA7 --net LOAD_EN --ignore-net GND --ignore-net +5V --ignore-net +VLED --window 5f9bd39e-f5b5-4f99-a343-c37a86c1dc0e --doc d760df1fa8af5bfc
+NETS: ["DATA1", "DATA2", "DATA3", "DATA4", "DATA5", "DATA6", "DATA7", "LOAD_EN"]
+
+official auto-route (existing copper kept): map[cornerStyle:45 ignoreNets:[GND +5V +VLED] layers:[1 2 15 16 17 18] nets:[DATA1 DATA2 DATA3 DATA4 DATA5 DATA6 DATA7 LOAD_EN] optimization:completion] — may take minutes
+⚠ pcb.route.auto got no answer within 358000ms; write state is UNKNOWN (it may still land) — read back before any retry
+pcb.route.auto failed: connector did not respond — context deadline exceeded

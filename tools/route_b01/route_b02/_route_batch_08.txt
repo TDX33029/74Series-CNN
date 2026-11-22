@@ -1,0 +1,5 @@
+CMD: easyeda pcb autoroute --window 5f9bd39e-f5b5-4f99-a343-c37a86c1dc0e --doc a8a7bb9eb952a5f7 --timeout 4m --optimize completion --layers 1,2,15,16,17,18 --ignore-net GND --ignore-net +5V --ignore-net +VLED --net $1N1058 --net $1N1064 --net $1N1070 --net $1N1076 --net $1N1082 --net $1N1088 --net $1N1094 --net $1N1100 --net $1N1106 --net $1N1149 --net $1N1150 --net $1N1147
+
+official auto-route (existing copper kept): map[cornerStyle:45 ignoreNets:[GND +5V +VLED] layers:[1 2 15 16 17 18] nets:[$1N1058 $1N1064 $1N1070 $1N1076 $1N1082 $1N1088 $1N1094 $1N1100 $1N1106 $1N1149 $1N1150 $1N1147] optimization:completion] — may take minutes
+⚠ 2 consecutive writes timed out while 4 read(s) answered: the EasyEDA host write path looks STALLED. Stop writing, save if possible, restart EasyEDA Pro, read back, then resume — pcb.route.auto got no answer within 238000ms; write state is UNKNOWN (it may still land) — read back before any retry
+pcb.route.auto failed: connector did not respond — context deadline exceeded

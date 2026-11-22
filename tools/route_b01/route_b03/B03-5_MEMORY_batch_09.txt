@@ -1,0 +1,63 @@
+NETS: ["/B03_S04_MEMORIES/NCS_LUT2_LO", "/B03_S04_MEMORIES/NCS_LUT3_HI", "/B03_S04_MEMORIES/NCS_LUT3_LO", "/B03_S04_MEMORIES/NCS_W_CONV1", "/B03_S04_MEMORIES/NCS_W_CONV2", "/B03_S04_MEMORIES/NCS_W_FC1", "/B03_S04_MEMORIES/NCS_W_FC2", "/B03_S04_MEMORIES/NOT_MSEL3"]
+RC=0 TIMEOUT=False SUCCESS=None FAILED=None
+
+official auto-route (existing copper kept): map[cornerStyle:45 ignoreNets:[GND +5V +VLED] layers:[1 2 15 16 17 18] nets:[/B03_S04_MEMORIES/NCS_LUT2_LO /B03_S04_MEMORIES/NCS_LUT3_HI /B03_S04_MEMORIES/NCS_LUT3_LO /B03_S04_MEMORIES/NCS_W_CONV1 /B03_S04_MEMORIES/NCS_W_CONV2 /B03_S04_MEMORIES/NCS_W_FC1 /B03_S04_MEMORIES/NCS_W_FC2 /B03_S04_MEMORIES/NOT_MSEL3] optimization:completion] — may take minutes
+{
+  "after": {
+    "arcs": 0,
+    "tracks": 479,
+    "vias": 34
+  },
+  "before": {
+    "arcs": 0,
+    "tracks": 347,
+    "vias": 17
+  },
+  "created": {
+    "arcs": 0,
+    "tracks": 132,
+    "vias": 17
+  },
+  "lockedBefore": 0,
+  "lockedLost": [],
+  "props": {
+    "RoutingNets": [
+      "/B03_S04_MEMORIES/NCS_LUT2_LO",
+      "/B03_S04_MEMORIES/NCS_LUT3_HI",
+      "/B03_S04_MEMORIES/NCS_LUT3_LO",
+      "/B03_S04_MEMORIES/NCS_W_CONV1",
+      "/B03_S04_MEMORIES/NCS_W_CONV2",
+      "/B03_S04_MEMORIES/NCS_W_FC1",
+      "/B03_S04_MEMORIES/NCS_W_FC2",
+      "/B03_S04_MEMORIES/NOT_MSEL3"
+    ],
+    "cornerStyle": 0,
+    "existingPrimitiveMode": "keep",
+    "ignoreNets": [
+      "GND",
+      "+5V",
+      "+VLED"
+    ],
+    "layers": [
+      1,
+      2,
+      15,
+      16,
+      17,
+      18
+    ],
+    "optimization": 1
+  },
+  "removedPrimitiveIds": [],
+  "router": {
+    "duration": 88693,
+    "failedNets": [],
+    "success": true,
+    "successNetsCount": 8,
+    "totalNetsCount": 8
+  }
+}
+router: success=true nets 8/8 routed, failed=[], 88693ms
+created: map[arcs:0 tracks:132 vias:17]; removed: []
+next: pcb save → doc reload → pcb drc / pcb check (routing results read before a reload may be stale)
+

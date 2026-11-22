@@ -1,0 +1,71 @@
+CMD: easyeda pcb autoroute --project 74CNN-BRD --doc 564310954c577de3 --timeout 15m --optimize completion --layers 1,2,15,16,17,18 --ignore-net GND --ignore-net +5V --ignore-net +VLED --net ERROR_CODE1 --net ERROR_CODE2 --net /B01_S01_SUPERVISOR/MCR11 --net ARGMAX_START --net POOL_SEL --net RESULT1 --net RESULT0 --net /B01_S01_SUPERVISOR/TC2 --net /B01_S01_SUPERVISOR/NOT_RESET_N --net /B01_S01_SUPERVISOR/ACCEPT_A --net /B01_S01_SUPERVISOR/TIMEOUT_A --net /B01_S01_SUPERVISOR/MATCH1 --net /B01_S01_SUPERVISOR/MATCH0 --net /B01_S01_SUPERVISOR/IDLE_MATCH --net RESULT3
+NETS: ["ERROR_CODE1", "ERROR_CODE2", "/B01_S01_SUPERVISOR/MCR11", "ARGMAX_START", "POOL_SEL", "RESULT1", "RESULT0", "/B01_S01_SUPERVISOR/TC2", "/B01_S01_SUPERVISOR/NOT_RESET_N", "/B01_S01_SUPERVISOR/ACCEPT_A", "/B01_S01_SUPERVISOR/TIMEOUT_A", "/B01_S01_SUPERVISOR/MATCH1", "/B01_S01_SUPERVISOR/MATCH0", "/B01_S01_SUPERVISOR/IDLE_MATCH", "RESULT3"]
+
+official auto-route (existing copper kept): map[cornerStyle:45 ignoreNets:[GND +5V +VLED] layers:[1 2 15 16 17 18] nets:[ERROR_CODE1 ERROR_CODE2 /B01_S01_SUPERVISOR/MCR11 ARGMAX_START POOL_SEL RESULT1 RESULT0 /B01_S01_SUPERVISOR/TC2 /B01_S01_SUPERVISOR/NOT_RESET_N /B01_S01_SUPERVISOR/ACCEPT_A /B01_S01_SUPERVISOR/TIMEOUT_A /B01_S01_SUPERVISOR/MATCH1 /B01_S01_SUPERVISOR/MATCH0 /B01_S01_SUPERVISOR/IDLE_MATCH RESULT3] optimization:completion] — may take minutes
+{
+  "after": {
+    "arcs": 0,
+    "tracks": 415,
+    "vias": 13
+  },
+  "before": {
+    "arcs": 0,
+    "tracks": 314,
+    "vias": 11
+  },
+  "created": {
+    "arcs": 0,
+    "tracks": 101,
+    "vias": 2
+  },
+  "lockedBefore": 0,
+  "lockedLost": [],
+  "props": {
+    "RoutingNets": [
+      "ERROR_CODE1",
+      "ERROR_CODE2",
+      "/B01_S01_SUPERVISOR/MCR11",
+      "ARGMAX_START",
+      "POOL_SEL",
+      "RESULT1",
+      "RESULT0",
+      "/B01_S01_SUPERVISOR/TC2",
+      "/B01_S01_SUPERVISOR/NOT_RESET_N",
+      "/B01_S01_SUPERVISOR/ACCEPT_A",
+      "/B01_S01_SUPERVISOR/TIMEOUT_A",
+      "/B01_S01_SUPERVISOR/MATCH1",
+      "/B01_S01_SUPERVISOR/MATCH0",
+      "/B01_S01_SUPERVISOR/IDLE_MATCH",
+      "RESULT3"
+    ],
+    "cornerStyle": 0,
+    "existingPrimitiveMode": "keep",
+    "ignoreNets": [
+      "GND",
+      "+5V",
+      "+VLED"
+    ],
+    "layers": [
+      1,
+      2,
+      15,
+      16,
+      17,
+      18
+    ],
+    "optimization": 1
+  },
+  "removedPrimitiveIds": [],
+  "router": {
+    "duration": 45267,
+    "failedNets": [],
+    "success": true,
+    "successNetsCount": 15,
+    "totalNetsCount": 15
+  }
+}
+router: success=true nets 15/15 routed, failed=[], 45267ms
+created: map[arcs:0 tracks:101 vias:2]; removed: []
+next: pcb save → doc reload → pcb drc / pcb check (routing results read before a reload may be stale)
+
+EXIT=0

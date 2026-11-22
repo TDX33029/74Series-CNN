@@ -1,0 +1,64 @@
+CMD: easyeda pcb autoroute --project 74CNN-BRD --doc 564310954c577de3 --timeout 15m --optimize completion --ignore-net GND --ignore-net +5V --ignore-net +VLED --net UNCONNECTED-(U1023-TC-PAD15) --net '$1N2143' --net '$1N2150' --net '$1N2157' --net '$1N2164' --net '$1N2171' --net '$1N2178' --net '$1N2185' --net '$1N2310' --net '$1N2311' --net '$1N2317' --net '$1N2318' --net '$1N2324' --net '$1N2325' --net '$1N2331'
+NETS: ["UNCONNECTED-(U1023-TC-PAD15)", "$1N2143", "$1N2150", "$1N2157", "$1N2164", "$1N2171", "$1N2178", "$1N2185", "$1N2310", "$1N2311", "$1N2317", "$1N2318", "$1N2324", "$1N2325", "$1N2331"]
+official auto-route (existing copper kept): map[cornerStyle:45 ignoreNets:[GND +5V +VLED] nets:[UNCONNECTED-(U1023-TC-PAD15) $1N2143 $1N2150 $1N2157 $1N2164 $1N2171 $1N2178 $1N2185 $1N2310 $1N2311 $1N2317 $1N2318 $1N2324 $1N2325 $1N2331] optimization:completion] — may take minutes
+{
+  "after": {
+    "arcs": 0,
+    "tracks": 856,
+    "vias": 42
+  },
+  "before": {
+    "arcs": 0,
+    "tracks": 768,
+    "vias": 37
+  },
+  "created": {
+    "arcs": 0,
+    "tracks": 88,
+    "vias": 5
+  },
+  "lockedBefore": 0,
+  "lockedLost": [],
+  "props": {
+    "RoutingNets": [
+      "UNCONNECTED-(U1023-TC-PAD15)",
+      "$1N2143",
+      "$1N2150",
+      "$1N2157",
+      "$1N2164",
+      "$1N2171",
+      "$1N2178",
+      "$1N2185",
+      "$1N2310",
+      "$1N2311",
+      "$1N2317",
+      "$1N2318",
+      "$1N2324",
+      "$1N2325",
+      "$1N2331"
+    ],
+    "cornerStyle": 0,
+    "existingPrimitiveMode": "keep",
+    "ignoreNets": [
+      "GND",
+      "+5V",
+      "+VLED"
+    ],
+    "optimization": 1
+  },
+  "removedPrimitiveIds": [],
+  "router": {
+    "duration": 24085,
+    "failedNets": [
+      "UNCONNECTED-(U1023-TC-PAD15)"
+    ],
+    "success": true,
+    "successNetsCount": 14,
+    "totalNetsCount": 15
+  }
+}
+router: success=true nets 14/15 routed, failed=[UNCONNECTED-(U1023-TC-PAD15)], 24085ms
+created: map[arcs:0 tracks:88 vias:5]; removed: []
+next: pcb save → doc reload → pcb drc / pcb check (routing results read before a reload may be stale)
+
+EXIT=0

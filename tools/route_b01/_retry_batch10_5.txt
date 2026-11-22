@@ -1,0 +1,5 @@
+EXIT=1
+NETS=["/B01_S01_SUPERVISOR/TC_CARRY2", "/B01_S01_SUPERVISOR/TC15", "/B01_S01_SUPERVISOR/TC14", "/B01_S01_SUPERVISOR/TC13", "/B01_S01_SUPERVISOR/TC12"]
+official auto-route (existing copper kept): map[cornerStyle:45 ignoreNets:[GND +5V +VLED] nets:[/B01_S01_SUPERVISOR/TC_CARRY2 /B01_S01_SUPERVISOR/TC15 /B01_S01_SUPERVISOR/TC14 /B01_S01_SUPERVISOR/TC13 /B01_S01_SUPERVISOR/TC12] optimization:completion] — may take minutes
+⚠ connector looks DEGRADED under load (recent EFFECT failure rate 15%, 1 consecutive failures) — this write may have LANDED despite the failure (假失败定律): verify with a light read before resending, and do NOT blind-retry. Worst road(s): pcb.route.auto
+pcb.route.auto failed: autoRouting changed nothing (router report: {"success":true,"totalNetsCount":5,"successNetsCount":0,"failedNets":["/B01_S01_SUPERVISOR/TC_CARRY2","/B01_S01_SUPERVISOR/TC15","/B01_S01_SUPERVISOR/TC14","/B01_S01_SUPERVISOR/TC13","/B01_S01_SUPERVISOR/TC12"],"duration":489}).

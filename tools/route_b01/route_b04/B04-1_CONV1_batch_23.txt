@@ -1,0 +1,63 @@
+NETS: ["/B04_S13_REQUANT_C1/C1_RQ_HIGH_L1_1", "/B04_S13_REQUANT_C1/C1_RQ_HIGH_L1_2", "/B04_S13_REQUANT_C1/C1_RQ_HIGH_L1_3", "/B04_S13_REQUANT_C1/C1_RQ_HIGH_L2_0", "/B04_S13_REQUANT_C1/C1_RQ_HIGH_L2_1", "/B04_S13_REQUANT_C1/C1_RQ_NEG_N", "/B04_S13_REQUANT_C1/C1_RQ_QVAL0", "/B04_S13_REQUANT_C1/C1_RQ_QVAL1"]
+RC=0 TIMEOUT=False SUCCESS=None FAILED=None
+
+official auto-route (existing copper kept): map[cornerStyle:45 ignoreNets:[GND +5V +VLED] layers:[1 2 15 16 17 18] nets:[/B04_S13_REQUANT_C1/C1_RQ_HIGH_L1_1 /B04_S13_REQUANT_C1/C1_RQ_HIGH_L1_2 /B04_S13_REQUANT_C1/C1_RQ_HIGH_L1_3 /B04_S13_REQUANT_C1/C1_RQ_HIGH_L2_0 /B04_S13_REQUANT_C1/C1_RQ_HIGH_L2_1 /B04_S13_REQUANT_C1/C1_RQ_NEG_N /B04_S13_REQUANT_C1/C1_RQ_QVAL0 /B04_S13_REQUANT_C1/C1_RQ_QVAL1] optimization:completion] — may take minutes
+{
+  "after": {
+    "arcs": 0,
+    "tracks": 1267,
+    "vias": 33
+  },
+  "before": {
+    "arcs": 0,
+    "tracks": 1230,
+    "vias": 33
+  },
+  "created": {
+    "arcs": 0,
+    "tracks": 37,
+    "vias": 0
+  },
+  "lockedBefore": 0,
+  "lockedLost": [],
+  "props": {
+    "RoutingNets": [
+      "/B04_S13_REQUANT_C1/C1_RQ_HIGH_L1_1",
+      "/B04_S13_REQUANT_C1/C1_RQ_HIGH_L1_2",
+      "/B04_S13_REQUANT_C1/C1_RQ_HIGH_L1_3",
+      "/B04_S13_REQUANT_C1/C1_RQ_HIGH_L2_0",
+      "/B04_S13_REQUANT_C1/C1_RQ_HIGH_L2_1",
+      "/B04_S13_REQUANT_C1/C1_RQ_NEG_N",
+      "/B04_S13_REQUANT_C1/C1_RQ_QVAL0",
+      "/B04_S13_REQUANT_C1/C1_RQ_QVAL1"
+    ],
+    "cornerStyle": 0,
+    "existingPrimitiveMode": "keep",
+    "ignoreNets": [
+      "GND",
+      "+5V",
+      "+VLED"
+    ],
+    "layers": [
+      1,
+      2,
+      15,
+      16,
+      17,
+      18
+    ],
+    "optimization": 1
+  },
+  "removedPrimitiveIds": [],
+  "router": {
+    "duration": 3053,
+    "failedNets": [],
+    "success": true,
+    "successNetsCount": 8,
+    "totalNetsCount": 8
+  }
+}
+router: success=true nets 8/8 routed, failed=[], 3053ms
+created: map[arcs:0 tracks:37 vias:0]; removed: []
+next: pcb save → doc reload → pcb drc / pcb check (routing results read before a reload may be stale)
+

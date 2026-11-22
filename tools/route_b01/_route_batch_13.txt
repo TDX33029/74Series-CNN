@@ -1,0 +1,7 @@
+CMD: easyeda pcb autoroute --project 74CNN-BRD --doc 564310954c577de3 --timeout 15m --optimize completion --ignore-net GND --ignore-net +5V --ignore-net +VLED --net '$1N2387' --net '$1N2388' --net '$1N2394' --net '$1N2395' --net '$1N2401' --net '$1N2402' --net '$1N2408' --net '$1N2409' --net '$1N2415' --net '$1N2416' --net '$1N2422' --net '$1N2423' --net '$1N2307' --net '$1N2314' --net '$1N2321'
+NETS: ["$1N2387", "$1N2388", "$1N2394", "$1N2395", "$1N2401", "$1N2402", "$1N2408", "$1N2409", "$1N2415", "$1N2416", "$1N2422", "$1N2423", "$1N2307", "$1N2314", "$1N2321"]
+official auto-route (existing copper kept): map[cornerStyle:45 ignoreNets:[GND +5V +VLED] nets:[$1N2387 $1N2388 $1N2394 $1N2395 $1N2401 $1N2402 $1N2408 $1N2409 $1N2415 $1N2416 $1N2422 $1N2423 $1N2307 $1N2314 $1N2321] optimization:completion] — may take minutes
+⚠ connector looks DEGRADED under load (recent EFFECT failure rate 25%, 1 consecutive failures) — this write may have LANDED despite the failure (假失败定律): verify with a light read before resending, and do NOT blind-retry. Worst road(s): pcb.route.auto
+pcb.route.auto failed: autoRouting changed nothing (router report: undefined).
+
+EXIT=1

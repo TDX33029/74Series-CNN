@@ -1,0 +1,62 @@
+CMD: easyeda pcb autoroute --timeout 6m --optimize completion --layers 1,2,15,16,17,18 --net $3N453 --net $3N457 --net $3N459 --net $3N460 --net $3N463 --net /B03_S04_MEMORIES/DEC_EN --net /B03_S04_MEMORIES/DIR_SEL --net /B03_S04_MEMORIES/LOAD_EN_I --ignore-net GND --ignore-net +5V --ignore-net +VLED --window 5f9bd39e-f5b5-4f99-a343-c37a86c1dc0e --doc d760df1fa8af5bfc
+NETS: ["$3N453", "$3N457", "$3N459", "$3N460", "$3N463", "/B03_S04_MEMORIES/DEC_EN", "/B03_S04_MEMORIES/DIR_SEL", "/B03_S04_MEMORIES/LOAD_EN_I"]
+
+official auto-route (existing copper kept): map[cornerStyle:45 ignoreNets:[GND +5V +VLED] layers:[1 2 15 16 17 18] nets:[$3N453 $3N457 $3N459 $3N460 $3N463 /B03_S04_MEMORIES/DEC_EN /B03_S04_MEMORIES/DIR_SEL /B03_S04_MEMORIES/LOAD_EN_I] optimization:completion] — may take minutes
+{
+  "after": {
+    "arcs": 0,
+    "tracks": 263,
+    "vias": 16
+  },
+  "before": {
+    "arcs": 0,
+    "tracks": 200,
+    "vias": 12
+  },
+  "created": {
+    "arcs": 0,
+    "tracks": 63,
+    "vias": 4
+  },
+  "lockedBefore": 0,
+  "lockedLost": [],
+  "props": {
+    "RoutingNets": [
+      "$3N453",
+      "$3N457",
+      "$3N459",
+      "$3N460",
+      "$3N463",
+      "/B03_S04_MEMORIES/DEC_EN",
+      "/B03_S04_MEMORIES/DIR_SEL",
+      "/B03_S04_MEMORIES/LOAD_EN_I"
+    ],
+    "cornerStyle": 0,
+    "existingPrimitiveMode": "keep",
+    "ignoreNets": [
+      "GND",
+      "+5V",
+      "+VLED"
+    ],
+    "layers": [
+      1,
+      2,
+      15,
+      16,
+      17,
+      18
+    ],
+    "optimization": 1
+  },
+  "removedPrimitiveIds": [],
+  "router": {
+    "duration": 51106,
+    "failedNets": [],
+    "success": true,
+    "successNetsCount": 8,
+    "totalNetsCount": 8
+  }
+}
+router: success=true nets 8/8 routed, failed=[], 51106ms
+created: map[arcs:0 tracks:63 vias:4]; removed: []
+next: pcb save → doc reload → pcb drc / pcb check (routing results read before a reload may be stale)

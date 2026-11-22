@@ -1,0 +1,58 @@
+CMD: easyeda pcb autoroute --project 74CNN-BRD --doc 564310954c577de3 --timeout 10m --optimize completion --layers 1,2,15,16,17,18 --ignore-net GND --ignore-net +5V --ignore-net +VLED --net /B01_S01_SUPERVISOR/ERRCODE0 --net BUSY --net /B01_S01_SUPERVISOR/RESULT_VALID_I
+
+official auto-route (existing copper kept): map[cornerStyle:45 ignoreNets:[GND +5V +VLED] layers:[1 2 15 16 17 18] nets:[/B01_S01_SUPERVISOR/ERRCODE0 BUSY /B01_S01_SUPERVISOR/RESULT_VALID_I] optimization:completion] — may take minutes
+{
+  "after": {
+    "arcs": 0,
+    "tracks": 1615,
+    "vias": 77
+  },
+  "before": {
+    "arcs": 0,
+    "tracks": 1534,
+    "vias": 71
+  },
+  "created": {
+    "arcs": 0,
+    "tracks": 81,
+    "vias": 6
+  },
+  "lockedBefore": 0,
+  "lockedLost": [],
+  "props": {
+    "RoutingNets": [
+      "/B01_S01_SUPERVISOR/ERRCODE0",
+      "BUSY",
+      "/B01_S01_SUPERVISOR/RESULT_VALID_I"
+    ],
+    "cornerStyle": 0,
+    "existingPrimitiveMode": "keep",
+    "ignoreNets": [
+      "GND",
+      "+5V",
+      "+VLED"
+    ],
+    "layers": [
+      1,
+      2,
+      15,
+      16,
+      17,
+      18
+    ],
+    "optimization": 1
+  },
+  "removedPrimitiveIds": [],
+  "router": {
+    "duration": 38763,
+    "failedNets": [],
+    "success": true,
+    "successNetsCount": 3,
+    "totalNetsCount": 3
+  }
+}
+router: success=true nets 3/3 routed, failed=[], 38763ms
+created: map[arcs:0 tracks:81 vias:6]; removed: []
+next: pcb save → doc reload → pcb drc / pcb check (routing results read before a reload may be stale)
+
+EXIT=0

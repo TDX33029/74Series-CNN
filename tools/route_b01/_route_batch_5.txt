@@ -1,0 +1,62 @@
+CMD: easyeda pcb autoroute --project 74CNN-BRD --doc 564310954c577de3 --timeout 15m --optimize completion --ignore-net GND --ignore-net +5V --ignore-net +VLED --net ARGMAX_DONE --net FC2_DONE --net C1_DONE --net P1_DONE --net P2_DONE --net C2_DONE --net '/B01_S01_SUPERVISOR/MC4' --net '/B01_S01_SUPERVISOR/MC3' --net '/B01_S01_SUPERVISOR/MC2' --net '/B01_S01_SUPERVISOR/MC1' --net '/B01_S01_SUPERVISOR/MC0' --net '/B01_S01_SUPERVISOR/ST0' --net '/B01_S01_SUPERVISOR/ST1' --net '/B01_S01_SUPERVISOR/ST2' --net '/B01_S01_SUPERVISOR/ST4'
+NETS: ["ARGMAX_DONE", "FC2_DONE", "C1_DONE", "P1_DONE", "P2_DONE", "C2_DONE", "/B01_S01_SUPERVISOR/MC4", "/B01_S01_SUPERVISOR/MC3", "/B01_S01_SUPERVISOR/MC2", "/B01_S01_SUPERVISOR/MC1", "/B01_S01_SUPERVISOR/MC0", "/B01_S01_SUPERVISOR/ST0", "/B01_S01_SUPERVISOR/ST1", "/B01_S01_SUPERVISOR/ST2", "/B01_S01_SUPERVISOR/ST4"]
+official auto-route (existing copper kept): map[cornerStyle:45 ignoreNets:[GND +5V +VLED] nets:[ARGMAX_DONE FC2_DONE C1_DONE P1_DONE P2_DONE C2_DONE /B01_S01_SUPERVISOR/MC4 /B01_S01_SUPERVISOR/MC3 /B01_S01_SUPERVISOR/MC2 /B01_S01_SUPERVISOR/MC1 /B01_S01_SUPERVISOR/MC0 /B01_S01_SUPERVISOR/ST0 /B01_S01_SUPERVISOR/ST1 /B01_S01_SUPERVISOR/ST2 /B01_S01_SUPERVISOR/ST4] optimization:completion] — may take minutes
+{
+  "after": {
+    "arcs": 0,
+    "tracks": 768,
+    "vias": 37
+  },
+  "before": {
+    "arcs": 0,
+    "tracks": 549,
+    "vias": 18
+  },
+  "created": {
+    "arcs": 0,
+    "tracks": 219,
+    "vias": 19
+  },
+  "lockedBefore": 0,
+  "lockedLost": [],
+  "props": {
+    "RoutingNets": [
+      "ARGMAX_DONE",
+      "FC2_DONE",
+      "C1_DONE",
+      "P1_DONE",
+      "P2_DONE",
+      "C2_DONE",
+      "/B01_S01_SUPERVISOR/MC4",
+      "/B01_S01_SUPERVISOR/MC3",
+      "/B01_S01_SUPERVISOR/MC2",
+      "/B01_S01_SUPERVISOR/MC1",
+      "/B01_S01_SUPERVISOR/MC0",
+      "/B01_S01_SUPERVISOR/ST0",
+      "/B01_S01_SUPERVISOR/ST1",
+      "/B01_S01_SUPERVISOR/ST2",
+      "/B01_S01_SUPERVISOR/ST4"
+    ],
+    "cornerStyle": 0,
+    "existingPrimitiveMode": "keep",
+    "ignoreNets": [
+      "GND",
+      "+5V",
+      "+VLED"
+    ],
+    "optimization": 1
+  },
+  "removedPrimitiveIds": [],
+  "router": {
+    "duration": 338577,
+    "failedNets": [],
+    "success": true,
+    "successNetsCount": 15,
+    "totalNetsCount": 15
+  }
+}
+router: success=true nets 15/15 routed, failed=[], 338577ms
+created: map[arcs:0 tracks:219 vias:19]; removed: []
+next: pcb save → doc reload → pcb drc / pcb check (routing results read before a reload may be stale)
+
+EXIT=0

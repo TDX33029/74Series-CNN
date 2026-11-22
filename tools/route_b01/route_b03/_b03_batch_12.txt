@@ -1,0 +1,62 @@
+CMD: easyeda pcb autoroute --timeout 6m --optimize completion --layers 1,2,15,16,17,18 --net /B03_S04_MEMORIES/NCS_SRAM_FC1OUT --net /B03_S04_MEMORIES/NCS_SRAM_FC2LOG --net /B03_S04_MEMORIES/NCS_SRAM_INPUT --net /B03_S04_MEMORIES/NCS_SRAM_P1OUT --net /B03_S04_MEMORIES/NCS_SRAM_P2OUT --net /B03_S04_MEMORIES/NOT_LOAD_EN --net /B03_S04_MEMORIES/READ_DIR --net DATA0 --ignore-net GND --ignore-net +5V --ignore-net +VLED --window 5f9bd39e-f5b5-4f99-a343-c37a86c1dc0e --doc d760df1fa8af5bfc
+NETS: ["/B03_S04_MEMORIES/NCS_SRAM_FC1OUT", "/B03_S04_MEMORIES/NCS_SRAM_FC2LOG", "/B03_S04_MEMORIES/NCS_SRAM_INPUT", "/B03_S04_MEMORIES/NCS_SRAM_P1OUT", "/B03_S04_MEMORIES/NCS_SRAM_P2OUT", "/B03_S04_MEMORIES/NOT_LOAD_EN", "/B03_S04_MEMORIES/READ_DIR", "DATA0"]
+
+official auto-route (existing copper kept): map[cornerStyle:45 ignoreNets:[GND +5V +VLED] layers:[1 2 15 16 17 18] nets:[/B03_S04_MEMORIES/NCS_SRAM_FC1OUT /B03_S04_MEMORIES/NCS_SRAM_FC2LOG /B03_S04_MEMORIES/NCS_SRAM_INPUT /B03_S04_MEMORIES/NCS_SRAM_P1OUT /B03_S04_MEMORIES/NCS_SRAM_P2OUT /B03_S04_MEMORIES/NOT_LOAD_EN /B03_S04_MEMORIES/READ_DIR DATA0] optimization:completion] — may take minutes
+{
+  "after": {
+    "arcs": 0,
+    "tracks": 1140,
+    "vias": 62
+  },
+  "before": {
+    "arcs": 0,
+    "tracks": 1016,
+    "vias": 51
+  },
+  "created": {
+    "arcs": 0,
+    "tracks": 124,
+    "vias": 11
+  },
+  "lockedBefore": 0,
+  "lockedLost": [],
+  "props": {
+    "RoutingNets": [
+      "/B03_S04_MEMORIES/NCS_SRAM_FC1OUT",
+      "/B03_S04_MEMORIES/NCS_SRAM_FC2LOG",
+      "/B03_S04_MEMORIES/NCS_SRAM_INPUT",
+      "/B03_S04_MEMORIES/NCS_SRAM_P1OUT",
+      "/B03_S04_MEMORIES/NCS_SRAM_P2OUT",
+      "/B03_S04_MEMORIES/NOT_LOAD_EN",
+      "/B03_S04_MEMORIES/READ_DIR",
+      "DATA0"
+    ],
+    "cornerStyle": 0,
+    "existingPrimitiveMode": "keep",
+    "ignoreNets": [
+      "GND",
+      "+5V",
+      "+VLED"
+    ],
+    "layers": [
+      1,
+      2,
+      15,
+      16,
+      17,
+      18
+    ],
+    "optimization": 1
+  },
+  "removedPrimitiveIds": [],
+  "router": {
+    "duration": 308295,
+    "failedNets": [],
+    "success": true,
+    "successNetsCount": 8,
+    "totalNetsCount": 8
+  }
+}
+router: success=true nets 8/8 routed, failed=[], 308295ms
+created: map[arcs:0 tracks:124 vias:11]; removed: []
+next: pcb save → doc reload → pcb drc / pcb check (routing results read before a reload may be stale)

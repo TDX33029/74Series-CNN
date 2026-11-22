@@ -1,0 +1,2045 @@
+{
+  "report": {
+    "ok": false,
+    "incomplete": false,
+    "coverage": {
+      "complete": true,
+      "componentsInventoryKnown": true,
+      "padsInventoryKnown": true,
+      "componentCount": 125,
+      "totalPads": 752,
+      "knownGeometryPads": 752,
+      "unsupportedGeometryPads": 0,
+      "unknownGeometryPads": 0,
+      "legacyGeometryPads": 0
+    },
+    "overall": 59.5,
+    "verdict": "blocked",
+    "blocking": [
+      {
+        "type": "cross-net-short",
+        "level": "ERROR",
+        "nets": [
+          "$1N2310",
+          "$1N2359"
+        ],
+        "message": "copper short: LED_BUSY_I.1($1N2310) ↔ Q1015.3($1N2359) overlap 22.9×24.9 mil on multi"
+      },
+      {
+        "type": "cross-net-short",
+        "level": "ERROR",
+        "nets": [
+          "$1N2146",
+          "GND"
+        ],
+        "message": "copper short: LED_CLK.1($1N2146) ↔ U1015.12(GND) overlap 3.6×41.5 mil on multi"
+      },
+      {
+        "type": "cross-net-short",
+        "level": "ERROR",
+        "nets": [
+          "$1N2366",
+          "$1N2373"
+        ],
+        "message": "copper short: LED_MDL_RDY_S.1($1N2366) ↔ LED_NOT_RESET_N.1($1N2373) overlap 55.1×52.2 mil on multi"
+      },
+      {
+        "type": "cross-net-short",
+        "level": "ERROR",
+        "nets": [
+          "$1N2367",
+          "$1N2374"
+        ],
+        "message": "copper short: LED_MDL_RDY_S.2($1N2367) ↔ LED_NOT_RESET_N.2($1N2374) overlap 55.1×52.2 mil on multi"
+      },
+      {
+        "type": "cross-net-short",
+        "level": "ERROR",
+        "nets": [
+          "$1N2380",
+          "$1N2415"
+        ],
+        "message": "copper short: LED_NOT_RESULT_VALID_SET.1($1N2380) ↔ Q1023.3($1N2415) overlap 13.3×7.7 mil on multi"
+      },
+      {
+        "type": "cross-net-short",
+        "level": "ERROR",
+        "nets": [
+          "$1N2387",
+          "GND"
+        ],
+        "message": "copper short: LED_READY_I.1($1N2387) ↔ Q1022.2(GND) overlap 25.6×13.1 mil on multi"
+      },
+      {
+        "type": "cross-net-short",
+        "level": "ERROR",
+        "nets": [
+          "$1N2408",
+          "GND"
+        ],
+        "message": "copper short: LED_RESULT_VALID_SET.1($1N2408) ↔ Q1019.2(GND) overlap 25.6×8.9 mil on multi"
+      },
+      {
+        "type": "cross-net-short",
+        "level": "ERROR",
+        "nets": [
+          "$1N2408",
+          "$1N2387"
+        ],
+        "message": "copper short: LED_RESULT_VALID_SET.1($1N2408) ↔ Q1019.3($1N2387) overlap 13.3×6.8 mil on multi"
+      },
+      {
+        "type": "cross-net-short",
+        "level": "ERROR",
+        "nets": [
+          "$1N2143",
+          "GND"
+        ],
+        "message": "copper short: Q1001.1($1N2143) ↔ U1015.13(GND) overlap 25.6×39.4 mil on multi"
+      },
+      {
+        "type": "cross-net-short",
+        "level": "ERROR",
+        "nets": [
+          "$1N2146",
+          "+5V"
+        ],
+        "message": "copper short: Q1001.3($1N2146) ↔ U1015.14(+5V) overlap 15.9×31.2 mil on multi"
+      },
+      {
+        "type": "cross-net-short",
+        "level": "ERROR",
+        "nets": [
+          "$1N2150",
+          "+5V"
+        ],
+        "message": "copper short: Q1002.1($1N2150) ↔ U1013.14(+5V) overlap 25.6×39.4 mil on multi"
+      },
+      {
+        "type": "cross-net-short",
+        "level": "ERROR",
+        "nets": [
+          "$1N2157",
+          "/B01_S01_SUPERVISOR/NOT_TIMEOUT_CLR"
+        ],
+        "message": "copper short: Q1003.1($1N2157) ↔ U1021.9(/B01_S01_SUPERVISOR/NOT_TIMEOUT_CLR) overlap 25.6×7.9 mil on multi"
+      },
+      {
+        "type": "cross-net-short",
+        "level": "ERROR",
+        "nets": [
+          "$1N2160",
+          "/B01_S01_SUPERVISOR/NOT_TIMEOUT_CLR"
+        ],
+        "message": "copper short: Q1003.3($1N2160) ↔ U1021.9(/B01_S01_SUPERVISOR/NOT_TIMEOUT_CLR) overlap 4.1×19.6 mil on multi"
+      },
+      {
+        "type": "cross-net-short",
+        "level": "ERROR",
+        "nets": [
+          "GND",
+          "/B01_S01_SUPERVISOR/MC4"
+        ],
+        "message": "copper short: Q1004.2(GND) ↔ U1004.6(/B01_S01_SUPERVISOR/MC4) overlap 25.6×39.4 mil on multi"
+      },
+      {
+        "type": "cross-net-short",
+        "level": "ERROR",
+        "nets": [
+          "$1N2167",
+          "/B01_S01_SUPERVISOR/MC3"
+        ],
+        "message": "copper short: Q1004.3($1N2167) ↔ U1004.5(/B01_S01_SUPERVISOR/MC3) overlap 0.2×28.2 mil on multi"
+      },
+      {
+        "type": "cross-net-short",
+        "level": "ERROR",
+        "nets": [
+          "GND",
+          "/B01_S01_SUPERVISOR/ST0"
+        ],
+        "message": "copper short: Q1005.2(GND) ↔ U1003.2(/B01_S01_SUPERVISOR/ST0) overlap 25.6×39.4 mil on multi"
+      },
+      {
+        "type": "cross-net-short",
+        "level": "ERROR",
+        "nets": [
+          "$1N2174",
+          "RESET_N"
+        ],
+        "message": "copper short: Q1005.3($1N2174) ↔ U1003.1(RESET_N) overlap 6.0×39.4 mil on multi"
+      },
+      {
+        "type": "cross-net-short",
+        "level": "ERROR",
+        "nets": [
+          "GND",
+          "/B01_S01_SUPERVISOR/MC0"
+        ],
+        "message": "copper short: Q1006.2(GND) ↔ U1004.2(/B01_S01_SUPERVISOR/MC0) overlap 25.6×29.4 mil on multi"
+      },
+      {
+        "type": "cross-net-short",
+        "level": "ERROR",
+        "nets": [
+          "GND",
+          "/B01_S01_SUPERVISOR/ST1"
+        ],
+        "message": "copper short: Q1007.2(GND) ↔ U1003.5(/B01_S01_SUPERVISOR/ST1) overlap 25.6×39.4 mil on multi"
+      },
+      {
+        "type": "cross-net-short",
+        "level": "ERROR",
+        "nets": [
+          "$1N2188",
+          "/B01_S01_SUPERVISOR/MC1"
+        ],
+        "message": "copper short: Q1007.3($1N2188) ↔ U1003.4(/B01_S01_SUPERVISOR/MC1) overlap 6.0×31.7 mil on multi"
+      },
+      {
+        "type": "cross-net-short",
+        "level": "ERROR",
+        "nets": [
+          "$1N2307",
+          "/B01_S01_SUPERVISOR/MDL_RDY_S"
+        ],
+        "message": "copper short: Q1008.1($1N2307) ↔ R1032.2(/B01_S01_SUPERVISOR/MDL_RDY_S) overlap 16.9×21.3 mil on bottom"
+      },
+      {
+        "type": "cross-net-short",
+        "level": "ERROR",
+        "nets": [
+          "$1N2307",
+          "UNCONNECTED-(U1013B-~{Q}-PAD8)"
+        ],
+        "message": "copper short: Q1008.1($1N2307) ↔ U1013.8(UNCONNECTED-(U1013B-~{Q}-PAD8)) overlap 25.6×39.4 mil on multi"
+      },
+      {
+        "type": "cross-net-short",
+        "level": "ERROR",
+        "nets": [
+          "$1N2310",
+          "+VLED"
+        ],
+        "message": "copper short: Q1008.3($1N2310) ↔ R1037.1(+VLED) overlap 20.3×21.3 mil on bottom"
+      },
+      {
+        "type": "cross-net-short",
+        "level": "ERROR",
+        "nets": [
+          "$1N2310",
+          "UNCONNECTED-(U1013B-Q-PAD9)"
+        ],
+        "message": "copper short: Q1008.3($1N2310) ↔ U1013.9(UNCONNECTED-(U1013B-Q-PAD9)) overlap 15.9×22.8 mil on multi"
+      },
+      {
+        "type": "cross-net-short",
+        "level": "ERROR",
+        "nets": [
+          "$1N2314",
+          "/B01_S01_SUPERVISOR/STG5"
+        ],
+        "message": "copper short: Q1009.1($1N2314) ↔ U1006.10(/B01_S01_SUPERVISOR/STG5) overlap 25.6×39.4 mil on multi"
+      },
+      {
+        "type": "cross-net-short",
+        "level": "ERROR",
+        "nets": [
+          "$1N2321",
+          "/B01_S01_SUPERVISOR/TC0"
+        ],
+        "message": "copper short: Q1010.1($1N2321) ↔ U1018.14(/B01_S01_SUPERVISOR/TC0) overlap 25.6×36.4 mil on multi"
+      },
+      {
+        "type": "cross-net-short",
+        "level": "ERROR",
+        "nets": [
+          "$1N2324",
+          "/B01_S01_SUPERVISOR/TC_CARRY0"
+        ],
+        "message": "copper short: Q1010.3($1N2324) ↔ U1018.15(/B01_S01_SUPERVISOR/TC_CARRY0) overlap 5.6×39.4 mil on multi"
+      },
+      {
+        "type": "cross-net-short",
+        "level": "ERROR",
+        "nets": [
+          "$1N2328",
+          "+5V"
+        ],
+        "message": "copper short: Q1011.1($1N2328) ↔ U1018.16(+5V) overlap 25.6×24.9 mil on multi"
+      },
+      {
+        "type": "cross-net-short",
+        "level": "ERROR",
+        "nets": [
+          "GND",
+          "/B01_S01_SUPERVISOR/ST0"
+        ],
+        "message": "copper short: Q1012.2(GND) ↔ U1017.3(/B01_S01_SUPERVISOR/ST0) overlap 25.6×21.4 mil on multi"
+      },
+      {
+        "type": "cross-net-short",
+        "level": "ERROR",
+        "nets": [
+          "$1N2338",
+          "GND"
+        ],
+        "message": "copper short: Q1012.3($1N2338) ↔ U1017.2(GND) overlap 8.1×39.4 mil on multi"
+      },
+      {
+        "type": "cross-net-short",
+        "level": "ERROR",
+        "nets": [
+          "$1N2345",
+          "/B01_S01_SUPERVISOR/ST1"
+        ],
+        "message": "copper short: Q1013.3($1N2345) ↔ U1017.5(/B01_S01_SUPERVISOR/ST1) overlap 8.1×39.4 mil on multi"
+      },
+      {
+        "type": "cross-net-short",
+        "level": "ERROR",
+        "nets": [
+          "$1N2349",
+          "/B01_S01_SUPERVISOR/TC6"
+        ],
+        "message": "copper short: Q1014.1($1N2349) ↔ U1019.12(/B01_S01_SUPERVISOR/TC6) overlap 25.6×12.4 mil on multi"
+      },
+      {
+        "type": "cross-net-short",
+        "level": "ERROR",
+        "nets": [
+          "$1N2356",
+          "+VLED"
+        ],
+        "message": "copper short: Q1015.1($1N2356) ↔ R1015.1(+VLED) overlap 2.0×16.5 mil on bottom"
+      },
+      {
+        "type": "cross-net-short",
+        "level": "ERROR",
+        "nets": [
+          "$1N2356",
+          "$1N2311"
+        ],
+        "message": "copper short: Q1015.1($1N2356) ↔ R1015.2($1N2311) overlap 11.9×16.5 mil on bottom"
+      },
+      {
+        "type": "cross-net-short",
+        "level": "ERROR",
+        "nets": [
+          "$1N2356",
+          "UNCONNECTED-(U1023-TC-PAD15)"
+        ],
+        "message": "copper short: Q1015.1($1N2356) ↔ U1023.15(UNCONNECTED-(U1023-TC-PAD15)) overlap 25.6×30.3 mil on multi"
+      },
+      {
+        "type": "cross-net-short",
+        "level": "ERROR",
+        "nets": [
+          "$1N2363",
+          "$1N2381"
+        ],
+        "message": "copper short: Q1016.1($1N2363) ↔ R1035.2($1N2381) overlap 21.4×21.3 mil on bottom"
+      },
+      {
+        "type": "cross-net-short",
+        "level": "ERROR",
+        "nets": [
+          "$1N2363",
+          "/B01_S01_SUPERVISOR/NOT_TIMEOUT_CLR"
+        ],
+        "message": "copper short: Q1016.1($1N2363) ↔ U1023.9(/B01_S01_SUPERVISOR/NOT_TIMEOUT_CLR) overlap 25.6×39.4 mil on multi"
+      },
+      {
+        "type": "cross-net-short",
+        "level": "ERROR",
+        "nets": [
+          "$1N2366",
+          "$1N2377"
+        ],
+        "message": "copper short: Q1016.3($1N2366) ↔ R1036.1($1N2377) overlap 18.0×21.3 mil on bottom"
+      },
+      {
+        "type": "cross-net-short",
+        "level": "ERROR",
+        "nets": [
+          "$1N2370",
+          "/B01_S01_SUPERVISOR/IMG_RDY_S"
+        ],
+        "message": "copper short: Q1017.1($1N2370) ↔ R1030.2(/B01_S01_SUPERVISOR/IMG_RDY_S) overlap 21.4×21.3 mil on bottom"
+      },
+      {
+        "type": "cross-net-short",
+        "level": "ERROR",
+        "nets": [
+          "$1N2370",
+          "/B01_S01_SUPERVISOR/TC22"
+        ],
+        "message": "copper short: Q1017.1($1N2370) ↔ U1023.12(/B01_S01_SUPERVISOR/TC22) overlap 25.6×38.2 mil on multi"
+      },
+      {
+        "type": "cross-net-short",
+        "level": "ERROR",
+        "nets": [
+          "$1N2373",
+          "+VLED"
+        ],
+        "message": "copper short: Q1017.3($1N2373) ↔ R1029.1(+VLED) overlap 18.0×21.3 mil on bottom"
+      },
+      {
+        "type": "cross-net-short",
+        "level": "ERROR",
+        "nets": [
+          "$1N2377",
+          "$1N2416"
+        ],
+        "message": "copper short: Q1018.1($1N2377) ↔ R1045.2($1N2416) overlap 21.4×21.3 mil on bottom"
+      },
+      {
+        "type": "cross-net-short",
+        "level": "ERROR",
+        "nets": [
+          "$1N2377",
+          "/B01_S01_SUPERVISOR/TC_CARRY3"
+        ],
+        "message": "copper short: Q1018.1($1N2377) ↔ U1022.10(/B01_S01_SUPERVISOR/TC_CARRY3) overlap 25.6×39.4 mil on multi"
+      },
+      {
+        "type": "cross-net-short",
+        "level": "ERROR",
+        "nets": [
+          "$1N2384",
+          "/B01_S01_SUPERVISOR/TC_CARRY4"
+        ],
+        "message": "copper short: Q1019.1($1N2384) ↔ U1022.15(/B01_S01_SUPERVISOR/TC_CARRY4) overlap 25.6×12.9 mil on multi"
+      },
+      {
+        "type": "cross-net-short",
+        "level": "ERROR",
+        "nets": [
+          "GND",
+          "CLK"
+        ],
+        "message": "copper short: Q1020.2(GND) ↔ U1011.3(CLK) overlap 25.6×12.1 mil on multi"
+      },
+      {
+        "type": "cross-net-short",
+        "level": "ERROR",
+        "nets": [
+          "$1N2398",
+          "+5V"
+        ],
+        "message": "copper short: Q1021.1($1N2398) ↔ U1026.11(+5V) overlap 25.6×1.6 mil on multi"
+      },
+      {
+        "type": "cross-net-short",
+        "level": "ERROR",
+        "nets": [
+          "$1N2405",
+          "+5V"
+        ],
+        "message": "copper short: Q1022.1($1N2405) ↔ U1022.16(+5V) overlap 25.6×36.3 mil on multi"
+      },
+      {
+        "type": "cross-net-short",
+        "level": "ERROR",
+        "nets": [
+          "$1N2412",
+          "/B01_S01_SUPERVISOR/TC19"
+        ],
+        "message": "copper short: Q1023.1($1N2412) ↔ U1022.11(/B01_S01_SUPERVISOR/TC19) overlap 25.6×27.9 mil on multi"
+      },
+      {
+        "type": "cross-net-short",
+        "level": "ERROR",
+        "nets": [
+          "GND",
+          "IMAGE_READY"
+        ],
+        "message": "copper short: Q1024.2(GND) ↔ U1012.2(IMAGE_READY) overlap 25.6×39.4 mil on multi"
+      },
+      {
+        "type": "cross-net-short",
+        "level": "ERROR",
+        "nets": [
+          "$1N2422",
+          "RESET_N"
+        ],
+        "message": "copper short: Q1024.3($1N2422) ↔ U1012.1(RESET_N) overlap 7.3×27.1 mil on multi"
+      },
+      {
+        "type": "cross-net-short",
+        "level": "ERROR",
+        "nets": [
+          "+VLED",
+          "UNCONNECTED-(U1015-PAD11)"
+        ],
+        "message": "copper short: R1001.1(+VLED) ↔ U1015.11(UNCONNECTED-(U1015-PAD11)) overlap 20.2×9.6 mil on multi"
+      },
+      {
+        "type": "cross-net-short",
+        "level": "ERROR",
+        "nets": [
+          "$1N2147",
+          "UNCONNECTED-(U1015-PAD11)"
+        ],
+        "message": "copper short: R1001.2($1N2147) ↔ U1015.11(UNCONNECTED-(U1015-PAD11)) overlap 22.3×9.6 mil on multi"
+      },
+      {
+        "type": "cross-net-short",
+        "level": "ERROR",
+        "nets": [
+          "$1N2143",
+          "GND"
+        ],
+        "message": "copper short: R1002.1($1N2143) ↔ U1015.10(GND) overlap 20.2×21.3 mil on multi"
+      },
+      {
+        "type": "cross-net-short",
+        "level": "ERROR",
+        "nets": [
+          "CLK",
+          "GND"
+        ],
+        "message": "copper short: R1002.2(CLK) ↔ U1015.10(GND) overlap 22.3×21.3 mil on multi"
+      },
+      {
+        "type": "cross-net-short",
+        "level": "ERROR",
+        "nets": [
+          "$1N2154",
+          "GND"
+        ],
+        "message": "copper short: R1003.2($1N2154) ↔ U1013.12(GND) overlap 22.3×1.2 mil on multi"
+      },
+      {
+        "type": "cross-net-short",
+        "level": "ERROR",
+        "nets": [
+          "$1N2150",
+          "GND"
+        ],
+        "message": "copper short: R1004.1($1N2150) ↔ U1013.11(GND) overlap 20.2×21.3 mil on multi"
+      },
+      {
+        "type": "cross-net-short",
+        "level": "ERROR",
+        "nets": [
+          "RESET_N",
+          "GND"
+        ],
+        "message": "copper short: R1004.2(RESET_N) ↔ U1013.11(GND) overlap 22.3×21.3 mil on multi"
+      },
+      {
+        "type": "cross-net-short",
+        "level": "ERROR",
+        "nets": [
+          "$1N2161",
+          "/B01_S01_SUPERVISOR/NOT_ACCEPT"
+        ],
+        "message": "copper short: R1005.2($1N2161) ↔ U1014.12(/B01_S01_SUPERVISOR/NOT_ACCEPT) overlap 22.3×1.2 mil on multi"
+      },
+      {
+        "type": "cross-net-short",
+        "level": "ERROR",
+        "nets": [
+          "START",
+          "/B01_S01_SUPERVISOR/NOT_ACCEPT"
+        ],
+        "message": "copper short: R1006.2(START) ↔ U1014.12(/B01_S01_SUPERVISOR/NOT_ACCEPT) overlap 22.3×8.1 mil on multi"
+      },
+      {
+        "type": "cross-net-short",
+        "level": "ERROR",
+        "nets": [
+          "$1N2168",
+          "/B01_S01_SUPERVISOR/MC6"
+        ],
+        "message": "copper short: R1007.2($1N2168) ↔ U1004.8(/B01_S01_SUPERVISOR/MC6) overlap 22.3×6.7 mil on multi"
+      },
+      {
+        "type": "cross-net-short",
+        "level": "ERROR",
+        "nets": [
+          "$1N2164",
+          "/B01_S01_SUPERVISOR/MC7"
+        ],
+        "message": "copper short: R1008.1($1N2164) ↔ U1004.9(/B01_S01_SUPERVISOR/MC7) overlap 4.5×21.3 mil on multi"
+      },
+      {
+        "type": "cross-net-short",
+        "level": "ERROR",
+        "nets": [
+          "BUSY",
+          "/B01_S01_SUPERVISOR/MC7"
+        ],
+        "message": "copper short: R1008.2(BUSY) ↔ U1004.9(/B01_S01_SUPERVISOR/MC7) overlap 22.3×21.3 mil on multi"
+      },
+      {
+        "type": "cross-net-short",
+        "level": "ERROR",
+        "nets": [
+          "DONE",
+          "/B01_S01_SUPERVISOR/MC2"
+        ],
+        "message": "copper short: R1010.2(DONE) ↔ U1004.4(/B01_S01_SUPERVISOR/MC2) overlap 22.3×12.2 mil on multi"
+      },
+      {
+        "type": "cross-net-short",
+        "level": "ERROR",
+        "nets": [
+          "+VLED",
+          "/B01_S01_SUPERVISOR/MC3"
+        ],
+        "message": "copper short: R1011.1(+VLED) ↔ U1003.8(/B01_S01_SUPERVISOR/MC3) overlap 10.3×21.3 mil on multi"
+      },
+      {
+        "type": "cross-net-short",
+        "level": "ERROR",
+        "nets": [
+          "$1N2182",
+          "/B01_S01_SUPERVISOR/MC3"
+        ],
+        "message": "copper short: R1011.2($1N2182) ↔ U1003.8(/B01_S01_SUPERVISOR/MC3) overlap 22.3×21.3 mil on multi"
+      },
+      {
+        "type": "cross-net-short",
+        "level": "ERROR",
+        "nets": [
+          "$1N2178",
+          "/B01_S01_SUPERVISOR/ST3"
+        ],
+        "message": "copper short: R1012.1($1N2178) ↔ U1003.9(/B01_S01_SUPERVISOR/ST3) overlap 10.3×21.3 mil on multi"
+      },
+      {
+        "type": "cross-net-short",
+        "level": "ERROR",
+        "nets": [
+          "ERROR",
+          "/B01_S01_SUPERVISOR/ST3"
+        ],
+        "message": "copper short: R1012.2(ERROR) ↔ U1003.9(/B01_S01_SUPERVISOR/ST3) overlap 22.3×21.3 mil on multi"
+      },
+      {
+        "type": "cross-net-short",
+        "level": "ERROR",
+        "nets": [
+          "+VLED",
+          "/B01_S01_SUPERVISOR/MC1"
+        ],
+        "message": "copper short: R1013.1(+VLED) ↔ U1004.3(/B01_S01_SUPERVISOR/MC1) overlap 4.5×21.3 mil on multi"
+      },
+      {
+        "type": "cross-net-short",
+        "level": "ERROR",
+        "nets": [
+          "$1N2189",
+          "/B01_S01_SUPERVISOR/MC1"
+        ],
+        "message": "copper short: R1013.2($1N2189) ↔ U1004.3(/B01_S01_SUPERVISOR/MC1) overlap 22.3×21.3 mil on multi"
+      },
+      {
+        "type": "cross-net-short",
+        "level": "ERROR",
+        "nets": [
+          "$1N2185",
+          "/B01_S01_SUPERVISOR/ST2"
+        ],
+        "message": "copper short: R1014.1($1N2185) ↔ U1003.6(/B01_S01_SUPERVISOR/ST2) overlap 10.3×21.3 mil on multi"
+      },
+      {
+        "type": "cross-net-short",
+        "level": "ERROR",
+        "nets": [
+          "RESULT_VALID",
+          "/B01_S01_SUPERVISOR/ST2"
+        ],
+        "message": "copper short: R1014.2(RESULT_VALID) ↔ U1003.6(/B01_S01_SUPERVISOR/ST2) overlap 22.3×21.3 mil on multi"
+      },
+      {
+        "type": "cross-net-short",
+        "level": "ERROR",
+        "nets": [
+          "+VLED",
+          "UNCONNECTED-(U1023-TC-PAD15)"
+        ],
+        "message": "copper short: R1015.1(+VLED) ↔ U1023.15(UNCONNECTED-(U1023-TC-PAD15)) overlap 8.0×21.3 mil on multi"
+      },
+      {
+        "type": "cross-net-short",
+        "level": "ERROR",
+        "nets": [
+          "$1N2311",
+          "UNCONNECTED-(U1023-TC-PAD15)"
+        ],
+        "message": "copper short: R1015.2($1N2311) ↔ U1023.15(UNCONNECTED-(U1023-TC-PAD15)) overlap 22.3×21.3 mil on multi"
+      },
+      {
+        "type": "cross-net-short",
+        "level": "ERROR",
+        "nets": [
+          "/B01_S01_SUPERVISOR/BUSY_I",
+          "/B01_S01_SUPERVISOR/TC20"
+        ],
+        "message": "copper short: R1016.2(/B01_S01_SUPERVISOR/BUSY_I) ↔ U1023.14(/B01_S01_SUPERVISOR/TC20) overlap 22.3×10.1 mil on multi"
+      },
+      {
+        "type": "cross-net-short",
+        "level": "ERROR",
+        "nets": [
+          "$1N2318",
+          "/B01_S01_SUPERVISOR/TC_CARRY1"
+        ],
+        "message": "copper short: R1017.2($1N2318) ↔ U1019.15(/B01_S01_SUPERVISOR/TC_CARRY1) overlap 22.3×3.6 mil on multi"
+      },
+      {
+        "type": "cross-net-short",
+        "level": "ERROR",
+        "nets": [
+          "/B01_S01_SUPERVISOR/DONE_I",
+          "/B01_S01_SUPERVISOR/TC_CARRY1"
+        ],
+        "message": "copper short: R1018.2(/B01_S01_SUPERVISOR/DONE_I) ↔ U1019.15(/B01_S01_SUPERVISOR/TC_CARRY1) overlap 22.3×9.6 mil on multi"
+      },
+      {
+        "type": "cross-net-short",
+        "level": "ERROR",
+        "nets": [
+          "+VLED",
+          "/B01_S01_SUPERVISOR/TC2"
+        ],
+        "message": "copper short: R1019.1(+VLED) ↔ U1018.12(/B01_S01_SUPERVISOR/TC2) overlap 9.9×21.3 mil on multi"
+      },
+      {
+        "type": "cross-net-short",
+        "level": "ERROR",
+        "nets": [
+          "$1N2325",
+          "/B01_S01_SUPERVISOR/TC2"
+        ],
+        "message": "copper short: R1019.2($1N2325) ↔ U1018.12(/B01_S01_SUPERVISOR/TC2) overlap 22.3×21.3 mil on multi"
+      },
+      {
+        "type": "cross-net-short",
+        "level": "ERROR",
+        "nets": [
+          "$1N2321",
+          "/B01_S01_SUPERVISOR/TC3"
+        ],
+        "message": "copper short: R1020.1($1N2321) ↔ U1018.11(/B01_S01_SUPERVISOR/TC3) overlap 9.9×21.3 mil on multi"
+      },
+      {
+        "type": "cross-net-short",
+        "level": "ERROR",
+        "nets": [
+          "/B01_S01_SUPERVISOR/ERRCODE0",
+          "/B01_S01_SUPERVISOR/TC3"
+        ],
+        "message": "copper short: R1020.2(/B01_S01_SUPERVISOR/ERRCODE0) ↔ U1018.11(/B01_S01_SUPERVISOR/TC3) overlap 22.3×21.3 mil on multi"
+      },
+      {
+        "type": "cross-net-short",
+        "level": "ERROR",
+        "nets": [
+          "+VLED",
+          "/B01_S01_SUPERVISOR/NOT_TIMEOUT_CLR"
+        ],
+        "message": "copper short: R1021.1(+VLED) ↔ U1018.9(/B01_S01_SUPERVISOR/NOT_TIMEOUT_CLR) overlap 9.9×21.3 mil on multi"
+      },
+      {
+        "type": "cross-net-short",
+        "level": "ERROR",
+        "nets": [
+          "$1N2332",
+          "/B01_S01_SUPERVISOR/NOT_TIMEOUT_CLR"
+        ],
+        "message": "copper short: R1021.2($1N2332) ↔ U1018.9(/B01_S01_SUPERVISOR/NOT_TIMEOUT_CLR) overlap 22.3×21.3 mil on multi"
+      },
+      {
+        "type": "cross-net-short",
+        "level": "ERROR",
+        "nets": [
+          "$1N2328",
+          "UNCONNECTED-(U1011B-~{Q}-PAD8)"
+        ],
+        "message": "copper short: R1022.1($1N2328) ↔ U1011.8(UNCONNECTED-(U1011B-~{Q}-PAD8)) overlap 22.1×21.3 mil on multi"
+      },
+      {
+        "type": "cross-net-short",
+        "level": "ERROR",
+        "nets": [
+          "/B01_S01_SUPERVISOR/ERRCODE1",
+          "UNCONNECTED-(U1011B-~{Q}-PAD8)"
+        ],
+        "message": "copper short: R1022.2(/B01_S01_SUPERVISOR/ERRCODE1) ↔ U1011.8(UNCONNECTED-(U1011B-~{Q}-PAD8)) overlap 22.3×21.3 mil on multi"
+      },
+      {
+        "type": "cross-net-short",
+        "level": "ERROR",
+        "nets": [
+          "+VLED",
+          "GND"
+        ],
+        "message": "copper short: R1023.1(+VLED) ↔ U1017.10(GND) overlap 12.3×21.3 mil on multi"
+      },
+      {
+        "type": "cross-net-short",
+        "level": "ERROR",
+        "nets": [
+          "$1N2339",
+          "GND"
+        ],
+        "message": "copper short: R1023.2($1N2339) ↔ U1017.10(GND) overlap 22.3×21.3 mil on multi"
+      },
+      {
+        "type": "cross-net-short",
+        "level": "ERROR",
+        "nets": [
+          "$1N2335",
+          "GND"
+        ],
+        "message": "copper short: R1024.1($1N2335) ↔ U1017.1(GND) overlap 12.3×15.3 mil on multi"
+      },
+      {
+        "type": "cross-net-short",
+        "level": "ERROR",
+        "nets": [
+          "/B01_S01_SUPERVISOR/ERRCODE2",
+          "GND"
+        ],
+        "message": "copper short: R1024.2(/B01_S01_SUPERVISOR/ERRCODE2) ↔ U1017.1(GND) overlap 22.3×15.3 mil on multi"
+      },
+      {
+        "type": "cross-net-short",
+        "level": "ERROR",
+        "nets": [
+          "+VLED",
+          "GND"
+        ],
+        "message": "copper short: R1025.1(+VLED) ↔ U1017.8(GND) overlap 12.3×20.3 mil on multi"
+      },
+      {
+        "type": "cross-net-short",
+        "level": "ERROR",
+        "nets": [
+          "$1N2346",
+          "GND"
+        ],
+        "message": "copper short: R1025.2($1N2346) ↔ U1017.8(GND) overlap 22.3×20.3 mil on multi"
+      },
+      {
+        "type": "cross-net-short",
+        "level": "ERROR",
+        "nets": [
+          "$1N2342",
+          "/B01_S01_SUPERVISOR/ST3"
+        ],
+        "message": "copper short: R1026.1($1N2342) ↔ U1017.9(/B01_S01_SUPERVISOR/ST3) overlap 12.3×21.3 mil on multi"
+      },
+      {
+        "type": "cross-net-short",
+        "level": "ERROR",
+        "nets": [
+          "/B01_S01_SUPERVISOR/ERRCODE3",
+          "/B01_S01_SUPERVISOR/ST3"
+        ],
+        "message": "copper short: R1026.2(/B01_S01_SUPERVISOR/ERRCODE3) ↔ U1017.9(/B01_S01_SUPERVISOR/ST3) overlap 22.3×21.3 mil on multi"
+      },
+      {
+        "type": "cross-net-short",
+        "level": "ERROR",
+        "nets": [
+          "+VLED",
+          "/B01_S01_SUPERVISOR/TC7"
+        ],
+        "message": "copper short: R1027.1(+VLED) ↔ U1019.11(/B01_S01_SUPERVISOR/TC7) overlap 2.8×21.3 mil on multi"
+      },
+      {
+        "type": "cross-net-short",
+        "level": "ERROR",
+        "nets": [
+          "$1N2353",
+          "/B01_S01_SUPERVISOR/TC7"
+        ],
+        "message": "copper short: R1027.2($1N2353) ↔ U1019.11(/B01_S01_SUPERVISOR/TC7) overlap 22.3×21.3 mil on multi"
+      },
+      {
+        "type": "cross-net-short",
+        "level": "ERROR",
+        "nets": [
+          "$1N2349",
+          "/B01_S01_SUPERVISOR/TC_CARRY0"
+        ],
+        "message": "copper short: R1028.1($1N2349) ↔ U1019.10(/B01_S01_SUPERVISOR/TC_CARRY0) overlap 2.8×21.3 mil on multi"
+      },
+      {
+        "type": "cross-net-short",
+        "level": "ERROR",
+        "nets": [
+          "/B01_S01_SUPERVISOR/ERROR_I",
+          "/B01_S01_SUPERVISOR/TC_CARRY0"
+        ],
+        "message": "copper short: R1028.2(/B01_S01_SUPERVISOR/ERROR_I) ↔ U1019.10(/B01_S01_SUPERVISOR/TC_CARRY0) overlap 22.3×21.3 mil on multi"
+      },
+      {
+        "type": "cross-net-short",
+        "level": "ERROR",
+        "nets": [
+          "$1N2360",
+          "/B01_S01_SUPERVISOR/TC21"
+        ],
+        "message": "copper short: R1029.2($1N2360) ↔ U1023.13(/B01_S01_SUPERVISOR/TC21) overlap 22.3×21.3 mil on multi"
+      },
+      {
+        "type": "cross-net-short",
+        "level": "ERROR",
+        "nets": [
+          "/B01_S01_SUPERVISOR/IMG_RDY_S",
+          "/B01_S01_SUPERVISOR/TC22"
+        ],
+        "message": "copper short: R1030.2(/B01_S01_SUPERVISOR/IMG_RDY_S) ↔ U1023.12(/B01_S01_SUPERVISOR/TC22) overlap 22.3×21.3 mil on multi"
+      },
+      {
+        "type": "cross-net-short",
+        "level": "ERROR",
+        "nets": [
+          "$1N2363",
+          "UNCONNECTED-(U1013B-~{Q}-PAD8)"
+        ],
+        "message": "copper short: R1032.1($1N2363) ↔ U1013.8(UNCONNECTED-(U1013B-~{Q}-PAD8)) overlap 10.6×21.3 mil on multi"
+      },
+      {
+        "type": "cross-net-short",
+        "level": "ERROR",
+        "nets": [
+          "/B01_S01_SUPERVISOR/MDL_RDY_S",
+          "UNCONNECTED-(U1013B-~{Q}-PAD8)"
+        ],
+        "message": "copper short: R1032.2(/B01_S01_SUPERVISOR/MDL_RDY_S) ↔ U1013.8(UNCONNECTED-(U1013B-~{Q}-PAD8)) overlap 22.3×21.3 mil on multi"
+      },
+      {
+        "type": "cross-net-short",
+        "level": "ERROR",
+        "nets": [
+          "$1N2374",
+          "/B01_S01_SUPERVISOR/NOT_TIMEOUT_CLR"
+        ],
+        "message": "copper short: R1033.2($1N2374) ↔ U1022.9(/B01_S01_SUPERVISOR/NOT_TIMEOUT_CLR) overlap 22.3×21.0 mil on multi"
+      },
+      {
+        "type": "cross-net-short",
+        "level": "ERROR",
+        "nets": [
+          "/B01_S01_SUPERVISOR/NOT_RESET_N",
+          "/B01_S01_SUPERVISOR/TC20"
+        ],
+        "message": "copper short: R1034.2(/B01_S01_SUPERVISOR/NOT_RESET_N) ↔ U1023.14(/B01_S01_SUPERVISOR/TC20) overlap 22.3×10.3 mil on multi"
+      },
+      {
+        "type": "cross-net-short",
+        "level": "ERROR",
+        "nets": [
+          "$1N2381",
+          "/B01_S01_SUPERVISOR/NOT_TIMEOUT_CLR"
+        ],
+        "message": "copper short: R1035.2($1N2381) ↔ U1023.9(/B01_S01_SUPERVISOR/NOT_TIMEOUT_CLR) overlap 22.3×21.3 mil on multi"
+      },
+      {
+        "type": "cross-net-short",
+        "level": "ERROR",
+        "nets": [
+          "/B01_S01_SUPERVISOR/NOT_RESULT_VALID_SET",
+          "/B01_S01_SUPERVISOR/TC_CARRY4"
+        ],
+        "message": "copper short: R1036.2(/B01_S01_SUPERVISOR/NOT_RESULT_VALID_SET) ↔ U1023.10(/B01_S01_SUPERVISOR/TC_CARRY4) overlap 22.3×21.3 mil on multi"
+      },
+      {
+        "type": "cross-net-short",
+        "level": "ERROR",
+        "nets": [
+          "+VLED",
+          "UNCONNECTED-(U1013B-Q-PAD9)"
+        ],
+        "message": "copper short: R1037.1(+VLED) ↔ U1013.9(UNCONNECTED-(U1013B-Q-PAD9)) overlap 10.6×16.3 mil on multi"
+      },
+      {
+        "type": "cross-net-short",
+        "level": "ERROR",
+        "nets": [
+          "$1N2388",
+          "UNCONNECTED-(U1013B-Q-PAD9)"
+        ],
+        "message": "copper short: R1037.2($1N2388) ↔ U1013.9(UNCONNECTED-(U1013B-Q-PAD9)) overlap 22.3×16.3 mil on multi"
+      },
+      {
+        "type": "cross-net-short",
+        "level": "ERROR",
+        "nets": [
+          "$1N2384",
+          "+VLED"
+        ],
+        "message": "copper short: R1038.1($1N2384) ↔ R1043.1(+VLED) overlap 22.3×19.2 mil on bottom"
+      },
+      {
+        "type": "cross-net-short",
+        "level": "ERROR",
+        "nets": [
+          "/B01_S01_SUPERVISOR/READY_I",
+          "$1N2409"
+        ],
+        "message": "copper short: R1038.2(/B01_S01_SUPERVISOR/READY_I) ↔ R1043.2($1N2409) overlap 22.3×19.2 mil on bottom"
+      },
+      {
+        "type": "cross-net-short",
+        "level": "ERROR",
+        "nets": [
+          "/B01_S01_SUPERVISOR/READY_I",
+          "/B01_S01_SUPERVISOR/TC16"
+        ],
+        "message": "copper short: R1038.2(/B01_S01_SUPERVISOR/READY_I) ↔ U1022.14(/B01_S01_SUPERVISOR/TC16) overlap 22.3×21.3 mil on multi"
+      },
+      {
+        "type": "cross-net-short",
+        "level": "ERROR",
+        "nets": [
+          "+VLED",
+          "UNCONNECTED-(U1011A-~{Q}-PAD6)"
+        ],
+        "message": "copper short: R1039.1(+VLED) ↔ U1011.6(UNCONNECTED-(U1011A-~{Q}-PAD6)) overlap 13.1×11.1 mil on multi"
+      },
+      {
+        "type": "cross-net-short",
+        "level": "ERROR",
+        "nets": [
+          "$1N2395",
+          "UNCONNECTED-(U1011A-~{Q}-PAD6)"
+        ],
+        "message": "copper short: R1039.2($1N2395) ↔ U1011.6(UNCONNECTED-(U1011A-~{Q}-PAD6)) overlap 22.3×11.1 mil on multi"
+      },
+      {
+        "type": "cross-net-short",
+        "level": "ERROR",
+        "nets": [
+          "$1N2398",
+          "/B01_S01_SUPERVISOR/TC15"
+        ],
+        "message": "copper short: R1042.1($1N2398) ↔ U1025.18(/B01_S01_SUPERVISOR/TC15) overlap 0.3×21.3 mil on multi"
+      },
+      {
+        "type": "cross-net-short",
+        "level": "ERROR",
+        "nets": [
+          "/B01_S01_SUPERVISOR/RESULT_VALID_I",
+          "/B01_S01_SUPERVISOR/TC15"
+        ],
+        "message": "copper short: R1042.2(/B01_S01_SUPERVISOR/RESULT_VALID_I) ↔ U1025.18(/B01_S01_SUPERVISOR/TC15) overlap 22.3×21.3 mil on multi"
+      },
+      {
+        "type": "cross-net-short",
+        "level": "ERROR",
+        "nets": [
+          "$1N2409",
+          "/B01_S01_SUPERVISOR/TC16"
+        ],
+        "message": "copper short: R1043.2($1N2409) ↔ U1022.14(/B01_S01_SUPERVISOR/TC16) overlap 22.3×21.3 mil on multi"
+      },
+      {
+        "type": "cross-net-short",
+        "level": "ERROR",
+        "nets": [
+          "/B01_S01_SUPERVISOR/RESULT_VALID_SET",
+          "/B01_S01_SUPERVISOR/TC17"
+        ],
+        "message": "copper short: R1044.2(/B01_S01_SUPERVISOR/RESULT_VALID_SET) ↔ U1022.13(/B01_S01_SUPERVISOR/TC17) overlap 22.3×21.3 mil on multi"
+      },
+      {
+        "type": "cross-net-short",
+        "level": "ERROR",
+        "nets": [
+          "$1N2416",
+          "/B01_S01_SUPERVISOR/TC_CARRY3"
+        ],
+        "message": "copper short: R1045.2($1N2416) ↔ U1022.10(/B01_S01_SUPERVISOR/TC_CARRY3) overlap 22.3×21.3 mil on multi"
+      },
+      {
+        "type": "cross-net-short",
+        "level": "ERROR",
+        "nets": [
+          "$1N2423",
+          "+5V"
+        ],
+        "message": "copper short: R1047.2($1N2423) ↔ U1012.4(+5V) overlap 22.3×5.5 mil on multi"
+      },
+      {
+        "type": "cross-net-short",
+        "level": "ERROR",
+        "nets": [
+          "$1N2419",
+          "/B01_S01_SUPERVISOR/IMG_RDY_S"
+        ],
+        "message": "copper short: R1048.1($1N2419) ↔ U1012.5(/B01_S01_SUPERVISOR/IMG_RDY_S) overlap 11.6×21.3 mil on multi"
+      },
+      {
+        "type": "cross-net-short",
+        "level": "ERROR",
+        "nets": [
+          "/B01_S01_SUPERVISOR/START_S1",
+          "/B01_S01_SUPERVISOR/IMG_RDY_S"
+        ],
+        "message": "copper short: R1048.2(/B01_S01_SUPERVISOR/START_S1) ↔ U1012.5(/B01_S01_SUPERVISOR/IMG_RDY_S) overlap 22.3×21.3 mil on multi"
+      },
+      {
+        "type": "component-overlap",
+        "level": "ERROR",
+        "designator": "LED_CLK",
+        "message": "footprint overlap: LED_CLK ↔ U1015 by 155.1×55.1 mil (top side)"
+      },
+      {
+        "type": "component-overlap",
+        "level": "ERROR",
+        "designator": "LED_RESET_N",
+        "message": "footprint overlap: LED_RESET_N ↔ U1013 by 155.1×55.1 mil (top side)"
+      },
+      {
+        "type": "component-overlap",
+        "level": "ERROR",
+        "designator": "LED_START",
+        "message": "footprint overlap: LED_START ↔ U1014 by 155.1×55.1 mil (top side)"
+      },
+      {
+        "type": "component-overlap",
+        "level": "ERROR",
+        "designator": "LED_BUSY",
+        "message": "footprint overlap: LED_BUSY ↔ U1004 by 155.1×55.1 mil (top side)"
+      },
+      {
+        "type": "component-overlap",
+        "level": "ERROR",
+        "designator": "LED_DONE",
+        "message": "footprint overlap: LED_DONE ↔ U1004 by 155.1×33.5 mil (top side)"
+      },
+      {
+        "type": "component-overlap",
+        "level": "ERROR",
+        "designator": "LED_ERROR",
+        "message": "footprint overlap: LED_ERROR ↔ U1003 by 155.1×55.1 mil (top side)"
+      },
+      {
+        "type": "component-overlap",
+        "level": "ERROR",
+        "designator": "LED_RESULT_VALID",
+        "message": "footprint overlap: LED_RESULT_VALID ↔ U1003 by 155.1×55.1 mil (top side)"
+      },
+      {
+        "type": "component-overlap",
+        "level": "ERROR",
+        "designator": "LED_DONE_I",
+        "message": "footprint overlap: LED_DONE_I ↔ U1006 by 155.1×39.0 mil (top side)"
+      },
+      {
+        "type": "component-overlap",
+        "level": "ERROR",
+        "designator": "LED_RESULT_VALID_CLEAR_N",
+        "message": "footprint overlap: LED_RESULT_VALID_CLEAR_N ↔ U1011 by 155.1×55.1 mil (top side)"
+      },
+      {
+        "type": "component-overlap",
+        "level": "ERROR",
+        "designator": "LED_START_S1",
+        "message": "footprint overlap: LED_START_S1 ↔ U1012 by 155.1×55.1 mil (top side)"
+      },
+      {
+        "type": "component-overlap",
+        "level": "ERROR",
+        "designator": "LED_ERRCODE2",
+        "message": "footprint overlap: LED_ERRCODE2 ↔ U1017 by 155.1×55.1 mil (top side)"
+      },
+      {
+        "type": "component-overlap",
+        "level": "ERROR",
+        "designator": "LED_ERRCODE3",
+        "message": "footprint overlap: LED_ERRCODE3 ↔ U1017 by 155.1×55.1 mil (top side)"
+      },
+      {
+        "type": "component-overlap",
+        "level": "ERROR",
+        "designator": "LED_ERRCODE0",
+        "message": "footprint overlap: LED_ERRCODE0 ↔ U1018 by 155.1×55.1 mil (top side)"
+      },
+      {
+        "type": "component-overlap",
+        "level": "ERROR",
+        "designator": "LED_ERRCODE1",
+        "message": "footprint overlap: LED_ERRCODE1 ↔ U1018 by 155.1×55.1 mil (top side)"
+      },
+      {
+        "type": "component-overlap",
+        "level": "ERROR",
+        "designator": "LED_DONE_I",
+        "message": "footprint overlap: LED_DONE_I ↔ U1019 by 155.1×5.5 mil (top side)"
+      },
+      {
+        "type": "component-overlap",
+        "level": "ERROR",
+        "designator": "LED_ERROR_I",
+        "message": "footprint overlap: LED_ERROR_I ↔ U1019 by 155.1×55.1 mil (top side)"
+      },
+      {
+        "type": "component-overlap",
+        "level": "ERROR",
+        "designator": "LED_NOT_RESULT_VALID_SET",
+        "message": "footprint overlap: LED_NOT_RESULT_VALID_SET ↔ U1022 by 155.1×55.1 mil (top side)"
+      },
+      {
+        "type": "component-overlap",
+        "level": "ERROR",
+        "designator": "LED_READY_I",
+        "message": "footprint overlap: LED_READY_I ↔ U1022 by 155.1×10.0 mil (top side)"
+      },
+      {
+        "type": "component-overlap",
+        "level": "ERROR",
+        "designator": "LED_RESULT_VALID_SET",
+        "message": "footprint overlap: LED_RESULT_VALID_SET ↔ U1022 by 155.1×55.1 mil (top side)"
+      },
+      {
+        "type": "component-overlap",
+        "level": "ERROR",
+        "designator": "LED_START_S",
+        "message": "footprint overlap: LED_START_S ↔ U1022 by 155.1×55.1 mil (top side)"
+      },
+      {
+        "type": "component-overlap",
+        "level": "ERROR",
+        "designator": "LED_BUSY_I",
+        "message": "footprint overlap: LED_BUSY_I ↔ U1023 by 155.1×37.0 mil (top side)"
+      },
+      {
+        "type": "component-overlap",
+        "level": "ERROR",
+        "designator": "LED_IMG_RDY_S",
+        "message": "footprint overlap: LED_IMG_RDY_S ↔ U1023 by 155.1×55.1 mil (top side)"
+      },
+      {
+        "type": "component-overlap",
+        "level": "ERROR",
+        "designator": "LED_MDL_RDY_S",
+        "message": "footprint overlap: LED_MDL_RDY_S ↔ U1023 by 155.1×55.1 mil (top side)"
+      },
+      {
+        "type": "component-overlap",
+        "level": "ERROR",
+        "designator": "LED_NOT_RESET_N",
+        "message": "footprint overlap: LED_NOT_RESET_N ↔ U1023 by 155.1×55.1 mil (top side)"
+      },
+      {
+        "type": "component-overlap",
+        "level": "ERROR",
+        "designator": "LED_RESULT_VALID_I",
+        "message": "footprint overlap: LED_RESULT_VALID_I ↔ U1025 by 155.1×55.1 mil (top side)"
+      },
+      {
+        "type": "component-overlap",
+        "level": "ERROR",
+        "designator": "LED_MDL_RDY_S",
+        "message": "footprint overlap: LED_MDL_RDY_S ↔ LED_NOT_RESET_N by 155.1×52.2 mil (top side)"
+      },
+      {
+        "type": "component-overlap",
+        "level": "ERROR",
+        "designator": "Q1008",
+        "message": "footprint overlap: Q1008 ↔ R1032 by 56.3×21.3 mil (bottom side)"
+      },
+      {
+        "type": "component-overlap",
+        "level": "ERROR",
+        "designator": "Q1008",
+        "message": "footprint overlap: Q1008 ↔ R1037 by 56.3×21.3 mil (bottom side)"
+      },
+      {
+        "type": "component-overlap",
+        "level": "ERROR",
+        "designator": "Q1015",
+        "message": "footprint overlap: Q1015 ↔ R1015 by 45.9×16.5 mil (bottom side)"
+      },
+      {
+        "type": "component-overlap",
+        "level": "ERROR",
+        "designator": "Q1016",
+        "message": "footprint overlap: Q1016 ↔ R1035 by 55.4×21.3 mil (bottom side)"
+      },
+      {
+        "type": "component-overlap",
+        "level": "ERROR",
+        "designator": "Q1016",
+        "message": "footprint overlap: Q1016 ↔ R1036 by 55.4×21.3 mil (bottom side)"
+      },
+      {
+        "type": "component-overlap",
+        "level": "ERROR",
+        "designator": "Q1017",
+        "message": "footprint overlap: Q1017 ↔ R1029 by 55.4×21.3 mil (bottom side)"
+      },
+      {
+        "type": "component-overlap",
+        "level": "ERROR",
+        "designator": "Q1017",
+        "message": "footprint overlap: Q1017 ↔ R1030 by 55.4×21.3 mil (bottom side)"
+      },
+      {
+        "type": "component-overlap",
+        "level": "ERROR",
+        "designator": "Q1018",
+        "message": "footprint overlap: Q1018 ↔ Q1023 by 100.4×45.3 mil (bottom side)"
+      },
+      {
+        "type": "component-overlap",
+        "level": "ERROR",
+        "designator": "Q1018",
+        "message": "footprint overlap: Q1018 ↔ R1045 by 55.4×21.3 mil (bottom side)"
+      },
+      {
+        "type": "component-overlap",
+        "level": "ERROR",
+        "designator": "R1038",
+        "message": "footprint overlap: R1038 ↔ R1043 by 56.3×19.2 mil (bottom side)"
+      }
+    ],
+    "dimensions": [
+      {
+        "id": "partition",
+        "title": "功能分区",
+        "status": "degraded",
+        "score": 40,
+        "weight": 1.2,
+        "reason": "modules inferred from signal-net connectivity (no spec modules[].parts) — cluster boundaries are a heuristic, not the designer's declared intent; 4 cluster(s) formed",
+        "contributors": [
+          {
+            "designator": "LED_RESET_N",
+            "penalty": 6.23,
+            "detail": "straddles the net:J20001 ↔ net:LED_RESET_N module boundary"
+          },
+          {
+            "designator": "Q1002",
+            "penalty": 6.23,
+            "detail": "straddles the net:J20001 ↔ net:LED_RESET_N module boundary"
+          },
+          {
+            "designator": "R1003",
+            "penalty": 6.23,
+            "detail": "straddles the net:J20001 ↔ net:LED_RESET_N module boundary"
+          },
+          {
+            "designator": "R1004",
+            "penalty": 6.23,
+            "detail": "straddles the net:J20001 ↔ net:LED_RESET_N module boundary"
+          },
+          {
+            "designator": "R1001",
+            "penalty": 5.07,
+            "detail": "straddles the net:J20001 ↔ net:LED_CLK module boundary"
+          },
+          {
+            "designator": "R1002",
+            "penalty": 5.07,
+            "detail": "straddles the net:J20001 ↔ net:LED_CLK module boundary"
+          },
+          {
+            "designator": "LED_BUSY_I",
+            "penalty": 3.56,
+            "detail": "straddles the net:J20001 ↔ net:LED_BUSY_I module boundary"
+          },
+          {
+            "designator": "Q1008",
+            "penalty": 3.56,
+            "detail": "straddles the net:J20001 ↔ net:LED_BUSY_I module boundary"
+          },
+          {
+            "designator": "Q1015",
+            "penalty": 3.56,
+            "detail": "straddles the net:J20001 ↔ net:LED_BUSY_I module boundary"
+          },
+          {
+            "designator": "R1015",
+            "penalty": 3.56,
+            "detail": "straddles the net:J20001 ↔ net:LED_BUSY_I module boundary"
+          },
+          {
+            "designator": "R1016",
+            "penalty": 3.56,
+            "detail": "straddles the net:J20001 ↔ net:LED_BUSY_I module boundary"
+          },
+          {
+            "designator": "R1031",
+            "penalty": 3.56,
+            "detail": "straddles the net:J20001 ↔ net:LED_BUSY_I module boundary"
+          }
+        ],
+        "findings": [
+          {
+            "type": "module-interleave",
+            "level": "WARN",
+            "designator": "LED_BUSY_I",
+            "primitives": [
+              "LED_BUSY_I",
+              "Q1008",
+              "Q1015",
+              "R1015",
+              "R1016",
+              "R1031",
+              "R1032"
+            ],
+            "message": "modules net:J20001 and net:LED_BUSY_I interleave: their member envelopes overlap by 100% of the smaller one (offenders: LED_BUSY_I, Q1008, Q1015, R1015, R1016, R1031, R1032) — keep each functional block in its own territory [规范 §3.3 模拟 / 数字分区 — pcb-design-rules.md]",
+            "at": {
+              "x": 3033.6,
+              "y": -1616.8
+            }
+          },
+          {
+            "type": "module-interleave",
+            "level": "WARN",
+            "designator": "R1001",
+            "primitives": [
+              "R1001",
+              "R1002"
+            ],
+            "message": "modules net:J20001 and net:LED_CLK interleave: their member envelopes overlap by 47% of the smaller one (offenders: R1001, R1002) — keep each functional block in its own territory [规范 §3.3 模拟 / 数字分区 — pcb-design-rules.md]",
+            "at": {
+              "x": 3033.6,
+              "y": -2802.25
+            }
+          },
+          {
+            "type": "module-interleave",
+            "level": "WARN",
+            "designator": "LED_RESET_N",
+            "primitives": [
+              "LED_RESET_N",
+              "Q1002",
+              "R1003",
+              "R1004"
+            ],
+            "message": "modules net:J20001 and net:LED_RESET_N interleave: their member envelopes overlap by 100% of the smaller one (offenders: LED_RESET_N, Q1002, R1003, R1004) — keep each functional block in its own territory [规范 §3.3 模拟 / 数字分区 — pcb-design-rules.md]",
+            "at": {
+              "x": 3033.6,
+              "y": -2216.8
+            }
+          }
+        ],
+        "metrics": {
+          "interleavePenalty": 60,
+          "interleavedPairs": 3,
+          "judgedParts": 123,
+          "looseParts": 2,
+          "meanSpreadMil": 337.79,
+          "meanSpreadRatio": 0.83,
+          "moduleCount": 4,
+          "singletonModules": 2,
+          "specDriven": 0,
+          "specMissingParts": 0,
+          "spreadPenalty": 0,
+          "worstOverlapRatio": 1
+        }
+      },
+      {
+        "id": "flow-order",
+        "title": "信号流向",
+        "status": "skipped",
+        "score": 0,
+        "weight": 0.8,
+        "reason": "no S0 spec supplied (--spec) — without a declared flow there is no intent to score the layout against"
+      },
+      {
+        "id": "edge-io",
+        "title": "对外接口与板沿",
+        "status": "degraded",
+        "score": 100,
+        "weight": 1.2,
+        "reason": "board outline is an AABB approximation (no polygon from the connector) — on a non-rectangular board the distance-to-rim is wrong exactly where it matters (a part on a Type-C notch reads as far from the edge); 1 connector(s) have no plug-envelope table entry — their envelope is the rendered bbox + 79mil, an estimate (add a row to internal/blocks/data/_plug_envelope.json to make it real); 1 on-edge connector(s) have no block-declared opening direction — \"opening faces out\" could not be checked for them (a symmetric 2P terminal's opening is not in its copper)",
+        "metrics": {
+          "connectors": 1,
+          "edgeBandMil": 300,
+          "edgeConcentration": 1,
+          "external": 1,
+          "groupingCandidates": 1,
+          "internal": 0,
+          "internalOnEdge": 0,
+          "internalOnEdgeSpec": 0,
+          "matingBlocked": 0,
+          "offEdge": 0,
+          "onDominantEdge": 1,
+          "openingInward": 0,
+          "openingSideways": 0,
+          "openingUnknown": 1,
+          "outlinePolygon": 0,
+          "plugConflicts": 0,
+          "plugWidthFallback": 1,
+          "plugWidthUnknown": 0,
+          "strayEdge": 0
+        }
+      },
+      {
+        "id": "protection",
+        "title": "保护件/去耦就近",
+        "status": "skipped",
+        "score": 0,
+        "weight": 1,
+        "reason": "board has no protection part (F*/TVS/ESD/RV*) and no rail-to-GND decoupling cap sitting on an IC rail — nothing to measure"
+      },
+      {
+        "id": "tidy",
+        "title": "齐整度",
+        "status": "scored",
+        "score": 51,
+        "weight": 0.5,
+        "contributors": [
+          {
+            "designator": "R1027",
+            "penalty": 0.77,
+            "detail": "anchor(2173.1000, -1772.7000) 离最近 5mil 格点 2.3000mil；朝向 180°（§9.3 仅在 pin-1/极性需要时才该用）；位号在本体 top 侧，R@bottom 组多数派是 right；R@bottom 组沿 y 的阵列步距应为 75.0mil，此件偏离 \u003e5mil"
+          },
+          {
+            "designator": "R1028",
+            "penalty": 0.77,
+            "detail": "anchor(2173.1000, -1697.7000) 离最近 5mil 格点 2.3000mil；朝向 180°（§9.3 仅在 pin-1/极性需要时才该用）；位号在本体 top 侧，R@bottom 组多数派是 right；R@bottom 组沿 y 的阵列步距应为 75.0mil，此件偏离 \u003e5mil"
+          },
+          {
+            "designator": "R1029",
+            "penalty": 0.77,
+            "detail": "anchor(2990.6900, -1299.4000) 离最近 5mil 格点 0.6900mil；朝向 180°（§9.3 仅在 pin-1/极性需要时才该用）；位号在本体 bottom 侧，R@bottom 组多数派是 right；R@bottom 组沿 y 的阵列步距应为 75.0mil，此件偏离 \u003e5mil"
+          },
+          {
+            "designator": "R1030",
+            "penalty": 0.77,
+            "detail": "anchor(2990.6900, -1224.4000) 离最近 5mil 格点 0.6900mil；朝向 180°（§9.3 仅在 pin-1/极性需要时才该用）；位号在本体 bottom 侧，R@bottom 组多数派是 right；R@bottom 组沿 y 的阵列步距应为 75.0mil，此件偏离 \u003e5mil"
+          },
+          {
+            "designator": "R1031",
+            "penalty": 0.77,
+            "detail": "anchor(2990.6900, -1684.4000) 离最近 5mil 格点 0.6900mil；朝向 180°（§9.3 仅在 pin-1/极性需要时才该用）；位号在本体 bottom 侧，R@bottom 组多数派是 right；R@bottom 组沿 y 的阵列步距应为 75.0mil，此件偏离 \u003e5mil"
+          },
+          {
+            "designator": "R1032",
+            "penalty": 0.77,
+            "detail": "anchor(2990.6900, -1759.4000) 离最近 5mil 格点 0.6900mil；朝向 180°（§9.3 仅在 pin-1/极性需要时才该用）；位号在本体 bottom 侧，R@bottom 组多数派是 right；R@bottom 组沿 y 的阵列步距应为 75.0mil，此件偏离 \u003e5mil"
+          },
+          {
+            "designator": "R1033",
+            "penalty": 0.77,
+            "detail": "anchor(2990.6900, -71.5000) 离最近 5mil 格点 1.5000mil；朝向 180°（§9.3 仅在 pin-1/极性需要时才该用）；位号在本体 bottom 侧，R@bottom 组多数派是 right；R@bottom 组沿 y 的阵列步距应为 75.0mil，此件偏离 \u003e5mil"
+          },
+          {
+            "designator": "R1034",
+            "penalty": 0.77,
+            "detail": "anchor(2990.6900, -1376.5000) 离最近 5mil 格点 1.5000mil；朝向 180°（§9.3 仅在 pin-1/极性需要时才该用）；位号在本体 bottom 侧，R@bottom 组多数派是 right；R@bottom 组沿 y 的阵列步距应为 75.0mil，此件偏离 \u003e5mil"
+          },
+          {
+            "designator": "R1038",
+            "penalty": 0.77,
+            "detail": "anchor(2990.6900, -529.4000) 离最近 5mil 格点 0.6900mil；朝向 180°（§9.3 仅在 pin-1/极性需要时才该用）；位号在本体 bottom 侧，R@bottom 组多数派是 right；R@bottom 组沿 y 的阵列步距应为 75.0mil，此件偏离 \u003e5mil"
+          },
+          {
+            "designator": "R1043",
+            "penalty": 0.77,
+            "detail": "anchor(2990.6900, -531.5000) 离最近 5mil 格点 1.5000mil；朝向 180°（§9.3 仅在 pin-1/极性需要时才该用）；位号在本体 bottom 侧，R@bottom 组多数派是 right；R@bottom 组沿 y 的阵列步距应为 75.0mil，此件偏离 \u003e5mil"
+          },
+          {
+            "designator": "R1044",
+            "penalty": 0.77,
+            "detail": "anchor(2990.6900, -456.5000) 离最近 5mil 格点 1.5000mil；朝向 180°（§9.3 仅在 pin-1/极性需要时才该用）；位号在本体 bottom 侧，R@bottom 组多数派是 right；R@bottom 组沿 y 的阵列步距应为 75.0mil，此件偏离 \u003e5mil"
+          },
+          {
+            "designator": "R1045",
+            "penalty": 0.77,
+            "detail": "anchor(2990.6900, -144.4000) 离最近 5mil 格点 0.6900mil；朝向 180°（§9.3 仅在 pin-1/极性需要时才该用）；位号在本体 bottom 侧，R@bottom 组多数派是 right；R@bottom 组沿 y 的阵列步距应为 75.0mil，此件偏离 \u003e5mil"
+          },
+          {
+            "designator": "R1046",
+            "penalty": 0.77,
+            "detail": "anchor(2990.6900, -1909.4000) 离最近 5mil 格点 0.6900mil；朝向 180°（§9.3 仅在 pin-1/极性需要时才该用）；位号在本体 bottom 侧，R@bottom 组多数派是 right；R@bottom 组沿 y 的阵列步距应为 75.0mil，此件偏离 \u003e5mil"
+          },
+          {
+            "designator": "LED_MDL_RDY_S",
+            "penalty": 0.7,
+            "detail": "anchor(3090.6100, -1109.4000) 离最近 5mil 格点 0.6100mil；位号在本体 bottom 侧，LED@top 组多数派是 right；LED@top 组沿 y 的阵列步距应为 192.5mil，此件偏离 \u003e5mil"
+          },
+          {
+            "designator": "LED_NOT_RESET_N",
+            "penalty": 0.7,
+            "detail": "anchor(3090.6100, -1106.5000) 离最近 5mil 格点 1.5000mil；位号在本体 bottom 侧，LED@top 组多数派是 right；LED@top 组沿 y 的阵列步距应为 192.5mil，此件偏离 \u003e5mil"
+          },
+          {
+            "designator": "LED_READY_I",
+            "penalty": 0.7,
+            "detail": "anchor(3090.6100, -799.4000) 离最近 5mil 格点 0.6100mil；位号在本体 bottom 侧，LED@top 组多数派是 right；LED@top 组沿 y 的阵列步距应为 192.5mil，此件偏离 \u003e5mil"
+          },
+          {
+            "designator": "LED_START_S",
+            "penalty": 0.7,
+            "detail": "anchor(3090.6100, -414.4000) 离最近 5mil 格点 0.6100mil；位号在本体 bottom 侧，LED@top 组多数派是 right；LED@top 组沿 y 的阵列步距应为 192.5mil，此件偏离 \u003e5mil"
+          },
+          {
+            "designator": "Q1015",
+            "penalty": 0.7,
+            "detail": "anchor(3013.6000, -1572.5500) 离最近 5mil 格点 2.4500mil；位号在本体 bottom 侧，Q@bottom 组多数派是 right；Q@bottom 组沿 y 的阵列步距应为 232.1mil，此件偏离 \u003e5mil"
+          },
+          {
+            "designator": "Q1016",
+            "penalty": 0.7,
+            "detail": "anchor(3013.6000, -957.5500) 离最近 5mil 格点 2.4500mil；位号在本体 bottom 侧，Q@bottom 组多数派是 right；Q@bottom 组沿 y 的阵列步距应为 232.1mil，此件偏离 \u003e5mil"
+          },
+          {
+            "designator": "Q1018",
+            "penalty": 0.7,
+            "detail": "anchor(3013.6000, -189.6500) 离最近 5mil 格点 1.4000mil；位号在本体 bottom 侧，Q@bottom 组多数派是 right；Q@bottom 组沿 y 的阵列步距应为 232.1mil，此件偏离 \u003e5mil"
+          }
+        ],
+        "findings": [
+          {
+            "type": "off-grid",
+            "level": "WARN",
+            "designator": "Q1008",
+            "message": "124/125 free component(s) are off the 5mil grid (worst first: Q1008(2.4500mil), Q1015(2.4500mil), Q1016(2.4500mil), Q1019(2.4500mil), Q1020(2.4500mil), Q1023(2.4500mil), Q1002(2.4500mil), U1015(2.4500mil) +116 more) — sub-mil drift left by auto-place/GUI dragging; `pcb grid-snap --grid 5` fixes it (#153 measured max shift 1.998mil with no new `pcb check` findings). Locked / metric-pitch / mechanical-anchor parts are excluded [约定 §9.1 吸栅——排除公制/锚定件 — pcb-layout-conventions.md]",
+            "at": {
+              "x": 3004.05,
+              "y": -1792.45
+            }
+          },
+          {
+            "type": "rotation-inconsistent",
+            "level": "INFO",
+            "message": "LED@top group has 8 part(s) at 180°/270° (LED_BUSY(180°), LED_DONE(180°), LED_ERRCODE2(180°), LED_ERRCODE3(180°), LED_ERROR(180°), LED_RESULT_VALID(180°), LED_RESULT_VALID_CLEAR_N(180°), LED_START_S1(180°)) — legitimate only when pin-1/polarity demands it; the API exposes no such intent, so verify by hand before flipping [约定 §9.3 旋转只取 90° 步进 — pcb-layout-conventions.md]"
+          },
+          {
+            "type": "rotation-inconsistent",
+            "level": "INFO",
+            "message": "R@bottom group has 32 part(s) at 180°/270° (R1001(180°), R1002(180°), R1003(180°), R1004(180°), R1005(180°), R1006(180°), R1015(180°), R1016(180°) +24 more) — legitimate only when pin-1/polarity demands it; the API exposes no such intent, so verify by hand before flipping [约定 §9.3 旋转只取 90° 步进 — pcb-layout-conventions.md]"
+          },
+          {
+            "type": "silk-side-inconsistent",
+            "level": "WARN",
+            "layer": 3,
+            "message": "LED@top group (n=24): 6 designator(s) sit on a different side than the majority \"right\" — LED_MDL_RDY_S(bottom), LED_NOT_RESET_N(bottom), LED_READY_I(bottom), LED_RESULT_VALID_I(top), LED_START(bottom), LED_START_S(bottom). NOTE: `pcb silk-align --side` is a COLLISION-AVOIDANCE tool and its --side is a soft hint (#153 measured 69 parts in, only 10 moved, side distribution unchanged), so this needs `pcb silk-set` per part; re-run `pcb check` afterwards — silk-align has been observed creating fresh silk-over-pad findings [约定 §9.4 丝印——同类件位号放同一相对侧 — pcb-layout-conventions.md]"
+          },
+          {
+            "type": "silk-side-inconsistent",
+            "level": "WARN",
+            "layer": 3,
+            "message": "Q@bottom group (n=24): 9 designator(s) sit on a different side than the majority \"right\" — Q1003(bottom), Q1006(top), Q1015(bottom), Q1016(bottom), Q1017(bottom), Q1018(bottom), Q1019(bottom), Q1021(top) +1 more. NOTE: `pcb silk-align --side` is a COLLISION-AVOIDANCE tool and its --side is a soft hint (#153 measured 69 parts in, only 10 moved, side distribution unchanged), so this needs `pcb silk-set` per part; re-run `pcb check` afterwards — silk-align has been observed creating fresh silk-over-pad findings [约定 §9.4 丝印——同类件位号放同一相对侧 — pcb-layout-conventions.md]"
+          },
+          {
+            "type": "silk-side-inconsistent",
+            "level": "WARN",
+            "layer": 3,
+            "message": "R@bottom group (n=48): 25 designator(s) sit on a different side than the majority \"right\" — R1001(bottom), R1002(bottom), R1003(bottom), R1004(bottom), R1005(bottom), R1006(bottom), R1015(bottom), R1016(bottom) +17 more. NOTE: `pcb silk-align --side` is a COLLISION-AVOIDANCE tool and its --side is a soft hint (#153 measured 69 parts in, only 10 moved, side distribution unchanged), so this needs `pcb silk-set` per part; re-run `pcb check` afterwards — silk-align has been observed creating fresh silk-over-pad findings [约定 §9.4 丝印——同类件位号放同一相对侧 — pcb-layout-conventions.md]"
+          },
+          {
+            "type": "array-irregular",
+            "level": "WARN",
+            "designator": "LED_ERROR",
+            "message": "LED@top group: a 4-part run along y has an irregular step (median 310.0mil, LED_ERROR off by \u003e5mil) — a row/column must keep a constant centre pitch; `pcb align` + `pcb distribute` on the run fixes it [约定 §9.2 同类件成行对齐 + 等距 — pcb-layout-conventions.md]"
+          },
+          {
+            "type": "array-irregular",
+            "level": "WARN",
+            "designator": "LED_MDL_RDY_S",
+            "message": "LED@top group: a 7-part run along y has an irregular step (median 192.5mil, LED_MDL_RDY_S, LED_NOT_RESET_N, LED_READY_I, LED_START_S, LED_NOT_RESULT_VALID_SET off by \u003e5mil) — a row/column must keep a constant centre pitch; `pcb align` + `pcb distribute` on the run fixes it [约定 §9.2 同类件成行对齐 + 等距 — pcb-layout-conventions.md]"
+          },
+          {
+            "type": "array-irregular",
+            "level": "WARN",
+            "designator": "Q1015",
+            "message": "Q@bottom group: a 7-part run along y has an irregular step (median 232.1mil, Q1015, Q1016, Q1019, Q1023, Q1018 off by \u003e5mil) — a row/column must keep a constant centre pitch; `pcb align` + `pcb distribute` on the run fixes it [约定 §9.2 同类件成行对齐 + 等距 — pcb-layout-conventions.md]"
+          },
+          {
+            "type": "array-irregular",
+            "level": "WARN",
+            "designator": "R1007",
+            "message": "R@bottom group: a 5-part run along y has an irregular step (median 75.0mil, R1007, R1008 off by \u003e5mil) — a row/column must keep a constant centre pitch; `pcb align` + `pcb distribute` on the run fixes it [约定 §9.2 同类件成行对齐 + 等距 — pcb-layout-conventions.md]"
+          },
+          {
+            "type": "array-irregular",
+            "level": "WARN",
+            "designator": "R1011",
+            "message": "R@bottom group: a 3-part run along y has an irregular step (median 152.5mil, R1011 off by \u003e5mil) — a row/column must keep a constant centre pitch; `pcb align` + `pcb distribute` on the run fixes it [约定 §9.2 同类件成行对齐 + 等距 — pcb-layout-conventions.md]"
+          },
+          {
+            "type": "array-irregular",
+            "level": "WARN",
+            "designator": "R1026",
+            "message": "R@bottom group: a 3-part run along y has an irregular step (median 92.5mil, R1026 off by \u003e5mil) — a row/column must keep a constant centre pitch; `pcb align` + `pcb distribute` on the run fixes it [约定 §9.2 同类件成行对齐 + 等距 — pcb-layout-conventions.md]"
+          },
+          {
+            "type": "array-irregular",
+            "level": "WARN",
+            "designator": "R1020",
+            "message": "R@bottom group: a 3-part run along y has an irregular step (median 152.5mil, R1020 off by \u003e5mil) — a row/column must keep a constant centre pitch; `pcb align` + `pcb distribute` on the run fixes it [约定 §9.2 同类件成行对齐 + 等距 — pcb-layout-conventions.md]"
+          },
+          {
+            "type": "array-irregular",
+            "level": "WARN",
+            "designator": "R1017",
+            "message": "R@bottom group: a 4-part run along y has an irregular step (median 75.0mil, R1017, R1018, R1027, R1028 off by \u003e5mil) — a row/column must keep a constant centre pitch; `pcb align` + `pcb distribute` on the run fixes it [约定 §9.2 同类件成行对齐 + 等距 — pcb-layout-conventions.md]"
+          },
+          {
+            "type": "array-irregular",
+            "level": "WARN",
+            "designator": "R1046",
+            "message": "R@bottom group: a 14-part run along y has an irregular step (median 75.0mil, R1046, R1037, R1032, R1031, R1034, R1029, R1030, R1036 +6 more off by \u003e5mil) — a row/column must keep a constant centre pitch; `pcb align` + `pcb distribute` on the run fixes it [约定 §9.2 同类件成行对齐 + 等距 — pcb-layout-conventions.md]"
+          }
+        ],
+        "metrics": {
+          "arrayIrregularCount": 34,
+          "arrayMembers": 50,
+          "arrayRuns": 9,
+          "fontSizeOutliers": 0,
+          "gridEligible": 125,
+          "gridMil": 5,
+          "offGridCount": 124,
+          "onGridRatio": 0.008,
+          "rotationKinds": 2,
+          "rotationOddCount": 40,
+          "rotationOutliers": 0,
+          "rotationPopulation": 122,
+          "scoreArrayIrregular": 32,
+          "scoreOffGrid": 0.8,
+          "scoreRotationInconsistent": 90.2,
+          "scoreSilkSideInconsistent": 67.2,
+          "scoreSilkStyleInconsistent": 100,
+          "silkSideBottom": 60,
+          "silkSideLeft": 0,
+          "silkSideMajorityRatio": 0.672,
+          "silkSideResolved": 122,
+          "silkSideRight": 57,
+          "silkSideTop": 8,
+          "silkTextsStyled": 375,
+          "worstOffGridMil": 2.45
+        }
+      },
+      {
+        "id": "compact",
+        "title": "紧凑度",
+        "status": "degraded",
+        "score": 10,
+        "weight": 0.8,
+        "reason": "无 courtyard 数据：用渲染 bbox（含丝印，实测比本体大 40%+）当包络，利用率系统性偏高，拐点为待校准初值；板框只有 AABB 近似（无多边形点列），异形板的板面积偏大、利用率偏低；存在 155 处硬碰撞（重叠/短路），已单列 blocking，本维不重复扣分",
+        "contributors": [
+          {
+            "designator": "U1001",
+            "penalty": 8.38,
+            "detail": "占板面 7.9%（1005667 mil²，685×1468 mil）——板面利用率已达 91%，先考虑放大板框或换小封装"
+          },
+          {
+            "designator": "U1002",
+            "penalty": 8.38,
+            "detail": "占板面 7.9%（1005667 mil²，685×1468 mil）——板面利用率已达 91%，先考虑放大板框或换小封装"
+          },
+          {
+            "designator": "J20001",
+            "penalty": 5.51,
+            "detail": "占板面 5.2%（661447 mil²，205×3227 mil）——板面利用率已达 91%，先考虑放大板框或换小封装"
+          },
+          {
+            "designator": "U1003",
+            "penalty": 3.4,
+            "detail": "占板面 3.2%（408138 mil²，405×1007 mil）——板面利用率已达 91%，先考虑放大板框或换小封装"
+          },
+          {
+            "designator": "U1004",
+            "penalty": 3.3,
+            "detail": "占板面 3.1%（396733 mil²，385×1032 mil）——板面利用率已达 91%，先考虑放大板框或换小封装"
+          },
+          {
+            "designator": "U1005",
+            "penalty": 3.3,
+            "detail": "占板面 3.1%（396733 mil²，385×1032 mil）——板面利用率已达 91%，先考虑放大板框或换小封装"
+          },
+          {
+            "designator": "U1008",
+            "penalty": 3.3,
+            "detail": "占板面 3.1%（396513 mil²，372×1066 mil）——板面利用率已达 91%，先考虑放大板框或换小封装"
+          },
+          {
+            "designator": "U1009",
+            "penalty": 3.3,
+            "detail": "占板面 3.1%（396513 mil²，372×1066 mil）——板面利用率已达 91%，先考虑放大板框或换小封装"
+          }
+        ],
+        "findings": [
+          {
+            "type": "board-overcrowded",
+            "level": "WARN",
+            "message": "板面利用率 91%（渲染 bbox 口径，含丝印偏大）——超过 60% 后布线通道紧张，建议放大板框或改用更小封装 [规范 §3 布局原则 — pcb-design-rules.md]"
+          }
+        ],
+        "metrics": {
+          "boardAreaMil2": 12781779.22,
+          "compAreaMil2": 12230805.2,
+          "componentsUnknownSide": 0,
+          "componentsWithoutBBox": 0,
+          "hardCollisions": 155,
+          "medianNeighborGapMil": 0.4,
+          "utilization": 0.91,
+          "utilizationBottom": 0.04,
+          "utilizationTop": 0.91
+        }
+      },
+      {
+        "id": "rf",
+        "title": "射频",
+        "status": "skipped",
+        "score": 0,
+        "weight": 1,
+        "reason": "no antenna/RF part on the board (device keywords WROOM/WROVER/ANTENNA/2450AT/ANT-SMD or an ANT* designator)"
+      },
+      {
+        "id": "routable",
+        "title": "可布性",
+        "status": "degraded",
+        "score": 31.5,
+        "weight": 1.5,
+        "reason": "board is already routed (1938 track segment(s)) — ratsnest crossings overstate difficulty on a finished board; treat this dimension as relative, not absolute; contributors truncated to the worst 12 (86 more not shown)",
+        "contributors": [
+          {
+            "designator": "J20001",
+            "penalty": 6.59,
+            "detail": "靠近 833 处跨网飞线交叉（如 $1N2171↔ERROR_CODE0 @(1587,-1971)）；离所属信号网重心共 32063mil（最远 RESET_N 2287mil）"
+          },
+          {
+            "designator": "U1001",
+            "penalty": 4.56,
+            "detail": "靠近 583 处跨网飞线交叉（如 $1N2164↔/B01_S01_SUPERVISOR/MC5 @(1599,-2337)）；离所属信号网重心共 20944mil（最远 /B01_S01_SUPERVISOR/START_S 1578mil）"
+          },
+          {
+            "designator": "U1002",
+            "penalty": 4.23,
+            "detail": "靠近 532 处跨网飞线交叉（如 /B01_S01_SUPERVISOR/ERRCODE2↔/B01_S01_SUPERVISOR/MDL_RDY_S @(1699,-1003)）；离所属信号网重心共 21180mil（最远 /B01_S01_SUPERVISOR/START_S 1564mil）"
+          },
+          {
+            "designator": "U1003",
+            "penalty": 3.79,
+            "detail": "靠近 534 处跨网飞线交叉（如 $1N2164↔/B01_S01_SUPERVISOR/MC4 @(1612,-2246)）；离所属信号网重心共 6334mil（最远 RESET_N 863mil）"
+          },
+          {
+            "designator": "U1005",
+            "penalty": 3.76,
+            "detail": "靠近 503 处跨网飞线交叉（如 $1N2164↔/B01_S01_SUPERVISOR/MCR10 @(1612,-2243)）；离所属信号网重心共 12243mil（最远 /B01_S01_SUPERVISOR/MCR9 1074mil）"
+          },
+          {
+            "designator": "U1009",
+            "penalty": 3.04,
+            "detail": "靠近 385 处跨网飞线交叉（如 $1N2164↔/B01_S01_SUPERVISOR/BUSY_I @(1591,-2393)）；离所属信号网重心共 14667mil（最远 /B01_S01_SUPERVISOR/ERRCODE3 1362mil）"
+          },
+          {
+            "designator": "U1004",
+            "penalty": 2.64,
+            "detail": "靠近 346 处跨网飞线交叉（如 $1N2164↔/B01_S01_SUPERVISOR/BUSY_I @(1591,-2393)）；离所属信号网重心共 10042mil（最远 /B01_S01_SUPERVISOR/RESULT_VALID_SET 1682mil）"
+          },
+          {
+            "designator": "U1016",
+            "penalty": 1.97,
+            "detail": "靠近 249 处跨网飞线交叉（如 $1N2171↔/B01_S01_SUPERVISOR/RESULT_VALID_SET @(1585,-1935)）；离所属信号网重心共 9727mil（最远 /B01_S01_SUPERVISOR/TIMEOUT_I 1486mil）"
+          },
+          {
+            "designator": "U1024",
+            "penalty": 1.95,
+            "detail": "靠近 253 处跨网飞线交叉（如 $1N2157↔/B01_S01_SUPERVISOR/TC4 @(2567,-1420)）；离所属信号网重心共 8126mil（最远 /B01_S01_SUPERVISOR/MATCH0 1492mil）"
+          },
+          {
+            "designator": "U1021",
+            "penalty": 1.93,
+            "detail": "靠近 263 处跨网飞线交叉（如 $1N2150↔CLK @(2988,-2142)）；离所属信号网重心共 5182mil（最远 /B01_S01_SUPERVISOR/NOT_TIMEOUT_CLR 986mil）"
+          },
+          {
+            "designator": "U1022",
+            "penalty": 1.75,
+            "detail": "靠近 214 处跨网飞线交叉（如 $1N2161↔/B01_S01_SUPERVISOR/TC_CARRY3 @(2713,-1363)）；离所属信号网重心共 10198mil（最远 CLK 1497mil）"
+          },
+          {
+            "designator": "U1023",
+            "penalty": 1.71,
+            "detail": "靠近 227 处跨网飞线交叉（如 $1N2161↔/B01_S01_SUPERVISOR/NOT_TIMEOUT_CLR @(2681,-1341)）；离所属信号网重心共 5938mil（最远 CLK 1008mil）"
+          }
+        ],
+        "findings": [
+          {
+            "type": "ratline-crossing",
+            "level": "WARN",
+            "nets": [
+              "CLK",
+              "RESET_N"
+            ],
+            "message": "CLK ↔ RESET_N ratlines cross 7× — each crossing costs a via or a detour to route",
+            "at": {
+              "x": 2916.86,
+              "y": -2137.26
+            }
+          },
+          {
+            "type": "ratline-crossing",
+            "level": "WARN",
+            "nets": [
+              "/B01_S01_SUPERVISOR/ST2",
+              "CLK"
+            ],
+            "message": "/B01_S01_SUPERVISOR/ST2 ↔ CLK ratlines cross 6× — each crossing costs a via or a detour to route",
+            "at": {
+              "x": 957.1,
+              "y": -776.2
+            }
+          },
+          {
+            "type": "ratline-crossing",
+            "level": "WARN",
+            "nets": [
+              "CLK",
+              "START"
+            ],
+            "message": "CLK ↔ START ratlines cross 6× — each crossing costs a via or a detour to route",
+            "at": {
+              "x": 1996.72,
+              "y": -1269.91
+            }
+          },
+          {
+            "type": "ratline-crossing",
+            "level": "WARN",
+            "nets": [
+              "/B01_S01_SUPERVISOR/IMG_RDY_S",
+              "CLK"
+            ],
+            "message": "/B01_S01_SUPERVISOR/IMG_RDY_S ↔ CLK ratlines cross 5× — each crossing costs a via or a detour to route",
+            "at": {
+              "x": 1492.88,
+              "y": -1092.62
+            }
+          },
+          {
+            "type": "ratline-crossing",
+            "level": "WARN",
+            "nets": [
+              "/B01_S01_SUPERVISOR/ST2",
+              "/B01_S01_SUPERVISOR/ST4"
+            ],
+            "message": "/B01_S01_SUPERVISOR/ST2 ↔ /B01_S01_SUPERVISOR/ST4 ratlines cross 5× — each crossing costs a via or a detour to route",
+            "at": {
+              "x": 1355.84,
+              "y": -1154.75
+            }
+          },
+          {
+            "type": "ratline-crossing",
+            "level": "WARN",
+            "nets": [
+              "/B01_S01_SUPERVISOR/MDL_RDY_S",
+              "CLK"
+            ],
+            "message": "/B01_S01_SUPERVISOR/MDL_RDY_S ↔ CLK ratlines cross 4× — each crossing costs a via or a detour to route",
+            "at": {
+              "x": 2895.13,
+              "y": -1399.31
+            }
+          },
+          {
+            "type": "ratline-crossing",
+            "level": "WARN",
+            "nets": [
+              "/B01_S01_SUPERVISOR/NOT_TIMEOUT_CLR",
+              "RESET_N"
+            ],
+            "message": "/B01_S01_SUPERVISOR/NOT_TIMEOUT_CLR ↔ RESET_N ratlines cross 4× — each crossing costs a via or a detour to route",
+            "at": {
+              "x": 2961.5,
+              "y": -353.7
+            }
+          },
+          {
+            "type": "ratline-crossing",
+            "level": "WARN",
+            "nets": [
+              "/B01_S01_SUPERVISOR/ST0",
+              "CLK"
+            ],
+            "message": "/B01_S01_SUPERVISOR/ST0 ↔ CLK ratlines cross 4× — each crossing costs a via or a detour to route",
+            "at": {
+              "x": 1438.47,
+              "y": -1881.82
+            }
+          },
+          {
+            "type": "ratline-crossing",
+            "level": "WARN",
+            "nets": [
+              "/B01_S01_SUPERVISOR/ST1",
+              "CLK"
+            ],
+            "message": "/B01_S01_SUPERVISOR/ST1 ↔ CLK ratlines cross 4× — each crossing costs a via or a detour to route",
+            "at": {
+              "x": 957.1,
+              "y": -590.56
+            }
+          },
+          {
+            "type": "ratline-crossing",
+            "level": "WARN",
+            "nets": [
+              "/B01_S01_SUPERVISOR/ST2",
+              "/B01_S01_SUPERVISOR/ST3"
+            ],
+            "message": "/B01_S01_SUPERVISOR/ST2 ↔ /B01_S01_SUPERVISOR/ST3 ratlines cross 4× — each crossing costs a via or a detour to route",
+            "at": {
+              "x": 1664.59,
+              "y": -349.88
+            }
+          },
+          {
+            "type": "ratsnest-sprawl",
+            "level": "WARN",
+            "message": "ratsnest averages 25% of the board span per signal net (15% is tidy) — related parts are not grouped"
+          }
+        ],
+        "metrics": {
+          "crossPenalty": 60,
+          "crossPerNet": 11.19,
+          "crossings": 2226,
+          "ratsnestLenMil": 249902.43,
+          "ratsnestPenalty": 8.53,
+          "ratsnestPerNetSpan": 0.25,
+          "referenceSpanMil": 5105.46,
+          "signalNets": 199
+        }
+      },
+      {
+        "id": "clearance",
+        "title": "装配间距",
+        "status": "degraded",
+        "score": 100,
+        "weight": 1.5,
+        "reason": "hand-solder iron-access corridor NOT checked (needs a hand-solder assembly profile) — this score covers pairwise spacing only; gap threshold 6.0mil is below the 7.9mil SMD-to-SMD assembly minimum — only near-touching pairs were caught; pass --min-gap or set a hand-solder profile [规范 §3.4 元件间距 — pcb-design-rules.md]",
+        "metrics": {
+          "accessBlocked": 0,
+          "accessMil": 0,
+          "accessPenalty": 0,
+          "minGapMil": 5.98,
+          "tightPairs": 0,
+          "tightPenalty": 0,
+          "worstGapMil": 0
+        }
+      }
+    ],
+    "dimensionScores": {
+      "clearance": 100,
+      "compact": 10,
+      "edge-io": 100,
+      "partition": 40,
+      "routable": 31.5,
+      "tidy": 51
+    },
+    "componentCount": 125,
+    "scoredDims": 6,
+    "skippedDims": 3,
+    "partial": [
+      "board outline is an AABB approximation (connector reported outline format unexpected-start:R) — edge distances on a non-rectangular board are approximate"
+    ],
+    "summary": "155 blocking issue(s); overall 59.5/100 over 6 dimension(s), 3 skipped (not scored — see reasons)"
+  }
+}

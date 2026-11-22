@@ -1,0 +1,7 @@
+CMD: easyeda pcb autoroute --project 74CNN-BRD --doc 564310954c577de3 --timeout 10m --optimize completion --layers 1,2,15,16,17,18 --ignore-net GND --ignore-net +5V --ignore-net +VLED --net /B01_S01_SUPERVISOR/TC4 --net /B01_S01_SUPERVISOR/TC_CARRY1 --net /B01_S01_SUPERVISOR/TC11
+
+official auto-route (existing copper kept): map[cornerStyle:45 ignoreNets:[GND +5V +VLED] layers:[1 2 15 16 17 18] nets:[/B01_S01_SUPERVISOR/TC4 /B01_S01_SUPERVISOR/TC_CARRY1 /B01_S01_SUPERVISOR/TC11] optimization:completion] — may take minutes
+⚠ connector looks DEGRADED under load (recent EFFECT failure rate 20%, 1 consecutive failures) — this write may have LANDED despite the failure (假失败定律): verify with a light read before resending, and do NOT blind-retry. Worst road(s): pcb.route.auto
+pcb.route.auto failed: autoRouting changed nothing (router report: undefined).
+
+EXIT=1
