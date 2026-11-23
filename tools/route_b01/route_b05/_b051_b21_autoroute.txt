@@ -1,0 +1,92 @@
+{
+  "after": {
+    "arcs": 0,
+    "tracks": 1224,
+    "vias": 78
+  },
+  "before": {
+    "arcs": 0,
+    "tracks": 1220,
+    "vias": 80
+  },
+  "created": {
+    "arcs": 0,
+    "tracks": 27,
+    "vias": 2
+  },
+  "lockedBefore": 0,
+  "lockedLost": [],
+  "props": {
+    "RoutingNets": [
+      "$4N122",
+      "$2N977",
+      "$2N983",
+      "$2N1001",
+      "$2N1007",
+      "$2N1013"
+    ],
+    "cornerStyle": 0,
+    "existingPrimitiveMode": "keep",
+    "ignoreNets": [
+      "GND",
+      "+5V",
+      "+VLED"
+    ],
+    "layers": [
+      1,
+      2,
+      15,
+      16,
+      17,
+      18
+    ],
+    "optimization": 1
+  },
+  "removedPrimitiveIds": [
+    "9af79cc55a1a51ca",
+    "6c2501554da3165f",
+    "53b20c87bef8407d",
+    "5297210689d2dfe8",
+    "e41ac2848ee0c33b",
+    "c273313858aba907",
+    "0f9f9f6250d25aa8",
+    "09609326e1e82bf0",
+    "16c453e650130625",
+    "21b04ce1ae421c27",
+    "4f15f13e37d694b8",
+    "a46e2e5b496d1054",
+    "164a2e6293a69bcc",
+    "1d9463dca3f0ad5c",
+    "434f2d780ee33ea1",
+    "bc0b2c4710a4a16a",
+    "9639a0d580d73c1f",
+    "388ba7b68181c004",
+    "400d2967f6f26be3",
+    "4dcb9707cc3a1123",
+    "9bca2eae97c4a9e1",
+    "5d1690d6f302bc80",
+    "2716694d2b558098",
+    "2cf6d8dbb6b93850",
+    "777c36d5317e94e6",
+    "bd747594b46ffe99",
+    "3915c2b1a2388344"
+  ],
+  "router": {
+    "duration": 682624,
+    "failedNets": [
+      "$2N899",
+      "$2N905",
+      "$2N911",
+      "$2N947",
+      "$2N953",
+      "$2N965"
+    ],
+    "success": true,
+    "successNetsCount": 6,
+    "totalNetsCount": 6
+  }
+}
+official auto-route (existing copper kept): map[cornerStyle:45 ignoreNets:[GND +5V +VLED] layers:[1 2 15 16 17 18] nets:[$4N122 $2N977 $2N983 $2N1001 $2N1007 $2N1013] optimization:completion] — may take minutes
+router: success=true nets 6/6 routed, failed=[$2N899 $2N905 $2N911 $2N947 $2N953 $2N965], 682624ms
+created: map[arcs:0 tracks:27 vias:2]; removed: [9af79cc55a1a51ca 6c2501554da3165f 53b20c87bef8407d 5297210689d2dfe8 e41ac2848ee0c33b c273313858aba907 0f9f9f6250d25aa8 09609326e1e82bf0 16c453e650130625 21b04ce1ae421c27 4f15f13e37d694b8 a46e2e5b496d1054 164a2e6293a69bcc 1d9463dca3f0ad5c 434f2d780ee33ea1 bc0b2c4710a4a16a 9639a0d580d73c1f 388ba7b68181c004 400d2967f6f26be3 4dcb9707cc3a1123 9bca2eae97c4a9e1 5d1690d6f302bc80 2716694d2b558098 2cf6d8dbb6b93850 777c36d5317e94e6 bd747594b46ffe99 3915c2b1a2388344]
+next: pcb save → doc reload → pcb drc / pcb check (routing results read before a reload may be stale)

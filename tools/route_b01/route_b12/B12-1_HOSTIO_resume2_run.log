@@ -1,0 +1,29 @@
+start window=0873864c-2ef0-46af-ad1d-6b153c0f476b (fixed=19c8db19-dcc5-464d-9543-434a51e36e2d)
+NOTE: window differs from fixed baseline (after recovery)
+RESUME MODE: skip init/stack, continue route from batch 9
+BATCH 12 autoroute rc=0 timeout=False success=None failed=None secs=39.5
+BATCH 12 DRC clearance=0 connection=227 GATE_OK elapsed=56.9s total=56.9s
+BATCH 13 autoroute rc=0 timeout=False success=None failed=None secs=24.1
+BATCH 13 DRC clearance=0 connection=214 GATE_OK elapsed=41.2s total=110.0s
+BATCH 14 autoroute rc=0 timeout=False success=None failed=None secs=12.1
+BATCH 14 DRC clearance=0 connection=201 GATE_OK elapsed=21.3s total=143.4s
+BATCH 15 autoroute rc=0 timeout=False success=None failed=None secs=118.1
+BATCH 15 DRC clearance=0 connection=183 GATE_OK elapsed=144.5s total=299.9s
+BATCH 16 autoroute rc=1 timeout=False success=None failed=None secs=179.8
+BATCH 16 DRC clearance=0 connection=183 GATE_OK elapsed=200.0s total=511.8s
+BATCH 17 autoroute rc=0 timeout=False success=None failed=None secs=74.3
+  FIX-CLEARANCE attempt=1 bad=['MEM_SEL3'] targets=['MEM_SEL3']
+BATCH 17 DRC clearance=0 connection=164 GATE_OK elapsed=122.1s total=646.0s
+BATCH 18 autoroute rc=0 timeout=False success=None failed=None secs=96.1
+BATCH 18 DRC clearance=0 connection=150 GATE_OK elapsed=110.8s total=768.8s
+ROUTE DONE board=B12-1_HOSTIO elapsed=780.8s
+
+STAGE route DONE
+RETRY ROUND 0 budget=120s signal nets left=8 pts=31 clearance=0 totalConn=150
+  SKIP /B12_S10_TOP_IO/H_MEM_SEL4 (excluded hard net)
+  LOAD_EN: 4->0 pts clr=25 totalConn=146 42.2s
+   clearance introduced -> rip-up + single-net reroute
+   after fix clearance=25 totalConn=146
+retry clearance unresolved on net LOAD_EN
+
+STAGE retry FAILED rc=1

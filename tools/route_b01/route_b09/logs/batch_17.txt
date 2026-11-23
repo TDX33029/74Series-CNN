@@ -1,0 +1,61 @@
+CMD: ["easyeda", "pcb", "autoroute", "--project", "74CNN-BRD", "--doc", "dc4f2f8110611757", "--window", "df24e3d9-5469-4660-b86a-87d218947270", "--timeout", "10m", "--optimize", "completion", "--layers", "1,2,15,16,17,18", "--net", "/B09_S09_FC2/FC_MX2_15", "--net", "/B09_S09_FC2/FC_MX2_8", "--net", "/B09_S09_FC2/FC_MX2_9", "--net", "/B09_S09_FC2/FC_N400A_10", "--net", "/B09_S09_FC2/FC_N400A_11", "--net", "/B09_S09_FC2/FC_N400A_12", "--ignore-net", "GND", "--ignore-net", "+5V", "--ignore-net", "+VLED"]
+NETS: ["/B09_S09_FC2/FC_MX2_15", "/B09_S09_FC2/FC_MX2_8", "/B09_S09_FC2/FC_MX2_9", "/B09_S09_FC2/FC_N400A_10", "/B09_S09_FC2/FC_N400A_11", "/B09_S09_FC2/FC_N400A_12"]
+EXIT=0 TIMED_OUT=False
+
+official auto-route (existing copper kept): map[cornerStyle:45 ignoreNets:[GND +5V +VLED] layers:[1 2 15 16 17 18] nets:[/B09_S09_FC2/FC_MX2_15 /B09_S09_FC2/FC_MX2_8 /B09_S09_FC2/FC_MX2_9 /B09_S09_FC2/FC_N400A_10 /B09_S09_FC2/FC_N400A_11 /B09_S09_FC2/FC_N400A_12] optimization:completion] — may take minutes
+{
+  "after": {
+    "arcs": 0,
+    "tracks": 882,
+    "vias": 31
+  },
+  "before": {
+    "arcs": 0,
+    "tracks": 829,
+    "vias": 28
+  },
+  "created": {
+    "arcs": 0,
+    "tracks": 53,
+    "vias": 3
+  },
+  "lockedBefore": 0,
+  "lockedLost": [],
+  "props": {
+    "RoutingNets": [
+      "/B09_S09_FC2/FC_MX2_15",
+      "/B09_S09_FC2/FC_MX2_8",
+      "/B09_S09_FC2/FC_MX2_9",
+      "/B09_S09_FC2/FC_N400A_10",
+      "/B09_S09_FC2/FC_N400A_11",
+      "/B09_S09_FC2/FC_N400A_12"
+    ],
+    "cornerStyle": 0,
+    "existingPrimitiveMode": "keep",
+    "ignoreNets": [
+      "GND",
+      "+5V",
+      "+VLED"
+    ],
+    "layers": [
+      1,
+      2,
+      15,
+      16,
+      17,
+      18
+    ],
+    "optimization": 1
+  },
+  "removedPrimitiveIds": [],
+  "router": {
+    "duration": 22700,
+    "failedNets": [],
+    "success": true,
+    "successNetsCount": 6,
+    "totalNetsCount": 6
+  }
+}
+router: success=true nets 6/6 routed, failed=[], 22700ms
+created: map[arcs:0 tracks:53 vias:3]; removed: []
+next: pcb save → doc reload → pcb drc / pcb check (routing results read before a reload may be stale)

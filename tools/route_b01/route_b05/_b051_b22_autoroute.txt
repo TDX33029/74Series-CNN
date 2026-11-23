@@ -1,0 +1,57 @@
+{
+  "after": {
+    "arcs": 0,
+    "tracks": 1280,
+    "vias": 84
+  },
+  "before": {
+    "arcs": 0,
+    "tracks": 1224,
+    "vias": 78
+  },
+  "created": {
+    "arcs": 0,
+    "tracks": 56,
+    "vias": 6
+  },
+  "lockedBefore": 0,
+  "lockedLost": [],
+  "props": {
+    "RoutingNets": [
+      "$2N1025",
+      "$2N1031",
+      "$2N1043",
+      "$2N1055",
+      "/B05_S05_POOL1/C1",
+      "/B05_S05_POOL1/OX_EN"
+    ],
+    "cornerStyle": 0,
+    "existingPrimitiveMode": "keep",
+    "ignoreNets": [
+      "GND",
+      "+5V",
+      "+VLED"
+    ],
+    "layers": [
+      1,
+      2,
+      15,
+      16,
+      17,
+      18
+    ],
+    "optimization": 1
+  },
+  "removedPrimitiveIds": [],
+  "router": {
+    "duration": 52017,
+    "failedNets": [],
+    "success": true,
+    "successNetsCount": 6,
+    "totalNetsCount": 6
+  }
+}
+official auto-route (existing copper kept): map[cornerStyle:45 ignoreNets:[GND +5V +VLED] layers:[1 2 15 16 17 18] nets:[$2N1025 $2N1031 $2N1043 $2N1055 /B05_S05_POOL1/C1 /B05_S05_POOL1/OX_EN] optimization:completion] — may take minutes
+router: success=true nets 6/6 routed, failed=[], 52017ms
+created: map[arcs:0 tracks:56 vias:6]; removed: []
+next: pcb save → doc reload → pcb drc / pcb check (routing results read before a reload may be stale)

@@ -1,0 +1,57 @@
+{
+  "after": {
+    "arcs": 0,
+    "tracks": 768,
+    "vias": 59
+  },
+  "before": {
+    "arcs": 0,
+    "tracks": 747,
+    "vias": 56
+  },
+  "created": {
+    "arcs": 0,
+    "tracks": 21,
+    "vias": 3
+  },
+  "lockedBefore": 0,
+  "lockedLost": [],
+  "props": {
+    "RoutingNets": [
+      "$5N2637",
+      "$5N2643",
+      "$5N2644",
+      "$5N2650",
+      "$5N2651",
+      "$5N2671"
+    ],
+    "cornerStyle": 0,
+    "existingPrimitiveMode": "keep",
+    "ignoreNets": [
+      "GND",
+      "+5V",
+      "+VLED"
+    ],
+    "layers": [
+      1,
+      2,
+      15,
+      16,
+      17,
+      18
+    ],
+    "optimization": 1
+  },
+  "removedPrimitiveIds": [],
+  "router": {
+    "duration": 3477,
+    "failedNets": [],
+    "success": true,
+    "successNetsCount": 6,
+    "totalNetsCount": 6
+  }
+}
+official auto-route (existing copper kept): map[cornerStyle:45 ignoreNets:[GND +5V +VLED] layers:[1 2 15 16 17 18] nets:[$5N2637 $5N2643 $5N2644 $5N2650 $5N2651 $5N2671] optimization:completion] — may take minutes
+router: success=true nets 6/6 routed, failed=[], 3477ms
+created: map[arcs:0 tracks:21 vias:3]; removed: []
+next: pcb save → doc reload → pcb drc / pcb check (routing results read before a reload may be stale)

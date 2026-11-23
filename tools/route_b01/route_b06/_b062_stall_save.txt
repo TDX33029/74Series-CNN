@@ -1,0 +1,12 @@
+{
+  "id": "req_30523",
+  "type": "response",
+  "version": "v1",
+  "createdAt": "2026-11-23T12:34:14.0873918Z",
+  "ok": false,
+  "error": {
+    "code": "CONNECTOR_QUEUE_BLOCKED",
+    "message": "the connector's action queue is blocked by pcb.route.auto (req_30520) for 5s — this action was NOT sent; do NOT re-issue the write (the wedged handler is still running and its effect may land later)",
+    "detail": "proof: a light QUEUED read (project.current, normally ~3ms) has been unanswered for 5.3s, while a recent BYPASS read document.current succeeded. Queued reads remain stalled after pcb.route.auto (req_30520). Next step: wait — the daemon re-checks by itself and this refusal stops the moment the queue drains. If it never drains, bring the EasyEDA window to the FOREGROUND (background windows are where handlers wedge) and restart EasyEDA; then verify what actually landed with a read before re-issuing anything."
+  }
+}

@@ -1,0 +1,61 @@
+NETS: ["/B04_S07_CONV1/C1_OC25_2", "/B04_S07_CONV1/C1_OC25_3", "/B04_S07_CONV1/C1_OC25_4", "/B04_S07_CONV1/C1_OC25_5", "/B04_S07_CONV1/C1_OC25_6", "/B04_S07_CONV1/C1_OC25_7"]
+RC=0 TIMEOUT=False SUCCESS=None FAILED=None
+
+official auto-route (existing copper kept): map[cornerStyle:45 ignoreNets:[GND +5V +VLED] layers:[1 2 15 16 17 18] nets:[/B04_S07_CONV1/C1_OC25_2 /B04_S07_CONV1/C1_OC25_3 /B04_S07_CONV1/C1_OC25_4 /B04_S07_CONV1/C1_OC25_5 /B04_S07_CONV1/C1_OC25_6 /B04_S07_CONV1/C1_OC25_7] optimization:completion] — may take minutes
+{
+  "after": {
+    "arcs": 0,
+    "tracks": 831,
+    "vias": 14
+  },
+  "before": {
+    "arcs": 0,
+    "tracks": 752,
+    "vias": 14
+  },
+  "created": {
+    "arcs": 0,
+    "tracks": 79,
+    "vias": 0
+  },
+  "lockedBefore": 0,
+  "lockedLost": [],
+  "props": {
+    "RoutingNets": [
+      "/B04_S07_CONV1/C1_OC25_2",
+      "/B04_S07_CONV1/C1_OC25_3",
+      "/B04_S07_CONV1/C1_OC25_4",
+      "/B04_S07_CONV1/C1_OC25_5",
+      "/B04_S07_CONV1/C1_OC25_6",
+      "/B04_S07_CONV1/C1_OC25_7"
+    ],
+    "cornerStyle": 0,
+    "existingPrimitiveMode": "keep",
+    "ignoreNets": [
+      "GND",
+      "+5V",
+      "+VLED"
+    ],
+    "layers": [
+      1,
+      2,
+      15,
+      16,
+      17,
+      18
+    ],
+    "optimization": 1
+  },
+  "removedPrimitiveIds": [],
+  "router": {
+    "duration": 48110,
+    "failedNets": [],
+    "success": true,
+    "successNetsCount": 6,
+    "totalNetsCount": 6
+  }
+}
+router: success=true nets 6/6 routed, failed=[], 48110ms
+created: map[arcs:0 tracks:79 vias:0]; removed: []
+next: pcb save → doc reload → pcb drc / pcb check (routing results read before a reload may be stale)
+

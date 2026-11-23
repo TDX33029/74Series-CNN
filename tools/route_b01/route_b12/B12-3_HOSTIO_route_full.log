@@ -1,0 +1,58 @@
+start window=19c8db19-dcc5-464d-9543-434a51e36e2d (fixed=19c8db19-dcc5-464d-9543-434a51e36e2d)
+WARN doc.open rc=0 to=False out=✓ opened pcb "PCB102" (19fcdf94ef2e226b)
+
+INIT B12-3_HOSTIO: layers=2 comps=101 inside=101 lines=0 vias=0 pours=0 signal_nets=94 signal_pts=227 clearance=0
+INIT validation: PASS
+
+STAGE init DONE
+WARN doc.open rc=0 to=False out=✓ opened pcb "PCB102" (19fcdf94ef2e226b)
+
+STACK set rc=0 ok=True
+STACK after save+reload copperLayerCount=6 layers=[{"color": "#ff0000", "id": 1, "inactiveColor": "#7f0000", "inactiveTransparency": 50, "layerStatus": 1, "locked": false, "name": "Top Layer", "transparency": 0, "type": "SIGNAL"}, {"color": "#0000ff", "id": 2, "inactiveColor": "#00007f", "inactiveTransparency": 50, "layerStatus": 1, "locked": false, "name": "Bottom Layer", "transparency": 0, "type": "SIGNAL"}, {"color": "#ffcc00", "id": 3, "inact
+
+STAGE stack DONE
+BATCH 00 autoroute rc=0 timeout=False success=None failed=None secs=2.4
+BATCH 00 DRC clearance=0 connection=308 GATE_OK elapsed=24.4s total=24.4s
+BATCH 01 autoroute rc=0 timeout=False success=None failed=None secs=2.0
+BATCH 01 DRC clearance=0 connection=296 GATE_OK elapsed=20.6s total=57.0s
+BATCH 02 autoroute rc=0 timeout=False success=None failed=None secs=2.0
+BATCH 02 DRC clearance=0 connection=284 GATE_OK elapsed=21.4s total=90.4s
+BATCH 03 autoroute rc=0 timeout=False success=None failed=None secs=2.4
+BATCH 03 DRC clearance=0 connection=272 GATE_OK elapsed=23.2s total=125.6s
+BATCH 04 autoroute rc=0 timeout=False success=None failed=None secs=1.9
+BATCH 04 DRC clearance=0 connection=260 GATE_OK elapsed=17.3s total=154.9s
+BATCH 05 autoroute rc=0 timeout=False success=None failed=None secs=1.9
+BATCH 05 DRC clearance=0 connection=248 GATE_OK elapsed=16.6s total=183.5s
+BATCH 06 autoroute rc=0 timeout=False success=None failed=None secs=1.8
+BATCH 06 DRC clearance=0 connection=236 GATE_OK elapsed=20.1s total=215.7s
+BATCH 07 autoroute rc=0 timeout=False success=None failed=None secs=2.0
+BATCH 07 DRC clearance=0 connection=224 GATE_OK elapsed=23.6s total=251.3s
+BATCH 08 autoroute rc=0 timeout=False success=None failed=None secs=1.9
+BATCH 08 DRC clearance=0 connection=212 GATE_OK elapsed=24.5s total=287.8s
+BATCH 09 autoroute rc=0 timeout=False success=None failed=None secs=1.7
+BATCH 09 DRC clearance=0 connection=200 GATE_OK elapsed=15.7s total=315.5s
+BATCH 10 autoroute rc=0 timeout=False success=None failed=None secs=37.5
+BATCH 10 DRC clearance=0 connection=178 GATE_OK elapsed=55.8s total=383.3s
+BATCH 11 autoroute rc=0 timeout=False success=None failed=None secs=48.8
+BATCH 11 DRC clearance=0 connection=159 GATE_OK elapsed=64.6s total=459.9s
+BATCH 12 autoroute rc=0 timeout=False success=None failed=None secs=45.1
+BATCH 12 DRC clearance=0 connection=138 GATE_OK elapsed=59.3s total=531.2s
+BATCH 13 autoroute rc=0 timeout=False success=None failed=None secs=98.1
+BATCH 13 DRC clearance=0 connection=120 GATE_OK elapsed=113.2s total=656.4s
+BATCH 14 autoroute rc=0 timeout=False success=None failed=None secs=120.0
+BATCH 14 DRC clearance=0 connection=102 GATE_OK elapsed=136.6s total=805.0s
+BATCH 15 autoroute rc=0 timeout=False success=None failed=None secs=34.9
+BATCH 15 DRC clearance=0 connection=93 GATE_OK elapsed=49.4s total=866.4s
+ROUTE DONE board=B12-3_HOSTIO elapsed=878.4s
+
+STAGE route DONE
+RETRY ROUND 0 budget=120s signal nets left=0 pts=0 clearance=0 totalConn=93
+RETRY DONE board=B12-3_HOSTIO left=0 elapsed=5.3s
+
+STAGE retry DONE
+WARN doc.open rc=0 to=False out=✓ opened pcb "PCB102" (19fcdf94ef2e226b)
+
+FINAL B12-3_HOSTIO: clearance=0 signal_pts=0 signal_nets=0 lines=664 vias=53 pours=0 comp_diff=0 outline_same=True saved=True
+
+STAGE final DONE
+WINDOW2 DRC rc=1 bytes=180208 elapsed=955.9s

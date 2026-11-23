@@ -1,0 +1,61 @@
+CMD: ["easyeda", "pcb", "autoroute", "--project", "74CNN-BRD", "--doc", "dc4f2f8110611757", "--window", "645f551c-89fb-4c50-a293-6e6a07d66080", "--timeout", "10m", "--optimize", "completion", "--layers", "1,2,15,16,17,18", "--net", "$3N353", "--net", "$3N354", "--net", "$3N393", "--net", "$3N395", "--net", "$3N396", "--net", "$3N702", "--ignore-net", "GND", "--ignore-net", "+5V", "--ignore-net", "+VLED"]
+NETS: ["$3N353", "$3N354", "$3N393", "$3N395", "$3N396", "$3N702"]
+EXIT=0 TIMED_OUT=False
+
+official auto-route (existing copper kept): map[cornerStyle:45 ignoreNets:[GND +5V +VLED] layers:[1 2 15 16 17 18] nets:[$3N353 $3N354 $3N393 $3N395 $3N396 $3N702] optimization:completion] — may take minutes
+{
+  "after": {
+    "arcs": 0,
+    "tracks": 569,
+    "vias": 25
+  },
+  "before": {
+    "arcs": 0,
+    "tracks": 553,
+    "vias": 25
+  },
+  "created": {
+    "arcs": 0,
+    "tracks": 16,
+    "vias": 0
+  },
+  "lockedBefore": 0,
+  "lockedLost": [],
+  "props": {
+    "RoutingNets": [
+      "$3N353",
+      "$3N354",
+      "$3N393",
+      "$3N395",
+      "$3N396",
+      "$3N702"
+    ],
+    "cornerStyle": 0,
+    "existingPrimitiveMode": "keep",
+    "ignoreNets": [
+      "GND",
+      "+5V",
+      "+VLED"
+    ],
+    "layers": [
+      1,
+      2,
+      15,
+      16,
+      17,
+      18
+    ],
+    "optimization": 1
+  },
+  "removedPrimitiveIds": [],
+  "router": {
+    "duration": 1323,
+    "failedNets": [],
+    "success": true,
+    "successNetsCount": 6,
+    "totalNetsCount": 6
+  }
+}
+router: success=true nets 6/6 routed, failed=[], 1323ms
+created: map[arcs:0 tracks:16 vias:0]; removed: []
+next: pcb save → doc reload → pcb drc / pcb check (routing results read before a reload may be stale)

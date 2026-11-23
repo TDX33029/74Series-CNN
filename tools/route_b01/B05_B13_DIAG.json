@@ -1,0 +1,2179 @@
+{
+  "meta": {
+    "title": "B05-B13 剩余 31 块 PCB 现状诊断（只读）",
+    "generated_at": "2026-11-23T09:51:38",
+    "project": "74CNN-BRD",
+    "window": "bf2585e4-c303-4232-b98f-c1dfd9e293dd",
+    "windows_used": [
+      "e4db3a00-c620-44e1-b29a-5c2effb77a5d (前 9 板)",
+      "119edce9-c19a-4f45-8ff0-69240b5325b3 (第 10-20 板)",
+      "bf2585e4-c303-4232-b98f-c1dfd9e293dd (第 21-31 板)"
+    ],
+    "source": "easyeda CLI v1.19.0 read-only: pcb layers / pcb dump --include-copper / pcb drc --json",
+    "note": "未执行 save / pour / autoroute / modify / track / via / clear 等任何写操作；连接器两次断开后用 tools/eda_recover.py 恢复并重新取窗口"
+  },
+  "summary": {
+    "board_count": 31,
+    "collect_ok": 31,
+    "collect_failed": 0,
+    "failed_boards": [],
+    "layout_bad": [],
+    "layout_partial": [],
+    "difficulty": {
+      "hard": 19,
+      "medium": 10,
+      "easy": 2
+    },
+    "total_signal_unconnected_points": 14035,
+    "total_signal_nets": 6156,
+    "total_clearance": 0,
+    "netlist_error_boards": [
+      "B08-5_FC1",
+      "B10-1_ARGMAX"
+    ],
+    "routed_boards": []
+  },
+  "boards": [
+    {
+      "name": "B05-1_POOL1",
+      "uuid": "dac4249e06312b35",
+      "collect_ok": true,
+      "errors": [],
+      "copper_layers": 2,
+      "components": 158,
+      "components_in_board_y": 158,
+      "components_in_board_x": 158,
+      "in_board_ratio_y": 1.0,
+      "outline_bbox": {
+        "minX": -5,
+        "minY": -3233.3465,
+        "maxX": 3942.0078999999996,
+        "maxY": 5
+      },
+      "component_y_range": [
+        -3150.0,
+        -65.0
+      ],
+      "layout_verdict": "OK",
+      "pads": 833,
+      "signal_nets": 256,
+      "tracks": 0,
+      "vias": 0,
+      "pours": 0,
+      "poured": 0,
+      "regions": 0,
+      "fills": 0,
+      "routed_lines": 0,
+      "drc_total": 815,
+      "drc_counts": {
+        "Connection Error": 815
+      },
+      "clearance": 0,
+      "netlist_errors": 0,
+      "connection_errors_total": 815,
+      "signal_unconnected_points": 584,
+      "signal_unconnected_nets": 238,
+      "power_unconnected_points": 231,
+      "power_unconnected_breakdown": {
+        "+5V": 43,
+        "+VLED": 33,
+        "GND": 155
+      },
+      "signal_unconnected_top5": [
+        {
+          "net": "/B05_S05_POOL1/NPOOL_SEL",
+          "count": 10
+        },
+        {
+          "net": "CLK",
+          "count": 8
+        },
+        {
+          "net": "/B05_S05_POOL1/CLR_N",
+          "count": 7
+        },
+        {
+          "net": "/B05_S05_POOL1/S_NEXT",
+          "count": 7
+        },
+        {
+          "net": "/B05_S05_POOL1/S_WT",
+          "count": 7
+        }
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "name": "B05-2_POOL1",
+      "uuid": "36b476940e3fda9d",
+      "collect_ok": true,
+      "errors": [],
+      "copper_layers": 2,
+      "components": 142,
+      "components_in_board_y": 142,
+      "components_in_board_x": 142,
+      "in_board_ratio_y": 1.0,
+      "outline_bbox": {
+        "minX": -5,
+        "minY": -3233.3465,
+        "maxX": 3942.0078999999996,
+        "maxY": 5
+      },
+      "component_y_range": [
+        -3156.7,
+        -71.7
+      ],
+      "layout_verdict": "OK",
+      "pads": 603,
+      "signal_nets": 194,
+      "tracks": 0,
+      "vias": 0,
+      "pours": 0,
+      "poured": 0,
+      "regions": 0,
+      "fills": 0,
+      "routed_lines": 0,
+      "drc_total": 589,
+      "drc_counts": {
+        "Connection Error": 589
+      },
+      "clearance": 0,
+      "netlist_errors": 0,
+      "connection_errors_total": 589,
+      "signal_unconnected_points": 428,
+      "signal_unconnected_nets": 180,
+      "power_unconnected_points": 161,
+      "power_unconnected_breakdown": {
+        "+5V": 24,
+        "+VLED": 33,
+        "GND": 104
+      },
+      "signal_unconnected_top5": [
+        {
+          "net": "CLK",
+          "count": 8
+        },
+        {
+          "net": "/B05_S05_POOL1/CLR_N",
+          "count": 6
+        },
+        {
+          "net": "/B05_S05_POOL1/NEXT_DONE",
+          "count": 5
+        },
+        {
+          "net": "/B05_S05_POOL1/MAX0",
+          "count": 4
+        },
+        {
+          "net": "/B05_S05_POOL1/MAX1",
+          "count": 4
+        }
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "name": "B06-1_CONV2",
+      "uuid": "1065a48992fe514e",
+      "collect_ok": true,
+      "errors": [],
+      "copper_layers": 2,
+      "components": 109,
+      "components_in_board_y": 109,
+      "components_in_board_x": 109,
+      "in_board_ratio_y": 1.0,
+      "outline_bbox": {
+        "minX": -5,
+        "minY": -3233.3465,
+        "maxX": 3942.0078999999996,
+        "maxY": 5
+      },
+      "component_y_range": [
+        -3140.0,
+        -354.35
+      ],
+      "layout_verdict": "OK",
+      "pads": 724,
+      "signal_nets": 236,
+      "tracks": 0,
+      "vias": 0,
+      "pours": 0,
+      "poured": 0,
+      "regions": 0,
+      "fills": 0,
+      "routed_lines": 0,
+      "drc_total": 716,
+      "drc_counts": {
+        "Connection Error": 716
+      },
+      "clearance": 0,
+      "netlist_errors": 0,
+      "connection_errors_total": 716,
+      "signal_unconnected_points": 578,
+      "signal_unconnected_nets": 231,
+      "power_unconnected_points": 138,
+      "power_unconnected_breakdown": {
+        "+5V": 37,
+        "+VLED": 22,
+        "GND": 79
+      },
+      "signal_unconnected_top5": [
+        {
+          "net": "/B06_S08_CONV2/C2_SHIFT_EN",
+          "count": 10
+        },
+        {
+          "net": "CLK",
+          "count": 8
+        },
+        {
+          "net": "/B06_S08_CONV2/C2_A2_0",
+          "count": 5
+        },
+        {
+          "net": "/B06_S08_CONV2/C2_A2_1",
+          "count": 5
+        },
+        {
+          "net": "/B06_S08_CONV2/C2_A2_2",
+          "count": 5
+        }
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "name": "B06-2_CONV2",
+      "uuid": "b4821cc3c9ac1c41",
+      "collect_ok": true,
+      "errors": [],
+      "copper_layers": 2,
+      "components": 108,
+      "components_in_board_y": 108,
+      "components_in_board_x": 108,
+      "in_board_ratio_y": 1.0,
+      "outline_bbox": {
+        "minX": -5,
+        "minY": -3233.3465,
+        "maxX": 3942.0078999999996,
+        "maxY": 5
+      },
+      "component_y_range": [
+        -3140.0,
+        -397.45
+      ],
+      "layout_verdict": "OK",
+      "pads": 718,
+      "signal_nets": 223,
+      "tracks": 0,
+      "vias": 0,
+      "pours": 0,
+      "poured": 0,
+      "regions": 0,
+      "fills": 0,
+      "routed_lines": 0,
+      "drc_total": 716,
+      "drc_counts": {
+        "Connection Error": 716
+      },
+      "clearance": 0,
+      "netlist_errors": 0,
+      "connection_errors_total": 716,
+      "signal_unconnected_points": 579,
+      "signal_unconnected_nets": 223,
+      "power_unconnected_points": 137,
+      "power_unconnected_breakdown": {
+        "+5V": 34,
+        "+VLED": 22,
+        "GND": 81
+      },
+      "signal_unconnected_top5": [
+        {
+          "net": "/B06_S08_CONV2/C2_SHIFT_EN",
+          "count": 10
+        },
+        {
+          "net": "CLK",
+          "count": 6
+        },
+        {
+          "net": "/B06_S08_CONV2/C2_A0_0",
+          "count": 5
+        },
+        {
+          "net": "/B06_S08_CONV2/C2_A0_1",
+          "count": 5
+        },
+        {
+          "net": "/B06_S08_CONV2/C2_A0_2",
+          "count": 5
+        }
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "name": "B06-3_CONV2",
+      "uuid": "3faffcdc699b4571",
+      "collect_ok": true,
+      "errors": [],
+      "copper_layers": 2,
+      "components": 114,
+      "components_in_board_y": 114,
+      "components_in_board_x": 114,
+      "in_board_ratio_y": 1.0,
+      "outline_bbox": {
+        "minX": -5,
+        "minY": -3233.3465,
+        "maxX": 3942.0078999999996,
+        "maxY": 5
+      },
+      "component_y_range": [
+        -3140.0,
+        -394.01
+      ],
+      "layout_verdict": "OK",
+      "pads": 760,
+      "signal_nets": 240,
+      "tracks": 0,
+      "vias": 0,
+      "pours": 0,
+      "poured": 0,
+      "regions": 0,
+      "fills": 0,
+      "routed_lines": 0,
+      "drc_total": 739,
+      "drc_counts": {
+        "Connection Error": 739
+      },
+      "clearance": 0,
+      "netlist_errors": 0,
+      "connection_errors_total": 739,
+      "signal_unconnected_points": 568,
+      "signal_unconnected_nets": 237,
+      "power_unconnected_points": 171,
+      "power_unconnected_breakdown": {
+        "+5V": 45,
+        "+VLED": 22,
+        "GND": 104
+      },
+      "signal_unconnected_top5": [
+        {
+          "net": "/B06_S08_CONV2/C2_BM17",
+          "count": 16
+        },
+        {
+          "net": "C2_ACC31",
+          "count": 7
+        },
+        {
+          "net": "CLK",
+          "count": 6
+        },
+        {
+          "net": "/B06_S08_CONV2/C2_ACC_LD",
+          "count": 5
+        },
+        {
+          "net": "/B06_S08_CONV2/C2_ACC_MR_N",
+          "count": 5
+        }
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "name": "B06-4_CONV2",
+      "uuid": "8b2be0a7c5d0d05d",
+      "collect_ok": true,
+      "errors": [],
+      "copper_layers": 2,
+      "components": 108,
+      "components_in_board_y": 108,
+      "components_in_board_x": 108,
+      "in_board_ratio_y": 1.0,
+      "outline_bbox": {
+        "minX": -5,
+        "minY": -3233.3465,
+        "maxX": 3942.0078999999996,
+        "maxY": 5
+      },
+      "component_y_range": [
+        -3146.0,
+        -380.0
+      ],
+      "layout_verdict": "OK",
+      "pads": 674,
+      "signal_nets": 206,
+      "tracks": 0,
+      "vias": 0,
+      "pours": 0,
+      "poured": 0,
+      "regions": 0,
+      "fills": 0,
+      "routed_lines": 0,
+      "drc_total": 624,
+      "drc_counts": {
+        "Connection Error": 624
+      },
+      "clearance": 0,
+      "netlist_errors": 0,
+      "connection_errors_total": 624,
+      "signal_unconnected_points": 441,
+      "signal_unconnected_nets": 171,
+      "power_unconnected_points": 183,
+      "power_unconnected_breakdown": {
+        "+5V": 37,
+        "+VLED": 22,
+        "GND": 124
+      },
+      "signal_unconnected_top5": [
+        {
+          "net": "/B06_S08_CONV2/C2_MAC_EN",
+          "count": 13
+        },
+        {
+          "net": "CLK",
+          "count": 10
+        },
+        {
+          "net": "/B06_S08_CONV2/C2_CNT_RESET_N",
+          "count": 6
+        },
+        {
+          "net": "/B06_S08_CONV2/C2_KX_LAST",
+          "count": 6
+        },
+        {
+          "net": "MEM_ACK",
+          "count": 6
+        }
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "name": "B06-5_CONV2",
+      "uuid": "8f37d401e8303546",
+      "collect_ok": true,
+      "errors": [],
+      "copper_layers": 2,
+      "components": 111,
+      "components_in_board_y": 111,
+      "components_in_board_x": 111,
+      "in_board_ratio_y": 1.0,
+      "outline_bbox": {
+        "minX": -5,
+        "minY": -3233.3465,
+        "maxX": 3942.0078999999996,
+        "maxY": 5
+      },
+      "component_y_range": [
+        -3146.0,
+        -394.0
+      ],
+      "layout_verdict": "OK",
+      "pads": 702,
+      "signal_nets": 209,
+      "tracks": 0,
+      "vias": 0,
+      "pours": 0,
+      "poured": 0,
+      "regions": 0,
+      "fills": 0,
+      "routed_lines": 0,
+      "drc_total": 671,
+      "drc_counts": {
+        "Connection Error": 671
+      },
+      "clearance": 0,
+      "netlist_errors": 0,
+      "connection_errors_total": 671,
+      "signal_unconnected_points": 430,
+      "signal_unconnected_nets": 188,
+      "power_unconnected_points": 241,
+      "power_unconnected_breakdown": {
+        "+5V": 41,
+        "+VLED": 22,
+        "GND": 178
+      },
+      "signal_unconnected_top5": [
+        {
+          "net": "/B06_S08_CONV2/C2_OC0",
+          "count": 7
+        },
+        {
+          "net": "/B06_S08_CONV2/C2_OC1",
+          "count": 7
+        },
+        {
+          "net": "/B06_S08_CONV2/C2_OC2",
+          "count": 7
+        },
+        {
+          "net": "/B06_S08_CONV2/C2_OC3",
+          "count": 7
+        },
+        {
+          "net": "/B06_S08_CONV2/C2_CNT_RESET_N",
+          "count": 5
+        }
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "name": "B06-6_CONV2",
+      "uuid": "55d63dec0f1ca079",
+      "collect_ok": true,
+      "errors": [],
+      "copper_layers": 2,
+      "components": 96,
+      "components_in_board_y": 96,
+      "components_in_board_x": 96,
+      "in_board_ratio_y": 1.0,
+      "outline_bbox": {
+        "minX": -5,
+        "minY": -3233.3465,
+        "maxX": 3942.0078999999996,
+        "maxY": 5
+      },
+      "component_y_range": [
+        -3140.0,
+        -560.0
+      ],
+      "layout_verdict": "OK",
+      "pads": 462,
+      "signal_nets": 143,
+      "tracks": 0,
+      "vias": 0,
+      "pours": 0,
+      "poured": 0,
+      "regions": 0,
+      "fills": 0,
+      "routed_lines": 0,
+      "drc_total": 441,
+      "drc_counts": {
+        "Connection Error": 441
+      },
+      "clearance": 0,
+      "netlist_errors": 0,
+      "connection_errors_total": 441,
+      "signal_unconnected_points": 298,
+      "signal_unconnected_nets": 132,
+      "power_unconnected_points": 143,
+      "power_unconnected_breakdown": {
+        "+5V": 23,
+        "+VLED": 22,
+        "GND": 98
+      },
+      "signal_unconnected_top5": [
+        {
+          "net": "/B06_S08_CONV2/C2_CNT_RESET_N",
+          "count": 4
+        },
+        {
+          "net": "/B06_S08_CONV2/C2_OX_EN",
+          "count": 4
+        },
+        {
+          "net": "/B06_S08_CONV2/C2_OY_EN",
+          "count": 4
+        },
+        {
+          "net": "/B06_S08_CONV2/C2_IC0",
+          "count": 3
+        },
+        {
+          "net": "/B06_S08_CONV2/C2_IC9_0",
+          "count": 3
+        }
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "name": "B06-7_CONV2",
+      "uuid": "a2e6de1206f77143",
+      "collect_ok": true,
+      "errors": [],
+      "copper_layers": 2,
+      "components": 96,
+      "components_in_board_y": 96,
+      "components_in_board_x": 96,
+      "in_board_ratio_y": 1.0,
+      "outline_bbox": {
+        "minX": -5,
+        "minY": -3233.3465,
+        "maxX": 3942.0078999999996,
+        "maxY": 5
+      },
+      "component_y_range": [
+        -3140.0,
+        -560.0
+      ],
+      "layout_verdict": "OK",
+      "pads": 468,
+      "signal_nets": 155,
+      "tracks": 0,
+      "vias": 0,
+      "pours": 0,
+      "poured": 0,
+      "regions": 0,
+      "fills": 0,
+      "routed_lines": 0,
+      "drc_total": 465,
+      "drc_counts": {
+        "Connection Error": 465
+      },
+      "clearance": 0,
+      "netlist_errors": 0,
+      "connection_errors_total": 465,
+      "signal_unconnected_points": 331,
+      "signal_unconnected_nets": 152,
+      "power_unconnected_points": 134,
+      "power_unconnected_breakdown": {
+        "+5V": 19,
+        "+VLED": 22,
+        "GND": 93
+      },
+      "signal_unconnected_top5": [
+        {
+          "net": "C2_BUSY_N",
+          "count": 6
+        },
+        {
+          "net": "/B06_S08_CONV2/C2_ADD_SEL0",
+          "count": 4
+        },
+        {
+          "net": "/B06_S08_CONV2/C2_ADD_SEL1",
+          "count": 4
+        },
+        {
+          "net": "/B06_S08_CONV2/C2_INA_C0",
+          "count": 3
+        },
+        {
+          "net": "/B06_S08_CONV2/C2_IN_ADDR0",
+          "count": 3
+        }
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "name": "B07-1_POOL2",
+      "uuid": "d16eb9f60c215e55",
+      "collect_ok": true,
+      "errors": [],
+      "copper_layers": 2,
+      "components": 158,
+      "components_in_board_y": 158,
+      "components_in_board_x": 158,
+      "in_board_ratio_y": 1.0,
+      "outline_bbox": {
+        "minX": -5,
+        "minY": -3233.3465,
+        "maxX": 3942.0078999999996,
+        "maxY": 5
+      },
+      "component_y_range": [
+        -3162.0,
+        -77.0
+      ],
+      "layout_verdict": "OK",
+      "pads": 833,
+      "signal_nets": 256,
+      "tracks": 0,
+      "vias": 0,
+      "pours": 0,
+      "poured": 0,
+      "regions": 0,
+      "fills": 0,
+      "routed_lines": 0,
+      "drc_total": 815,
+      "drc_counts": {
+        "Connection Error": 815
+      },
+      "clearance": 0,
+      "netlist_errors": 0,
+      "connection_errors_total": 815,
+      "signal_unconnected_points": 584,
+      "signal_unconnected_nets": 238,
+      "power_unconnected_points": 231,
+      "power_unconnected_breakdown": {
+        "+5V": 50,
+        "+VLED": 33,
+        "GND": 148
+      },
+      "signal_unconnected_top5": [
+        {
+          "net": "/B07_S05_POOL2/NPOOL_SEL",
+          "count": 10
+        },
+        {
+          "net": "CLK",
+          "count": 8
+        },
+        {
+          "net": "/B07_S05_POOL2/CLR_N",
+          "count": 7
+        },
+        {
+          "net": "/B07_S05_POOL2/S_NEXT",
+          "count": 7
+        },
+        {
+          "net": "/B07_S05_POOL2/S_WT",
+          "count": 7
+        }
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "name": "B07-2_POOL2",
+      "uuid": "000c8f570cc54920",
+      "collect_ok": true,
+      "errors": [],
+      "copper_layers": 2,
+      "components": 142,
+      "components_in_board_y": 142,
+      "components_in_board_x": 142,
+      "in_board_ratio_y": 1.0,
+      "outline_bbox": {
+        "minX": -5,
+        "minY": -3233.3465,
+        "maxX": 3942.0078999999996,
+        "maxY": 5
+      },
+      "component_y_range": [
+        -3162.0,
+        -77.0
+      ],
+      "layout_verdict": "OK",
+      "pads": 603,
+      "signal_nets": 194,
+      "tracks": 0,
+      "vias": 0,
+      "pours": 0,
+      "poured": 0,
+      "regions": 0,
+      "fills": 0,
+      "routed_lines": 0,
+      "drc_total": 589,
+      "drc_counts": {
+        "Connection Error": 589
+      },
+      "clearance": 0,
+      "netlist_errors": 0,
+      "connection_errors_total": 589,
+      "signal_unconnected_points": 428,
+      "signal_unconnected_nets": 180,
+      "power_unconnected_points": 161,
+      "power_unconnected_breakdown": {
+        "+5V": 24,
+        "+VLED": 33,
+        "GND": 104
+      },
+      "signal_unconnected_top5": [
+        {
+          "net": "CLK",
+          "count": 8
+        },
+        {
+          "net": "/B07_S05_POOL2/CLR_N",
+          "count": 6
+        },
+        {
+          "net": "/B07_S05_POOL2/NEXT_DONE",
+          "count": 5
+        },
+        {
+          "net": "/B07_S05_POOL2/MAX0",
+          "count": 4
+        },
+        {
+          "net": "/B07_S05_POOL2/MAX1",
+          "count": 4
+        }
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "name": "B08-1_FC1",
+      "uuid": "4f81754cd74e0db5",
+      "collect_ok": true,
+      "errors": [],
+      "copper_layers": 2,
+      "components": 116,
+      "components_in_board_y": 116,
+      "components_in_board_x": 116,
+      "in_board_ratio_y": 1.0,
+      "outline_bbox": {
+        "minX": -5,
+        "minY": -3233.3465,
+        "maxX": 3942.0078999999996,
+        "maxY": 5
+      },
+      "component_y_range": [
+        -3140.0,
+        -353.2
+      ],
+      "layout_verdict": "OK",
+      "pads": 788,
+      "signal_nets": 251,
+      "tracks": 0,
+      "vias": 0,
+      "pours": 0,
+      "poured": 0,
+      "regions": 0,
+      "fills": 0,
+      "routed_lines": 0,
+      "drc_total": 772,
+      "drc_counts": {
+        "Connection Error": 772
+      },
+      "clearance": 0,
+      "netlist_errors": 0,
+      "connection_errors_total": 772,
+      "signal_unconnected_points": 594,
+      "signal_unconnected_nets": 249,
+      "power_unconnected_points": 178,
+      "power_unconnected_breakdown": {
+        "+5V": 49,
+        "+VLED": 22,
+        "GND": 107
+      },
+      "signal_unconnected_top5": [
+        {
+          "net": "/B08_S09_FC1/FC_BM17",
+          "count": 9
+        },
+        {
+          "net": "FC1_ACC31",
+          "count": 9
+        },
+        {
+          "net": "CLK",
+          "count": 5
+        },
+        {
+          "net": "FC1_ACC10",
+          "count": 5
+        },
+        {
+          "net": "FC1_ACC11",
+          "count": 5
+        }
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "name": "B08-2_FC1",
+      "uuid": "74569a84d897032a",
+      "collect_ok": true,
+      "errors": [],
+      "copper_layers": 2,
+      "components": 109,
+      "components_in_board_y": 109,
+      "components_in_board_x": 109,
+      "in_board_ratio_y": 1.0,
+      "outline_bbox": {
+        "minX": -5,
+        "minY": -3233.3465,
+        "maxX": 3942.0078999999996,
+        "maxY": 5
+      },
+      "component_y_range": [
+        -2819.29,
+        -77.0
+      ],
+      "layout_verdict": "OK",
+      "pads": 726,
+      "signal_nets": 234,
+      "tracks": 0,
+      "vias": 0,
+      "pours": 0,
+      "poured": 0,
+      "regions": 0,
+      "fills": 0,
+      "routed_lines": 0,
+      "drc_total": 724,
+      "drc_counts": {
+        "Connection Error": 724
+      },
+      "clearance": 0,
+      "netlist_errors": 0,
+      "connection_errors_total": 724,
+      "signal_unconnected_points": 580,
+      "signal_unconnected_nets": 234,
+      "power_unconnected_points": 144,
+      "power_unconnected_breakdown": {
+        "+5V": 35,
+        "+VLED": 22,
+        "GND": 87
+      },
+      "signal_unconnected_top5": [
+        {
+          "net": "/B08_S09_FC1/FC_SHIFT_EN",
+          "count": 10
+        },
+        {
+          "net": "CLK",
+          "count": 6
+        },
+        {
+          "net": "/B08_S09_FC1/FC_A2_0",
+          "count": 5
+        },
+        {
+          "net": "/B08_S09_FC1/FC_A2_1",
+          "count": 5
+        },
+        {
+          "net": "/B08_S09_FC1/FC_A2_2",
+          "count": 5
+        }
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "name": "B08-3_FC1",
+      "uuid": "02934d45a8fe13ce",
+      "collect_ok": true,
+      "errors": [],
+      "copper_layers": 2,
+      "components": 107,
+      "components_in_board_y": 107,
+      "components_in_board_x": 107,
+      "in_board_ratio_y": 1.0,
+      "outline_bbox": {
+        "minX": -5,
+        "minY": -3233.3465,
+        "maxX": 3942.0078999999996,
+        "maxY": 5
+      },
+      "component_y_range": [
+        -3140.0,
+        -412.67
+      ],
+      "layout_verdict": "OK",
+      "pads": 702,
+      "signal_nets": 218,
+      "tracks": 0,
+      "vias": 0,
+      "pours": 0,
+      "poured": 0,
+      "regions": 0,
+      "fills": 0,
+      "routed_lines": 0,
+      "drc_total": 700,
+      "drc_counts": {
+        "Connection Error": 700
+      },
+      "clearance": 0,
+      "netlist_errors": 0,
+      "connection_errors_total": 700,
+      "signal_unconnected_points": 570,
+      "signal_unconnected_nets": 218,
+      "power_unconnected_points": 130,
+      "power_unconnected_breakdown": {
+        "+5V": 33,
+        "+VLED": 22,
+        "GND": 75
+      },
+      "signal_unconnected_top5": [
+        {
+          "net": "/B08_S09_FC1/FC_SHIFT_EN",
+          "count": 10
+        },
+        {
+          "net": "CLK",
+          "count": 6
+        },
+        {
+          "net": "/B08_S09_FC1/FC_A0_0",
+          "count": 5
+        },
+        {
+          "net": "/B08_S09_FC1/FC_A0_1",
+          "count": 5
+        },
+        {
+          "net": "/B08_S09_FC1/FC_A0_2",
+          "count": 5
+        }
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "name": "B08-4_FC1",
+      "uuid": "bee5fd029b4385d7",
+      "collect_ok": true,
+      "errors": [],
+      "copper_layers": 2,
+      "components": 114,
+      "components_in_board_y": 114,
+      "components_in_board_x": 114,
+      "in_board_ratio_y": 1.0,
+      "outline_bbox": {
+        "minX": -5,
+        "minY": -3233.3465,
+        "maxX": 3942.0078999999996,
+        "maxY": 5
+      },
+      "component_y_range": [
+        -3140.0,
+        -350.1600000000001
+      ],
+      "layout_verdict": "OK",
+      "pads": 764,
+      "signal_nets": 209,
+      "tracks": 0,
+      "vias": 0,
+      "pours": 0,
+      "poured": 0,
+      "regions": 0,
+      "fills": 0,
+      "routed_lines": 0,
+      "drc_total": 736,
+      "drc_counts": {
+        "Connection Error": 736
+      },
+      "clearance": 0,
+      "netlist_errors": 0,
+      "connection_errors_total": 736,
+      "signal_unconnected_points": 475,
+      "signal_unconnected_nets": 197,
+      "power_unconnected_points": 261,
+      "power_unconnected_breakdown": {
+        "+5V": 52,
+        "+VLED": 22,
+        "GND": 187
+      },
+      "signal_unconnected_top5": [
+        {
+          "net": "/B08_S09_FC1/FC_NEURON0",
+          "count": 8
+        },
+        {
+          "net": "/B08_S09_FC1/FC_NEURON1",
+          "count": 7
+        },
+        {
+          "net": "/B08_S09_FC1/FC_NEURON2",
+          "count": 7
+        },
+        {
+          "net": "/B08_S09_FC1/FC_NEURON3",
+          "count": 6
+        },
+        {
+          "net": "/B08_S09_FC1/FC_ADD_SEL0",
+          "count": 5
+        }
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "name": "B08-5_FC1",
+      "uuid": "ddfb9317af5b3188",
+      "collect_ok": true,
+      "errors": [],
+      "copper_layers": 2,
+      "components": 109,
+      "components_in_board_y": 109,
+      "components_in_board_x": 109,
+      "in_board_ratio_y": 1.0,
+      "outline_bbox": {
+        "minX": -5,
+        "minY": -3233.3465,
+        "maxX": 3942.0078999999996,
+        "maxY": 5
+      },
+      "component_y_range": [
+        -3140.0,
+        -470.0
+      ],
+      "layout_verdict": "OK",
+      "pads": 688,
+      "signal_nets": 223,
+      "tracks": 0,
+      "vias": 0,
+      "pours": 0,
+      "poured": 0,
+      "regions": 0,
+      "fills": 0,
+      "routed_lines": 0,
+      "drc_total": 634,
+      "drc_counts": {
+        "Connection Error": 633,
+        "Netlist Error": 1
+      },
+      "clearance": 0,
+      "netlist_errors": 1,
+      "connection_errors_total": 633,
+      "signal_unconnected_points": 463,
+      "signal_unconnected_nets": 183,
+      "power_unconnected_points": 170,
+      "power_unconnected_breakdown": {
+        "+5V": 37,
+        "+VLED": 21,
+        "GND": 112
+      },
+      "signal_unconnected_top5": [
+        {
+          "net": "CLK",
+          "count": 11
+        },
+        {
+          "net": "/B08_S09_FC1/FC_BM17",
+          "count": 9
+        },
+        {
+          "net": "RESET_N",
+          "count": 8
+        },
+        {
+          "net": "MEM_ACK",
+          "count": 7
+        },
+        {
+          "net": "/B08_S09_FC1/FC_INDEX_LAST",
+          "count": 6
+        }
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "name": "B08-6_FC1",
+      "uuid": "6caed05b388ce0db",
+      "collect_ok": true,
+      "errors": [],
+      "copper_layers": 2,
+      "components": 101,
+      "components_in_board_y": 101,
+      "components_in_board_x": 101,
+      "in_board_ratio_y": 1.0,
+      "outline_bbox": {
+        "minX": -5,
+        "minY": -3233.3465,
+        "maxX": 3942.0078999999996,
+        "maxY": 5
+      },
+      "component_y_range": [
+        -3140.0,
+        -450.0
+      ],
+      "layout_verdict": "OK",
+      "pads": 544,
+      "signal_nets": 154,
+      "tracks": 0,
+      "vias": 0,
+      "pours": 0,
+      "poured": 0,
+      "regions": 0,
+      "fills": 0,
+      "routed_lines": 0,
+      "drc_total": 521,
+      "drc_counts": {
+        "Connection Error": 521
+      },
+      "clearance": 0,
+      "netlist_errors": 0,
+      "connection_errors_total": 521,
+      "signal_unconnected_points": 318,
+      "signal_unconnected_nets": 138,
+      "power_unconnected_points": 203,
+      "power_unconnected_breakdown": {
+        "+5V": 30,
+        "+VLED": 22,
+        "GND": 151
+      },
+      "signal_unconnected_top5": [
+        {
+          "net": "/B08_S09_FC1/FC_NEURON4",
+          "count": 7
+        },
+        {
+          "net": "/B08_S09_FC1/FC_NEURON3",
+          "count": 5
+        },
+        {
+          "net": "FC1_REQ_QSTB",
+          "count": 5
+        },
+        {
+          "net": "/B08_S09_FC1/FC_ADD_SEL0",
+          "count": 4
+        },
+        {
+          "net": "/B08_S09_FC1/FC_ADD_SEL1",
+          "count": 4
+        }
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "name": "B09-1_FC2",
+      "uuid": "8a3a76f2e90b7946",
+      "collect_ok": true,
+      "errors": [],
+      "copper_layers": 2,
+      "components": 115,
+      "components_in_board_y": 115,
+      "components_in_board_x": 115,
+      "in_board_ratio_y": 1.0,
+      "outline_bbox": {
+        "minX": -5,
+        "minY": -3233.3465,
+        "maxX": 3942.0078999999996,
+        "maxY": 5
+      },
+      "component_y_range": [
+        -3140.0,
+        -354.37
+      ],
+      "layout_verdict": "OK",
+      "pads": 776,
+      "signal_nets": 253,
+      "tracks": 0,
+      "vias": 0,
+      "pours": 0,
+      "poured": 0,
+      "regions": 0,
+      "fills": 0,
+      "routed_lines": 0,
+      "drc_total": 770,
+      "drc_counts": {
+        "Connection Error": 770
+      },
+      "clearance": 0,
+      "netlist_errors": 0,
+      "connection_errors_total": 770,
+      "signal_unconnected_points": 617,
+      "signal_unconnected_nets": 250,
+      "power_unconnected_points": 153,
+      "power_unconnected_breakdown": {
+        "+5V": 42,
+        "+VLED": 22,
+        "GND": 89
+      },
+      "signal_unconnected_top5": [
+        {
+          "net": "/B09_S09_FC2/FC_BM17",
+          "count": 16
+        },
+        {
+          "net": "CLK",
+          "count": 6
+        },
+        {
+          "net": "FC2_ACC31",
+          "count": 6
+        },
+        {
+          "net": "FC2_BYTE0",
+          "count": 6
+        },
+        {
+          "net": "/B09_S09_FC2/FC_ACC_LD",
+          "count": 5
+        }
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "name": "B09-2_FC2",
+      "uuid": "4712cbb3e3f11a83",
+      "collect_ok": true,
+      "errors": [],
+      "copper_layers": 2,
+      "components": 109,
+      "components_in_board_y": 109,
+      "components_in_board_x": 109,
+      "in_board_ratio_y": 1.0,
+      "outline_bbox": {
+        "minX": -5,
+        "minY": -3233.3465,
+        "maxX": 3942.0078999999996,
+        "maxY": 5
+      },
+      "component_y_range": [
+        -3140.0,
+        -394.3
+      ],
+      "layout_verdict": "OK",
+      "pads": 726,
+      "signal_nets": 236,
+      "tracks": 0,
+      "vias": 0,
+      "pours": 0,
+      "poured": 0,
+      "regions": 0,
+      "fills": 0,
+      "routed_lines": 0,
+      "drc_total": 721,
+      "drc_counts": {
+        "Connection Error": 721
+      },
+      "clearance": 0,
+      "netlist_errors": 0,
+      "connection_errors_total": 721,
+      "signal_unconnected_points": 580,
+      "signal_unconnected_nets": 234,
+      "power_unconnected_points": 141,
+      "power_unconnected_breakdown": {
+        "+5V": 35,
+        "+VLED": 22,
+        "GND": 84
+      },
+      "signal_unconnected_top5": [
+        {
+          "net": "/B09_S09_FC2/FC_SHIFT_EN",
+          "count": 10
+        },
+        {
+          "net": "CLK",
+          "count": 6
+        },
+        {
+          "net": "/B09_S09_FC2/FC_A2_0",
+          "count": 5
+        },
+        {
+          "net": "/B09_S09_FC2/FC_A2_1",
+          "count": 5
+        },
+        {
+          "net": "/B09_S09_FC2/FC_A2_2",
+          "count": 5
+        }
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "name": "B09-3_FC2",
+      "uuid": "4236c1ccc276d795",
+      "collect_ok": true,
+      "errors": [],
+      "copper_layers": 2,
+      "components": 107,
+      "components_in_board_y": 107,
+      "components_in_board_x": 107,
+      "in_board_ratio_y": 1.0,
+      "outline_bbox": {
+        "minX": -5,
+        "minY": -3233.3465,
+        "maxX": 3942.0078999999996,
+        "maxY": 5
+      },
+      "component_y_range": [
+        -3140.0,
+        -412.67
+      ],
+      "layout_verdict": "OK",
+      "pads": 702,
+      "signal_nets": 218,
+      "tracks": 0,
+      "vias": 0,
+      "pours": 0,
+      "poured": 0,
+      "regions": 0,
+      "fills": 0,
+      "routed_lines": 0,
+      "drc_total": 700,
+      "drc_counts": {
+        "Connection Error": 700
+      },
+      "clearance": 0,
+      "netlist_errors": 0,
+      "connection_errors_total": 700,
+      "signal_unconnected_points": 571,
+      "signal_unconnected_nets": 218,
+      "power_unconnected_points": 129,
+      "power_unconnected_breakdown": {
+        "+5V": 33,
+        "+VLED": 22,
+        "GND": 74
+      },
+      "signal_unconnected_top5": [
+        {
+          "net": "/B09_S09_FC2/FC_SHIFT_EN",
+          "count": 10
+        },
+        {
+          "net": "CLK",
+          "count": 6
+        },
+        {
+          "net": "/B09_S09_FC2/FC_A0_0",
+          "count": 5
+        },
+        {
+          "net": "/B09_S09_FC2/FC_A0_1",
+          "count": 5
+        },
+        {
+          "net": "/B09_S09_FC2/FC_A0_2",
+          "count": 5
+        }
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "name": "B09-4_FC2",
+      "uuid": "357e1e067f4cd1fb",
+      "collect_ok": true,
+      "errors": [],
+      "copper_layers": 2,
+      "components": 112,
+      "components_in_board_y": 112,
+      "components_in_board_x": 112,
+      "in_board_ratio_y": 1.0,
+      "outline_bbox": {
+        "minX": -5,
+        "minY": -3233.3465,
+        "maxX": 3942.0078999999996,
+        "maxY": 5
+      },
+      "component_y_range": [
+        -3178.0,
+        -346.54
+      ],
+      "layout_verdict": "OK",
+      "pads": 702,
+      "signal_nets": 214,
+      "tracks": 0,
+      "vias": 0,
+      "pours": 0,
+      "poured": 0,
+      "regions": 0,
+      "fills": 0,
+      "routed_lines": 0,
+      "drc_total": 626,
+      "drc_counts": {
+        "Connection Error": 626
+      },
+      "clearance": 0,
+      "netlist_errors": 0,
+      "connection_errors_total": 626,
+      "signal_unconnected_points": 431,
+      "signal_unconnected_nets": 173,
+      "power_unconnected_points": 195,
+      "power_unconnected_breakdown": {
+        "+5V": 48,
+        "+VLED": 22,
+        "GND": 125
+      },
+      "signal_unconnected_top5": [
+        {
+          "net": "CLK",
+          "count": 10
+        },
+        {
+          "net": "RESET_N",
+          "count": 8
+        },
+        {
+          "net": "/B09_S09_FC2/FC_INDEX_LAST",
+          "count": 7
+        },
+        {
+          "net": "MEM_ACK",
+          "count": 7
+        },
+        {
+          "net": "/B09_S09_FC2/FC_MAC_EN",
+          "count": 6
+        }
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "name": "B09-5_FC2",
+      "uuid": "b94e38305e494377",
+      "collect_ok": true,
+      "errors": [],
+      "copper_layers": 2,
+      "components": 111,
+      "components_in_board_y": 111,
+      "components_in_board_x": 111,
+      "in_board_ratio_y": 1.0,
+      "outline_bbox": {
+        "minX": -5,
+        "minY": -3233.3465,
+        "maxX": 3942.0078999999996,
+        "maxY": 5
+      },
+      "component_y_range": [
+        -3140.0,
+        -451.4100000000001
+      ],
+      "layout_verdict": "OK",
+      "pads": 712,
+      "signal_nets": 193,
+      "tracks": 0,
+      "vias": 0,
+      "pours": 0,
+      "poured": 0,
+      "regions": 0,
+      "fills": 0,
+      "routed_lines": 0,
+      "drc_total": 690,
+      "drc_counts": {
+        "Connection Error": 690
+      },
+      "clearance": 0,
+      "netlist_errors": 0,
+      "connection_errors_total": 690,
+      "signal_unconnected_points": 452,
+      "signal_unconnected_nets": 182,
+      "power_unconnected_points": 238,
+      "power_unconnected_breakdown": {
+        "+5V": 55,
+        "+VLED": 22,
+        "GND": 161
+      },
+      "signal_unconnected_top5": [
+        {
+          "net": "/B09_S09_FC2/FC_NEURON0",
+          "count": 9
+        },
+        {
+          "net": "/B09_S09_FC2/FC_NEURON1",
+          "count": 8
+        },
+        {
+          "net": "/B09_S09_FC2/FC_NEURON2",
+          "count": 8
+        },
+        {
+          "net": "/B09_S09_FC2/FC_CNT_RESET_N",
+          "count": 7
+        },
+        {
+          "net": "/B09_S09_FC2/FC_NEURON3",
+          "count": 7
+        }
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "name": "B09-6_FC2",
+      "uuid": "dc4f2f8110611757",
+      "collect_ok": true,
+      "errors": [],
+      "copper_layers": 2,
+      "components": 104,
+      "components_in_board_y": 104,
+      "components_in_board_x": 104,
+      "in_board_ratio_y": 1.0,
+      "outline_bbox": {
+        "minX": -5,
+        "minY": -3233.3465,
+        "maxX": 3942.0078999999996,
+        "maxY": 5
+      },
+      "component_y_range": [
+        -3140.0,
+        -560.0
+      ],
+      "layout_verdict": "OK",
+      "pads": 598,
+      "signal_nets": 180,
+      "tracks": 0,
+      "vias": 0,
+      "pours": 0,
+      "poured": 0,
+      "regions": 0,
+      "fills": 0,
+      "routed_lines": 0,
+      "drc_total": 585,
+      "drc_counts": {
+        "Connection Error": 585
+      },
+      "clearance": 0,
+      "netlist_errors": 0,
+      "connection_errors_total": 585,
+      "signal_unconnected_points": 371,
+      "signal_unconnected_nets": 168,
+      "power_unconnected_points": 214,
+      "power_unconnected_breakdown": {
+        "+5V": 39,
+        "+VLED": 22,
+        "GND": 153
+      },
+      "signal_unconnected_top5": [
+        {
+          "net": "/B09_S09_FC2/FC_INDEX8",
+          "count": 5
+        },
+        {
+          "net": "/B09_S09_FC2/FC_NEURON4",
+          "count": 5
+        },
+        {
+          "net": "/B09_S09_FC2/FC_ADD_SEL0",
+          "count": 4
+        },
+        {
+          "net": "/B09_S09_FC2/FC_NEURON3",
+          "count": 4
+        },
+        {
+          "net": "/B09_S17_FC2/FC_RQ_SAT_POS",
+          "count": 4
+        }
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "name": "B10-1_ARGMAX",
+      "uuid": "69883b70d43d1c78",
+      "collect_ok": true,
+      "errors": [],
+      "copper_layers": 2,
+      "components": 171,
+      "components_in_board_y": 171,
+      "components_in_board_x": 171,
+      "in_board_ratio_y": 1.0,
+      "outline_bbox": {
+        "minX": -5,
+        "minY": -3233.3465,
+        "maxX": 3942.0078999999996,
+        "maxY": 5
+      },
+      "component_y_range": [
+        -3160.0,
+        -80.0
+      ],
+      "layout_verdict": "OK",
+      "pads": 837,
+      "signal_nets": 275,
+      "tracks": 0,
+      "vias": 0,
+      "pours": 0,
+      "poured": 0,
+      "regions": 0,
+      "fills": 0,
+      "routed_lines": 0,
+      "drc_total": 810,
+      "drc_counts": {
+        "Connection Error": 809,
+        "Netlist Error": 1
+      },
+      "clearance": 0,
+      "netlist_errors": 1,
+      "connection_errors_total": 809,
+      "signal_unconnected_points": 602,
+      "signal_unconnected_nets": 247,
+      "power_unconnected_points": 207,
+      "power_unconnected_breakdown": {
+        "+5V": 39,
+        "+VLED": 37,
+        "GND": 131
+      },
+      "signal_unconnected_top5": [
+        {
+          "net": "CLK",
+          "count": 10
+        },
+        {
+          "net": "RESET_N",
+          "count": 7
+        },
+        {
+          "net": "/B10_S06_ARGMAX/S_LD0",
+          "count": 6
+        },
+        {
+          "net": "/B10_S06_ARGMAX/S_NEXT",
+          "count": 6
+        },
+        {
+          "net": "/B10_S06_ARGMAX/S_DONE",
+          "count": 5
+        }
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "name": "B10-2_ARGMAX",
+      "uuid": "fbb1615f3c6c77ed",
+      "collect_ok": true,
+      "errors": [],
+      "copper_layers": 2,
+      "components": 165,
+      "components_in_board_y": 165,
+      "components_in_board_x": 165,
+      "in_board_ratio_y": 1.0,
+      "outline_bbox": {
+        "minX": -5,
+        "minY": -3233.3465,
+        "maxX": 3942.0078999999996,
+        "maxY": 5
+      },
+      "component_y_range": [
+        -3165.0,
+        -83.0
+      ],
+      "layout_verdict": "OK",
+      "pads": 771,
+      "signal_nets": 253,
+      "tracks": 0,
+      "vias": 0,
+      "pours": 0,
+      "poured": 0,
+      "regions": 0,
+      "fills": 0,
+      "routed_lines": 0,
+      "drc_total": 765,
+      "drc_counts": {
+        "Connection Error": 765
+      },
+      "clearance": 0,
+      "netlist_errors": 0,
+      "connection_errors_total": 765,
+      "signal_unconnected_points": 605,
+      "signal_unconnected_nets": 247,
+      "power_unconnected_points": 160,
+      "power_unconnected_breakdown": {
+        "+5V": 28,
+        "+VLED": 37,
+        "GND": 95
+      },
+      "signal_unconnected_top5": [
+        {
+          "net": "/B10_S06_ARGMAX/UPDATE",
+          "count": 7
+        },
+        {
+          "net": "CLK",
+          "count": 7
+        },
+        {
+          "net": "DATA2",
+          "count": 5
+        },
+        {
+          "net": "DATA3",
+          "count": 5
+        },
+        {
+          "net": "DATA4",
+          "count": 5
+        }
+      ],
+      "difficulty": "hard"
+    },
+    {
+      "name": "B11-1_BUSFAB",
+      "uuid": "5f343c18d39c83a3",
+      "collect_ok": true,
+      "errors": [],
+      "copper_layers": 2,
+      "components": 94,
+      "components_in_board_y": 94,
+      "components_in_board_x": 94,
+      "in_board_ratio_y": 1.0,
+      "outline_bbox": {
+        "minX": -5,
+        "minY": -3233.3465,
+        "maxX": 3942.0078999999996,
+        "maxY": 5
+      },
+      "component_y_range": [
+        -3140.0,
+        -410.03
+      ],
+      "layout_verdict": "OK",
+      "pads": 444,
+      "signal_nets": 155,
+      "tracks": 0,
+      "vias": 0,
+      "pours": 0,
+      "poured": 0,
+      "regions": 0,
+      "fills": 0,
+      "routed_lines": 0,
+      "drc_total": 421,
+      "drc_counts": {
+        "Connection Error": 421
+      },
+      "clearance": 0,
+      "netlist_errors": 0,
+      "connection_errors_total": 421,
+      "signal_unconnected_points": 292,
+      "signal_unconnected_nets": 132,
+      "power_unconnected_points": 129,
+      "power_unconnected_breakdown": {
+        "+5V": 20,
+        "+VLED": 22,
+        "GND": 87
+      },
+      "signal_unconnected_top5": [
+        {
+          "net": "LOAD_EN",
+          "count": 6
+        },
+        {
+          "net": "C1_BUSY_N",
+          "count": 4
+        },
+        {
+          "net": "POOL2_BUSY",
+          "count": 4
+        },
+        {
+          "net": "/B11_S11_BUSFABRIC/MAP_SEL0",
+          "count": 3
+        },
+        {
+          "net": "/B11_S11_BUSFABRIC/MAP_SEL1",
+          "count": 3
+        }
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "name": "B11-2_BUSFAB",
+      "uuid": "2e26629e9e9ccc81",
+      "collect_ok": true,
+      "errors": [],
+      "copper_layers": 2,
+      "components": 91,
+      "components_in_board_y": 91,
+      "components_in_board_x": 91,
+      "in_board_ratio_y": 1.0,
+      "outline_bbox": {
+        "minX": -5,
+        "minY": -3233.3465,
+        "maxX": 3942.0078999999996,
+        "maxY": 5
+      },
+      "component_y_range": [
+        -3140.0,
+        -360.0
+      ],
+      "layout_verdict": "OK",
+      "pads": 368,
+      "signal_nets": 125,
+      "tracks": 0,
+      "vias": 0,
+      "pours": 0,
+      "poured": 0,
+      "regions": 0,
+      "fills": 0,
+      "routed_lines": 0,
+      "drc_total": 354,
+      "drc_counts": {
+        "Connection Error": 354
+      },
+      "clearance": 0,
+      "netlist_errors": 0,
+      "connection_errors_total": 354,
+      "signal_unconnected_points": 265,
+      "signal_unconnected_nets": 120,
+      "power_unconnected_points": 89,
+      "power_unconnected_breakdown": {
+        "+5V": 14,
+        "+VLED": 22,
+        "GND": 53
+      },
+      "signal_unconnected_top5": [
+        {
+          "net": "C1_MEM_REQ",
+          "count": 4
+        },
+        {
+          "net": "C2_MEM_REQ",
+          "count": 4
+        },
+        {
+          "net": "FC2_BUSY",
+          "count": 4
+        },
+        {
+          "net": "FC_MEM_REQ",
+          "count": 4
+        },
+        {
+          "net": "POOL_MEM_REQ",
+          "count": 4
+        }
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "name": "B12-1_HOSTIO",
+      "uuid": "82016c92d0eb15b6",
+      "collect_ok": true,
+      "errors": [],
+      "copper_layers": 2,
+      "components": 125,
+      "components_in_board_y": 125,
+      "components_in_board_x": 125,
+      "in_board_ratio_y": 1.0,
+      "outline_bbox": {
+        "minX": -5,
+        "minY": -3233.3465,
+        "maxX": 3942.0078999999996,
+        "maxY": 5
+      },
+      "component_y_range": [
+        -3140.0,
+        -400.0
+      ],
+      "layout_verdict": "OK",
+      "pads": 413,
+      "signal_nets": 119,
+      "tracks": 0,
+      "vias": 0,
+      "pours": 0,
+      "poured": 0,
+      "regions": 0,
+      "fills": 0,
+      "routed_lines": 0,
+      "drc_total": 406,
+      "drc_counts": {
+        "Connection Error": 406
+      },
+      "clearance": 0,
+      "netlist_errors": 0,
+      "connection_errors_total": 406,
+      "signal_unconnected_points": 287,
+      "signal_unconnected_nets": 112,
+      "power_unconnected_points": 119,
+      "power_unconnected_breakdown": {
+        "+5V": 23,
+        "+VLED": 22,
+        "GND": 74
+      },
+      "signal_unconnected_top5": [
+        {
+          "net": "/B12_S10_TOP_IO/NOT_LOAD_EN",
+          "count": 6
+        },
+        {
+          "net": "CLK",
+          "count": 6
+        },
+        {
+          "net": "/B12_S10_TOP_IO/RESET_RAW",
+          "count": 5
+        },
+        {
+          "net": "RESET_N",
+          "count": 5
+        },
+        {
+          "net": "/B12_S10_TOP_IO/CLK_SEL",
+          "count": 4
+        }
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "name": "B12-2_HOSTIO",
+      "uuid": "0a492c0aa955e7cc",
+      "collect_ok": true,
+      "errors": [],
+      "copper_layers": 2,
+      "components": 93,
+      "components_in_board_y": 93,
+      "components_in_board_x": 93,
+      "in_board_ratio_y": 1.0,
+      "outline_bbox": {
+        "minX": -5,
+        "minY": -3233.3465,
+        "maxX": 3942.0078999999996,
+        "maxY": 5
+      },
+      "component_y_range": [
+        -3140.0,
+        -560.0
+      ],
+      "layout_verdict": "OK",
+      "pads": 304,
+      "signal_nets": 99,
+      "tracks": 0,
+      "vias": 0,
+      "pours": 0,
+      "poured": 0,
+      "regions": 0,
+      "fills": 0,
+      "routed_lines": 0,
+      "drc_total": 304,
+      "drc_counts": {
+        "Connection Error": 304
+      },
+      "clearance": 0,
+      "netlist_errors": 0,
+      "connection_errors_total": 304,
+      "signal_unconnected_points": 222,
+      "signal_unconnected_nets": 99,
+      "power_unconnected_points": 82,
+      "power_unconnected_breakdown": {
+        "+5V": 7,
+        "+VLED": 22,
+        "GND": 53
+      },
+      "signal_unconnected_top5": [
+        {
+          "net": "/B12_S10_TOP_IO/ST_BUSY",
+          "count": 4
+        },
+        {
+          "net": "/B12_S10_TOP_IO/ST_DONE",
+          "count": 4
+        },
+        {
+          "net": "/B12_S10_TOP_IO/ST_ERROR",
+          "count": 4
+        },
+        {
+          "net": "/B12_S10_TOP_IO/ST_RESULT_VALID",
+          "count": 4
+        },
+        {
+          "net": "/B12_S10_TOP_IO/LED_BUSY",
+          "count": 3
+        }
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "name": "B12-3_HOSTIO",
+      "uuid": "19fcdf94ef2e226b",
+      "collect_ok": true,
+      "errors": [],
+      "copper_layers": 2,
+      "components": 101,
+      "components_in_board_y": 101,
+      "components_in_board_x": 101,
+      "in_board_ratio_y": 1.0,
+      "outline_bbox": {
+        "minX": -5,
+        "minY": -3233.3465,
+        "maxX": 3942.0078999999996,
+        "maxY": 5
+      },
+      "component_y_range": [
+        -3140.0,
+        -560.0
+      ],
+      "layout_verdict": "OK",
+      "pads": 320,
+      "signal_nets": 94,
+      "tracks": 0,
+      "vias": 0,
+      "pours": 0,
+      "poured": 0,
+      "regions": 0,
+      "fills": 0,
+      "routed_lines": 0,
+      "drc_total": 320,
+      "drc_counts": {
+        "Connection Error": 320
+      },
+      "clearance": 0,
+      "netlist_errors": 0,
+      "connection_errors_total": 320,
+      "signal_unconnected_points": 227,
+      "signal_unconnected_nets": 94,
+      "power_unconnected_points": 93,
+      "power_unconnected_breakdown": {
+        "+5V": 7,
+        "+VLED": 22,
+        "GND": 64
+      },
+      "signal_unconnected_top5": [
+        {
+          "net": "/B12_S10_TOP_IO/NOT_LOAD_EN",
+          "count": 6
+        },
+        {
+          "net": "/B12_S10_TOP_IO/H_A10",
+          "count": 4
+        },
+        {
+          "net": "/B12_S10_TOP_IO/H_A11",
+          "count": 4
+        },
+        {
+          "net": "/B12_S10_TOP_IO/H_A12",
+          "count": 4
+        },
+        {
+          "net": "/B12_S10_TOP_IO/H_A13",
+          "count": 4
+        }
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "name": "B13_LUT_REF",
+      "uuid": "af41eacfd0e7736e",
+      "collect_ok": true,
+      "errors": [],
+      "copper_layers": 2,
+      "components": 104,
+      "components_in_board_y": 104,
+      "components_in_board_x": 104,
+      "in_board_ratio_y": 1.0,
+      "outline_bbox": {
+        "minX": -5,
+        "minY": -3233.3465,
+        "maxX": 3942.0078999999996,
+        "maxY": 5
+      },
+      "component_y_range": [
+        -3140.0,
+        -200.0
+      ],
+      "layout_verdict": "OK",
+      "pads": 356,
+      "signal_nets": 141,
+      "tracks": 0,
+      "vias": 0,
+      "pours": 0,
+      "poured": 0,
+      "regions": 0,
+      "fills": 0,
+      "routed_lines": 0,
+      "drc_total": 330,
+      "drc_counts": {
+        "Connection Error": 330
+      },
+      "clearance": 0,
+      "netlist_errors": 0,
+      "connection_errors_total": 330,
+      "signal_unconnected_points": 264,
+      "signal_unconnected_nets": 115,
+      "power_unconnected_points": 66,
+      "power_unconnected_breakdown": {
+        "+5V": 7,
+        "+VLED": 24,
+        "GND": 35
+      },
+      "signal_unconnected_top5": [
+        {
+          "net": "/LUT_A0",
+          "count": 4
+        },
+        {
+          "net": "/LUT_A1",
+          "count": 4
+        },
+        {
+          "net": "/LUT_A10",
+          "count": 4
+        },
+        {
+          "net": "/LUT_A11",
+          "count": 4
+        },
+        {
+          "net": "/LUT_A12",
+          "count": 4
+        }
+      ],
+      "difficulty": "medium"
+    }
+  ]
+}

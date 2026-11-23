@@ -1,0 +1,61 @@
+CMD: ["easyeda", "pcb", "autoroute", "--project", "74CNN-BRD", "--doc", "dc4f2f8110611757", "--window", "df24e3d9-5469-4660-b86a-87d218947270", "--timeout", "10m", "--optimize", "completion", "--layers", "1,2,15,16,17,18", "--net", "/B09_S09_FC2/FC_N400_C2", "--net", "/B09_S09_FC2/FC_NEURON0", "--net", "/B09_S09_FC2/FC_NEURON_EN", "--net", "/B09_S09_FC2/FC_NEU_STB", "--net", "/B09_S09_FC2/FC_NW10", "--net", "/B09_S09_FC2/FC_NW11", "--ignore-net", "GND", "--ignore-net", "+5V", "--ignore-net", "+VLED"]
+NETS: ["/B09_S09_FC2/FC_N400_C2", "/B09_S09_FC2/FC_NEURON0", "/B09_S09_FC2/FC_NEURON_EN", "/B09_S09_FC2/FC_NEU_STB", "/B09_S09_FC2/FC_NW10", "/B09_S09_FC2/FC_NW11"]
+EXIT=0 TIMED_OUT=False
+
+official auto-route (existing copper kept): map[cornerStyle:45 ignoreNets:[GND +5V +VLED] layers:[1 2 15 16 17 18] nets:[/B09_S09_FC2/FC_N400_C2 /B09_S09_FC2/FC_NEURON0 /B09_S09_FC2/FC_NEURON_EN /B09_S09_FC2/FC_NEU_STB /B09_S09_FC2/FC_NW10 /B09_S09_FC2/FC_NW11] optimization:completion] — may take minutes
+{
+  "after": {
+    "arcs": 0,
+    "tracks": 1029,
+    "vias": 41
+  },
+  "before": {
+    "arcs": 0,
+    "tracks": 987,
+    "vias": 38
+  },
+  "created": {
+    "arcs": 0,
+    "tracks": 42,
+    "vias": 3
+  },
+  "lockedBefore": 0,
+  "lockedLost": [],
+  "props": {
+    "RoutingNets": [
+      "/B09_S09_FC2/FC_N400_C2",
+      "/B09_S09_FC2/FC_NEURON0",
+      "/B09_S09_FC2/FC_NEURON_EN",
+      "/B09_S09_FC2/FC_NEU_STB",
+      "/B09_S09_FC2/FC_NW10",
+      "/B09_S09_FC2/FC_NW11"
+    ],
+    "cornerStyle": 0,
+    "existingPrimitiveMode": "keep",
+    "ignoreNets": [
+      "GND",
+      "+5V",
+      "+VLED"
+    ],
+    "layers": [
+      1,
+      2,
+      15,
+      16,
+      17,
+      18
+    ],
+    "optimization": 1
+  },
+  "removedPrimitiveIds": [],
+  "router": {
+    "duration": 31413,
+    "failedNets": [],
+    "success": true,
+    "successNetsCount": 6,
+    "totalNetsCount": 6
+  }
+}
+router: success=true nets 6/6 routed, failed=[], 31413ms
+created: map[arcs:0 tracks:42 vias:3]; removed: []
+next: pcb save → doc reload → pcb drc / pcb check (routing results read before a reload may be stale)

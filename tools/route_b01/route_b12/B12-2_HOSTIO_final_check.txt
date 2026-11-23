@@ -1,0 +1,3352 @@
+{
+  "passed": false,
+  "summary": {
+    "danglingEnds": 0,
+    "acuteAngles": 2,
+    "nonOrthogonal": 0,
+    "trackOverPad": 0,
+    "clearance": 0,
+    "silkscreenFlipped": 68,
+    "overlappingVias": 0,
+    "singleLayerVias": 0,
+    "widthMismatches": 0,
+    "duplicateSegments": 1,
+    "parallelCoupling": 12,
+    "antennaKeepout": 0,
+    "netlessPours": 0,
+    "viaCrossesPlane": 0,
+    "floatingIslands": 0,
+    "powerNotPoured": 3,
+    "netlessViaInPad": 0,
+    "widthUnderSpec": 0,
+    "silkOverPad": 67,
+    "silkOffBoard": 19,
+    "decapTooFar": 0,
+    "viaInPad": 0,
+    "copperNearEdge": 0,
+    "fiducialMissing": 0,
+    "zoneViolation": 0,
+    "internalOnEdge": 0,
+    "connectorPlugClearance": 0,
+    "connectorMatingBlocked": 0,
+    "connectorOpeningInward": 0,
+    "errors": 0,
+    "warnings": 172,
+    "total": 172
+  },
+  "trackCount": 554,
+  "viaCount": 32,
+  "padCount": 304,
+  "findings": [
+    {
+      "type": "acute-angle",
+      "level": "WARN",
+      "net": "/B12_S10_TOP_IO/ST_ERROR",
+      "layer": 18,
+      "primitives": [
+        "4c9d2fedf7715569",
+        "bc1d07da313d8e24"
+      ],
+      "angleDeg": 45,
+      "message": "trace bends 45° (\u003c90°) — acid-trap acute angle [规范 §4.1 转角禁直角/锐角 — pcb-design-rules.md]",
+      "at": {
+        "x": 670,
+        "y": -1712.23
+      }
+    },
+    {
+      "type": "acute-angle",
+      "level": "WARN",
+      "net": "LOAD_DATA0",
+      "layer": 18,
+      "primitives": [
+        "a0935066be43e633",
+        "1e5de85166121917"
+      ],
+      "angleDeg": 45,
+      "message": "trace bends 45° (\u003c90°) — acid-trap acute angle [规范 §4.1 转角禁直角/锐角 — pcb-design-rules.md]",
+      "at": {
+        "x": 450.16,
+        "y": -1810.45
+      }
+    },
+    {
+      "type": "duplicate-segment",
+      "level": "WARN",
+      "net": "ERROR",
+      "layer": 16,
+      "primitives": [
+        "40a29a12626a09b1",
+        "2f86696838b6180f"
+      ],
+      "message": "collinear overlapping copper (40 mil overlap) — redundant/mergeable"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "/B12_S10_TOP_IO/ST_DONE",
+        "/B12_S10_TOP_IO/ST_ERROR"
+      ],
+      "layer": 18,
+      "primitives": [
+        "9092c0a5af4e318a",
+        "825a7dc672bed9fe"
+      ],
+      "message": "parallel traces 27.8 mil apart over 483 mil (\u003c 30.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "/B12_S10_TOP_IO/ST_DONE",
+        "/B12_S10_TOP_IO/ST_ERROR"
+      ],
+      "layer": 18,
+      "primitives": [
+        "9635b65d82bec8d8",
+        "0a6f23629cea7f6a"
+      ],
+      "message": "parallel traces 22.9 mil apart over 60 mil (\u003c 30.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "/B12_S10_TOP_IO/ST_BUSY",
+        "BUSY"
+      ],
+      "layer": 16,
+      "primitives": [
+        "fd3bce28578b5b73",
+        "d6a42955af4f68e9"
+      ],
+      "message": "parallel traces 14.6 mil apart over 350 mil (\u003c 30.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "/B12_S10_TOP_IO/ST_RESULT_VALID",
+        "DONE"
+      ],
+      "layer": 16,
+      "primitives": [
+        "14fe34f6a9e4aaa9",
+        "52b09ded4fdcbbd0"
+      ],
+      "message": "parallel traces 17.7 mil apart over 190 mil (\u003c 30.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "ERROR",
+        "LOAD_DATA6"
+      ],
+      "layer": 16,
+      "primitives": [
+        "e8e6726ef7d1f7fe",
+        "f24a05dbf6a2bea8"
+      ],
+      "message": "parallel traces 22.0 mil apart over 2130 mil (\u003c 30.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "BUSY",
+        "ERROR"
+      ],
+      "layer": 16,
+      "primitives": [
+        "6644944deb8e8ab3",
+        "86794e383dab0938"
+      ],
+      "message": "parallel traces 16.8 mil apart over 108 mil (\u003c 30.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "BUSY",
+        "ERROR"
+      ],
+      "layer": 16,
+      "primitives": [
+        "3f45ac949ddc8787",
+        "49bf3c9097e9f3b8"
+      ],
+      "message": "parallel traces 25.5 mil apart over 33 mil (\u003c 30.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "LOAD_DATA2",
+        "LOAD_DATA4"
+      ],
+      "layer": 2,
+      "primitives": [
+        "3622ce0f56b39880",
+        "ba94e637180a261f"
+      ],
+      "message": "parallel traces 14.6 mil apart over 168 mil (\u003c 30.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "LOAD_DATA3",
+        "LOAD_DATA5"
+      ],
+      "layer": 16,
+      "primitives": [
+        "373ae9acaba58c25",
+        "bfff4ddce3164f79"
+      ],
+      "message": "parallel traces 25.9 mil apart over 216 mil (\u003c 30.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "LOAD_DATA5",
+        "LOAD_DATA7"
+      ],
+      "layer": 16,
+      "primitives": [
+        "deb579648c8d4411",
+        "bfff4ddce3164f79"
+      ],
+      "message": "parallel traces 17.1 mil apart over 99 mil (\u003c 30.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "LOAD_DATA6",
+        "LOAD_DATA7"
+      ],
+      "layer": 16,
+      "primitives": [
+        "bea90466715d1b8f",
+        "55fec0630065dcf1"
+      ],
+      "message": "parallel traces 27.2 mil apart over 108 mil (\u003c 30.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "RESULT0",
+        "RESULT1"
+      ],
+      "layer": 17,
+      "primitives": [
+        "7ea66be0eb9bec32",
+        "5ab1f1f5bbc6ce19"
+      ],
+      "message": "parallel traces 23.7 mil apart over 140 mil (\u003c 30.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "silkscreen-flipped",
+      "level": "WARN",
+      "layer": 3,
+      "designator": "J21102",
+      "primitives": [
+        "ad3d093d4bbc3812e135"
+      ],
+      "message": "designator 'J21102' is rotated 90° (sideways (侧向)) — not upright (放反/朝向不正) [规范 §11.2 位号清晰可辨 — pcb-design-rules.md]",
+      "at": {
+        "x": -10,
+        "y": -3233.27
+      }
+    },
+    {
+      "type": "silkscreen-flipped",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "Q12010",
+      "primitives": [
+        "d228a6c3d69e18cee19"
+      ],
+      "message": "designator 'Q12010' is rotated 90° (sideways (侧向)) — not upright (放反/朝向不正) [规范 §11.2 位号清晰可辨 — pcb-design-rules.md]",
+      "at": {
+        "x": 3603.09,
+        "y": -619.05
+      }
+    },
+    {
+      "type": "silkscreen-flipped",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "Q12011",
+      "primitives": [
+        "3e42d17b9cc8851be19"
+      ],
+      "message": "designator 'Q12011' is rotated 90° (sideways (侧向)) — not upright (放反/朝向不正) [规范 §11.2 位号清晰可辨 — pcb-design-rules.md]",
+      "at": {
+        "x": 3603.09,
+        "y": -741.06
+      }
+    },
+    {
+      "type": "silkscreen-flipped",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "Q12012",
+      "primitives": [
+        "a55005fb4329f383e19"
+      ],
+      "message": "designator 'Q12012' is rotated 90° (sideways (侧向)) — not upright (放反/朝向不正) [规范 §11.2 位号清晰可辨 — pcb-design-rules.md]",
+      "at": {
+        "x": 3603.09,
+        "y": -863.06
+      }
+    },
+    {
+      "type": "silkscreen-flipped",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "Q12013",
+      "primitives": [
+        "03b6fd118f46f393e19"
+      ],
+      "message": "designator 'Q12013' is rotated 90° (sideways (侧向)) — not upright (放反/朝向不正) [规范 §11.2 位号清晰可辨 — pcb-design-rules.md]",
+      "at": {
+        "x": 3603.09,
+        "y": -985.06
+      }
+    },
+    {
+      "type": "silkscreen-flipped",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "Q12014",
+      "primitives": [
+        "efe80cebdff65da7e19"
+      ],
+      "message": "designator 'Q12014' is rotated 90° (sideways (侧向)) — not upright (放反/朝向不正) [规范 §11.2 位号清晰可辨 — pcb-design-rules.md]",
+      "at": {
+        "x": 3603.09,
+        "y": -1107.06
+      }
+    },
+    {
+      "type": "silkscreen-flipped",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "Q12015",
+      "primitives": [
+        "491b5fd2b837bc41e19"
+      ],
+      "message": "designator 'Q12015' is rotated 90° (sideways (侧向)) — not upright (放反/朝向不正) [规范 §11.2 位号清晰可辨 — pcb-design-rules.md]",
+      "at": {
+        "x": 3603.09,
+        "y": -1229.06
+      }
+    },
+    {
+      "type": "silkscreen-flipped",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "Q12016",
+      "primitives": [
+        "6af1db86d502c722e19"
+      ],
+      "message": "designator 'Q12016' is rotated 90° (sideways (侧向)) — not upright (放反/朝向不正) [规范 §11.2 位号清晰可辨 — pcb-design-rules.md]",
+      "at": {
+        "x": 3603.09,
+        "y": -1351.06
+      }
+    },
+    {
+      "type": "silkscreen-flipped",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "Q20057",
+      "primitives": [
+        "819c237c626679ace19"
+      ],
+      "message": "designator 'Q20057' is rotated 90° (sideways (侧向)) — not upright (放反/朝向不正) [规范 §11.2 位号清晰可辨 — pcb-design-rules.md]",
+      "at": {
+        "x": 3603.09,
+        "y": -1473.05
+      }
+    },
+    {
+      "type": "silkscreen-flipped",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "Q20063",
+      "primitives": [
+        "9857dfa993a921ace19"
+      ],
+      "message": "designator 'Q20063' is rotated 90° (sideways (侧向)) — not upright (放反/朝向不正) [规范 §11.2 位号清晰可辨 — pcb-design-rules.md]",
+      "at": {
+        "x": 3603.09,
+        "y": -1665.06
+      }
+    },
+    {
+      "type": "silkscreen-flipped",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "Q20064",
+      "primitives": [
+        "8fd878f5fbb362a3e19"
+      ],
+      "message": "designator 'Q20064' is rotated 90° (sideways (侧向)) — not upright (放反/朝向不正) [规范 §11.2 位号清晰可辨 — pcb-design-rules.md]",
+      "at": {
+        "x": 3603.09,
+        "y": -1787.06
+      }
+    },
+    {
+      "type": "silkscreen-flipped",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "Q20065",
+      "primitives": [
+        "d8b9ab6b41b257d3e19"
+      ],
+      "message": "designator 'Q20065' is rotated 90° (sideways (侧向)) — not upright (放反/朝向不正) [规范 §11.2 位号清晰可辨 — pcb-design-rules.md]",
+      "at": {
+        "x": 3603.09,
+        "y": -1909.06
+      }
+    },
+    {
+      "type": "silkscreen-flipped",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "Q20069",
+      "primitives": [
+        "92dfd4b0a23c02ede19"
+      ],
+      "message": "designator 'Q20069' is rotated 90° (sideways (侧向)) — not upright (放反/朝向不正) [规范 §11.2 位号清晰可辨 — pcb-design-rules.md]",
+      "at": {
+        "x": 3603.09,
+        "y": -2031.06
+      }
+    },
+    {
+      "type": "silkscreen-flipped",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "Q20070",
+      "primitives": [
+        "cf6a98360c0943a8e19"
+      ],
+      "message": "designator 'Q20070' is rotated 90° (sideways (侧向)) — not upright (放反/朝向不正) [规范 §11.2 位号清晰可辨 — pcb-design-rules.md]",
+      "at": {
+        "x": 3603.09,
+        "y": -2153.05
+      }
+    },
+    {
+      "type": "silkscreen-flipped",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "Q20071",
+      "primitives": [
+        "e53b7ca1b6b2b31fe19"
+      ],
+      "message": "designator 'Q20071' is rotated 90° (sideways (侧向)) — not upright (放反/朝向不正) [规范 §11.2 位号清晰可辨 — pcb-design-rules.md]",
+      "at": {
+        "x": 3603.09,
+        "y": -2275.05
+      }
+    },
+    {
+      "type": "silkscreen-flipped",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "Q20072",
+      "primitives": [
+        "fcad254f31c4789de19"
+      ],
+      "message": "designator 'Q20072' is rotated 90° (sideways (侧向)) — not upright (放反/朝向不正) [规范 §11.2 位号清晰可辨 — pcb-design-rules.md]",
+      "at": {
+        "x": 3603.09,
+        "y": -2397.05
+      }
+    },
+    {
+      "type": "silkscreen-flipped",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "Q20073",
+      "primitives": [
+        "50a0eee730b4c5c9e19"
+      ],
+      "message": "designator 'Q20073' is rotated 90° (sideways (侧向)) — not upright (放反/朝向不正) [规范 §11.2 位号清晰可辨 — pcb-design-rules.md]",
+      "at": {
+        "x": 3603.09,
+        "y": -2519.05
+      }
+    },
+    {
+      "type": "silkscreen-flipped",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "Q20074",
+      "primitives": [
+        "bb9c3f47e663f642e19"
+      ],
+      "message": "designator 'Q20074' is rotated 90° (sideways (侧向)) — not upright (放反/朝向不正) [规范 §11.2 位号清晰可辨 — pcb-design-rules.md]",
+      "at": {
+        "x": 3603.09,
+        "y": -2641.06
+      }
+    },
+    {
+      "type": "silkscreen-flipped",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "Q20075",
+      "primitives": [
+        "1bf9ceac9d01e033e19"
+      ],
+      "message": "designator 'Q20075' is rotated 90° (sideways (侧向)) — not upright (放反/朝向不正) [规范 §11.2 位号清晰可辨 — pcb-design-rules.md]",
+      "at": {
+        "x": 3603.09,
+        "y": -2763.06
+      }
+    },
+    {
+      "type": "silkscreen-flipped",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "Q20076",
+      "primitives": [
+        "f3d253f403d52448e19"
+      ],
+      "message": "designator 'Q20076' is rotated 90° (sideways (侧向)) — not upright (放反/朝向不正) [规范 §11.2 位号清晰可辨 — pcb-design-rules.md]",
+      "at": {
+        "x": 3603.09,
+        "y": -2885.06
+      }
+    },
+    {
+      "type": "silkscreen-flipped",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "Q20077",
+      "primitives": [
+        "263dd4376542efabe19"
+      ],
+      "message": "designator 'Q20077' is rotated 90° (sideways (侧向)) — not upright (放反/朝向不正) [规范 §11.2 位号清晰可辨 — pcb-design-rules.md]",
+      "at": {
+        "x": 3603.09,
+        "y": -3007.06
+      }
+    },
+    {
+      "type": "silkscreen-flipped",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "R10017",
+      "primitives": [
+        "d3870fe3f5c923eae16"
+      ],
+      "message": "designator 'R10017' is rotated 90° (sideways (侧向)) — not upright (放反/朝向不正) [规范 §11.2 位号清晰可辨 — pcb-design-rules.md]",
+      "at": {
+        "x": 3407.63,
+        "y": -2134.18
+      }
+    },
+    {
+      "type": "silkscreen-flipped",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "R10018",
+      "primitives": [
+        "128366c5b71be981e16"
+      ],
+      "message": "designator 'R10018' is rotated 90° (sideways (侧向)) — not upright (放反/朝向不正) [规范 §11.2 位号清晰可辨 — pcb-design-rules.md]",
+      "at": {
+        "x": 3407.63,
+        "y": -2256.18
+      }
+    },
+    {
+      "type": "silkscreen-flipped",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "R10019",
+      "primitives": [
+        "8381e6158ba86f8ce16"
+      ],
+      "message": "designator 'R10019' is rotated 90° (sideways (侧向)) — not upright (放反/朝向不正) [规范 §11.2 位号清晰可辨 — pcb-design-rules.md]",
+      "at": {
+        "x": 3407.63,
+        "y": -2500.18
+      }
+    },
+    {
+      "type": "silkscreen-flipped",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "R10020",
+      "primitives": [
+        "394b44f4c3aba0e9e16"
+      ],
+      "message": "designator 'R10020' is rotated 90° (sideways (侧向)) — not upright (放反/朝向不正) [规范 §11.2 位号清晰可辨 — pcb-design-rules.md]",
+      "at": {
+        "x": 3407.63,
+        "y": -2378.18
+      }
+    },
+    {
+      "type": "silkscreen-flipped",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "R12019",
+      "primitives": [
+        "26f1c2d97b3609dbe16"
+      ],
+      "message": "designator 'R12019' is rotated 90° (sideways (侧向)) — not upright (放反/朝向不正) [规范 §11.2 位号清晰可辨 — pcb-design-rules.md]",
+      "at": {
+        "x": 3630.63,
+        "y": -600.17
+      }
+    },
+    {
+      "type": "silkscreen-flipped",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "R12020",
+      "primitives": [
+        "52b068432aea33b1e16"
+      ],
+      "message": "designator 'R12020' is rotated 90° (sideways (侧向)) — not upright (放反/朝向不正) [规范 §11.2 位号清晰可辨 — pcb-design-rules.md]",
+      "at": {
+        "x": 3494.63,
+        "y": -600.17
+      }
+    },
+    {
+      "type": "silkscreen-flipped",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "R12021",
+      "primitives": [
+        "28b5c38a118525a0e16"
+      ],
+      "message": "designator 'R12021' is rotated 90° (sideways (侧向)) — not upright (放反/朝向不正) [规范 §11.2 位号清晰可辨 — pcb-design-rules.md]",
+      "at": {
+        "x": 3630.63,
+        "y": -722.18
+      }
+    },
+    {
+      "type": "silkscreen-flipped",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "R12022",
+      "primitives": [
+        "284a09a438a2430be16"
+      ],
+      "message": "designator 'R12022' is rotated 90° (sideways (侧向)) — not upright (放反/朝向不正) [规范 §11.2 位号清晰可辨 — pcb-design-rules.md]",
+      "at": {
+        "x": 3494.63,
+        "y": -722.18
+      }
+    },
+    {
+      "type": "silkscreen-flipped",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "R12023",
+      "primitives": [
+        "3683ec66814ea241e16"
+      ],
+      "message": "designator 'R12023' is rotated 90° (sideways (侧向)) — not upright (放反/朝向不正) [规范 §11.2 位号清晰可辨 — pcb-design-rules.md]",
+      "at": {
+        "x": 3630.63,
+        "y": -844.18
+      }
+    },
+    {
+      "type": "silkscreen-flipped",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "R12024",
+      "primitives": [
+        "e3e718892f48ae74e16"
+      ],
+      "message": "designator 'R12024' is rotated 90° (sideways (侧向)) — not upright (放反/朝向不正) [规范 §11.2 位号清晰可辨 — pcb-design-rules.md]",
+      "at": {
+        "x": 3494.63,
+        "y": -844.18
+      }
+    },
+    {
+      "type": "silkscreen-flipped",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "R12025",
+      "primitives": [
+        "1a7748d227e63042e16"
+      ],
+      "message": "designator 'R12025' is rotated 90° (sideways (侧向)) — not upright (放反/朝向不正) [规范 §11.2 位号清晰可辨 — pcb-design-rules.md]",
+      "at": {
+        "x": 3630.63,
+        "y": -966.18
+      }
+    },
+    {
+      "type": "silkscreen-flipped",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "R12026",
+      "primitives": [
+        "8e5e7743c8272c7ae16"
+      ],
+      "message": "designator 'R12026' is rotated 90° (sideways (侧向)) — not upright (放反/朝向不正) [规范 §11.2 位号清晰可辨 — pcb-design-rules.md]",
+      "at": {
+        "x": 3494.63,
+        "y": -966.18
+      }
+    },
+    {
+      "type": "silkscreen-flipped",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "R12027",
+      "primitives": [
+        "82bc3a18f1050846e16"
+      ],
+      "message": "designator 'R12027' is rotated 90° (sideways (侧向)) — not upright (放反/朝向不正) [规范 §11.2 位号清晰可辨 — pcb-design-rules.md]",
+      "at": {
+        "x": 3630.63,
+        "y": -1088.18
+      }
+    },
+    {
+      "type": "silkscreen-flipped",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "R12028",
+      "primitives": [
+        "cd9c2b3d81d5342ee16"
+      ],
+      "message": "designator 'R12028' is rotated 90° (sideways (侧向)) — not upright (放反/朝向不正) [规范 §11.2 位号清晰可辨 — pcb-design-rules.md]",
+      "at": {
+        "x": 3494.63,
+        "y": -1088.18
+      }
+    },
+    {
+      "type": "silkscreen-flipped",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "R12029",
+      "primitives": [
+        "36d0d9de9fb9da1de16"
+      ],
+      "message": "designator 'R12029' is rotated 90° (sideways (侧向)) — not upright (放反/朝向不正) [规范 §11.2 位号清晰可辨 — pcb-design-rules.md]",
+      "at": {
+        "x": 3630.63,
+        "y": -1210.18
+      }
+    },
+    {
+      "type": "silkscreen-flipped",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "R12030",
+      "primitives": [
+        "799fab27e1844aeae16"
+      ],
+      "message": "designator 'R12030' is rotated 90° (sideways (侧向)) — not upright (放反/朝向不正) [规范 §11.2 位号清晰可辨 — pcb-design-rules.md]",
+      "at": {
+        "x": 3494.63,
+        "y": -1210.18
+      }
+    },
+    {
+      "type": "silkscreen-flipped",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "R12031",
+      "primitives": [
+        "12c3ccf826732468e16"
+      ],
+      "message": "designator 'R12031' is rotated 90° (sideways (侧向)) — not upright (放反/朝向不正) [规范 §11.2 位号清晰可辨 — pcb-design-rules.md]",
+      "at": {
+        "x": 3630.63,
+        "y": -1332.18
+      }
+    },
+    {
+      "type": "silkscreen-flipped",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "R12032",
+      "primitives": [
+        "416b99813aea51b7e16"
+      ],
+      "message": "designator 'R12032' is rotated 90° (sideways (侧向)) — not upright (放反/朝向不正) [规范 §11.2 位号清晰可辨 — pcb-design-rules.md]",
+      "at": {
+        "x": 3494.63,
+        "y": -1332.18
+      }
+    },
+    {
+      "type": "silkscreen-flipped",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "R30113",
+      "primitives": [
+        "693a5ba61244b4c5e16"
+      ],
+      "message": "designator 'R30113' is rotated 90° (sideways (侧向)) — not upright (放反/朝向不正) [规范 §11.2 位号清晰可辨 — pcb-design-rules.md]",
+      "at": {
+        "x": 3630.63,
+        "y": -1454.18
+      }
+    },
+    {
+      "type": "silkscreen-flipped",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "R30114",
+      "primitives": [
+        "9b01f51732fc0f70e16"
+      ],
+      "message": "designator 'R30114' is rotated 90° (sideways (侧向)) — not upright (放反/朝向不正) [规范 §11.2 位号清晰可辨 — pcb-design-rules.md]",
+      "at": {
+        "x": 3494.63,
+        "y": -1454.18
+      }
+    },
+    {
+      "type": "silkscreen-flipped",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "R30125",
+      "primitives": [
+        "a0ed8f858d57f852e16"
+      ],
+      "message": "designator 'R30125' is rotated 90° (sideways (侧向)) — not upright (放反/朝向不正) [规范 §11.2 位号清晰可辨 — pcb-design-rules.md]",
+      "at": {
+        "x": 3630.63,
+        "y": -1646.18
+      }
+    },
+    {
+      "type": "silkscreen-flipped",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "R30126",
+      "primitives": [
+        "7c482ca81be7948be16"
+      ],
+      "message": "designator 'R30126' is rotated 90° (sideways (侧向)) — not upright (放反/朝向不正) [规范 §11.2 位号清晰可辨 — pcb-design-rules.md]",
+      "at": {
+        "x": 3494.63,
+        "y": -1646.18
+      }
+    },
+    {
+      "type": "silkscreen-flipped",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "R30127",
+      "primitives": [
+        "d344bcd6f7f9f330e16"
+      ],
+      "message": "designator 'R30127' is rotated 90° (sideways (侧向)) — not upright (放反/朝向不正) [规范 §11.2 位号清晰可辨 — pcb-design-rules.md]",
+      "at": {
+        "x": 3630.63,
+        "y": -1768.18
+      }
+    },
+    {
+      "type": "silkscreen-flipped",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "R30128",
+      "primitives": [
+        "301dc9e4472769c3e16"
+      ],
+      "message": "designator 'R30128' is rotated 90° (sideways (侧向)) — not upright (放反/朝向不正) [规范 §11.2 位号清晰可辨 — pcb-design-rules.md]",
+      "at": {
+        "x": 3494.63,
+        "y": -1768.18
+      }
+    },
+    {
+      "type": "silkscreen-flipped",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "R30129",
+      "primitives": [
+        "605950aca084128ee16"
+      ],
+      "message": "designator 'R30129' is rotated 90° (sideways (侧向)) — not upright (放反/朝向不正) [规范 §11.2 位号清晰可辨 — pcb-design-rules.md]",
+      "at": {
+        "x": 3630.63,
+        "y": -1890.17
+      }
+    },
+    {
+      "type": "silkscreen-flipped",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "R30130",
+      "primitives": [
+        "54e02a903abab77ae16"
+      ],
+      "message": "designator 'R30130' is rotated 90° (sideways (侧向)) — not upright (放反/朝向不正) [规范 §11.2 位号清晰可辨 — pcb-design-rules.md]",
+      "at": {
+        "x": 3494.63,
+        "y": -1890.17
+      }
+    },
+    {
+      "type": "silkscreen-flipped",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "R30137",
+      "primitives": [
+        "1eca07705cc031f0e16"
+      ],
+      "message": "designator 'R30137' is rotated 90° (sideways (侧向)) — not upright (放反/朝向不正) [规范 §11.2 位号清晰可辨 — pcb-design-rules.md]",
+      "at": {
+        "x": 3630.63,
+        "y": -2012.18
+      }
+    },
+    {
+      "type": "silkscreen-flipped",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "R30138",
+      "primitives": [
+        "8def89ad7b913ae6e16"
+      ],
+      "message": "designator 'R30138' is rotated 90° (sideways (侧向)) — not upright (放反/朝向不正) [规范 §11.2 位号清晰可辨 — pcb-design-rules.md]",
+      "at": {
+        "x": 3494.63,
+        "y": -2012.18
+      }
+    },
+    {
+      "type": "silkscreen-flipped",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "R30139",
+      "primitives": [
+        "883cfdd312be4a62e16"
+      ],
+      "message": "designator 'R30139' is rotated 90° (sideways (侧向)) — not upright (放反/朝向不正) [规范 §11.2 位号清晰可辨 — pcb-design-rules.md]",
+      "at": {
+        "x": 3630.63,
+        "y": -2134.18
+      }
+    },
+    {
+      "type": "silkscreen-flipped",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "R30140",
+      "primitives": [
+        "5fd4111a92c64fd0e16"
+      ],
+      "message": "designator 'R30140' is rotated 90° (sideways (侧向)) — not upright (放反/朝向不正) [规范 §11.2 位号清晰可辨 — pcb-design-rules.md]",
+      "at": {
+        "x": 3494.63,
+        "y": -2134.18
+      }
+    },
+    {
+      "type": "silkscreen-flipped",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "R30141",
+      "primitives": [
+        "338f6a4b70d63015e16"
+      ],
+      "message": "designator 'R30141' is rotated 90° (sideways (侧向)) — not upright (放反/朝向不正) [规范 §11.2 位号清晰可辨 — pcb-design-rules.md]",
+      "at": {
+        "x": 3630.63,
+        "y": -2256.18
+      }
+    },
+    {
+      "type": "silkscreen-flipped",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "R30142",
+      "primitives": [
+        "28154e346e104de2e16"
+      ],
+      "message": "designator 'R30142' is rotated 90° (sideways (侧向)) — not upright (放反/朝向不正) [规范 §11.2 位号清晰可辨 — pcb-design-rules.md]",
+      "at": {
+        "x": 3494.63,
+        "y": -2256.18
+      }
+    },
+    {
+      "type": "silkscreen-flipped",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "R30143",
+      "primitives": [
+        "488100f45586515de16"
+      ],
+      "message": "designator 'R30143' is rotated 90° (sideways (侧向)) — not upright (放反/朝向不正) [规范 §11.2 位号清晰可辨 — pcb-design-rules.md]",
+      "at": {
+        "x": 3630.63,
+        "y": -2378.18
+      }
+    },
+    {
+      "type": "silkscreen-flipped",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "R30144",
+      "primitives": [
+        "3f96227eb28b64f7e16"
+      ],
+      "message": "designator 'R30144' is rotated 90° (sideways (侧向)) — not upright (放反/朝向不正) [规范 §11.2 位号清晰可辨 — pcb-design-rules.md]",
+      "at": {
+        "x": 3494.63,
+        "y": -2378.18
+      }
+    },
+    {
+      "type": "silkscreen-flipped",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "R30145",
+      "primitives": [
+        "45c330de2b1cd278e16"
+      ],
+      "message": "designator 'R30145' is rotated 90° (sideways (侧向)) — not upright (放反/朝向不正) [规范 §11.2 位号清晰可辨 — pcb-design-rules.md]",
+      "at": {
+        "x": 3630.63,
+        "y": -2500.18
+      }
+    },
+    {
+      "type": "silkscreen-flipped",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "R30146",
+      "primitives": [
+        "2ca76ace01408ccce16"
+      ],
+      "message": "designator 'R30146' is rotated 90° (sideways (侧向)) — not upright (放反/朝向不正) [规范 §11.2 位号清晰可辨 — pcb-design-rules.md]",
+      "at": {
+        "x": 3494.63,
+        "y": -2500.18
+      }
+    },
+    {
+      "type": "silkscreen-flipped",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "R30147",
+      "primitives": [
+        "82d2eee837288a30e16"
+      ],
+      "message": "designator 'R30147' is rotated 90° (sideways (侧向)) — not upright (放反/朝向不正) [规范 §11.2 位号清晰可辨 — pcb-design-rules.md]",
+      "at": {
+        "x": 3630.63,
+        "y": -2622.18
+      }
+    },
+    {
+      "type": "silkscreen-flipped",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "R30148",
+      "primitives": [
+        "44797a230a672fbce16"
+      ],
+      "message": "designator 'R30148' is rotated 90° (sideways (侧向)) — not upright (放反/朝向不正) [规范 §11.2 位号清晰可辨 — pcb-design-rules.md]",
+      "at": {
+        "x": 3494.63,
+        "y": -2622.18
+      }
+    },
+    {
+      "type": "silkscreen-flipped",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "R30149",
+      "primitives": [
+        "4d4dc96bcdb1a459e16"
+      ],
+      "message": "designator 'R30149' is rotated 90° (sideways (侧向)) — not upright (放反/朝向不正) [规范 §11.2 位号清晰可辨 — pcb-design-rules.md]",
+      "at": {
+        "x": 3630.63,
+        "y": -2744.18
+      }
+    },
+    {
+      "type": "silkscreen-flipped",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "R30150",
+      "primitives": [
+        "0c121e057bbe8c7be16"
+      ],
+      "message": "designator 'R30150' is rotated 90° (sideways (侧向)) — not upright (放反/朝向不正) [规范 §11.2 位号清晰可辨 — pcb-design-rules.md]",
+      "at": {
+        "x": 3494.63,
+        "y": -2744.18
+      }
+    },
+    {
+      "type": "silkscreen-flipped",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "R30151",
+      "primitives": [
+        "9085686ac8a8c1d9e16"
+      ],
+      "message": "designator 'R30151' is rotated 90° (sideways (侧向)) — not upright (放反/朝向不正) [规范 §11.2 位号清晰可辨 — pcb-design-rules.md]",
+      "at": {
+        "x": 3630.63,
+        "y": -2866.18
+      }
+    },
+    {
+      "type": "silkscreen-flipped",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "R30152",
+      "primitives": [
+        "5360e369702c22e2e16"
+      ],
+      "message": "designator 'R30152' is rotated 90° (sideways (侧向)) — not upright (放反/朝向不正) [规范 §11.2 位号清晰可辨 — pcb-design-rules.md]",
+      "at": {
+        "x": 3494.63,
+        "y": -2866.18
+      }
+    },
+    {
+      "type": "silkscreen-flipped",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "R30153",
+      "primitives": [
+        "70bfe3758ab75256e16"
+      ],
+      "message": "designator 'R30153' is rotated 90° (sideways (侧向)) — not upright (放反/朝向不正) [规范 §11.2 位号清晰可辨 — pcb-design-rules.md]",
+      "at": {
+        "x": 3630.63,
+        "y": -2988.18
+      }
+    },
+    {
+      "type": "silkscreen-flipped",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "R30154",
+      "primitives": [
+        "4087323ccab061bde16"
+      ],
+      "message": "designator 'R30154' is rotated 90° (sideways (侧向)) — not upright (放反/朝向不正) [规范 §11.2 位号清晰可辨 — pcb-design-rules.md]",
+      "at": {
+        "x": 3494.63,
+        "y": -2988.18
+      }
+    },
+    {
+      "type": "silkscreen-flipped",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "RP1",
+      "primitives": [
+        "8152ad7966c76232e16"
+      ],
+      "message": "designator 'RP1' is rotated 90° (sideways (侧向)) — not upright (放反/朝向不正) [规范 §11.2 位号清晰可辨 — pcb-design-rules.md]",
+      "at": {
+        "x": 3562.63,
+        "y": -3180.18
+      }
+    },
+    {
+      "type": "silkscreen-flipped",
+      "level": "WARN",
+      "layer": 3,
+      "designator": "U10003",
+      "primitives": [
+        "eda3f2f85f029940e72"
+      ],
+      "message": "designator 'U10003' is rotated 90° (sideways (侧向)) — not upright (放反/朝向不正) [规范 §11.2 位号清晰可辨 — pcb-design-rules.md]",
+      "at": {
+        "x": 222.73,
+        "y": -2507.84
+      }
+    },
+    {
+      "type": "silkscreen-flipped",
+      "level": "WARN",
+      "layer": 3,
+      "designator": "U10008",
+      "primitives": [
+        "b01656f4e03b1213e72"
+      ],
+      "message": "designator 'U10008' is rotated 90° (sideways (侧向)) — not upright (放反/朝向不正) [规范 §11.2 位号清晰可辨 — pcb-design-rules.md]",
+      "at": {
+        "x": 629.08,
+        "y": -2276.97
+      }
+    },
+    {
+      "type": "silk-over-pad",
+      "level": "WARN",
+      "layer": 3,
+      "designator": "D10002",
+      "primitives": [
+        "b1891c9d26640371e19"
+      ],
+      "message": "silk text Designator \"D10003\" overlaps pad D10002.1 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+      "at": {
+        "x": 1150,
+        "y": -2094
+      }
+    },
+    {
+      "type": "silk-over-pad",
+      "level": "WARN",
+      "layer": 3,
+      "designator": "D10005",
+      "primitives": [
+        "af6c7216e883da34e19"
+      ],
+      "message": "silk text Designator \"D10004\" overlaps pad D10005.1 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+      "at": {
+        "x": 1150,
+        "y": -2338
+      }
+    },
+    {
+      "type": "silk-over-pad",
+      "level": "WARN",
+      "layer": 3,
+      "designator": "D10003",
+      "primitives": [
+        "2495f7a578942f2ee19"
+      ],
+      "message": "silk text Designator \"D10005\" overlaps pad D10003.1 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+      "at": {
+        "x": 1150,
+        "y": -2216
+      }
+    },
+    {
+      "type": "silk-over-pad",
+      "level": "WARN",
+      "layer": 3,
+      "designator": "LED_LOAD_DATA0",
+      "primitives": [
+        "88eae7271c968c0ce19"
+      ],
+      "message": "silk text Designator \"LED_LOAD_DATA1\" overlaps pad LED_LOAD_DATA0.1 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+      "at": {
+        "x": 3795.5,
+        "y": -560
+      }
+    },
+    {
+      "type": "silk-over-pad",
+      "level": "WARN",
+      "layer": 3,
+      "designator": "LED_LOAD_DATA1",
+      "primitives": [
+        "1c623e8a40d1e215e19"
+      ],
+      "message": "silk text Designator \"LED_LOAD_DATA2\" overlaps pad LED_LOAD_DATA1.1 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+      "at": {
+        "x": 3795.5,
+        "y": -682
+      }
+    },
+    {
+      "type": "silk-over-pad",
+      "level": "WARN",
+      "layer": 3,
+      "designator": "LED_LOAD_DATA2",
+      "primitives": [
+        "7d66e62308c15b6fe19"
+      ],
+      "message": "silk text Designator \"LED_LOAD_DATA3\" overlaps pad LED_LOAD_DATA2.1 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+      "at": {
+        "x": 3795.5,
+        "y": -804
+      }
+    },
+    {
+      "type": "silk-over-pad",
+      "level": "WARN",
+      "layer": 3,
+      "designator": "LED_LOAD_DATA3",
+      "primitives": [
+        "2e2958bc8a426402e19"
+      ],
+      "message": "silk text Designator \"LED_LOAD_DATA4\" overlaps pad LED_LOAD_DATA3.1 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+      "at": {
+        "x": 3795.5,
+        "y": -926
+      }
+    },
+    {
+      "type": "silk-over-pad",
+      "level": "WARN",
+      "layer": 3,
+      "designator": "LED_LOAD_DATA4",
+      "primitives": [
+        "dd33d8fddb92ecd6e19"
+      ],
+      "message": "silk text Designator \"LED_LOAD_DATA5\" overlaps pad LED_LOAD_DATA4.1 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+      "at": {
+        "x": 3795.5,
+        "y": -1048
+      }
+    },
+    {
+      "type": "silk-over-pad",
+      "level": "WARN",
+      "layer": 3,
+      "designator": "LED_LOAD_DATA5",
+      "primitives": [
+        "e2458a36f947fbf8e19"
+      ],
+      "message": "silk text Designator \"LED_LOAD_DATA6\" overlaps pad LED_LOAD_DATA5.1 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+      "at": {
+        "x": 3795.5,
+        "y": -1170
+      }
+    },
+    {
+      "type": "silk-over-pad",
+      "level": "WARN",
+      "layer": 3,
+      "designator": "LED_LOAD_DATA6",
+      "primitives": [
+        "574bf8bfb257c780e19"
+      ],
+      "message": "silk text Designator \"LED_LOAD_DATA7\" overlaps pad LED_LOAD_DATA6.1 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+      "at": {
+        "x": 3795.5,
+        "y": -1292
+      }
+    },
+    {
+      "type": "silk-over-pad",
+      "level": "WARN",
+      "layer": 3,
+      "designator": "LED_BUSY",
+      "primitives": [
+        "a3b1b85c10ba4037e19"
+      ],
+      "message": "silk text Designator \"LED_DONE\" overlaps pad LED_BUSY.1 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+      "at": {
+        "x": 3795.5,
+        "y": -1606
+      }
+    },
+    {
+      "type": "silk-over-pad",
+      "level": "WARN",
+      "layer": 3,
+      "designator": "LED_DONE",
+      "primitives": [
+        "e79f3e1f3c4256c2e19"
+      ],
+      "message": "silk text Designator \"LED_ERROR\" overlaps pad LED_DONE.1 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+      "at": {
+        "x": 3795.5,
+        "y": -1728
+      }
+    },
+    {
+      "type": "silk-over-pad",
+      "level": "WARN",
+      "layer": 3,
+      "designator": "LED_ERROR",
+      "primitives": [
+        "99a35418f6e417afe19"
+      ],
+      "message": "silk text Designator \"LED_RESULT_VALID\" overlaps pad LED_ERROR.1 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+      "at": {
+        "x": 3795.5,
+        "y": -1850
+      }
+    },
+    {
+      "type": "silk-over-pad",
+      "level": "WARN",
+      "layer": 3,
+      "designator": "LED_RESULT_VALID",
+      "primitives": [
+        "ab9c23528cbf0367e19"
+      ],
+      "message": "silk text Designator \"LED_LED_BUSY\" overlaps pad LED_RESULT_VALID.1 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+      "at": {
+        "x": 3795.5,
+        "y": -1972
+      }
+    },
+    {
+      "type": "silk-over-pad",
+      "level": "WARN",
+      "layer": 3,
+      "designator": "LED_LED_BUSY",
+      "primitives": [
+        "5fdfe8a020498c17e19"
+      ],
+      "message": "silk text Designator \"LED_LED_DONE\" overlaps pad LED_LED_BUSY.1 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+      "at": {
+        "x": 3795.5,
+        "y": -2094
+      }
+    },
+    {
+      "type": "silk-over-pad",
+      "level": "WARN",
+      "layer": 3,
+      "designator": "LED_LED_DONE",
+      "primitives": [
+        "73c5e16601df92e1e19"
+      ],
+      "message": "silk text Designator \"LED_LED_ERROR\" overlaps pad LED_LED_DONE.1 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+      "at": {
+        "x": 3795.5,
+        "y": -2216
+      }
+    },
+    {
+      "type": "silk-over-pad",
+      "level": "WARN",
+      "layer": 3,
+      "designator": "LED_LED_ERROR",
+      "primitives": [
+        "b77f180ee9eef253e19"
+      ],
+      "message": "silk text Designator \"LED_LED_RESULT_VALID\" overlaps pad LED_LED_ERROR.1 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+      "at": {
+        "x": 3795.5,
+        "y": -2338
+      }
+    },
+    {
+      "type": "silk-over-pad",
+      "level": "WARN",
+      "layer": 3,
+      "designator": "LED_LED_RESULT_VALID",
+      "primitives": [
+        "873d0ee584cf736ee19"
+      ],
+      "message": "silk text Designator \"LED_ST_BUSY\" overlaps pad LED_LED_RESULT_VALID.1 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+      "at": {
+        "x": 3795.5,
+        "y": -2460
+      }
+    },
+    {
+      "type": "silk-over-pad",
+      "level": "WARN",
+      "layer": 3,
+      "designator": "LED_ST_BUSY",
+      "primitives": [
+        "4d2e5f539a7c5b58e19"
+      ],
+      "message": "silk text Designator \"LED_ST_DONE\" overlaps pad LED_ST_BUSY.1 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+      "at": {
+        "x": 3795.5,
+        "y": -2582
+      }
+    },
+    {
+      "type": "silk-over-pad",
+      "level": "WARN",
+      "layer": 3,
+      "designator": "LED_ST_DONE",
+      "primitives": [
+        "5bf0a9306dafbc34e19"
+      ],
+      "message": "silk text Designator \"LED_ST_ERROR\" overlaps pad LED_ST_DONE.1 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+      "at": {
+        "x": 3795.5,
+        "y": -2704
+      }
+    },
+    {
+      "type": "silk-over-pad",
+      "level": "WARN",
+      "layer": 3,
+      "designator": "LED_ST_ERROR",
+      "primitives": [
+        "f409ac925a7743cfe19"
+      ],
+      "message": "silk text Designator \"LED_ST_RESULT_VALID\" overlaps pad LED_ST_ERROR.1 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+      "at": {
+        "x": 3795.5,
+        "y": -2826
+      }
+    },
+    {
+      "type": "silk-over-pad",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "R12019",
+      "primitives": [
+        "d228a6c3d69e18cee19"
+      ],
+      "message": "silk text Designator \"Q12010\" overlaps pad R12019.2 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+      "at": {
+        "x": 3603,
+        "y": -543
+      }
+    },
+    {
+      "type": "silk-over-pad",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "R12021",
+      "primitives": [
+        "3e42d17b9cc8851be19"
+      ],
+      "message": "silk text Designator \"Q12011\" overlaps pad R12021.2 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+      "at": {
+        "x": 3603,
+        "y": -665
+      }
+    },
+    {
+      "type": "silk-over-pad",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "R12021",
+      "primitives": [
+        "a55005fb4329f383e19"
+      ],
+      "message": "silk text Designator \"Q12012\" overlaps pad R12021.1 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+      "at": {
+        "x": 3603,
+        "y": -699
+      }
+    },
+    {
+      "type": "silk-over-pad",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "R12023",
+      "primitives": [
+        "03b6fd118f46f393e19"
+      ],
+      "message": "silk text Designator \"Q12013\" overlaps pad R12023.1 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+      "at": {
+        "x": 3603,
+        "y": -821
+      }
+    },
+    {
+      "type": "silk-over-pad",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "R12025",
+      "primitives": [
+        "efe80cebdff65da7e19"
+      ],
+      "message": "silk text Designator \"Q12014\" overlaps pad R12025.1 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+      "at": {
+        "x": 3603,
+        "y": -943
+      }
+    },
+    {
+      "type": "silk-over-pad",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "R12027",
+      "primitives": [
+        "491b5fd2b837bc41e19"
+      ],
+      "message": "silk text Designator \"Q12015\" overlaps pad R12027.1 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+      "at": {
+        "x": 3603,
+        "y": -1065
+      }
+    },
+    {
+      "type": "silk-over-pad",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "R12031",
+      "primitives": [
+        "6af1db86d502c722e19"
+      ],
+      "message": "silk text Designator \"Q12016\" overlaps pad R12031.2 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+      "at": {
+        "x": 3603,
+        "y": -1275
+      }
+    },
+    {
+      "type": "silk-over-pad",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "R12031",
+      "primitives": [
+        "819c237c626679ace19"
+      ],
+      "message": "silk text Designator \"Q20057\" overlaps pad R12031.1 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+      "at": {
+        "x": 3603,
+        "y": -1309
+      }
+    },
+    {
+      "type": "silk-over-pad",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "R30125",
+      "primitives": [
+        "9857dfa993a921ace19"
+      ],
+      "message": "silk text Designator \"Q20063\" overlaps pad R30125.2 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+      "at": {
+        "x": 3603,
+        "y": -1589
+      }
+    },
+    {
+      "type": "silk-over-pad",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "R30125",
+      "primitives": [
+        "8fd878f5fbb362a3e19"
+      ],
+      "message": "silk text Designator \"Q20064\" overlaps pad R30125.1 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+      "at": {
+        "x": 3603,
+        "y": -1623
+      }
+    },
+    {
+      "type": "silk-over-pad",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "R30127",
+      "primitives": [
+        "d8b9ab6b41b257d3e19"
+      ],
+      "message": "silk text Designator \"Q20065\" overlaps pad R30127.1 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+      "at": {
+        "x": 3603,
+        "y": -1745
+      }
+    },
+    {
+      "type": "silk-over-pad",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "R30129",
+      "primitives": [
+        "92dfd4b0a23c02ede19"
+      ],
+      "message": "silk text Designator \"Q20069\" overlaps pad R30129.1 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+      "at": {
+        "x": 3603,
+        "y": -1867
+      }
+    },
+    {
+      "type": "silk-over-pad",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "R30137",
+      "primitives": [
+        "cf6a98360c0943a8e19"
+      ],
+      "message": "silk text Designator \"Q20070\" overlaps pad R30137.1 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+      "at": {
+        "x": 3603,
+        "y": -1989
+      }
+    },
+    {
+      "type": "silk-over-pad",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "R30139",
+      "primitives": [
+        "e53b7ca1b6b2b31fe19"
+      ],
+      "message": "silk text Designator \"Q20071\" overlaps pad R30139.1 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+      "at": {
+        "x": 3603,
+        "y": -2111
+      }
+    },
+    {
+      "type": "silk-over-pad",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "R30141",
+      "primitives": [
+        "fcad254f31c4789de19"
+      ],
+      "message": "silk text Designator \"Q20072\" overlaps pad R30141.1 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+      "at": {
+        "x": 3603,
+        "y": -2233
+      }
+    },
+    {
+      "type": "silk-over-pad",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "R30143",
+      "primitives": [
+        "50a0eee730b4c5c9e19"
+      ],
+      "message": "silk text Designator \"Q20073\" overlaps pad R30143.1 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+      "at": {
+        "x": 3603,
+        "y": -2355
+      }
+    },
+    {
+      "type": "silk-over-pad",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "R30145",
+      "primitives": [
+        "bb9c3f47e663f642e19"
+      ],
+      "message": "silk text Designator \"Q20074\" overlaps pad R30145.1 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+      "at": {
+        "x": 3603,
+        "y": -2477
+      }
+    },
+    {
+      "type": "silk-over-pad",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "R30147",
+      "primitives": [
+        "1bf9ceac9d01e033e19"
+      ],
+      "message": "silk text Designator \"Q20075\" overlaps pad R30147.1 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+      "at": {
+        "x": 3603,
+        "y": -2599
+      }
+    },
+    {
+      "type": "silk-over-pad",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "R30149",
+      "primitives": [
+        "f3d253f403d52448e19"
+      ],
+      "message": "silk text Designator \"Q20076\" overlaps pad R30149.1 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+      "at": {
+        "x": 3603,
+        "y": -2721
+      }
+    },
+    {
+      "type": "silk-over-pad",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "R30151",
+      "primitives": [
+        "263dd4376542efabe19"
+      ],
+      "message": "silk text Designator \"Q20077\" overlaps pad R30151.1 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+      "at": {
+        "x": 3603,
+        "y": -2843
+      }
+    },
+    {
+      "type": "silk-over-pad",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "R30138",
+      "primitives": [
+        "d3870fe3f5c923eae16"
+      ],
+      "message": "silk text Designator \"R10017\" overlaps pad R30138.1 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+      "at": {
+        "x": 3467,
+        "y": -1989
+      }
+    },
+    {
+      "type": "silk-over-pad",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "R30140",
+      "primitives": [
+        "128366c5b71be981e16"
+      ],
+      "message": "silk text Designator \"R10018\" overlaps pad R30140.1 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+      "at": {
+        "x": 3467,
+        "y": -2111
+      }
+    },
+    {
+      "type": "silk-over-pad",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "R30144",
+      "primitives": [
+        "8381e6158ba86f8ce16"
+      ],
+      "message": "silk text Designator \"R10019\" overlaps pad R30144.1 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+      "at": {
+        "x": 3467,
+        "y": -2355
+      }
+    },
+    {
+      "type": "silk-over-pad",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "R30142",
+      "primitives": [
+        "394b44f4c3aba0e9e16"
+      ],
+      "message": "silk text Designator \"R10020\" overlaps pad R30142.1 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+      "at": {
+        "x": 3467,
+        "y": -2233
+      }
+    },
+    {
+      "type": "silk-over-pad",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "Q12010",
+      "primitives": [
+        "52b068432aea33b1e16"
+      ],
+      "message": "silk text Designator \"R12020\" overlaps pad Q12010.1 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+      "at": {
+        "x": 3497.6,
+        "y": -520.6
+      }
+    },
+    {
+      "type": "silk-over-pad",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "Q12010",
+      "primitives": [
+        "284a09a438a2430be16"
+      ],
+      "message": "silk text Designator \"R12022\" overlaps pad Q12010.3 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+      "at": {
+        "x": 3535,
+        "y": -599.4
+      }
+    },
+    {
+      "type": "silk-over-pad",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "Q12011",
+      "primitives": [
+        "e3e718892f48ae74e16"
+      ],
+      "message": "silk text Designator \"R12024\" overlaps pad Q12011.3 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+      "at": {
+        "x": 3535,
+        "y": -721.4
+      }
+    },
+    {
+      "type": "silk-over-pad",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "Q12012",
+      "primitives": [
+        "8e5e7743c8272c7ae16"
+      ],
+      "message": "silk text Designator \"R12026\" overlaps pad Q12012.3 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+      "at": {
+        "x": 3535,
+        "y": -843.4
+      }
+    },
+    {
+      "type": "silk-over-pad",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "Q12013",
+      "primitives": [
+        "cd9c2b3d81d5342ee16"
+      ],
+      "message": "silk text Designator \"R12028\" overlaps pad Q12013.3 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+      "at": {
+        "x": 3535,
+        "y": -965.4
+      }
+    },
+    {
+      "type": "silk-over-pad",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "Q12014",
+      "primitives": [
+        "799fab27e1844aeae16"
+      ],
+      "message": "silk text Designator \"R12030\" overlaps pad Q12014.3 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+      "at": {
+        "x": 3535,
+        "y": -1087.4
+      }
+    },
+    {
+      "type": "silk-over-pad",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "Q12015",
+      "primitives": [
+        "416b99813aea51b7e16"
+      ],
+      "message": "silk text Designator \"R12032\" overlaps pad Q12015.3 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+      "at": {
+        "x": 3535,
+        "y": -1209.4
+      }
+    },
+    {
+      "type": "silk-over-pad",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "Q12016",
+      "primitives": [
+        "9b01f51732fc0f70e16"
+      ],
+      "message": "silk text Designator \"R30114\" overlaps pad Q12016.3 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+      "at": {
+        "x": 3535,
+        "y": -1331.4
+      }
+    },
+    {
+      "type": "silk-over-pad",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "Q20063",
+      "primitives": [
+        "7c482ca81be7948be16"
+      ],
+      "message": "silk text Designator \"R30126\" overlaps pad Q20063.1 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+      "at": {
+        "x": 3497.6,
+        "y": -1566.6
+      }
+    },
+    {
+      "type": "silk-over-pad",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "Q20063",
+      "primitives": [
+        "301dc9e4472769c3e16"
+      ],
+      "message": "silk text Designator \"R30128\" overlaps pad Q20063.3 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+      "at": {
+        "x": 3535,
+        "y": -1645.4
+      }
+    },
+    {
+      "type": "silk-over-pad",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "Q20064",
+      "primitives": [
+        "54e02a903abab77ae16"
+      ],
+      "message": "silk text Designator \"R30130\" overlaps pad Q20064.3 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+      "at": {
+        "x": 3535,
+        "y": -1767.4
+      }
+    },
+    {
+      "type": "silk-over-pad",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "Q20065",
+      "primitives": [
+        "8def89ad7b913ae6e16"
+      ],
+      "message": "silk text Designator \"R30138\" overlaps pad Q20065.3 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+      "at": {
+        "x": 3535,
+        "y": -1889.4
+      }
+    },
+    {
+      "type": "silk-over-pad",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "Q20069",
+      "primitives": [
+        "5fd4111a92c64fd0e16"
+      ],
+      "message": "silk text Designator \"R30140\" overlaps pad Q20069.3 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+      "at": {
+        "x": 3535,
+        "y": -2011.4
+      }
+    },
+    {
+      "type": "silk-over-pad",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "Q20070",
+      "primitives": [
+        "28154e346e104de2e16"
+      ],
+      "message": "silk text Designator \"R30142\" overlaps pad Q20070.3 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+      "at": {
+        "x": 3535,
+        "y": -2133.4
+      }
+    },
+    {
+      "type": "silk-over-pad",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "Q20071",
+      "primitives": [
+        "3f96227eb28b64f7e16"
+      ],
+      "message": "silk text Designator \"R30144\" overlaps pad Q20071.3 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+      "at": {
+        "x": 3535,
+        "y": -2255.4
+      }
+    },
+    {
+      "type": "silk-over-pad",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "Q20072",
+      "primitives": [
+        "2ca76ace01408ccce16"
+      ],
+      "message": "silk text Designator \"R30146\" overlaps pad Q20072.3 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+      "at": {
+        "x": 3535,
+        "y": -2377.4
+      }
+    },
+    {
+      "type": "silk-over-pad",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "Q20073",
+      "primitives": [
+        "44797a230a672fbce16"
+      ],
+      "message": "silk text Designator \"R30148\" overlaps pad Q20073.3 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+      "at": {
+        "x": 3535,
+        "y": -2499.4
+      }
+    },
+    {
+      "type": "silk-over-pad",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "Q20074",
+      "primitives": [
+        "0c121e057bbe8c7be16"
+      ],
+      "message": "silk text Designator \"R30150\" overlaps pad Q20074.3 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+      "at": {
+        "x": 3535,
+        "y": -2621.4
+      }
+    },
+    {
+      "type": "silk-over-pad",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "Q20075",
+      "primitives": [
+        "5360e369702c22e2e16"
+      ],
+      "message": "silk text Designator \"R30152\" overlaps pad Q20075.3 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+      "at": {
+        "x": 3535,
+        "y": -2743.4
+      }
+    },
+    {
+      "type": "silk-over-pad",
+      "level": "WARN",
+      "layer": 4,
+      "designator": "Q20076",
+      "primitives": [
+        "4087323ccab061bde16"
+      ],
+      "message": "silk text Designator \"R30154\" overlaps pad Q20076.3 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+      "at": {
+        "x": 3535,
+        "y": -2865.4
+      }
+    },
+    {
+      "type": "silk-over-pad",
+      "level": "WARN",
+      "layer": 3,
+      "designator": "U10003",
+      "primitives": [
+        "eda3f2f85f029940e72"
+      ],
+      "message": "silk text Designator \"U10003\" overlaps pad U10003.20 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+      "at": {
+        "x": 263.7,
+        "y": -2442
+      }
+    },
+    {
+      "type": "silk-over-pad",
+      "level": "WARN",
+      "layer": 3,
+      "designator": "U10003",
+      "primitives": [
+        "b01656f4e03b1213e72"
+      ],
+      "message": "silk text Designator \"U10008\" overlaps pad U10003.3 — fab clips silk on exposed copper; move it (`pcb silk-align` / `pcb silk-set`) [规范 §11.2 丝印不压焊盘 — pcb-design-rules.md]",
+      "at": {
+        "x": 576.3,
+        "y": -2242
+      }
+    },
+    {
+      "type": "silk-off-board",
+      "level": "WARN",
+      "layer": 3,
+      "designator": "J21102",
+      "primitives": [
+        "ad3d093d4bbc3812e135"
+      ],
+      "message": "silkscreen text 'J21102' extends outside the board outline (text -55..-10 × -3233..-3093 mil, board -5..3942 × -3233..5) — it will not be printed; move it with `pcb silk-set --ids ad3d093d4bbc3812e135 --x … --y …`",
+      "at": {
+        "x": -10,
+        "y": -3233.27
+      }
+    },
+    {
+      "type": "silk-off-board",
+      "level": "WARN",
+      "layer": 3,
+      "designator": "LED_LOAD_DATA0",
+      "primitives": [
+        "f6a7aae9487d957ce19"
+      ],
+      "message": "silkscreen text 'LED_LOAD_DATA0' extends outside the board outline (text 3705..4118 × -495..-450 mil, board -5..3942 × -3233..5) — it will not be printed; move it with `pcb silk-set --ids f6a7aae9487d957ce19 --x … --y …`",
+      "at": {
+        "x": 3705.4,
+        "y": -495
+      }
+    },
+    {
+      "type": "silk-off-board",
+      "level": "WARN",
+      "layer": 3,
+      "designator": "LED_LOAD_DATA1",
+      "primitives": [
+        "88eae7271c968c0ce19"
+      ],
+      "message": "silkscreen text 'LED_LOAD_DATA1' extends outside the board outline (text 3705..4107 × -617..-572 mil, board -5..3942 × -3233..5) — it will not be printed; move it with `pcb silk-set --ids 88eae7271c968c0ce19 --x … --y …`",
+      "at": {
+        "x": 3705.4,
+        "y": -617
+      }
+    },
+    {
+      "type": "silk-off-board",
+      "level": "WARN",
+      "layer": 3,
+      "designator": "LED_LOAD_DATA2",
+      "primitives": [
+        "1c623e8a40d1e215e19"
+      ],
+      "message": "silkscreen text 'LED_LOAD_DATA2' extends outside the board outline (text 3705..4118 × -739..-694 mil, board -5..3942 × -3233..5) — it will not be printed; move it with `pcb silk-set --ids 1c623e8a40d1e215e19 --x … --y …`",
+      "at": {
+        "x": 3705.4,
+        "y": -739
+      }
+    },
+    {
+      "type": "silk-off-board",
+      "level": "WARN",
+      "layer": 3,
+      "designator": "LED_LOAD_DATA3",
+      "primitives": [
+        "7d66e62308c15b6fe19"
+      ],
+      "message": "silkscreen text 'LED_LOAD_DATA3' extends outside the board outline (text 3705..4118 × -861..-816 mil, board -5..3942 × -3233..5) — it will not be printed; move it with `pcb silk-set --ids 7d66e62308c15b6fe19 --x … --y …`",
+      "at": {
+        "x": 3705.4,
+        "y": -861
+      }
+    },
+    {
+      "type": "silk-off-board",
+      "level": "WARN",
+      "layer": 3,
+      "designator": "LED_LOAD_DATA4",
+      "primitives": [
+        "2e2958bc8a426402e19"
+      ],
+      "message": "silkscreen text 'LED_LOAD_DATA4' extends outside the board outline (text 3705..4119 × -983..-938 mil, board -5..3942 × -3233..5) — it will not be printed; move it with `pcb silk-set --ids 2e2958bc8a426402e19 --x … --y …`",
+      "at": {
+        "x": 3705.4,
+        "y": -983
+      }
+    },
+    {
+      "type": "silk-off-board",
+      "level": "WARN",
+      "layer": 3,
+      "designator": "LED_LOAD_DATA5",
+      "primitives": [
+        "dd33d8fddb92ecd6e19"
+      ],
+      "message": "silkscreen text 'LED_LOAD_DATA5' extends outside the board outline (text 3705..4118 × -1105..-1060 mil, board -5..3942 × -3233..5) — it will not be printed; move it with `pcb silk-set --ids dd33d8fddb92ecd6e19 --x … --y …`",
+      "at": {
+        "x": 3705.4,
+        "y": -1105
+      }
+    },
+    {
+      "type": "silk-off-board",
+      "level": "WARN",
+      "layer": 3,
+      "designator": "LED_LOAD_DATA6",
+      "primitives": [
+        "e2458a36f947fbf8e19"
+      ],
+      "message": "silkscreen text 'LED_LOAD_DATA6' extends outside the board outline (text 3705..4117 × -1227..-1182 mil, board -5..3942 × -3233..5) — it will not be printed; move it with `pcb silk-set --ids e2458a36f947fbf8e19 --x … --y …`",
+      "at": {
+        "x": 3705.4,
+        "y": -1227
+      }
+    },
+    {
+      "type": "silk-off-board",
+      "level": "WARN",
+      "layer": 3,
+      "designator": "LED_LOAD_DATA7",
+      "primitives": [
+        "574bf8bfb257c780e19"
+      ],
+      "message": "silkscreen text 'LED_LOAD_DATA7' extends outside the board outline (text 3705..4118 × -1349..-1304 mil, board -5..3942 × -3233..5) — it will not be printed; move it with `pcb silk-set --ids 574bf8bfb257c780e19 --x … --y …`",
+      "at": {
+        "x": 3705.4,
+        "y": -1349
+      }
+    },
+    {
+      "type": "silk-off-board",
+      "level": "WARN",
+      "layer": 3,
+      "designator": "LED_ERROR",
+      "primitives": [
+        "e79f3e1f3c4256c2e19"
+      ],
+      "message": "silkscreen text 'LED_ERROR' extends outside the board outline (text 3705..3962 × -1785..-1740 mil, board -5..3942 × -3233..5) — it will not be printed; move it with `pcb silk-set --ids e79f3e1f3c4256c2e19 --x … --y …`",
+      "at": {
+        "x": 3705.4,
+        "y": -1785
+      }
+    },
+    {
+      "type": "silk-off-board",
+      "level": "WARN",
+      "layer": 3,
+      "designator": "LED_RESULT_VALID",
+      "primitives": [
+        "99a35418f6e417afe19"
+      ],
+      "message": "silkscreen text 'LED_RESULT_VALID' extends outside the board outline (text 3705..4150 × -1907..-1862 mil, board -5..3942 × -3233..5) — it will not be printed; move it with `pcb silk-set --ids 99a35418f6e417afe19 --x … --y …`",
+      "at": {
+        "x": 3705.4,
+        "y": -1907
+      }
+    },
+    {
+      "type": "silk-off-board",
+      "level": "WARN",
+      "layer": 3,
+      "designator": "LED_LED_BUSY",
+      "primitives": [
+        "ab9c23528cbf0367e19"
+      ],
+      "message": "silkscreen text 'LED_LED_BUSY' extends outside the board outline (text 3705..4051 × -2029..-1984 mil, board -5..3942 × -3233..5) — it will not be printed; move it with `pcb silk-set --ids ab9c23528cbf0367e19 --x … --y …`",
+      "at": {
+        "x": 3705.4,
+        "y": -2029
+      }
+    },
+    {
+      "type": "silk-off-board",
+      "level": "WARN",
+      "layer": 3,
+      "designator": "LED_LED_DONE",
+      "primitives": [
+        "5fdfe8a020498c17e19"
+      ],
+      "message": "silkscreen text 'LED_LED_DONE' extends outside the board outline (text 3705..4050 × -2151..-2106 mil, board -5..3942 × -3233..5) — it will not be printed; move it with `pcb silk-set --ids 5fdfe8a020498c17e19 --x … --y …`",
+      "at": {
+        "x": 3705.4,
+        "y": -2151
+      }
+    },
+    {
+      "type": "silk-off-board",
+      "level": "WARN",
+      "layer": 3,
+      "designator": "LED_LED_ERROR",
+      "primitives": [
+        "73c5e16601df92e1e19"
+      ],
+      "message": "silkscreen text 'LED_LED_ERROR' extends outside the board outline (text 3705..4079 × -2273..-2228 mil, board -5..3942 × -3233..5) — it will not be printed; move it with `pcb silk-set --ids 73c5e16601df92e1e19 --x … --y …`",
+      "at": {
+        "x": 3705.4,
+        "y": -2273
+      }
+    },
+    {
+      "type": "silk-off-board",
+      "level": "WARN",
+      "layer": 3,
+      "designator": "LED_LED_RESULT_VALID",
+      "primitives": [
+        "b77f180ee9eef253e19"
+      ],
+      "message": "silkscreen text 'LED_LED_RESULT_VALID' extends outside the board outline (text 3705..4267 × -2395..-2350 mil, board -5..3942 × -3233..5) — it will not be printed; move it with `pcb silk-set --ids b77f180ee9eef253e19 --x … --y …`",
+      "at": {
+        "x": 3705.4,
+        "y": -2395
+      }
+    },
+    {
+      "type": "silk-off-board",
+      "level": "WARN",
+      "layer": 3,
+      "designator": "LED_ST_BUSY",
+      "primitives": [
+        "873d0ee584cf736ee19"
+      ],
+      "message": "silkscreen text 'LED_ST_BUSY' extends outside the board outline (text 3705..4026 × -2517..-2472 mil, board -5..3942 × -3233..5) — it will not be printed; move it with `pcb silk-set --ids 873d0ee584cf736ee19 --x … --y …`",
+      "at": {
+        "x": 3705.4,
+        "y": -2517
+      }
+    },
+    {
+      "type": "silk-off-board",
+      "level": "WARN",
+      "layer": 3,
+      "designator": "LED_ST_DONE",
+      "primitives": [
+        "4d2e5f539a7c5b58e19"
+      ],
+      "message": "silkscreen text 'LED_ST_DONE' extends outside the board outline (text 3705..4025 × -2639..-2594 mil, board -5..3942 × -3233..5) — it will not be printed; move it with `pcb silk-set --ids 4d2e5f539a7c5b58e19 --x … --y …`",
+      "at": {
+        "x": 3705.4,
+        "y": -2639
+      }
+    },
+    {
+      "type": "silk-off-board",
+      "level": "WARN",
+      "layer": 3,
+      "designator": "LED_ST_ERROR",
+      "primitives": [
+        "5bf0a9306dafbc34e19"
+      ],
+      "message": "silkscreen text 'LED_ST_ERROR' extends outside the board outline (text 3705..4054 × -2761..-2716 mil, board -5..3942 × -3233..5) — it will not be printed; move it with `pcb silk-set --ids 5bf0a9306dafbc34e19 --x … --y …`",
+      "at": {
+        "x": 3705.4,
+        "y": -2761
+      }
+    },
+    {
+      "type": "silk-off-board",
+      "level": "WARN",
+      "layer": 3,
+      "designator": "LED_ST_RESULT_VALID",
+      "primitives": [
+        "f409ac925a7743cfe19"
+      ],
+      "message": "silkscreen text 'LED_ST_RESULT_VALID' extends outside the board outline (text 3705..4242 × -2883..-2838 mil, board -5..3942 × -3233..5) — it will not be printed; move it with `pcb silk-set --ids f409ac925a7743cfe19 --x … --y …`",
+      "at": {
+        "x": 3705.4,
+        "y": -2883
+      }
+    },
+    {
+      "type": "power-not-poured",
+      "level": "WARN",
+      "net": "+5V",
+      "message": "power net +5V (7 pads) has no copper pour/plane — power should be poured, not carried by thin tracks: `pcb pour-fit --net +5V` (2-layer) or `pcb power-planes` (4-layer) [规范 §5.2 铺铜策略 — pcb-design-rules.md]"
+    },
+    {
+      "type": "power-not-poured",
+      "level": "WARN",
+      "net": "+VLED",
+      "message": "power net +VLED (22 pads) has no copper pour/plane — power should be poured, not carried by thin tracks: `pcb pour-fit --net +VLED` (2-layer) or `pcb power-planes` (4-layer) [规范 §5.2 铺铜策略 — pcb-design-rules.md]"
+    },
+    {
+      "type": "power-not-poured",
+      "level": "WARN",
+      "net": "GND",
+      "message": "power net GND (53 pads) has no copper pour/plane — power should be poured, not carried by thin tracks: `pcb pour-fit --net GND` (2-layer) or `pcb power-planes` (4-layer) [规范 §5.2 铺铜策略 — pcb-design-rules.md]"
+    }
+  ],
+  "limitations": [
+    "113 pad(s) have captured source shapes unsupported by exact pad-contact inspection"
+  ],
+  "incomplete": true,
+  "coverage": {
+    "complete": false,
+    "componentsInventoryKnown": true,
+    "padsInventoryKnown": true,
+    "componentCount": 93,
+    "totalPads": 304,
+    "knownGeometryPads": 191,
+    "unsupportedGeometryPads": 113,
+    "unknownGeometryPads": 0,
+    "legacyGeometryPads": 0,
+    "unverifiedPads": [
+      {
+        "componentPrimitiveId": "4a7a8f9e76ac3a67",
+        "designator": "D10002",
+        "primitiveId": "4a7a8f9e76ac3a67e16",
+        "padNumber": "1",
+        "status": "unsupported",
+        "reason": "pad D10002.1 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "4a7a8f9e76ac3a67",
+        "designator": "D10002",
+        "primitiveId": "4a7a8f9e76ac3a67e17",
+        "padNumber": "2",
+        "status": "unsupported",
+        "reason": "pad D10002.2 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "b1891c9d26640371",
+        "designator": "D10003",
+        "primitiveId": "b1891c9d26640371e16",
+        "padNumber": "1",
+        "status": "unsupported",
+        "reason": "pad D10003.1 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "b1891c9d26640371",
+        "designator": "D10003",
+        "primitiveId": "b1891c9d26640371e17",
+        "padNumber": "2",
+        "status": "unsupported",
+        "reason": "pad D10003.2 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "af6c7216e883da34",
+        "designator": "D10004",
+        "primitiveId": "af6c7216e883da34e16",
+        "padNumber": "1",
+        "status": "unsupported",
+        "reason": "pad D10004.1 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "af6c7216e883da34",
+        "designator": "D10004",
+        "primitiveId": "af6c7216e883da34e17",
+        "padNumber": "2",
+        "status": "unsupported",
+        "reason": "pad D10004.2 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "2495f7a578942f2e",
+        "designator": "D10005",
+        "primitiveId": "2495f7a578942f2ee16",
+        "padNumber": "1",
+        "status": "unsupported",
+        "reason": "pad D10005.1 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "2495f7a578942f2e",
+        "designator": "D10005",
+        "primitiveId": "2495f7a578942f2ee17",
+        "padNumber": "2",
+        "status": "unsupported",
+        "reason": "pad D10005.2 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "ad3d093d4bbc3812",
+        "designator": "J21102",
+        "primitiveId": "ad3d093d4bbc3812e70",
+        "padNumber": "64",
+        "status": "unsupported",
+        "reason": "pad J21102.64 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "ad3d093d4bbc3812",
+        "designator": "J21102",
+        "primitiveId": "ad3d093d4bbc3812e71",
+        "padNumber": "63",
+        "status": "unsupported",
+        "reason": "pad J21102.63 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "ad3d093d4bbc3812",
+        "designator": "J21102",
+        "primitiveId": "ad3d093d4bbc3812e72",
+        "padNumber": "62",
+        "status": "unsupported",
+        "reason": "pad J21102.62 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "ad3d093d4bbc3812",
+        "designator": "J21102",
+        "primitiveId": "ad3d093d4bbc3812e73",
+        "padNumber": "61",
+        "status": "unsupported",
+        "reason": "pad J21102.61 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "ad3d093d4bbc3812",
+        "designator": "J21102",
+        "primitiveId": "ad3d093d4bbc3812e74",
+        "padNumber": "60",
+        "status": "unsupported",
+        "reason": "pad J21102.60 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "ad3d093d4bbc3812",
+        "designator": "J21102",
+        "primitiveId": "ad3d093d4bbc3812e75",
+        "padNumber": "59",
+        "status": "unsupported",
+        "reason": "pad J21102.59 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "ad3d093d4bbc3812",
+        "designator": "J21102",
+        "primitiveId": "ad3d093d4bbc3812e76",
+        "padNumber": "58",
+        "status": "unsupported",
+        "reason": "pad J21102.58 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "ad3d093d4bbc3812",
+        "designator": "J21102",
+        "primitiveId": "ad3d093d4bbc3812e77",
+        "padNumber": "57",
+        "status": "unsupported",
+        "reason": "pad J21102.57 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "ad3d093d4bbc3812",
+        "designator": "J21102",
+        "primitiveId": "ad3d093d4bbc3812e78",
+        "padNumber": "56",
+        "status": "unsupported",
+        "reason": "pad J21102.56 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "ad3d093d4bbc3812",
+        "designator": "J21102",
+        "primitiveId": "ad3d093d4bbc3812e79",
+        "padNumber": "55",
+        "status": "unsupported",
+        "reason": "pad J21102.55 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "ad3d093d4bbc3812",
+        "designator": "J21102",
+        "primitiveId": "ad3d093d4bbc3812e80",
+        "padNumber": "54",
+        "status": "unsupported",
+        "reason": "pad J21102.54 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "ad3d093d4bbc3812",
+        "designator": "J21102",
+        "primitiveId": "ad3d093d4bbc3812e81",
+        "padNumber": "53",
+        "status": "unsupported",
+        "reason": "pad J21102.53 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "ad3d093d4bbc3812",
+        "designator": "J21102",
+        "primitiveId": "ad3d093d4bbc3812e82",
+        "padNumber": "52",
+        "status": "unsupported",
+        "reason": "pad J21102.52 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "ad3d093d4bbc3812",
+        "designator": "J21102",
+        "primitiveId": "ad3d093d4bbc3812e83",
+        "padNumber": "51",
+        "status": "unsupported",
+        "reason": "pad J21102.51 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "ad3d093d4bbc3812",
+        "designator": "J21102",
+        "primitiveId": "ad3d093d4bbc3812e84",
+        "padNumber": "50",
+        "status": "unsupported",
+        "reason": "pad J21102.50 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "ad3d093d4bbc3812",
+        "designator": "J21102",
+        "primitiveId": "ad3d093d4bbc3812e85",
+        "padNumber": "49",
+        "status": "unsupported",
+        "reason": "pad J21102.49 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "ad3d093d4bbc3812",
+        "designator": "J21102",
+        "primitiveId": "ad3d093d4bbc3812e86",
+        "padNumber": "48",
+        "status": "unsupported",
+        "reason": "pad J21102.48 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "ad3d093d4bbc3812",
+        "designator": "J21102",
+        "primitiveId": "ad3d093d4bbc3812e87",
+        "padNumber": "47",
+        "status": "unsupported",
+        "reason": "pad J21102.47 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "ad3d093d4bbc3812",
+        "designator": "J21102",
+        "primitiveId": "ad3d093d4bbc3812e88",
+        "padNumber": "46",
+        "status": "unsupported",
+        "reason": "pad J21102.46 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "ad3d093d4bbc3812",
+        "designator": "J21102",
+        "primitiveId": "ad3d093d4bbc3812e89",
+        "padNumber": "45",
+        "status": "unsupported",
+        "reason": "pad J21102.45 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "ad3d093d4bbc3812",
+        "designator": "J21102",
+        "primitiveId": "ad3d093d4bbc3812e90",
+        "padNumber": "44",
+        "status": "unsupported",
+        "reason": "pad J21102.44 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "ad3d093d4bbc3812",
+        "designator": "J21102",
+        "primitiveId": "ad3d093d4bbc3812e91",
+        "padNumber": "43",
+        "status": "unsupported",
+        "reason": "pad J21102.43 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "ad3d093d4bbc3812",
+        "designator": "J21102",
+        "primitiveId": "ad3d093d4bbc3812e92",
+        "padNumber": "42",
+        "status": "unsupported",
+        "reason": "pad J21102.42 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "ad3d093d4bbc3812",
+        "designator": "J21102",
+        "primitiveId": "ad3d093d4bbc3812e93",
+        "padNumber": "41",
+        "status": "unsupported",
+        "reason": "pad J21102.41 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "ad3d093d4bbc3812",
+        "designator": "J21102",
+        "primitiveId": "ad3d093d4bbc3812e94",
+        "padNumber": "40",
+        "status": "unsupported",
+        "reason": "pad J21102.40 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "ad3d093d4bbc3812",
+        "designator": "J21102",
+        "primitiveId": "ad3d093d4bbc3812e95",
+        "padNumber": "39",
+        "status": "unsupported",
+        "reason": "pad J21102.39 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "ad3d093d4bbc3812",
+        "designator": "J21102",
+        "primitiveId": "ad3d093d4bbc3812e96",
+        "padNumber": "38",
+        "status": "unsupported",
+        "reason": "pad J21102.38 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "ad3d093d4bbc3812",
+        "designator": "J21102",
+        "primitiveId": "ad3d093d4bbc3812e97",
+        "padNumber": "37",
+        "status": "unsupported",
+        "reason": "pad J21102.37 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "ad3d093d4bbc3812",
+        "designator": "J21102",
+        "primitiveId": "ad3d093d4bbc3812e98",
+        "padNumber": "36",
+        "status": "unsupported",
+        "reason": "pad J21102.36 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "ad3d093d4bbc3812",
+        "designator": "J21102",
+        "primitiveId": "ad3d093d4bbc3812e99",
+        "padNumber": "35",
+        "status": "unsupported",
+        "reason": "pad J21102.35 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "ad3d093d4bbc3812",
+        "designator": "J21102",
+        "primitiveId": "ad3d093d4bbc3812e100",
+        "padNumber": "34",
+        "status": "unsupported",
+        "reason": "pad J21102.34 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "ad3d093d4bbc3812",
+        "designator": "J21102",
+        "primitiveId": "ad3d093d4bbc3812e101",
+        "padNumber": "33",
+        "status": "unsupported",
+        "reason": "pad J21102.33 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "ad3d093d4bbc3812",
+        "designator": "J21102",
+        "primitiveId": "ad3d093d4bbc3812e102",
+        "padNumber": "32",
+        "status": "unsupported",
+        "reason": "pad J21102.32 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "ad3d093d4bbc3812",
+        "designator": "J21102",
+        "primitiveId": "ad3d093d4bbc3812e103",
+        "padNumber": "31",
+        "status": "unsupported",
+        "reason": "pad J21102.31 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "ad3d093d4bbc3812",
+        "designator": "J21102",
+        "primitiveId": "ad3d093d4bbc3812e104",
+        "padNumber": "30",
+        "status": "unsupported",
+        "reason": "pad J21102.30 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "ad3d093d4bbc3812",
+        "designator": "J21102",
+        "primitiveId": "ad3d093d4bbc3812e105",
+        "padNumber": "29",
+        "status": "unsupported",
+        "reason": "pad J21102.29 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "ad3d093d4bbc3812",
+        "designator": "J21102",
+        "primitiveId": "ad3d093d4bbc3812e106",
+        "padNumber": "28",
+        "status": "unsupported",
+        "reason": "pad J21102.28 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "ad3d093d4bbc3812",
+        "designator": "J21102",
+        "primitiveId": "ad3d093d4bbc3812e107",
+        "padNumber": "27",
+        "status": "unsupported",
+        "reason": "pad J21102.27 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "ad3d093d4bbc3812",
+        "designator": "J21102",
+        "primitiveId": "ad3d093d4bbc3812e108",
+        "padNumber": "26",
+        "status": "unsupported",
+        "reason": "pad J21102.26 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "ad3d093d4bbc3812",
+        "designator": "J21102",
+        "primitiveId": "ad3d093d4bbc3812e109",
+        "padNumber": "25",
+        "status": "unsupported",
+        "reason": "pad J21102.25 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "ad3d093d4bbc3812",
+        "designator": "J21102",
+        "primitiveId": "ad3d093d4bbc3812e110",
+        "padNumber": "24",
+        "status": "unsupported",
+        "reason": "pad J21102.24 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "ad3d093d4bbc3812",
+        "designator": "J21102",
+        "primitiveId": "ad3d093d4bbc3812e111",
+        "padNumber": "23",
+        "status": "unsupported",
+        "reason": "pad J21102.23 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "ad3d093d4bbc3812",
+        "designator": "J21102",
+        "primitiveId": "ad3d093d4bbc3812e112",
+        "padNumber": "22",
+        "status": "unsupported",
+        "reason": "pad J21102.22 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "ad3d093d4bbc3812",
+        "designator": "J21102",
+        "primitiveId": "ad3d093d4bbc3812e113",
+        "padNumber": "21",
+        "status": "unsupported",
+        "reason": "pad J21102.21 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "ad3d093d4bbc3812",
+        "designator": "J21102",
+        "primitiveId": "ad3d093d4bbc3812e114",
+        "padNumber": "20",
+        "status": "unsupported",
+        "reason": "pad J21102.20 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "ad3d093d4bbc3812",
+        "designator": "J21102",
+        "primitiveId": "ad3d093d4bbc3812e115",
+        "padNumber": "19",
+        "status": "unsupported",
+        "reason": "pad J21102.19 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "ad3d093d4bbc3812",
+        "designator": "J21102",
+        "primitiveId": "ad3d093d4bbc3812e116",
+        "padNumber": "18",
+        "status": "unsupported",
+        "reason": "pad J21102.18 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "ad3d093d4bbc3812",
+        "designator": "J21102",
+        "primitiveId": "ad3d093d4bbc3812e117",
+        "padNumber": "17",
+        "status": "unsupported",
+        "reason": "pad J21102.17 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "ad3d093d4bbc3812",
+        "designator": "J21102",
+        "primitiveId": "ad3d093d4bbc3812e118",
+        "padNumber": "16",
+        "status": "unsupported",
+        "reason": "pad J21102.16 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "ad3d093d4bbc3812",
+        "designator": "J21102",
+        "primitiveId": "ad3d093d4bbc3812e119",
+        "padNumber": "15",
+        "status": "unsupported",
+        "reason": "pad J21102.15 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "ad3d093d4bbc3812",
+        "designator": "J21102",
+        "primitiveId": "ad3d093d4bbc3812e120",
+        "padNumber": "14",
+        "status": "unsupported",
+        "reason": "pad J21102.14 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "ad3d093d4bbc3812",
+        "designator": "J21102",
+        "primitiveId": "ad3d093d4bbc3812e121",
+        "padNumber": "13",
+        "status": "unsupported",
+        "reason": "pad J21102.13 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "ad3d093d4bbc3812",
+        "designator": "J21102",
+        "primitiveId": "ad3d093d4bbc3812e122",
+        "padNumber": "12",
+        "status": "unsupported",
+        "reason": "pad J21102.12 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "ad3d093d4bbc3812",
+        "designator": "J21102",
+        "primitiveId": "ad3d093d4bbc3812e123",
+        "padNumber": "11",
+        "status": "unsupported",
+        "reason": "pad J21102.11 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "ad3d093d4bbc3812",
+        "designator": "J21102",
+        "primitiveId": "ad3d093d4bbc3812e124",
+        "padNumber": "10",
+        "status": "unsupported",
+        "reason": "pad J21102.10 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "ad3d093d4bbc3812",
+        "designator": "J21102",
+        "primitiveId": "ad3d093d4bbc3812e125",
+        "padNumber": "9",
+        "status": "unsupported",
+        "reason": "pad J21102.9 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "ad3d093d4bbc3812",
+        "designator": "J21102",
+        "primitiveId": "ad3d093d4bbc3812e126",
+        "padNumber": "8",
+        "status": "unsupported",
+        "reason": "pad J21102.8 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "ad3d093d4bbc3812",
+        "designator": "J21102",
+        "primitiveId": "ad3d093d4bbc3812e127",
+        "padNumber": "7",
+        "status": "unsupported",
+        "reason": "pad J21102.7 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "ad3d093d4bbc3812",
+        "designator": "J21102",
+        "primitiveId": "ad3d093d4bbc3812e128",
+        "padNumber": "6",
+        "status": "unsupported",
+        "reason": "pad J21102.6 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "ad3d093d4bbc3812",
+        "designator": "J21102",
+        "primitiveId": "ad3d093d4bbc3812e129",
+        "padNumber": "5",
+        "status": "unsupported",
+        "reason": "pad J21102.5 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "ad3d093d4bbc3812",
+        "designator": "J21102",
+        "primitiveId": "ad3d093d4bbc3812e130",
+        "padNumber": "4",
+        "status": "unsupported",
+        "reason": "pad J21102.4 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "ad3d093d4bbc3812",
+        "designator": "J21102",
+        "primitiveId": "ad3d093d4bbc3812e131",
+        "padNumber": "3",
+        "status": "unsupported",
+        "reason": "pad J21102.3 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "ad3d093d4bbc3812",
+        "designator": "J21102",
+        "primitiveId": "ad3d093d4bbc3812e132",
+        "padNumber": "2",
+        "status": "unsupported",
+        "reason": "pad J21102.2 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "f6a7aae9487d957c",
+        "designator": "LED_LOAD_DATA0",
+        "primitiveId": "f6a7aae9487d957ce16",
+        "padNumber": "1",
+        "status": "unsupported",
+        "reason": "pad LED_LOAD_DATA0.1 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "f6a7aae9487d957c",
+        "designator": "LED_LOAD_DATA0",
+        "primitiveId": "f6a7aae9487d957ce17",
+        "padNumber": "2",
+        "status": "unsupported",
+        "reason": "pad LED_LOAD_DATA0.2 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "88eae7271c968c0c",
+        "designator": "LED_LOAD_DATA1",
+        "primitiveId": "88eae7271c968c0ce16",
+        "padNumber": "1",
+        "status": "unsupported",
+        "reason": "pad LED_LOAD_DATA1.1 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "88eae7271c968c0c",
+        "designator": "LED_LOAD_DATA1",
+        "primitiveId": "88eae7271c968c0ce17",
+        "padNumber": "2",
+        "status": "unsupported",
+        "reason": "pad LED_LOAD_DATA1.2 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "1c623e8a40d1e215",
+        "designator": "LED_LOAD_DATA2",
+        "primitiveId": "1c623e8a40d1e215e16",
+        "padNumber": "1",
+        "status": "unsupported",
+        "reason": "pad LED_LOAD_DATA2.1 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "1c623e8a40d1e215",
+        "designator": "LED_LOAD_DATA2",
+        "primitiveId": "1c623e8a40d1e215e17",
+        "padNumber": "2",
+        "status": "unsupported",
+        "reason": "pad LED_LOAD_DATA2.2 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "7d66e62308c15b6f",
+        "designator": "LED_LOAD_DATA3",
+        "primitiveId": "7d66e62308c15b6fe16",
+        "padNumber": "1",
+        "status": "unsupported",
+        "reason": "pad LED_LOAD_DATA3.1 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "7d66e62308c15b6f",
+        "designator": "LED_LOAD_DATA3",
+        "primitiveId": "7d66e62308c15b6fe17",
+        "padNumber": "2",
+        "status": "unsupported",
+        "reason": "pad LED_LOAD_DATA3.2 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "2e2958bc8a426402",
+        "designator": "LED_LOAD_DATA4",
+        "primitiveId": "2e2958bc8a426402e16",
+        "padNumber": "1",
+        "status": "unsupported",
+        "reason": "pad LED_LOAD_DATA4.1 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "2e2958bc8a426402",
+        "designator": "LED_LOAD_DATA4",
+        "primitiveId": "2e2958bc8a426402e17",
+        "padNumber": "2",
+        "status": "unsupported",
+        "reason": "pad LED_LOAD_DATA4.2 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "dd33d8fddb92ecd6",
+        "designator": "LED_LOAD_DATA5",
+        "primitiveId": "dd33d8fddb92ecd6e16",
+        "padNumber": "1",
+        "status": "unsupported",
+        "reason": "pad LED_LOAD_DATA5.1 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "dd33d8fddb92ecd6",
+        "designator": "LED_LOAD_DATA5",
+        "primitiveId": "dd33d8fddb92ecd6e17",
+        "padNumber": "2",
+        "status": "unsupported",
+        "reason": "pad LED_LOAD_DATA5.2 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "e2458a36f947fbf8",
+        "designator": "LED_LOAD_DATA6",
+        "primitiveId": "e2458a36f947fbf8e16",
+        "padNumber": "1",
+        "status": "unsupported",
+        "reason": "pad LED_LOAD_DATA6.1 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "e2458a36f947fbf8",
+        "designator": "LED_LOAD_DATA6",
+        "primitiveId": "e2458a36f947fbf8e17",
+        "padNumber": "2",
+        "status": "unsupported",
+        "reason": "pad LED_LOAD_DATA6.2 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "574bf8bfb257c780",
+        "designator": "LED_LOAD_DATA7",
+        "primitiveId": "574bf8bfb257c780e16",
+        "padNumber": "1",
+        "status": "unsupported",
+        "reason": "pad LED_LOAD_DATA7.1 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "574bf8bfb257c780",
+        "designator": "LED_LOAD_DATA7",
+        "primitiveId": "574bf8bfb257c780e17",
+        "padNumber": "2",
+        "status": "unsupported",
+        "reason": "pad LED_LOAD_DATA7.2 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "1d9d08742fa69223",
+        "designator": "LED_BUSY",
+        "primitiveId": "1d9d08742fa69223e16",
+        "padNumber": "1",
+        "status": "unsupported",
+        "reason": "pad LED_BUSY.1 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "1d9d08742fa69223",
+        "designator": "LED_BUSY",
+        "primitiveId": "1d9d08742fa69223e17",
+        "padNumber": "2",
+        "status": "unsupported",
+        "reason": "pad LED_BUSY.2 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "a3b1b85c10ba4037",
+        "designator": "LED_DONE",
+        "primitiveId": "a3b1b85c10ba4037e16",
+        "padNumber": "1",
+        "status": "unsupported",
+        "reason": "pad LED_DONE.1 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "a3b1b85c10ba4037",
+        "designator": "LED_DONE",
+        "primitiveId": "a3b1b85c10ba4037e17",
+        "padNumber": "2",
+        "status": "unsupported",
+        "reason": "pad LED_DONE.2 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "e79f3e1f3c4256c2",
+        "designator": "LED_ERROR",
+        "primitiveId": "e79f3e1f3c4256c2e16",
+        "padNumber": "1",
+        "status": "unsupported",
+        "reason": "pad LED_ERROR.1 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "e79f3e1f3c4256c2",
+        "designator": "LED_ERROR",
+        "primitiveId": "e79f3e1f3c4256c2e17",
+        "padNumber": "2",
+        "status": "unsupported",
+        "reason": "pad LED_ERROR.2 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "99a35418f6e417af",
+        "designator": "LED_RESULT_VALID",
+        "primitiveId": "99a35418f6e417afe16",
+        "padNumber": "1",
+        "status": "unsupported",
+        "reason": "pad LED_RESULT_VALID.1 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "99a35418f6e417af",
+        "designator": "LED_RESULT_VALID",
+        "primitiveId": "99a35418f6e417afe17",
+        "padNumber": "2",
+        "status": "unsupported",
+        "reason": "pad LED_RESULT_VALID.2 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "ab9c23528cbf0367",
+        "designator": "LED_LED_BUSY",
+        "primitiveId": "ab9c23528cbf0367e16",
+        "padNumber": "1",
+        "status": "unsupported",
+        "reason": "pad LED_LED_BUSY.1 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "ab9c23528cbf0367",
+        "designator": "LED_LED_BUSY",
+        "primitiveId": "ab9c23528cbf0367e17",
+        "padNumber": "2",
+        "status": "unsupported",
+        "reason": "pad LED_LED_BUSY.2 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "5fdfe8a020498c17",
+        "designator": "LED_LED_DONE",
+        "primitiveId": "5fdfe8a020498c17e16",
+        "padNumber": "1",
+        "status": "unsupported",
+        "reason": "pad LED_LED_DONE.1 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "5fdfe8a020498c17",
+        "designator": "LED_LED_DONE",
+        "primitiveId": "5fdfe8a020498c17e17",
+        "padNumber": "2",
+        "status": "unsupported",
+        "reason": "pad LED_LED_DONE.2 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "73c5e16601df92e1",
+        "designator": "LED_LED_ERROR",
+        "primitiveId": "73c5e16601df92e1e16",
+        "padNumber": "1",
+        "status": "unsupported",
+        "reason": "pad LED_LED_ERROR.1 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "73c5e16601df92e1",
+        "designator": "LED_LED_ERROR",
+        "primitiveId": "73c5e16601df92e1e17",
+        "padNumber": "2",
+        "status": "unsupported",
+        "reason": "pad LED_LED_ERROR.2 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "b77f180ee9eef253",
+        "designator": "LED_LED_RESULT_VALID",
+        "primitiveId": "b77f180ee9eef253e16",
+        "padNumber": "1",
+        "status": "unsupported",
+        "reason": "pad LED_LED_RESULT_VALID.1 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "b77f180ee9eef253",
+        "designator": "LED_LED_RESULT_VALID",
+        "primitiveId": "b77f180ee9eef253e17",
+        "padNumber": "2",
+        "status": "unsupported",
+        "reason": "pad LED_LED_RESULT_VALID.2 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "873d0ee584cf736e",
+        "designator": "LED_ST_BUSY",
+        "primitiveId": "873d0ee584cf736ee16",
+        "padNumber": "1",
+        "status": "unsupported",
+        "reason": "pad LED_ST_BUSY.1 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "873d0ee584cf736e",
+        "designator": "LED_ST_BUSY",
+        "primitiveId": "873d0ee584cf736ee17",
+        "padNumber": "2",
+        "status": "unsupported",
+        "reason": "pad LED_ST_BUSY.2 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "4d2e5f539a7c5b58",
+        "designator": "LED_ST_DONE",
+        "primitiveId": "4d2e5f539a7c5b58e16",
+        "padNumber": "1",
+        "status": "unsupported",
+        "reason": "pad LED_ST_DONE.1 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "4d2e5f539a7c5b58",
+        "designator": "LED_ST_DONE",
+        "primitiveId": "4d2e5f539a7c5b58e17",
+        "padNumber": "2",
+        "status": "unsupported",
+        "reason": "pad LED_ST_DONE.2 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "5bf0a9306dafbc34",
+        "designator": "LED_ST_ERROR",
+        "primitiveId": "5bf0a9306dafbc34e16",
+        "padNumber": "1",
+        "status": "unsupported",
+        "reason": "pad LED_ST_ERROR.1 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "5bf0a9306dafbc34",
+        "designator": "LED_ST_ERROR",
+        "primitiveId": "5bf0a9306dafbc34e17",
+        "padNumber": "2",
+        "status": "unsupported",
+        "reason": "pad LED_ST_ERROR.2 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "f409ac925a7743cf",
+        "designator": "LED_ST_RESULT_VALID",
+        "primitiveId": "f409ac925a7743cfe16",
+        "padNumber": "1",
+        "status": "unsupported",
+        "reason": "pad LED_ST_RESULT_VALID.1 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "f409ac925a7743cf",
+        "designator": "LED_ST_RESULT_VALID",
+        "primitiveId": "f409ac925a7743cfe17",
+        "padNumber": "2",
+        "status": "unsupported",
+        "reason": "pad LED_ST_RESULT_VALID.2 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "112d5be65947d914",
+        "designator": "LEDP1",
+        "primitiveId": "112d5be65947d914e16",
+        "padNumber": "1",
+        "status": "unsupported",
+        "reason": "pad LEDP1.1 exact clearance for ELLIPSE is unsupported"
+      },
+      {
+        "componentPrimitiveId": "112d5be65947d914",
+        "designator": "LEDP1",
+        "primitiveId": "112d5be65947d914e17",
+        "padNumber": "2",
+        "status": "unsupported",
+        "reason": "pad LEDP1.2 exact clearance for ELLIPSE is unsupported"
+      }
+    ],
+    "limitations": [
+      "113 pad(s) have captured source shapes unsupported by exact pad-contact inspection"
+    ]
+  }
+}
+pcb check: 172 issue(s) (--strict)

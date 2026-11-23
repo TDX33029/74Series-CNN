@@ -1,0 +1,58 @@
+{
+  "after": {
+    "arcs": 0,
+    "tracks": 155,
+    "vias": 13
+  },
+  "before": {
+    "arcs": 0,
+    "tracks": 77,
+    "vias": 6
+  },
+  "created": {
+    "arcs": 0,
+    "tracks": 78,
+    "vias": 7
+  },
+  "lockedBefore": 0,
+  "lockedLost": [],
+  "props": {
+    "RoutingNets": [
+      "/LUT_A6",
+      "/LUT_A7",
+      "/LUT_A8",
+      "/LUT_A9",
+      "/LUT_A10",
+      "/LUT_A11"
+    ],
+    "cornerStyle": 0,
+    "existingPrimitiveMode": "keep",
+    "ignoreNets": [
+      "GND",
+      "+5V",
+      "+VLED"
+    ],
+    "layers": [
+      1,
+      2,
+      15,
+      16,
+      17,
+      18
+    ],
+    "optimization": 1
+  },
+  "removedPrimitiveIds": [],
+  "router": {
+    "duration": 38104,
+    "failedNets": [],
+    "success": true,
+    "successNetsCount": 6,
+    "totalNetsCount": 6
+  }
+}
+
+official auto-route (existing copper kept): map[cornerStyle:45 ignoreNets:[GND +5V +VLED] layers:[1 2 15 16 17 18] nets:[/LUT_A6 /LUT_A7 /LUT_A8 /LUT_A9 /LUT_A10 /LUT_A11] optimization:completion] — may take minutes
+router: success=true nets 6/6 routed, failed=[], 38104ms
+created: map[arcs:0 tracks:78 vias:7]; removed: []
+next: pcb save → doc reload → pcb drc / pcb check (routing results read before a reload may be stale)

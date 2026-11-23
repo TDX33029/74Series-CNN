@@ -1,0 +1,61 @@
+NETS: ["$4N1899", "$4N1902", "$4N1903", "$4N1906", "$4N1909", "$4N1910"]
+RC=0 TIMEOUT=False SUCCESS=None FAILED=None
+
+official auto-route (existing copper kept): map[cornerStyle:45 ignoreNets:[GND +5V +VLED] layers:[1 2 15 16 17 18] nets:[$4N1899 $4N1902 $4N1903 $4N1906 $4N1909 $4N1910] optimization:completion] — may take minutes
+{
+  "after": {
+    "arcs": 0,
+    "tracks": 32,
+    "vias": 0
+  },
+  "before": {
+    "arcs": 0,
+    "tracks": 16,
+    "vias": 0
+  },
+  "created": {
+    "arcs": 0,
+    "tracks": 16,
+    "vias": 0
+  },
+  "lockedBefore": 0,
+  "lockedLost": [],
+  "props": {
+    "RoutingNets": [
+      "$4N1899",
+      "$4N1902",
+      "$4N1903",
+      "$4N1906",
+      "$4N1909",
+      "$4N1910"
+    ],
+    "cornerStyle": 0,
+    "existingPrimitiveMode": "keep",
+    "ignoreNets": [
+      "GND",
+      "+5V",
+      "+VLED"
+    ],
+    "layers": [
+      1,
+      2,
+      15,
+      16,
+      17,
+      18
+    ],
+    "optimization": 1
+  },
+  "removedPrimitiveIds": [],
+  "router": {
+    "duration": 1154,
+    "failedNets": [],
+    "success": true,
+    "successNetsCount": 6,
+    "totalNetsCount": 6
+  }
+}
+router: success=true nets 6/6 routed, failed=[], 1154ms
+created: map[arcs:0 tracks:16 vias:0]; removed: []
+next: pcb save → doc reload → pcb drc / pcb check (routing results read before a reload may be stale)
+

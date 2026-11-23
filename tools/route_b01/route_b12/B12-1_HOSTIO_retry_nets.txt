@@ -1,0 +1,54 @@
+ROUND 0 NET LOAD_EN rc=0 timeout=False
+official auto-route (existing copper kept): map[cornerStyle:45 ignoreNets:[GND +5V +VLED] layers:[1 2 15 16 17 18] nets:[LOAD_EN] optimization:completion] — may take minutes
+{
+  "after": {
+    "arcs": 0,
+    "tracks": 723,
+    "vias": 48
+  },
+  "before": {
+    "arcs": 0,
+    "tracks": 703,
+    "vias": 46
+  },
+  "created": {
+    "arcs": 0,
+    "tracks": 20,
+    "vias": 2
+  },
+  "lockedBefore": 0,
+  "lockedLost": [],
+  "props": {
+    "RoutingNets": [
+      "LOAD_EN"
+    ],
+    "cornerStyle": 0,
+    "existingPrimitiveMode": "keep",
+    "ignoreNets": [
+      "GND",
+      "+5V",
+      "+VLED"
+    ],
+    "layers": [
+      1,
+      2,
+      15,
+      16,
+      17,
+      18
+    ],
+    "optimization": 1
+  },
+  "removedPrimitiveIds": [],
+  "router": {
+    "duration": 27560,
+    "failedNets": [],
+    "success": true,
+    "successNetsCount": 1,
+    "totalNetsCount": 1
+  }
+}
+router: success=true nets 1/1 routed, failed=[], 27560ms
+created: map[arcs:0 tracks:20 vias:2]; removed: []
+next: pcb save → doc reload → pcb drc / pcb check (routing results read before a reload may be stale)
+

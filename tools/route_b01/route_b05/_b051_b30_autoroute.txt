@@ -1,0 +1,57 @@
+{
+  "after": {
+    "arcs": 0,
+    "tracks": 1846,
+    "vias": 122
+  },
+  "before": {
+    "arcs": 0,
+    "tracks": 1766,
+    "vias": 114
+  },
+  "created": {
+    "arcs": 0,
+    "tracks": 80,
+    "vias": 8
+  },
+  "lockedBefore": 0,
+  "lockedLost": [],
+  "props": {
+    "RoutingNets": [
+      "/B05_S05_POOL1/S_INIT",
+      "/B05_S05_POOL1/WB7",
+      "/B05_S05_POOL1/WBN7",
+      "/B05_S05_POOL1/WBN6",
+      "/B05_S05_POOL1/WB6",
+      "/B05_S05_POOL1/WB5"
+    ],
+    "cornerStyle": 0,
+    "existingPrimitiveMode": "keep",
+    "ignoreNets": [
+      "GND",
+      "+5V",
+      "+VLED"
+    ],
+    "layers": [
+      1,
+      2,
+      15,
+      16,
+      17,
+      18
+    ],
+    "optimization": 1
+  },
+  "removedPrimitiveIds": [],
+  "router": {
+    "duration": 117458,
+    "failedNets": [],
+    "success": true,
+    "successNetsCount": 6,
+    "totalNetsCount": 6
+  }
+}
+official auto-route (existing copper kept): map[cornerStyle:45 ignoreNets:[GND +5V +VLED] layers:[1 2 15 16 17 18] nets:[/B05_S05_POOL1/S_INIT /B05_S05_POOL1/WB7 /B05_S05_POOL1/WBN7 /B05_S05_POOL1/WBN6 /B05_S05_POOL1/WB6 /B05_S05_POOL1/WB5] optimization:completion] — may take minutes
+router: success=true nets 6/6 routed, failed=[], 117458ms
+created: map[arcs:0 tracks:80 vias:8]; removed: []
+next: pcb save → doc reload → pcb drc / pcb check (routing results read before a reload may be stale)

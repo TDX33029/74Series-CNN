@@ -1,0 +1,59 @@
+NETS: ["ADDR7", "ADDR8", "ADDR9", "LEDPWR_A"]
+RC=0 TIMEOUT=False SUCCESS=None FAILED=None
+
+official auto-route (existing copper kept): map[cornerStyle:45 ignoreNets:[GND +5V +VLED] layers:[1 2 15 16 17 18] nets:[ADDR7 ADDR8 ADDR9 LEDPWR_A] optimization:completion] — may take minutes
+{
+  "after": {
+    "arcs": 0,
+    "tracks": 664,
+    "vias": 53
+  },
+  "before": {
+    "arcs": 0,
+    "tracks": 637,
+    "vias": 51
+  },
+  "created": {
+    "arcs": 0,
+    "tracks": 27,
+    "vias": 2
+  },
+  "lockedBefore": 0,
+  "lockedLost": [],
+  "props": {
+    "RoutingNets": [
+      "ADDR7",
+      "ADDR8",
+      "ADDR9",
+      "LEDPWR_A"
+    ],
+    "cornerStyle": 0,
+    "existingPrimitiveMode": "keep",
+    "ignoreNets": [
+      "GND",
+      "+5V",
+      "+VLED"
+    ],
+    "layers": [
+      1,
+      2,
+      15,
+      16,
+      17,
+      18
+    ],
+    "optimization": 1
+  },
+  "removedPrimitiveIds": [],
+  "router": {
+    "duration": 33994,
+    "failedNets": [],
+    "success": true,
+    "successNetsCount": 4,
+    "totalNetsCount": 4
+  }
+}
+router: success=true nets 4/4 routed, failed=[], 33994ms
+created: map[arcs:0 tracks:27 vias:2]; removed: []
+next: pcb save → doc reload → pcb drc / pcb check (routing results read before a reload may be stale)
+

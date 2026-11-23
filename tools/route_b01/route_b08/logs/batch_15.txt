@@ -1,0 +1,6 @@
+CMD: ["easyeda", "pcb", "autoroute", "--project", "74CNN-BRD", "--doc", "6caed05b388ce0db", "--window", "645f551c-89fb-4c50-a293-6e6a07d66080", "--timeout", "10m", "--optimize", "completion", "--layers", "1,2,15,16,17,18", "--net", "/B08_S09_FC1/FC_MX1_14", "--net", "/B08_S09_FC1/FC_MX1_15", "--net", "/B08_S09_FC1/FC_MX1_8", "--net", "/B08_S09_FC1/FC_MX1_9", "--net", "/B08_S09_FC1/FC_MX2_10", "--net", "/B08_S09_FC1/FC_MX2_11", "--ignore-net", "GND", "--ignore-net", "+5V", "--ignore-net", "+VLED"]
+NETS: ["/B08_S09_FC1/FC_MX1_14", "/B08_S09_FC1/FC_MX1_15", "/B08_S09_FC1/FC_MX1_8", "/B08_S09_FC1/FC_MX1_9", "/B08_S09_FC1/FC_MX2_10", "/B08_S09_FC1/FC_MX2_11"]
+EXIT=1 TIMED_OUT=False
+
+official auto-route (existing copper kept): map[cornerStyle:45 ignoreNets:[GND +5V +VLED] layers:[1 2 15 16 17 18] nets:[/B08_S09_FC1/FC_MX1_14 /B08_S09_FC1/FC_MX1_15 /B08_S09_FC1/FC_MX1_8 /B08_S09_FC1/FC_MX1_9 /B08_S09_FC1/FC_MX2_10 /B08_S09_FC1/FC_MX2_11] optimization:completion] — may take minutes
+pcb.route.auto failed: autoRouting changed nothing (router report: {"success":true,"totalNetsCount":6,"successNetsCount":0,"failedNets":["/B08_S09_FC1/FC_MX1_14","/B08_S09_FC1/FC_MX1_15","/B08_S09_FC1/FC_MX1_8","/B08_S09_FC1/FC_MX1_9","/B08_S09_FC1/FC_MX2_10","/B08_S09_FC1/FC_MX2_11"],"duration":4829}).

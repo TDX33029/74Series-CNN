@@ -1,0 +1,61 @@
+NETS: ["/B12_S10_TOP_IO/H_A6", "/B12_S10_TOP_IO/H_A7", "/B12_S10_TOP_IO/H_A8", "/B12_S10_TOP_IO/H_A9", "/B12_S10_TOP_IO/NOT_LOAD_EN", "ADDR0"]
+RC=0 TIMEOUT=False SUCCESS=None FAILED=None
+
+official auto-route (existing copper kept): map[cornerStyle:45 ignoreNets:[GND +5V +VLED] layers:[1 2 15 16 17 18] nets:[/B12_S10_TOP_IO/H_A6 /B12_S10_TOP_IO/H_A7 /B12_S10_TOP_IO/H_A8 /B12_S10_TOP_IO/H_A9 /B12_S10_TOP_IO/NOT_LOAD_EN ADDR0] optimization:completion] — may take minutes
+{
+  "after": {
+    "arcs": 0,
+    "tracks": 448,
+    "vias": 26
+  },
+  "before": {
+    "arcs": 0,
+    "tracks": 348,
+    "vias": 17
+  },
+  "created": {
+    "arcs": 0,
+    "tracks": 100,
+    "vias": 9
+  },
+  "lockedBefore": 0,
+  "lockedLost": [],
+  "props": {
+    "RoutingNets": [
+      "/B12_S10_TOP_IO/H_A6",
+      "/B12_S10_TOP_IO/H_A7",
+      "/B12_S10_TOP_IO/H_A8",
+      "/B12_S10_TOP_IO/H_A9",
+      "/B12_S10_TOP_IO/NOT_LOAD_EN",
+      "ADDR0"
+    ],
+    "cornerStyle": 0,
+    "existingPrimitiveMode": "keep",
+    "ignoreNets": [
+      "GND",
+      "+5V",
+      "+VLED"
+    ],
+    "layers": [
+      1,
+      2,
+      15,
+      16,
+      17,
+      18
+    ],
+    "optimization": 1
+  },
+  "removedPrimitiveIds": [],
+  "router": {
+    "duration": 44226,
+    "failedNets": [],
+    "success": true,
+    "successNetsCount": 6,
+    "totalNetsCount": 6
+  }
+}
+router: success=true nets 6/6 routed, failed=[], 44226ms
+created: map[arcs:0 tracks:100 vias:9]; removed: []
+next: pcb save → doc reload → pcb drc / pcb check (routing results read before a reload may be stale)
+

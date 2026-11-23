@@ -1,0 +1,61 @@
+CMD: ["easyeda", "pcb", "autoroute", "--project", "74CNN-BRD", "--doc", "6caed05b388ce0db", "--window", "257c78b6-998a-4daf-b7d9-58c78642e830", "--timeout", "10m", "--optimize", "completion", "--layers", "1,2,15,16,17,18", "--net", "$2N2497", "--net", "/B08_S09_FC1/FC_MEM_STAT_ACK", "--net", "/B08_S09_FC1/FC_MX1_10", "--net", "/B08_S09_FC1/FC_MX1_11", "--net", "/B08_S09_FC1/FC_MX1_12", "--net", "/B08_S09_FC1/FC_MX1_13", "--ignore-net", "GND", "--ignore-net", "+5V", "--ignore-net", "+VLED"]
+NETS: ["$2N2497", "/B08_S09_FC1/FC_MEM_STAT_ACK", "/B08_S09_FC1/FC_MX1_10", "/B08_S09_FC1/FC_MX1_11", "/B08_S09_FC1/FC_MX1_12", "/B08_S09_FC1/FC_MX1_13"]
+EXIT=0 TIMED_OUT=False
+
+official auto-route (existing copper kept): map[cornerStyle:45 ignoreNets:[GND +5V +VLED] layers:[1 2 15 16 17 18] nets:[$2N2497 /B08_S09_FC1/FC_MEM_STAT_ACK /B08_S09_FC1/FC_MX1_10 /B08_S09_FC1/FC_MX1_11 /B08_S09_FC1/FC_MX1_12 /B08_S09_FC1/FC_MX1_13] optimization:completion] — may take minutes
+{
+  "after": {
+    "arcs": 0,
+    "tracks": 615,
+    "vias": 22
+  },
+  "before": {
+    "arcs": 0,
+    "tracks": 566,
+    "vias": 20
+  },
+  "created": {
+    "arcs": 0,
+    "tracks": 49,
+    "vias": 2
+  },
+  "lockedBefore": 0,
+  "lockedLost": [],
+  "props": {
+    "RoutingNets": [
+      "$2N2497",
+      "/B08_S09_FC1/FC_MEM_STAT_ACK",
+      "/B08_S09_FC1/FC_MX1_10",
+      "/B08_S09_FC1/FC_MX1_11",
+      "/B08_S09_FC1/FC_MX1_12",
+      "/B08_S09_FC1/FC_MX1_13"
+    ],
+    "cornerStyle": 0,
+    "existingPrimitiveMode": "keep",
+    "ignoreNets": [
+      "GND",
+      "+5V",
+      "+VLED"
+    ],
+    "layers": [
+      1,
+      2,
+      15,
+      16,
+      17,
+      18
+    ],
+    "optimization": 1
+  },
+  "removedPrimitiveIds": [],
+  "router": {
+    "duration": 21157,
+    "failedNets": [],
+    "success": true,
+    "successNetsCount": 6,
+    "totalNetsCount": 6
+  }
+}
+router: success=true nets 6/6 routed, failed=[], 21157ms
+created: map[arcs:0 tracks:49 vias:2]; removed: []
+next: pcb save → doc reload → pcb drc / pcb check (routing results read before a reload may be stale)

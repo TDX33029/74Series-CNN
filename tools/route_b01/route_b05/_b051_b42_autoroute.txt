@@ -1,0 +1,57 @@
+{
+  "after": {
+    "arcs": 0,
+    "tracks": 2431,
+    "vias": 173
+  },
+  "before": {
+    "arcs": 0,
+    "tracks": 2406,
+    "vias": 171
+  },
+  "created": {
+    "arcs": 0,
+    "tracks": 25,
+    "vias": 2
+  },
+  "lockedBefore": 0,
+  "lockedLost": [],
+  "props": {
+    "RoutingNets": [
+      "/B05_S05_POOL1/RD_HOLD",
+      "/B05_S05_POOL1/NMEM_ACK",
+      "/B05_S05_POOL1/D_RD_B",
+      "UNCONNECTED-(U5045-PAD12)"
+    ],
+    "cornerStyle": 0,
+    "existingPrimitiveMode": "keep",
+    "ignoreNets": [
+      "GND",
+      "+5V",
+      "+VLED"
+    ],
+    "layers": [
+      1,
+      2,
+      15,
+      16,
+      17,
+      18
+    ],
+    "optimization": 1
+  },
+  "removedPrimitiveIds": [],
+  "router": {
+    "duration": 37276,
+    "failedNets": [
+      "UNCONNECTED-(U5045-PAD12)"
+    ],
+    "success": true,
+    "successNetsCount": 3,
+    "totalNetsCount": 4
+  }
+}
+official auto-route (existing copper kept): map[cornerStyle:45 ignoreNets:[GND +5V +VLED] layers:[1 2 15 16 17 18] nets:[/B05_S05_POOL1/RD_HOLD /B05_S05_POOL1/NMEM_ACK /B05_S05_POOL1/D_RD_B UNCONNECTED-(U5045-PAD12)] optimization:completion] — may take minutes
+router: success=true nets 3/4 routed, failed=[UNCONNECTED-(U5045-PAD12)], 37276ms
+created: map[arcs:0 tracks:25 vias:2]; removed: []
+next: pcb save → doc reload → pcb drc / pcb check (routing results read before a reload may be stale)

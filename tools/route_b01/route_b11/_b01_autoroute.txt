@@ -1,0 +1,58 @@
+{
+  "after": {
+    "arcs": 0,
+    "tracks": 160,
+    "vias": 13
+  },
+  "before": {
+    "arcs": 0,
+    "tracks": 90,
+    "vias": 6
+  },
+  "created": {
+    "arcs": 0,
+    "tracks": 70,
+    "vias": 7
+  },
+  "lockedBefore": 0,
+  "lockedLost": [],
+  "props": {
+    "RoutingNets": [
+      "/B11_S11_BUSFABRIC/REQ_B",
+      "/B11_S11_BUSFABRIC/REQ_C",
+      "/B11_S11_BUSFABRIC/WE1",
+      "/B11_S11_BUSFABRIC/WE12",
+      "/B11_S11_BUSFABRIC/WE2",
+      "C1_BUSY_N"
+    ],
+    "cornerStyle": 0,
+    "existingPrimitiveMode": "keep",
+    "ignoreNets": [
+      "GND",
+      "+5V",
+      "+VLED"
+    ],
+    "layers": [
+      1,
+      2,
+      15,
+      16,
+      17,
+      18
+    ],
+    "optimization": 1
+  },
+  "removedPrimitiveIds": [],
+  "router": {
+    "duration": 9044,
+    "failedNets": [],
+    "success": true,
+    "successNetsCount": 6,
+    "totalNetsCount": 6
+  }
+}
+
+official auto-route (existing copper kept): map[cornerStyle:45 ignoreNets:[GND +5V +VLED] layers:[1 2 15 16 17 18] nets:[/B11_S11_BUSFABRIC/REQ_B /B11_S11_BUSFABRIC/REQ_C /B11_S11_BUSFABRIC/WE1 /B11_S11_BUSFABRIC/WE12 /B11_S11_BUSFABRIC/WE2 C1_BUSY_N] optimization:completion] — may take minutes
+router: success=true nets 6/6 routed, failed=[], 9044ms
+created: map[arcs:0 tracks:70 vias:7]; removed: []
+next: pcb save → doc reload → pcb drc / pcb check (routing results read before a reload may be stale)

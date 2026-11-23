@@ -1,0 +1,60 @@
+{
+  "after": {
+    "arcs": 0,
+    "tracks": 2325,
+    "vias": 164
+  },
+  "before": {
+    "arcs": 0,
+    "tracks": 2267,
+    "vias": 161
+  },
+  "created": {
+    "arcs": 0,
+    "tracks": 58,
+    "vias": 3
+  },
+  "lockedBefore": 0,
+  "lockedLost": [],
+  "props": {
+    "RoutingNets": [
+      "UNCONNECTED-(U5036-PAD11)",
+      "/B05_S05_POOL1/WT_DONE",
+      "/B05_S05_POOL1/LAST_ROW",
+      "POOL1_OUT_WE_NC",
+      "/B05_S05_POOL1/POOL_DONE",
+      "/B05_S05_POOL1/POOL_MEM_REQ_INT"
+    ],
+    "cornerStyle": 0,
+    "existingPrimitiveMode": "keep",
+    "ignoreNets": [
+      "GND",
+      "+5V",
+      "+VLED"
+    ],
+    "layers": [
+      1,
+      2,
+      15,
+      16,
+      17,
+      18
+    ],
+    "optimization": 1
+  },
+  "removedPrimitiveIds": [],
+  "router": {
+    "duration": 127046,
+    "failedNets": [
+      "UNCONNECTED-(U5036-PAD11)",
+      "POOL1_OUT_WE_NC"
+    ],
+    "success": true,
+    "successNetsCount": 4,
+    "totalNetsCount": 6
+  }
+}
+official auto-route (existing copper kept): map[cornerStyle:45 ignoreNets:[GND +5V +VLED] layers:[1 2 15 16 17 18] nets:[UNCONNECTED-(U5036-PAD11) /B05_S05_POOL1/WT_DONE /B05_S05_POOL1/LAST_ROW POOL1_OUT_WE_NC /B05_S05_POOL1/POOL_DONE /B05_S05_POOL1/POOL_MEM_REQ_INT] optimization:completion] — may take minutes
+router: success=true nets 4/6 routed, failed=[UNCONNECTED-(U5036-PAD11) POOL1_OUT_WE_NC], 127046ms
+created: map[arcs:0 tracks:58 vias:3]; removed: []
+next: pcb save → doc reload → pcb drc / pcb check (routing results read before a reload may be stale)

@@ -1,0 +1,61 @@
+CMD: ["easyeda", "pcb", "autoroute", "--project", "74CNN-BRD", "--doc", "6caed05b388ce0db", "--window", "257c78b6-998a-4daf-b7d9-58c78642e830", "--timeout", "10m", "--optimize", "completion", "--layers", "1,2,15,16,17,18", "--net", "/B08_S09_FC1/FC_CNT_RESET_N", "--net", "/B08_S09_FC1/FC_INDEX31_HI_N", "--net", "/B08_S09_FC1/FC_NEURON0", "--net", "/B08_S09_FC1/FC_NEURON31_LO_N", "--net", "/B08_S09_FC1/FC_NEURON_PE_N", "--net", "/B08_S09_FC1/FC_NEURON_TC0", "--ignore-net", "GND", "--ignore-net", "+5V", "--ignore-net", "+VLED"]
+NETS: ["/B08_S09_FC1/FC_CNT_RESET_N", "/B08_S09_FC1/FC_INDEX31_HI_N", "/B08_S09_FC1/FC_NEURON0", "/B08_S09_FC1/FC_NEURON31_LO_N", "/B08_S09_FC1/FC_NEURON_PE_N", "/B08_S09_FC1/FC_NEURON_TC0"]
+EXIT=0 TIMED_OUT=False
+
+official auto-route (existing copper kept): map[cornerStyle:45 ignoreNets:[GND +5V +VLED] layers:[1 2 15 16 17 18] nets:[/B08_S09_FC1/FC_CNT_RESET_N /B08_S09_FC1/FC_INDEX31_HI_N /B08_S09_FC1/FC_NEURON0 /B08_S09_FC1/FC_NEURON31_LO_N /B08_S09_FC1/FC_NEURON_PE_N /B08_S09_FC1/FC_NEURON_TC0] optimization:completion] — may take minutes
+{
+  "after": {
+    "arcs": 0,
+    "tracks": 332,
+    "vias": 13
+  },
+  "before": {
+    "arcs": 0,
+    "tracks": 231,
+    "vias": 7
+  },
+  "created": {
+    "arcs": 0,
+    "tracks": 101,
+    "vias": 6
+  },
+  "lockedBefore": 0,
+  "lockedLost": [],
+  "props": {
+    "RoutingNets": [
+      "/B08_S09_FC1/FC_CNT_RESET_N",
+      "/B08_S09_FC1/FC_INDEX31_HI_N",
+      "/B08_S09_FC1/FC_NEURON0",
+      "/B08_S09_FC1/FC_NEURON31_LO_N",
+      "/B08_S09_FC1/FC_NEURON_PE_N",
+      "/B08_S09_FC1/FC_NEURON_TC0"
+    ],
+    "cornerStyle": 0,
+    "existingPrimitiveMode": "keep",
+    "ignoreNets": [
+      "GND",
+      "+5V",
+      "+VLED"
+    ],
+    "layers": [
+      1,
+      2,
+      15,
+      16,
+      17,
+      18
+    ],
+    "optimization": 1
+  },
+  "removedPrimitiveIds": [],
+  "router": {
+    "duration": 103910,
+    "failedNets": [],
+    "success": true,
+    "successNetsCount": 6,
+    "totalNetsCount": 6
+  }
+}
+router: success=true nets 6/6 routed, failed=[], 103910ms
+created: map[arcs:0 tracks:101 vias:6]; removed: []
+next: pcb save → doc reload → pcb drc / pcb check (routing results read before a reload may be stale)

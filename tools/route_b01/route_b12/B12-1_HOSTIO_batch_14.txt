@@ -1,0 +1,61 @@
+NETS: ["/B12_S10_TOP_IO/ST_MODEL_READY", "ADDR16", "ADDR17", "ADDR18", "ADDR19", "ADDR20"]
+RC=0 TIMEOUT=False SUCCESS=None FAILED=None
+
+official auto-route (existing copper kept): map[cornerStyle:45 ignoreNets:[GND +5V +VLED] layers:[1 2 15 16 17 18] nets:[/B12_S10_TOP_IO/ST_MODEL_READY ADDR16 ADDR17 ADDR18 ADDR19 ADDR20] optimization:completion] — may take minutes
+{
+  "after": {
+    "arcs": 0,
+    "tracks": 410,
+    "vias": 23
+  },
+  "before": {
+    "arcs": 0,
+    "tracks": 370,
+    "vias": 22
+  },
+  "created": {
+    "arcs": 0,
+    "tracks": 40,
+    "vias": 1
+  },
+  "lockedBefore": 0,
+  "lockedLost": [],
+  "props": {
+    "RoutingNets": [
+      "/B12_S10_TOP_IO/ST_MODEL_READY",
+      "ADDR16",
+      "ADDR17",
+      "ADDR18",
+      "ADDR19",
+      "ADDR20"
+    ],
+    "cornerStyle": 0,
+    "existingPrimitiveMode": "keep",
+    "ignoreNets": [
+      "GND",
+      "+5V",
+      "+VLED"
+    ],
+    "layers": [
+      1,
+      2,
+      15,
+      16,
+      17,
+      18
+    ],
+    "optimization": 1
+  },
+  "removedPrimitiveIds": [],
+  "router": {
+    "duration": 10875,
+    "failedNets": [],
+    "success": true,
+    "successNetsCount": 6,
+    "totalNetsCount": 6
+  }
+}
+router: success=true nets 6/6 routed, failed=[], 10875ms
+created: map[arcs:0 tracks:40 vias:1]; removed: []
+next: pcb save → doc reload → pcb drc / pcb check (routing results read before a reload may be stale)
+

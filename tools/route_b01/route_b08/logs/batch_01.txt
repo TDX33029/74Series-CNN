@@ -1,0 +1,61 @@
+CMD: ["easyeda", "pcb", "autoroute", "--project", "74CNN-BRD", "--doc", "6caed05b388ce0db", "--window", "257c78b6-998a-4daf-b7d9-58c78642e830", "--timeout", "10m", "--optimize", "completion", "--layers", "1,2,15,16,17,18", "--net", "/B08_S09_FC1/FC_NEURON1", "--net", "/B08_S09_FC1/FC_NEURON2", "--net", "CLK", "--net", "FC1_BUSY_N", "--net", "FC1_REQ_DONE", "--net", "FC1_REQ_START", "--ignore-net", "GND", "--ignore-net", "+5V", "--ignore-net", "+VLED"]
+NETS: ["/B08_S09_FC1/FC_NEURON1", "/B08_S09_FC1/FC_NEURON2", "CLK", "FC1_BUSY_N", "FC1_REQ_DONE", "FC1_REQ_START"]
+EXIT=0 TIMED_OUT=False
+
+official auto-route (existing copper kept): map[cornerStyle:45 ignoreNets:[GND +5V +VLED] layers:[1 2 15 16 17 18] nets:[/B08_S09_FC1/FC_NEURON1 /B08_S09_FC1/FC_NEURON2 CLK FC1_BUSY_N FC1_REQ_DONE FC1_REQ_START] optimization:completion] — may take minutes
+{
+  "after": {
+    "arcs": 0,
+    "tracks": 233,
+    "vias": 7
+  },
+  "before": {
+    "arcs": 0,
+    "tracks": 125,
+    "vias": 4
+  },
+  "created": {
+    "arcs": 0,
+    "tracks": 108,
+    "vias": 3
+  },
+  "lockedBefore": 0,
+  "lockedLost": [],
+  "props": {
+    "RoutingNets": [
+      "/B08_S09_FC1/FC_NEURON1",
+      "/B08_S09_FC1/FC_NEURON2",
+      "CLK",
+      "FC1_BUSY_N",
+      "FC1_REQ_DONE",
+      "FC1_REQ_START"
+    ],
+    "cornerStyle": 0,
+    "existingPrimitiveMode": "keep",
+    "ignoreNets": [
+      "GND",
+      "+5V",
+      "+VLED"
+    ],
+    "layers": [
+      1,
+      2,
+      15,
+      16,
+      17,
+      18
+    ],
+    "optimization": 1
+  },
+  "removedPrimitiveIds": [],
+  "router": {
+    "duration": 20722,
+    "failedNets": [],
+    "success": true,
+    "successNetsCount": 6,
+    "totalNetsCount": 6
+  }
+}
+router: success=true nets 6/6 routed, failed=[], 20722ms
+created: map[arcs:0 tracks:108 vias:3]; removed: []
+next: pcb save → doc reload → pcb drc / pcb check (routing results read before a reload may be stale)

@@ -1,0 +1,54 @@
+start window=19c8db19-dcc5-464d-9543-434a51e36e2d (fixed=19c8db19-dcc5-464d-9543-434a51e36e2d)
+WARN doc.open rc=0 to=False out=✓ opened pcb "PCB121" (82016c92d0eb15b6)
+
+INIT B12-1_HOSTIO: layers=2 comps=125 inside=125 lines=0 vias=0 pours=0 signal_nets=112 signal_pts=287 clearance=0
+INIT validation: PASS
+
+STAGE init DONE
+WARN doc.open rc=0 to=False out=✓ opened pcb "PCB121" (82016c92d0eb15b6)
+
+STACK set rc=0 ok=True
+STACK after save+reload copperLayerCount=6 layers=[{"color": "#ff0000", "id": 1, "inactiveColor": "#7f0000", "inactiveTransparency": 50, "layerStatus": 1, "locked": false, "name": "Top Layer", "transparency": 0, "type": "SIGNAL"}, {"color": "#0000ff", "id": 2, "inactiveColor": "#00007f", "inactiveTransparency": 50, "layerStatus": 1, "locked": false, "name": "Bottom Layer", "transparency": 0, "type": "SIGNAL"}, {"color": "#ffcc00", "id": 3, "inact
+
+STAGE stack DONE
+BATCH 00 autoroute rc=0 timeout=False success=None failed=None secs=2.5
+BATCH 00 DRC clearance=0 connection=394 GATE_OK elapsed=13.8s total=13.8s
+BATCH 01 autoroute rc=0 timeout=False success=None failed=None secs=2.1
+BATCH 01 DRC clearance=0 connection=382 GATE_OK elapsed=11.6s total=37.4s
+BATCH 02 autoroute rc=0 timeout=False success=None failed=None secs=2.4
+BATCH 02 DRC clearance=0 connection=370 GATE_OK elapsed=12.1s total=61.5s
+BATCH 03 autoroute rc=0 timeout=False success=None failed=None secs=1.9
+BATCH 03 DRC clearance=0 connection=358 GATE_OK elapsed=13.0s total=86.5s
+BATCH 04 autoroute rc=0 timeout=False success=None failed=None secs=1.9
+BATCH 04 DRC clearance=0 connection=346 GATE_OK elapsed=14.1s total=112.7s
+BATCH 05 autoroute rc=0 timeout=False success=None failed=None secs=1.9
+BATCH 05 DRC clearance=0 connection=334 GATE_OK elapsed=11.8s total=136.4s
+BATCH 06 autoroute rc=0 timeout=False success=None failed=None secs=1.9
+BATCH 06 DRC clearance=0 connection=322 GATE_OK elapsed=15.2s total=163.6s
+BATCH 07 autoroute rc=0 timeout=False success=None failed=None secs=1.9
+BATCH 07 DRC clearance=0 connection=310 GATE_OK elapsed=13.2s total=188.8s
+BATCH 08 autoroute rc=0 timeout=False success=None failed=None secs=2.0
+BATCH 08 DRC clearance=0 connection=298 GATE_OK elapsed=13.5s total=214.4s
+BATCH 09 autoroute rc=0 timeout=False success=None failed=None secs=3.3
+EDA_STUCK: DRC unreadable and windows=[]; run eda_recover.py
+
+EDA_STUCK -> eda_recover.py --recover
+=== EDA 卡死检测 ===
+判定: 卡死 - windows=[] health fail x2 + doc ls fail
+当前 lceda-pro 进程数: 5
+
+=== 执行恢复 ===
+  尝试 pcb save (best-effort)...
+  closing lceda-pro.exe processes...
+    �ɹ�: ����ֹ���� "lceda-pro.exe"���� PID Ϊ 23232��
+�ɹ�: ����ֹ���� "lceda-pro.exe"���� PID Ϊ 26756��
+�ɹ�: ����ֹ���� "lceda-pro.exe"���� PID Ϊ 31888��
+�ɹ�: ����ֹ���� "lceda-pro.exe"���� PID Ϊ 28868��
+�ɹ�: ����ֹ���� "lceda-pro.exe"���� PID Ϊ 9252��
+  launching C:\Program Files\lceda-pro\lceda-pro.exe
+   launched
+  waiting for connector (max 120s)...
+   TIMEOUT waiting connector
+连接器未恢复,请人工检查 EDA 窗口
+
+no window after recovery

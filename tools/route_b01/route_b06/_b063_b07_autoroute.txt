@@ -1,0 +1,64 @@
+{
+  "after": {
+    "arcs": 0,
+    "tracks": 669,
+    "vias": 28
+  },
+  "before": {
+    "arcs": 0,
+    "tracks": 613,
+    "vias": 26
+  },
+  "created": {
+    "arcs": 0,
+    "tracks": 56,
+    "vias": 2
+  },
+  "lockedBefore": 0,
+  "lockedLost": [],
+  "props": {
+    "RoutingNets": [
+      "/B06_S08_CONV2/C2_BM0",
+      "/B06_S08_CONV2/C2_ACC_MR_N",
+      "/B06_S08_CONV2/C2_ACC_LD",
+      "$8N330",
+      "$8N331",
+      "$8N336"
+    ],
+    "cornerStyle": 0,
+    "existingPrimitiveMode": "keep",
+    "ignoreNets": [
+      "GND",
+      "+5V",
+      "+VLED"
+    ],
+    "layers": [
+      1,
+      2,
+      15,
+      16,
+      17,
+      18
+    ],
+    "optimization": 1
+  },
+  "removedPrimitiveIds": [],
+  "router": {
+    "duration": 360588,
+    "failedNets": [
+      "/B06_S08_CONV2/C2_PSUM11",
+      "/B06_S08_CONV2/C2_PSUM10",
+      "/B06_S08_CONV2/C2_OUT_BUF_N",
+      "/B06_S08_CONV2/C2_BM3",
+      "/B06_S08_CONV2/C2_BM2",
+      "/B06_S08_CONV2/C2_BM1"
+    ],
+    "success": true,
+    "successNetsCount": 6,
+    "totalNetsCount": 6
+  }
+}
+official auto-route (existing copper kept): map[cornerStyle:45 ignoreNets:[GND +5V +VLED] layers:[1 2 15 16 17 18] nets:[/B06_S08_CONV2/C2_BM0 /B06_S08_CONV2/C2_ACC_MR_N /B06_S08_CONV2/C2_ACC_LD $8N330 $8N331 $8N336] optimization:completion] — may take minutes
+router: success=true nets 6/6 routed, failed=[/B06_S08_CONV2/C2_PSUM11 /B06_S08_CONV2/C2_PSUM10 /B06_S08_CONV2/C2_OUT_BUF_N /B06_S08_CONV2/C2_BM3 /B06_S08_CONV2/C2_BM2 /B06_S08_CONV2/C2_BM1], 360588ms
+created: map[arcs:0 tracks:56 vias:2]; removed: []
+next: pcb save → doc reload → pcb drc / pcb check (routing results read before a reload may be stale)

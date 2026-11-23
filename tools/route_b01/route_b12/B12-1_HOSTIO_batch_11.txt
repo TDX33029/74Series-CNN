@@ -1,0 +1,61 @@
+NETS: ["/B12_S10_TOP_IO/H_MEM_SEL1", "/B12_S10_TOP_IO/H_MEM_SEL2", "/B12_S10_TOP_IO/H_MEM_SEL3", "/B12_S10_TOP_IO/H_MEM_SEL4", "/B12_S10_TOP_IO/LED_IMAGE_READY", "/B12_S10_TOP_IO/LED_MODEL_READY"]
+RC=0 TIMEOUT=False SUCCESS=None FAILED=None
+
+official auto-route (existing copper kept): map[cornerStyle:45 ignoreNets:[GND +5V +VLED] layers:[1 2 15 16 17 18] nets:[/B12_S10_TOP_IO/H_MEM_SEL1 /B12_S10_TOP_IO/H_MEM_SEL2 /B12_S10_TOP_IO/H_MEM_SEL3 /B12_S10_TOP_IO/H_MEM_SEL4 /B12_S10_TOP_IO/LED_IMAGE_READY /B12_S10_TOP_IO/LED_MODEL_READY] optimization:completion] — may take minutes
+{
+  "after": {
+    "arcs": 0,
+    "tracks": 294,
+    "vias": 16
+  },
+  "before": {
+    "arcs": 0,
+    "tracks": 218,
+    "vias": 6
+  },
+  "created": {
+    "arcs": 0,
+    "tracks": 76,
+    "vias": 10
+  },
+  "lockedBefore": 0,
+  "lockedLost": [],
+  "props": {
+    "RoutingNets": [
+      "/B12_S10_TOP_IO/H_MEM_SEL1",
+      "/B12_S10_TOP_IO/H_MEM_SEL2",
+      "/B12_S10_TOP_IO/H_MEM_SEL3",
+      "/B12_S10_TOP_IO/H_MEM_SEL4",
+      "/B12_S10_TOP_IO/LED_IMAGE_READY",
+      "/B12_S10_TOP_IO/LED_MODEL_READY"
+    ],
+    "cornerStyle": 0,
+    "existingPrimitiveMode": "keep",
+    "ignoreNets": [
+      "GND",
+      "+5V",
+      "+VLED"
+    ],
+    "layers": [
+      1,
+      2,
+      15,
+      16,
+      17,
+      18
+    ],
+    "optimization": 1
+  },
+  "removedPrimitiveIds": [],
+  "router": {
+    "duration": 49836,
+    "failedNets": [],
+    "success": true,
+    "successNetsCount": 6,
+    "totalNetsCount": 6
+  }
+}
+router: success=true nets 6/6 routed, failed=[], 49836ms
+created: map[arcs:0 tracks:76 vias:10]; removed: []
+next: pcb save → doc reload → pcb drc / pcb check (routing results read before a reload may be stale)
+

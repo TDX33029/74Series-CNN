@@ -1,0 +1,15 @@
+start window=0873864c-2ef0-46af-ad1d-6b153c0f476b (fixed=19c8db19-dcc5-464d-9543-434a51e36e2d)
+NOTE: window differs from fixed baseline (after recovery)
+RESUME MODE: skip init/stack, continue route from batch 9
+BATCH 09 autoroute rc=0 timeout=False success=None failed=None secs=3.6
+BATCH 09 DRC clearance=0 connection=284 GATE_OK elapsed=19.9s total=19.9s
+BATCH 10 autoroute rc=0 timeout=False success=None failed=None secs=87.7
+BATCH 10 DRC clearance=0 connection=262 GATE_OK elapsed=105.3s total=137.2s
+BATCH 11 autoroute rc=0 timeout=False success=None failed=None secs=51.2
+  FIX-CLEARANCE attempt=1 bad=['/B12_S10_TOP_IO/H_MEM_SEL4'] targets=['/B12_S10_TOP_IO/H_MEM_SEL4']
+  FIX-CLEARANCE attempt=2 bad=['/B12_S10_TOP_IO/H_MEM_SEL4'] targets=['/B12_S10_TOP_IO/H_MEM_SEL4']
+  FIX-CLEARANCE attempt=3 bad=['/B12_S10_TOP_IO/H_MEM_SEL4'] targets=['/B12_S10_TOP_IO/H_MEM_SEL4']
+BATCH 11 DRC clearance=2 connection=240 GATE_FAIL(escalate) elapsed=170.2s total=319.4s
+Clearance still != 0 after fix attempts at batch 11
+
+STAGE route FAILED rc=1
