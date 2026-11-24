@@ -1,0 +1,45 @@
+seeded 0 copper objects, protected 0 nets; targets 238
+[10/238] $2N1025 OK tracks=45 vias=6 fail=0
+[20/238] $2N1057 OK tracks=93 vias=10 fail=0
+[30/238] $2N794 OK tracks=135 vias=16 fail=0
+[40/238] $2N827 OK tracks=180 vias=22 fail=0
+[50/238] $2N853 OK tracks=223 vias=30 fail=0
+[60/238] $2N878 OK tracks=265 vias=36 fail=0
+[70/238] $2N905 OK tracks=310 vias=42 fail=0
+[80/238] $2N955 OK tracks=353 vias=50 fail=0
+[90/238] $2N986 FAIL:budget tracks=395 vias=58 fail=1
+[100/238] /B07_S05_POOL2/C3 OK tracks=511 vias=62 fail=1
+[110/238] /B07_S05_POOL2/D_RD OK tracks=649 vias=71 fail=1
+[120/238] /B07_S05_POOL2/KC1 OK tracks=792 vias=83 fail=1
+[130/238] /B07_S05_POOL2/NOT_INIT OK tracks=926 vias=99 fail=1
+[140/238] /B07_S05_POOL2/OFF4 OK tracks=1098 vias=117 fail=1
+[150/238] /B07_S05_POOL2/OY0 OK tracks=1237 vias=133 fail=1
+[156/238] /B07_S05_POOL2/OY_LAST FAIL:unreachable tracks=1313 vias=142 fail=2
+[157/238] /B07_S05_POOL2/OY_LOAD FAIL:unreachable tracks=1317 vias=143 fail=3
+[160/238] /B07_S05_POOL2/POOL_DONE OK tracks=1363 vias=150 fail=3
+[170/238] /B07_S05_POOL2/S_DONE FAIL:unreachable tracks=1538 vias=169 fail=4
+[174/238] /B07_S05_POOL2/S_RD FAIL:unreachable tracks=1649 vias=187 fail=5
+[179/238] /B07_S05_POOL2/V0 FAIL:unreachable tracks=1811 vias=211 fail=6
+[180/238] /B07_S05_POOL2/V1 OK tracks=1855 vias=220 fail=6
+[181/238] /B07_S05_POOL2/V_LAST FAIL:unreachable tracks=1866 vias=221 fail=7
+[190/238] /B07_S05_POOL2/WB7 OK tracks=2037 vias=249 fail=7
+[200/238] /B07_S05_POOL2/WBN7 OK tracks=2138 vias=267 fail=7
+[201/238] /B07_S05_POOL2/WT_DONE FAIL:unreachable tracks=2152 vias=269 fail=8
+[203/238] CLK FAIL:unreachable tracks=2195 vias=276 fail=9
+[207/238] MEM_DONE FAIL:budget tracks=2311 vias=290 fail=10
+[209/238] P2_START FAIL:unreachable tracks=2356 vias=295 fail=11
+[210/238] POOL2_BUSY FAIL:budget tracks=2375 vias=297 fail=12
+[219/238] POOL2_IN_ADDR6 FAIL:unreachable tracks=2672 vias=340 fail=13
+[220/238] POOL2_IN_ADDR7 OK tracks=2713 vias=344 fail=13
+[223/238] POOL2_MEM_NCE_IN FAIL:budget tracks=2798 vias=353 fail=14
+[229/238] POOL2_OUT_ADDR2 FAIL:budget tracks=2948 vias=372 fail=15
+[230/238] POOL2_OUT_ADDR3 OK tracks=2987 vias=375 fail=15
+[233/238] POOL2_OUT_DATA1 FAIL:budget tracks=3058 vias=384 fail=16
+[235/238] POOL2_OUT_DATA4 FAIL:unreachable tracks=3096 vias=386 fail=17
+[237/238] POOL2_OUT_DATA7 FAIL:unreachable tracks=3128 vias=388 fail=18
+pass1 607.2s routed=220 failed=18
+round 1 plan=219 failed=19
+round 2 plan=230 failed=8
+round 3 plan=230 failed=8
+plan nets 230 -> tools/routing_batch/plans/B07-1_POOL2/plan.json
+FAILED 8: /B07_S05_POOL2/S_RD,POOL2_OUT_DATA6,/B07_S05_POOL2/RUN,POOL2_IN_ADDR2,/B07_S05_POOL2/NPOOL_SEL,/B07_S05_POOL2/OX_LAST,RESET_N,/B07_S05_POOL2/C_EN

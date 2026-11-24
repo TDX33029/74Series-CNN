@@ -1,0 +1,28 @@
+seeded 0 copper objects, protected 0 nets; targets 182
+[10/182] $2N2393 OK tracks=36 vias=0 fail=0
+[20/182] $2N2431 OK tracks=73 vias=0 fail=0
+[30/182] $2N2454 OK tracks=107 vias=0 fail=0
+[40/182] $2N2478 OK tracks=144 vias=0 fail=0
+[50/182] $2N2501 OK tracks=180 vias=0 fail=0
+[60/182] $2N2524 OK tracks=216 vias=0 fail=0
+[70/182] /B09_S09_FC2/FC_FCOUT2_6 OK tracks=393 vias=10 fail=0
+[80/182] /B09_S09_FC2/FC_INDEX6 FAIL:unreachable tracks=673 vias=45 fail=1
+[90/182] /B09_S09_FC2/FC_MX1_1 OK tracks=866 vias=70 fail=1
+[94/182] /B09_S09_FC2/FC_MX1_5 FAIL:unreachable tracks=880 vias=73 fail=2
+[100/182] /B09_S09_FC2/FC_MX2_3 OK tracks=942 vias=79 fail=2
+[110/182] /B09_S09_FC2/FC_N400A_5 OK tracks=1161 vias=99 fail=2
+[118/182] /B09_S09_FC2/FC_N400_3 FAIL:unreachable tracks=1250 vias=111 fail=3
+[120/182] /B09_S09_FC2/FC_N400_5 OK tracks=1272 vias=113 fail=3
+[123/182] /B09_S09_FC2/FC_N400_C0 FAIL:unreachable tracks=1290 vias=116 fail=4
+[130/182] /B09_S09_FC2/FC_NEURON4 OK tracks=1624 vias=159 fail=4
+[140/182] /B09_S09_FC2/FC_NW5 OK tracks=1808 vias=186 fail=4
+[150/182] /B09_S09_FC2/FC_WA_C0 OK tracks=1955 vias=205 fail=4
+[154/182] /B09_S09_FC2/FC_W_ADDR2 FAIL:unreachable tracks=2005 vias=211 fail=5
+[160/182] /B09_S17_FC2/FC_RQ_FC_SEL_N OK tracks=2113 vias=226 fail=5
+[170/182] FC2_ADDR1 OK tracks=2343 vias=247 fail=5
+[180/182] FC2_REQ_BUSY OK tracks=2516 vias=270 fail=5
+[182/182] FC2_SAT_FLAG FAIL:unreachable tracks=2561 vias=277 fail=6
+pass1 327.5s routed=176 failed=6
+plan nets 176 -> tools/routing_batch/plans/B09-5_FC2/plan.json
+FAILED 6: /B09_S09_FC2/FC_INDEX6,/B09_S09_FC2/FC_MX1_5,/B09_S09_FC2/FC_N400_3,/B09_S09_FC2/FC_N400_C0,/B09_S09_FC2/FC_W_ADDR2,FC2_SAT_FLAG
+EXIT=1

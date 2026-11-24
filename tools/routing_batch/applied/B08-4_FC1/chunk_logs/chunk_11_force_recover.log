@@ -1,0 +1,37 @@
+=== EDA 卡死检测 ===
+判定: 卡死 - force-recover
+当前 lceda-pro 进程数: 5
+
+=== 执行恢复 ===
+  尝试 pcb save (best-effort)...
+  closing lceda-pro.exe processes...
+    �ɹ�: ����ֹ���� "lceda-pro.exe"���� PID Ϊ 10168��
+�ɹ�: ����ֹ���� "lceda-pro.exe"���� PID Ϊ 1500��
+�ɹ�: ����ֹ���� "lceda-pro.exe"���� PID Ϊ 9856��
+�ɹ�: ����ֹ���� "lceda-pro.exe"���� PID Ϊ 27548��
+�ɹ�: ����ֹ���� "lceda-pro.exe"���� PID Ϊ 21692��
+  launching C:\Program Files\lceda-pro\lceda-pro.exe
+   launched
+  waiting for connector (max 120s)...
+   connector up, windows=['96413a64-b2c4-4a70-8fee-bdce505a6296']
+  opening project 74CNN-BRD
+   project open OK {
+  "id": "req_60649",
+  "ok": true,
+  "result": {
+    "friendlyName": "74CNN-BRD",
+    "opened": true,
+    "uuid": "86c1d8c59be2462ebb49fab075a5c297",
+    "verified": true
+  },
+  "type": "response",
+
+doc ls: OK     TYPE       NAME                      UUID
+    pcb        B01                       564310954c577de3
+    pcb        B02                       a8a7bb9eb952a5f7
+    pcb        B13                    
+  fresh dump 验证板 bee5fd029b4385d7
+    ✅ 114 component(s), outline=bbox → tools/route_b01/recovered_bee5fd02.json
+⚠️  board outline is an AABB approximation (connector reported outline format unexpected-start:R) — edge distances on a non-r
+
+=== 恢复完成 ===

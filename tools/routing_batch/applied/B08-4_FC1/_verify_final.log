@@ -1,0 +1,43 @@
+=== DRC ===
+total: before=736 after=324
+counts: before={'Connection Error': 736} after={'Clearance Error': 1, 'Connection Error': 323}
+signal_unconnected: before=475 after=62
+signal_nets: before=197 after=21
+power: before=261 after=261
+clearance: before=0 after=1
+clearance_by_rule: before={} after={'copperThickness1oz': 1}
+remaining signal unconnected nets (21):
+  /B08_S09_FC1/FC_NEURON0 8
+  /B08_S09_FC1/FC_NEURON1 7
+  /B08_S09_FC1/FC_INDEX7 5
+  CLK 5
+  FC1_BUSY_N 4
+  FC1_MEM_NCE_IN 3
+  $2N2356 2
+  $2N2395 2
+  $2N2399 2
+  $2N2453 2
+  $2N2483 2
+  $4N100 2
+  $4N88 2
+  /B08_S09_FC1/FC_MX1_1 2
+  /B08_S09_FC1/FC_MX1_2 2
+  /B08_S09_FC1/FC_MX2_0 2
+  /B08_S09_FC1/FC_MX2_1 2
+  /B08_S09_FC1/FC_MX2_5 2
+  /B08_S09_FC1/FC_N400_7 2
+  /B08_S09_FC1/FC_NEURON_PE_N 2
+  /B08_S09_FC1/FC_W_ADDR6 2
+clearance details after:
+  ["/B08_S09_FC1/FC_MAC_EN", "Board Outline to Via", 4, -1923.35, ": e1 to (/B08_S09_FC1/FC_MAC_EN): e48 distance is 0.203mm, should be >= 0.3mm"]
+=== TARGET NETS ===
+after lines=2919 vias=369
+target nets=176 missing copper=0 []
+non-target nets with copper=0 []
+target nets with residual connection errors={}
+=== FIXED OBJECTS ===
+components before=114/63ef4b87697d6191 after=114/63ef4b87697d6191 MATCH
+outline before=3/785f2eecddfcdf2c after=3/785f2eecddfcdf2c MATCH
+silk before=342/403442d6f9bf9f8d after=342/403442d6f9bf9f8d MATCH
+rules before=10/4d48420623a64bc0 after=10/4d48420623a64bc0 MATCH
+copperLayers before=6 after=6

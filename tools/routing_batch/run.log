@@ -1,0 +1,48 @@
+[05:18:51] parsed 47 boards from BOARD_PROCESS_ORDER.json (done+queue)
+[05:18:51] === [1/47] B01_SUPERVISOR (564310954c577de3) ===
+[05:18:58] dump attempt 1 rc=0 out=
+[05:19:02] drc rc=1 stdout_bytes=531738 stderr=pcb drc: native verdict failed; inspect the returned violations
+[05:19:02] B01_SUPERVISOR -> needs_route=True signal_unconnected=11 signal_nets=5 clearance=0 other=0 passed=False
+[05:19:02] === [2/47] B02_TIMING (a8a7bb9eb952a5f7) ===
+[05:19:21] dump attempt 1 rc=0 out=
+[05:19:26] drc rc=1 stdout_bytes=339744 stderr=pcb drc: native verdict failed; inspect the returned violations
+[05:19:26] B02_TIMING -> needs_route=False signal_unconnected=0 signal_nets=0 clearance=0 other=0 passed=False
+[05:19:26] === [3/47] B03-1_MEMORY (d760df1fa8af5bfc) ===
+[05:19:48] dump attempt 1 rc=0 out=
+[05:19:52] drc rc=1 stdout_bytes=175641 stderr=pcb drc: native verdict failed; inspect the returned violations
+[05:19:52] B03-1_MEMORY -> needs_route=False signal_unconnected=0 signal_nets=0 clearance=0 other=0 passed=False
+[05:19:52] === [4/47] B03-2_MEMORY (7f08bbdec72478d8) ===
+[05:20:14] dump attempt 1 rc=0 out=
+[05:20:18] drc rc=1 stdout_bytes=176050 stderr=pcb drc: native verdict failed; inspect the returned violations
+[05:20:18] B03-2_MEMORY -> needs_route=True signal_unconnected=16 signal_nets=5 clearance=0 other=0 passed=False
+[05:20:18] === [5/47] B03-3_MEMORY (7ce97899ea288f46) ===
+[05:20:43] dump attempt 1 rc=0 out=
+[05:20:48] drc rc=1 stdout_bytes=181603 stderr=pcb drc: native verdict failed; inspect the returned violations
+[05:20:48] B03-3_MEMORY -> needs_route=True signal_unconnected=18 signal_nets=5 clearance=0 other=0 passed=False
+[05:20:48] === [6/47] B03-4_MEMORY (822ec5745398cfb8) ===
+[05:21:12] dump attempt 1 rc=0 out=
+[05:21:21] drc rc=1 stdout_bytes=185778 stderr=pcb drc: native verdict failed; inspect the returned violations
+[05:21:21] B03-4_MEMORY -> needs_route=True signal_unconnected=10 signal_nets=3 clearance=0 other=1 passed=False
+[05:21:21] === [7/47] B03-5_MEMORY (42f9160329b94bb4) ===
+[05:21:52] dump attempt 1 rc=0 out=
+[05:21:57] drc rc=1 stdout_bytes=129660 stderr=pcb drc: native verdict failed; inspect the returned violations
+[05:21:57] B03-5_MEMORY -> needs_route=False signal_unconnected=0 signal_nets=0 clearance=0 other=0 passed=False
+[05:21:57] === [8/47] B03-6_MEMORY (e4b2cb67c3463844) ===
+[05:22:34] dump attempt 1 rc=0 out=
+[05:22:38] drc rc=1 stdout_bytes=156419 stderr=pcb drc: native verdict failed; inspect the returned violations
+[05:22:38] B03-6_MEMORY -> needs_route=False signal_unconnected=0 signal_nets=0 clearance=0 other=0 passed=False
+[05:22:38] === [9/47] B03-7_MEMORY (046a237b7518687e) ===
+[05:23:14] dump attempt 1 rc=0 out=
+[05:23:25] drc rc=1 stdout_bytes=137575 stderr=pcb drc: native verdict failed; inspect the returned violations
+[05:23:25] B03-7_MEMORY -> needs_route=False signal_unconnected=0 signal_nets=0 clearance=0 other=0 passed=False
+[05:23:25] === [10/47] B03-8_MEMORY (c03b63553aa7180b) ===
+[05:23:39] dump attempt 1 rc=1 out=
+[05:23:39] dump failed (attempt1: rc=1 err=fetch PCB components: --doc guard: open PCB16: document.open failed: connector disconnected before responding; target UUID not confirmed by readback (read error: document.current failed: no EasyEDA connector is available — no connector registered for window "571542ee-c3b1-4dc3-9187-7d6cabe0963e", an); retrying once
+[05:23:39] dump attempt 2 rc=1 out=
+[05:23:39] B03-8_MEMORY DUMP ERROR: attempt2: rc=1 err=fetch PCB components: --doc guard: document.current failed: no EasyEDA connector is available — no connector registered for window "571542ee-c3b1-4dc3-9187-7d6cabe0963e", and no window is connected at all — check `easyeda health`
+[05:23:39] === [11/47] B04-1_CONV1 (57b3a17d097a9dc8) ===
+[05:23:39] health gate 1: status=found windows=[]
+[05:23:42] health gate 2: status=found windows=[]
+[05:23:42] STUCK detected -> running python tools/eda_recover.py --recover (authorized)
+[05:24:37] recover script rc=0 output tail=����ֹ���� "lceda-pro.exe"���� PID Ϊ 28328�� | �ɹ�: ����ֹ���� "lceda-pro.exe"���� PID Ϊ 29936�� |   launching C:\Program Files\lceda-pro\lceda-pro.exe |    launched |   waiting for connector (max 120s)... |    connector up, windows=['47e88c29-24fb-4d81-a51e-72e33113698e'] |   opening project 74CNN-BRD |    project open FAIL ⚠ no checkpoint before project.open: active document unreadable: document.current failed: No active document. (the write continues; this step cannot be rolled back) | project.open failed: Official openP | doc ls: FAIL (no openable documents — is a project open in this window?) |  |  | === 恢复完成 === | 
+[05:24:37] STOpping: window after recovery = ['47e88c29-24fb-4d81-a51e-72e33113698e'] (old W=571542ee-c3b1-4dc3-9187-7d6cabe0963e)

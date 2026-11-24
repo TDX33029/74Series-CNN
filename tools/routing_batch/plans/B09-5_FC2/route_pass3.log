@@ -1,0 +1,27 @@
+seeded 0 copper objects, protected 0 nets; targets 182
+[10/182] $2N2375 OK tracks=126 vias=0 fail=0
+[20/182] $2N2397 OK tracks=163 vias=0 fail=0
+[30/182] $2N2436 OK tracks=199 vias=0 fail=0
+[40/182] $2N2459 OK tracks=234 vias=0 fail=0
+[50/182] $2N2482 OK tracks=270 vias=0 fail=0
+[60/182] $2N2506 OK tracks=306 vias=0 fail=0
+[70/182] /B09_S09_FC2/FC_ADD_SEL1 OK tracks=407 vias=6 fail=0
+[80/182] /B09_S09_FC2/FC_INDEX0 OK tracks=572 vias=20 fail=0
+[90/182] /B09_S09_FC2/FC_INDEX_PE_N OK tracks=873 vias=61 fail=0
+[100/182] /B09_S09_FC2/FC_MX1_4 OK tracks=1037 vias=82 fail=0
+[110/182] /B09_S09_FC2/FC_MX2_7 OK tracks=1221 vias=102 fail=0
+[120/182] /B09_S09_FC2/FC_N400A_C1 OK tracks=1326 vias=112 fail=0
+[130/182] /B09_S09_FC2/FC_NEURON1 OK tracks=1533 vias=137 fail=0
+[132/182] /B09_S09_FC2/FC_NEURON3 FAIL:unreachable tracks=1608 vias=149 fail=1
+[138/182] /B09_S09_FC2/FC_NW0 FAIL:unreachable tracks=1762 vias=170 fail=2
+[140/182] /B09_S09_FC2/FC_NW2 OK tracks=1783 vias=174 fail=2
+[150/182] /B09_S09_FC2/FC_OUT_ADDR5 OK tracks=1916 vias=191 fail=2
+[159/182] /B09_S09_FC2/FC_W_ADDR6 FAIL:unreachable tracks=2042 vias=204 fail=3
+[160/182] /B09_S09_FC2/FC_W_ADDR7 OK tracks=2060 vias=207 fail=3
+[169/182] FC2_ACC31 FAIL:unreachable tracks=2295 vias=241 fail=4
+[170/182] FC2_ADDR0 OK tracks=2302 vias=241 fail=4
+[180/182] FC2_BYTE1 OK tracks=2420 vias=253 fail=4
+pass1 344.5s routed=178 failed=4
+plan nets 178 -> tools/routing_batch/plans/B09-5_FC2/plan_pass3.json
+FAILED 4: /B09_S09_FC2/FC_NEURON3,/B09_S09_FC2/FC_NW0,/B09_S09_FC2/FC_W_ADDR6,FC2_ACC31
+EXIT=1

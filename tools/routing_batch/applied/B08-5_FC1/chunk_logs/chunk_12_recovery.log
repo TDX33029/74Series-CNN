@@ -1,0 +1,19 @@
+=== recover ===
+=== EDA 卡死检测 ===
+判定: 正常 - health ok windows=['0b6ca250-23d5-48bb-b36e-ab17830e6e8a']
+当前 lceda-pro 进程数: 5
+EDA 未卡死,不执行恢复
+
+NEW W = 0b6ca250-23d5-48bb-b36e-ab17830e6e8a
+=== project open ===
+v1"
+}
+⚠ connector looks DEGRADED under load (recent EFFECT failure rate 15%, 3 consecutive failures) — insert a light read + short pause before retrying; consider `easyeda doc reload` if this persists
+⚠ no checkpoint before project.open: active document unreadable: document.current failed: connector did not respond — context deadline exceeded (the write continues; this step cannot be rolled back)
+
+doc ls ready after 0s
+open: ✓ opened pcb "PCB38" (ddfb9317af5b3188)
+⚠ staleRisk: PCB was mutated by pcb.line.create since the last reload — pcb.components.list (and DRC) may read stale engine state; authoritative workflows shoul
+ready: document readiness document.current failed: document.current failed: connector did not respond — context deadline exceeded
+
+FINAL_W 0b6ca250-23d5-48bb-b36e-ab17830e6e8a

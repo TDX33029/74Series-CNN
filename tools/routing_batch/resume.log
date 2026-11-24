@@ -1,0 +1,29 @@
+[05:26:51] resume: keeping 9 successful records, processing boards[9..46] = 38 boards, W=47e88c29-24fb-4d81-a51e-72e33113698e
+[05:26:51] === [10/47] B03-8_MEMORY (c03b63553aa7180b) ===
+[05:27:05] dump attempt 1 rc=0 out=
+[05:27:08] drc rc=1 stdout_bytes=121146 stderr=pcb drc: native verdict failed; inspect the returned violations
+[05:27:08] B03-8_MEMORY -> needs_route=True sig=2 nets=1 clr=0 other=0 passed=False
+[05:27:08] === [11/47] B04-1_CONV1 (57b3a17d097a9dc8) ===
+[05:27:22] dump attempt 1 rc=0 out=
+[05:27:26] drc rc=1 stdout_bytes=386919 stderr=pcb drc: native verdict failed; inspect the returned violations
+[05:27:26] B04-1_CONV1 -> needs_route=True sig=26 nets=9 clr=0 other=0 passed=False
+[05:27:26] === [12/47] B04-3_CONV1 (63e51bbf27830514) ===
+[05:27:42] dump attempt 1 rc=0 out=
+[05:27:47] drc rc=1 stdout_bytes=823458 stderr=pcb drc: native verdict failed; inspect the returned violations
+[05:27:47] B04-3_CONV1 -> needs_route=True sig=260 nets=99 clr=0 other=0 passed=False
+[05:27:47] === [13/47] B04-4_CONV1 (927fcbdb96452313) ===
+[05:28:03] dump attempt 1 rc=0 out=
+[05:28:07] drc rc=1 stdout_bytes=702538 stderr=pcb drc: native verdict failed; inspect the returned violations
+[05:28:07] B04-4_CONV1 -> needs_route=True sig=80 nets=25 clr=0 other=0 passed=False
+[05:28:07] === [14/47] B04-5_CONV1 (4f27caeb9456f979) ===
+[05:28:27] dump attempt 1 rc=0 out=
+[05:28:33] drc rc=1 stdout_bytes=338823 stderr=pcb drc: native verdict failed; inspect the returned violations
+[05:28:33] B04-5_CONV1 -> needs_route=False sig=0 nets=0 clr=0 other=1 passed=False
+[05:28:33] === [15/47] B04-6_CONV1 (8895b32d49c2124b) ===
+[05:28:42] dump attempt 1 rc=1 out=
+[05:28:42] dump failed (attempt1: rc=1 err=fetch PCB components: --doc guard: open PCB110: document.open failed: connector disconnected before responding; target UUID not confirmed by readback (read error: document.current failed: no EasyEDA connector is available — no connector registered for window "47e88c29-24fb-4d81-a51e-72e33113698e", a); retrying once
+[05:28:42] dump attempt 2 rc=1 out=
+[05:28:42] B04-6_CONV1 DUMP ERROR: attempt2: rc=1 err=fetch PCB components: --doc guard: document.current failed: no EasyEDA connector is available — no connector registered for window "47e88c29-24fb-4d81-a51e-72e33113698e", and no window is connected at all — check `easyeda health`
+[05:28:42] === [16/47] B05-1_POOL1 (dac4249e06312b35) ===
+[05:28:45] health gate: #1 status=found wins=[] | #2 status=found wins=[]
+[05:28:46] STOP immediately: STOP: EDA disconnected/window changed; seen=[] (expected 47e88c29-24fb-4d81-a51e-72e33113698e)

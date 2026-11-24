@@ -1,0 +1,73 @@
+NET PREFLIGHT: exact-match=54 all-matches=['/B08_S09_FC1/FC_MAC_EN']
+TARGET baseline copper: lines=50 vias=4
+BASELINE: other nets=175 lines=2919 vias=369 fixed={'components': (114, '63ef4b87697d6191'), 'outline': (3, '785f2eecddfcdf2c'), 'silk': (342, '403442d6f9bf9f8d'), 'rules': (10, '4d48420623a64bc0')}
+RIPUP CMD(argv): ["easyeda", "pcb", "rip-up", "--net", "/B08_S09_FC1/FC_MAC_EN", "--window", "0b6ca250-23d5-48bb-b36e-ab17830e6e8a", "--project", "74CNN-BRD", "--doc", "bee5fd029b4385d7"]
+RIPUP rc=0
+RIPUP stdout: {
+  "id": "req_65831",
+  "type": "response",
+  "version": "v1",
+  "windowId": "0b6ca250-23d5-48bb-b36e-ab17830e6e8a",
+  "createdAt": "2026-11-24T14:54:54.622576Z",
+  "ok": true,
+  "result": {
+    "arcs": {
+      "ok": true,
+      "requested": 0
+    },
+    "lines": {
+      "ok": true,
+      "requested": 50
+    },
+    "nets": [
+      "/B08_S09_FC1/FC_MAC_EN"
+    ],
+    "skippedLocked": {
+      "arcs": 0,
+      "lines": 0,
+      "vias": 0
+    },
+    "skippedLockedTotal": 0,
+    "vias": {
+      "ok": true,
+      "requested": 4
+    }
+  },
+  "context": {
+    "projectUuid": "86c1d8c59be2462ebb49fab075a5c297",
+    "projectName": "74CNN-BRD",
+    "documentUuid": "bee5fd029b4385d7",
+    "documentType": "pcb",
+    "tabId": "bee5fd029b4385d7@86c1d8c59be2462ebb49fab075a5c297",
+    "pageVisibility": "visible"
+  },
+  "mutationContext": {
+    "projectUuid": "86c1d8c59be2462ebb49fab075a5c297",
+    "projectName": "74CNN-BRD",
+    "documentUuid": "bee5fd029b4385d7",
+    "documentType": "pcb",
+    "tabId": "bee5fd029b4385d7@86c1d8c59be2462ebb49fab075a5c297",
+    "pageVisibility": "visible"
+  },
+  "mutationContextAvailable": true,
+  "seq": 632,
+  "seqAbandoned": 1,
+  "abandonedIds": [
+    "req_64651"
+  ]
+}
+
+RIPUP stderr: 
+DUMP CMD(argv): ["easyeda", "pcb", "dump", "--include-copper", "--out", "D:\\Document\\tempPrj\\74Series-CNN\\tools\\routing_batch\\applied\\B08-4_FC1\\_after_ripup_check.json", "--window", "0b6ca250-23d5-48bb-b36e-ab17830e6e8a", "--project", "74CNN-BRD", "--doc", "bee5fd029b4385d7"]
+DUMP rc=0 stderr=⚠ staleRisk: PCB was mutated by pcb.route.rip_up since the last reload — pcb.components.list (and DRC) may read stale engine state; authoritative workflows should save, run `easyeda doc reload`, then read back; if refresh fails, treat the data as unavailable
+⚠ staleRisk: PCB was mutated by pcb.route.rip_up since the last reload — pcb.outline.get (and DRC) may read stale engine state; authoritative workflows should save, run `easyeda doc reload`, then read back; if refresh fails, treat the data as unavailable
+⚠ staleRisk: PCB was mutated by pcb.route.rip_up since the last reload — pcb.line.list (and DRC) may read stale engine state; authoritative workflows should save, run `easyeda doc reload`, then read back; if refresh fails, treat the data as unavailable
+⚠ staleRisk: PCB was mutated by pcb.route.rip_up since the last reload — pcb.silk.list (and DRC) may read stale engine state; authoritative workflows should save, run `easyeda doc reload`, then read back; if refresh fails, treat the data as unavailable
+⚠ staleRisk: PCB was mutated by pcb.route.rip_up since the last reload — pcb.drc.rules (and DRC) may read stale engine state; authoritative workflows should save, run `easyeda doc reload`, then read back; if refresh fails, treat the data as unavailable
+⚠ staleRisk: PCB was mutated by pcb.route.rip_up since the last reload — pcb.layers.list (and DRC) may read stale engine state; authoritative workflows should save, run `easyeda doc reload`, then read back; if refresh fails, treat the data as unavailable
+⚠ staleRisk: PCB was mutated by pcb.route.rip_up since the last reload — pcb.via.list (and DRC) may read stale engine state; authoritative workflows should save, run `easyeda doc reload`, then read back; if refresh fails, treat the data as unavailable
+⚠ staleRisk: PCB was mutated by pcb.route.rip_up since the last reload — pcb.pour.list (and DRC) may read stale engine state; authoritative workflows should save, run `easyeda doc reload`, then read back; if refresh fail stdout=
+AFTER TARGET copper: lines=0 vias=0
+AFTER totals: lines=2869 vias=365
+FIXED AFTER: {'components': (114, '63ef4b87697d6191'), 'outline': (3, '785f2eecddfcdf2c'), 'silk': (342, '403442d6f9bf9f8d'), 'rules': (10, '4d48420623a64bc0')}
+PASS: target copper zeroed; 175 other nets byte-hash identical; fixed objects MATCH.

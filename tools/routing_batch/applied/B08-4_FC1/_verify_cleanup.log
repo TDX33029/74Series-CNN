@@ -1,0 +1,52 @@
+=== COPPER (post save+reload) ===
+before_cleanup: lines=2919 vias=369
+after_cleanup : lines=2869 vias=365
+target copper after: (0, 0, '4f53cda18c2baa0c', '4f53cda18c2baa0c')
+other 175 nets changed after save+reload: 0 []
+=== FIXED OBJECTS (before-application baseline vs after cleanup) ===
+components before=114/63ef4b87697d6191 after=114/63ef4b87697d6191 MATCH
+outline before=3/785f2eecddfcdf2c after=3/785f2eecddfcdf2c MATCH
+silk before=342/403442d6f9bf9f8d after=342/403442d6f9bf9f8d MATCH
+rules before=10/4d48420623a64bc0 after=10/4d48420623a64bc0 MATCH
+copperLayers before=6 after=6
+=== DRC ===
+before total=324 passed=False counts={'Clearance Error': 1, 'Connection Error': 323}
+after  total=335 passed=False counts={'Connection Error': 335}
+signal unconnected before=62 after=74 (delta=+12)
+signal nets before=21 after=22
+power before=261 after=261
+clearance before=1 after=0
+before clearance details:
+  ["/B08_S09_FC1/FC_MAC_EN", "Board Outline to Via", 4, -1923.35, ": e1 to (/B08_S09_FC1/FC_MAC_EN): e48 distance is 0.203mm, should be >= 0.3mm"]
+after clearance details:
+delta by net: {'/B08_S09_FC1/FC_MAC_EN': 12}
+new break points on target net: 12
+expected final signal unconnected = 62 + 12 = 74 (actual 74)
+target net break point objTypes: {'Teardrop': 12}
+=== TARGET NETS RESIDUAL ===
+target nets with residual connection errors={"/B08_S09_FC1/FC_MAC_EN": 12}
+other 175 target nets residual = 0 (PASS)
+=== REMAINING SIGNAL UNCONNECTED NETS (22) ===
+  /B08_S09_FC1/FC_MAC_EN 12
+  /B08_S09_FC1/FC_NEURON0 8
+  /B08_S09_FC1/FC_NEURON1 7
+  /B08_S09_FC1/FC_INDEX7 5
+  CLK 5
+  FC1_BUSY_N 4
+  FC1_MEM_NCE_IN 3
+  $2N2356 2
+  $2N2395 2
+  $2N2399 2
+  $2N2453 2
+  $2N2483 2
+  $4N100 2
+  $4N88 2
+  /B08_S09_FC1/FC_MX1_1 2
+  /B08_S09_FC1/FC_MX1_2 2
+  /B08_S09_FC1/FC_MX2_0 2
+  /B08_S09_FC1/FC_MX2_1 2
+  /B08_S09_FC1/FC_MX2_5 2
+  /B08_S09_FC1/FC_N400_7 2
+  /B08_S09_FC1/FC_NEURON_PE_N 2
+  /B08_S09_FC1/FC_W_ADDR6 2
+=== ALL CHECKS PASS ===

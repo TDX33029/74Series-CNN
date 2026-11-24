@@ -1,0 +1,47 @@
+⚠ staleRisk: PCB was mutated by pcb.line.create since the last reload — pcb.line.list (and DRC) may read stale engine state; authoritative workflows should save, run `easyeda doc reload`, then read back; if refresh fails, treat the data as unavailable
+⚠ staleRisk: PCB was mutated by pcb.line.create since the last reload — pcb.via.list (and DRC) may read stale engine state; authoritative workflows should save, run `easyeda doc reload`, then read back; if refresh fails, treat the data as unavailable
+⚠ staleRisk: PCB was mutated by pcb.route.delete since the last reload — pcb.line.list (and DRC) may read stale engine state; authoritative workflows should save, run `easyeda doc reload`, then read back; if refresh fails, treat the data as unavailable
+⚠ staleRisk: PCB was mutated by pcb.route.delete since the last reload — pcb.via.list (and DRC) may read stale engine state; authoritative workflows should save, run `easyeda doc reload`, then read back; if refresh fails, treat the data as unavailable
+⚠ staleRisk: PCB was mutated by pcb.via.create since the last reload — pcb.line.list (and DRC) may read stale engine state; authoritative workflows should save, run `easyeda doc reload`, then read back; if refresh fails, treat the data as unavailable
+⚠ staleRisk: PCB was mutated by pcb.via.create since the last reload — pcb.via.list (and DRC) may read stale engine state; authoritative workflows should save, run `easyeda doc reload`, then read back; if refresh fails, treat the data as unavailable
+{
+  "ok": true,
+  "dryRun": false,
+  "reconciled": true,
+  "replaceNets": [
+    "/B04_S07_CONV1/C1_KX_LAST",
+    "/B04_S07_CONV1/C1_KX_LAST_LO_N",
+    "/B04_S07_CONV1/C1_KX_PE_N",
+    "/B04_S07_CONV1/C1_KY0",
+    "/B04_S07_CONV1/C1_KY1",
+    "/B04_S07_CONV1/C1_KY2",
+    "/B04_S07_CONV1/C1_OY2",
+    "/B04_S07_CONV1/C1_OY3",
+    "/B04_S07_CONV1/C1_OY4",
+    "/B04_S07_CONV1/C1_OY_EN",
+    "/B04_S07_CONV1/C1_OY_LAST",
+    "/B04_S07_CONV1/C1_OY_LAST_LO_N",
+    "/B04_S07_CONV1/C1_OY_PE_N",
+    "/B04_S07_CONV1/C1_OY_TC0",
+    "/B04_S07_CONV1/C1_PAD_ACTIVE",
+    "/B04_S07_CONV1/C1_SP_LAST",
+    "/B04_S07_CONV1/C1_SP_LAST_HI_N",
+    "/B04_S07_CONV1/C1_SP_LAST_LO_N",
+    "/B04_S07_CONV1/C1_SY28_9",
+    "/B04_S07_CONV1/C1_SY28_C0",
+    "/B04_S07_CONV1/C1_SY28_C1",
+    "/B04_S07_CONV1/C1_SY3",
+    "/B04_S07_CONV1/C1_SY4",
+    "/B04_S07_CONV1/C1_SY_C0",
+    "CLK"
+  ],
+  "passes": 1,
+  "linesDeleted": 31,
+  "viasDeleted": 3,
+  "linesCreated": 716,
+  "viasCreated": 61,
+  "leftoverSweeps": 0,
+  "otherNetsIntact": true,
+  "next": "not saved: run `easyeda pcb pour-rebuild`, `easyeda pcb save`, `easyeda doc reload`, then `easyeda pcb drc`"
+}
+EXIT=0

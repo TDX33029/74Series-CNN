@@ -1,0 +1,41 @@
+{
+  "ok": true,
+  "dryRun": true,
+  "reconciled": false,
+  "replaceNets": [
+    "POOL1_IN_ADDR8"
+  ],
+  "passes": 0,
+  "linesDeleted": 5,
+  "viasDeleted": 0,
+  "linesCreated": 9,
+  "viasCreated": 1,
+  "leftoverSweeps": 0,
+  "otherNetsIntact": true,
+  "mismatches": [
+    {
+      "net": "POOL1_IN_ADDR8",
+      "kind": "via-missing",
+      "x": 430,
+      "y": -1683.3465
+    },
+    {
+      "net": "POOL1_IN_ADDR8",
+      "layer": 1,
+      "kind": "length",
+      "expectedMil": 299.5
+    },
+    {
+      "net": "POOL1_IN_ADDR8",
+      "layer": 2,
+      "kind": "length",
+      "expectedMil": 945.6
+    },
+    {
+      "net": "POOL1_IN_ADDR8",
+      "layer": 15,
+      "kind": "length",
+      "actualMil": 994.9
+    }
+  ]
+}

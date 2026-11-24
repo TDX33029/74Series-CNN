@@ -1,0 +1,21 @@
+seeded 2602 copper objects, protected 220 nets; targets 17
+[1/17] C2_ACC12 OK tracks=54 vias=6 fail=0
+[2/17] C2_ACC14 OK tracks=98 vias=8 fail=0
+[3/17] C2_ACC13 FAIL:unreachable tracks=98 vias=8 fail=1
+[4/17] /B06_S15_REQUANT_C2/C2_RQ_BUSY1 FAIL:unreachable tracks=112 vias=8 fail=2
+[5/17] C2_ACC18 OK tracks=153 vias=11 fail=2
+[6/17] C2_ACC15 FAIL:unreachable tracks=195 vias=18 fail=3
+[7/17] C2_ACC16 FAIL:unreachable tracks=246 vias=25 fail=4
+[8/17] C2_ACC28 OK tracks=273 vias=26 fail=4
+[9/17] C2_ACC29 OK tracks=309 vias=28 fail=4
+[10/17] C2_ACC30 OK tracks=349 vias=33 fail=4
+[11/17] /B06_S15_REQUANT_C2/C2_RQ_HIGH_L2_0 OK tracks=379 vias=36 fail=4
+[12/17] /B06_S08_CONV2/C2_OUT_D2 OK tracks=387 vias=37 fail=4
+[13/17] /B06_S08_CONV2/C2_SUM29 OK tracks=410 vias=41 fail=4
+[14/17] /B06_S08_CONV2/C2_SUM28 OK tracks=451 vias=46 fail=4
+[15/17] /B06_S15_REQUANT_C2/C2_RQ_NEG_N OK tracks=463 vias=46 fail=4
+[16/17] /B06_S08_CONV2/C2_SUM30 OK tracks=492 vias=51 fail=4
+[17/17] /B06_S08_CONV2/C2_SUM31 FAIL:unreachable tracks=492 vias=51 fail=5
+pass1 101.6s routed=12 failed=5
+plan nets 12 -> tools/routing_batch/plans/B06-3_CONV2/plan.json
+FAILED 5: C2_ACC13,/B06_S15_REQUANT_C2/C2_RQ_BUSY1,C2_ACC15,C2_ACC16,/B06_S08_CONV2/C2_SUM31

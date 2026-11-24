@@ -1,0 +1,52 @@
+seeded 0 copper objects, protected 0 nets; targets 249
+[10/249] $3N327 OK tracks=50 vias=2 fail=0
+[20/249] $3N347 OK tracks=102 vias=4 fail=0
+[30/249] $3N384 OK tracks=151 vias=10 fail=0
+[40/249] $3N417 OK tracks=201 vias=14 fail=0
+[50/249] $3N682 OK tracks=250 vias=18 fail=0
+[60/249] $3N705 OK tracks=304 vias=24 fail=0
+[70/249] /B08_S09_FC1/FC_BM1 OK tracks=464 vias=31 fail=0
+[80/249] /B08_S09_FC1/FC_BM4 OK tracks=608 vias=45 fail=0
+[90/249] /B08_S09_FC1/FC_OUT_D3 OK tracks=774 vias=55 fail=0
+[100/249] /B08_S09_FC1/FC_OUT_DATA5 OK tracks=915 vias=76 fail=0
+[110/249] /B08_S09_FC1/FC_SUM11 OK tracks=1063 vias=96 fail=0
+[120/249] /B08_S09_FC1/FC_SUM28 OK tracks=1181 vias=113 fail=0
+[129/249] /B08_S09_FC1/FC_SUM8 FAIL:unreachable tracks=1260 vias=127 fail=1
+[130/249] /B08_S09_FC1/FC_SUM9 OK tracks=1268 vias=127 fail=1
+[140/249] /B08_S17_FC1/FC_RQ_B23_1 OK tracks=1327 vias=132 fail=1
+[150/249] /B08_S17_FC1/FC_RQ_BYTE3 OK tracks=1443 vias=145 fail=1
+[160/249] /B08_S17_FC1/FC_RQ_HIGH_L0_3 OK tracks=1531 vias=157 fail=1
+[170/249] /B08_S17_FC1/FC_RQ_NEG_N OK tracks=1603 vias=169 fail=1
+[176/249] /B08_S17_FC1/FC_RQ_Q8_5 FAIL:unreachable tracks=1692 vias=183 fail=2
+[179/249] /B08_S17_FC1/FC_RQ_QVAL0 FAIL:budget tracks=1734 vias=187 fail=3
+[180/249] /B08_S17_FC1/FC_RQ_QVAL1 OK tracks=1749 vias=190 fail=3
+[181/249] /B08_S17_FC1/FC_RQ_QVAL2 FAIL:budget tracks=1749 vias=190 fail=4
+[183/249] /B08_S17_FC1/FC_RQ_QVAL4 FAIL:budget tracks=1768 vias=193 fail=5
+[185/249] /B08_S17_FC1/FC_RQ_QVAL6 FAIL:budget tracks=1791 vias=196 fail=6
+[186/249] /B08_S17_FC1/FC_RQ_QVAL7 FAIL:budget tracks=1791 vias=196 fail=7
+[188/249] /B08_S17_FC1/FC_RQ_SAT0 FAIL:budget tracks=1818 vias=200 fail=8
+[189/249] /B08_S17_FC1/FC_RQ_SAT1 FAIL:budget tracks=1831 vias=202 fail=9
+[190/249] /B08_S17_FC1/FC_RQ_SAT2 FAIL:budget tracks=1841 vias=204 fail=10
+[197/249] /B08_S17_FC1/FC_RQ_SAT_POS FAIL:unreachable tracks=1908 vias=212 fail=11
+[200/249] DATA1 FAIL:budget tracks=1986 vias=221 fail=12
+[210/249] FC1_ACC11 FAIL:budget tracks=2297 vias=263 fail=13
+[211/249] FC1_ACC12 FAIL:unreachable tracks=2327 vias=266 fail=14
+[215/249] FC1_ACC16 FAIL:budget tracks=2512 vias=293 fail=15
+[220/249] FC1_ACC20 FAIL:unreachable tracks=2635 vias=310 fail=16
+[222/249] FC1_ACC22 FAIL:unreachable tracks=2671 vias=315 fail=17
+[224/249] FC1_ACC24 FAIL:unreachable tracks=2731 vias=323 fail=18
+[226/249] FC1_ACC26 FAIL:budget tracks=2814 vias=334 fail=19
+[227/249] FC1_ACC27 FAIL:unreachable tracks=2869 vias=338 fail=20
+[229/249] FC1_ACC29 FAIL:unreachable tracks=2942 vias=348 fail=21
+[230/249] FC1_ACC3 OK tracks=2979 vias=353 fail=21
+[231/249] FC1_ACC30 FAIL:unreachable tracks=2979 vias=353 fail=22
+[232/249] FC1_ACC31 FAIL:unreachable tracks=3021 vias=360 fail=23
+[237/249] FC1_ACC8 FAIL:unreachable tracks=3124 vias=377 fail=24
+[238/249] FC1_ACC9 FAIL:unreachable tracks=3158 vias=380 fail=25
+[239/249] FC1_BYTE0 FAIL:unreachable tracks=3173 vias=384 fail=26
+[240/249] FC1_BYTE1 OK tracks=3179 vias=385 fail=26
+[241/249] FC1_REQ_Q0 FAIL:unreachable tracks=3179 vias=385 fail=27
+[249/249] FC1_REQ_START FAIL:unreachable tracks=3339 vias=406 fail=28
+pass1 529.0s routed=221 failed=28
+plan nets 221 -> tools/routing_batch/plans/B08-1_FC1/plan.json
+FAILED 28: /B08_S09_FC1/FC_SUM8,/B08_S17_FC1/FC_RQ_Q8_5,/B08_S17_FC1/FC_RQ_QVAL0,/B08_S17_FC1/FC_RQ_QVAL2,/B08_S17_FC1/FC_RQ_QVAL4,/B08_S17_FC1/FC_RQ_QVAL6,/B08_S17_FC1/FC_RQ_QVAL7,/B08_S17_FC1/FC_RQ_SAT0,/B08_S17_FC1/FC_RQ_SAT1,/B08_S17_FC1/FC_RQ_SAT2,/B08_S17_FC1/FC_RQ_SAT_POS,DATA1,FC1_ACC11,FC1_ACC12,FC1_ACC16,FC1_ACC20,FC1_ACC22,FC1_ACC24,FC1_ACC26,FC1_ACC27,FC1_ACC29,FC1_ACC30,FC1_ACC31,FC1_ACC8,FC1_ACC9,FC1_BYTE0,FC1_REQ_Q0,FC1_REQ_START

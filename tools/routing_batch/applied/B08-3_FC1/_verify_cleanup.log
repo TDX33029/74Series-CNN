@@ -1,0 +1,26 @@
+=== DRC ===
+total: prior=340 cleanup=346
+counts: prior={'Clearance Error': 8, 'Connection Error': 332} cleanup={'Connection Error': 346}
+signal_unconnected: prior=202 cleanup=216
+power: prior=130 cleanup=130
+clearance: prior=8 cleanup=0
+clearance must be 0: PASS
+rip nets new unconnected points: {"/B08_S09_FC1/FC_A_LAT5": 6, "/B08_S09_FC1/FC_B1_D5": 8}
+expected signal unconnected = 202 + new = 216 ; actual=216
+signal unconnected nets excluding rip nets = 78 (prior 78)
+other 138 target nets with residual connection errors: {}
+=== COPPER (post-reload authoritative) ===
+before lines=2898 vias=385
+after  lines=2862 vias=379
+/B08_S09_FC1/FC_A_LAT5 lines=0 vias=0 OK
+/B08_S09_FC1/FC_B1_D5 lines=0 vias=0 OK
+other 138 nets hash mismatch=0
+extra nets with copper=0 []
+=== FIXED OBJECTS (before cleanup vs post-reload) ===
+components 107/d0cf9974fa8c96b7 -> 107/d0cf9974fa8c96b7 MATCH
+outline 3/785f2eecddfcdf2c -> 3/785f2eecddfcdf2c MATCH
+silk 321/d8cfd32b5e80d79e -> 321/d8cfd32b5e80d79e MATCH
+rules 10/4d48420623a64bc0 -> 10/4d48420623a64bc0 MATCH
+copperLayers before=6 after=6
+=== VERDICT ===
+PASS

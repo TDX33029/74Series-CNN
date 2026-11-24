@@ -1,0 +1,422 @@
+⚠ staleRisk: PCB was mutated by pcb.via.create since the last reload — pcb.line.list (and DRC) may read stale engine state; authoritative workflows should save, run `easyeda doc reload`, then read back; if refresh fails, treat the data as unavailable
+⚠ staleRisk: PCB was mutated by pcb.via.create since the last reload — pcb.via.list (and DRC) may read stale engine state; authoritative workflows should save, run `easyeda doc reload`, then read back; if refresh fails, treat the data as unavailable
+{
+  "ok": true,
+  "dryRun": true,
+  "reconciled": false,
+  "replaceNets": [
+    "/B07_S05_POOL2/C1",
+    "/B07_S05_POOL2/D_INIT",
+    "/B07_S05_POOL2/D_OUTLD",
+    "/B07_S05_POOL2/IS_V0",
+    "/B07_S05_POOL2/NOT_LAST",
+    "/B07_S05_POOL2/NV_LAST",
+    "/B07_S05_POOL2/POOL_BUSY_N_INT",
+    "/B07_S05_POOL2/POOL_START",
+    "/B07_S05_POOL2/WB3",
+    "/B07_S05_POOL2/WBN0",
+    "/B07_S05_POOL2/WBN1",
+    "/B07_S05_POOL2/WBN2",
+    "/B07_S05_POOL2/WBN4",
+    "/B07_S05_POOL2/WBN6"
+  ],
+  "passes": 0,
+  "linesDeleted": 0,
+  "viasDeleted": 0,
+  "linesCreated": 212,
+  "viasCreated": 28,
+  "leftoverSweeps": 0,
+  "otherNetsIntact": true,
+  "mismatches": [
+    {
+      "net": "/B07_S05_POOL2/C1",
+      "layer": 1,
+      "kind": "length",
+      "expectedMil": 598.5
+    },
+    {
+      "net": "/B07_S05_POOL2/C1",
+      "layer": 2,
+      "kind": "length",
+      "expectedMil": 2015.4
+    },
+    {
+      "net": "/B07_S05_POOL2/D_INIT",
+      "layer": 1,
+      "kind": "length",
+      "expectedMil": 1700.7
+    },
+    {
+      "net": "/B07_S05_POOL2/D_OUTLD",
+      "kind": "via-missing",
+      "x": 2830,
+      "y": -808.3465000000001
+    },
+    {
+      "net": "/B07_S05_POOL2/D_OUTLD",
+      "layer": 1,
+      "kind": "length",
+      "expectedMil": 236.3
+    },
+    {
+      "net": "/B07_S05_POOL2/D_OUTLD",
+      "layer": 17,
+      "kind": "length",
+      "expectedMil": 1290.3
+    },
+    {
+      "net": "/B07_S05_POOL2/IS_V0",
+      "kind": "via-missing",
+      "x": 2425,
+      "y": -1148.3465
+    },
+    {
+      "net": "/B07_S05_POOL2/IS_V0",
+      "kind": "via-missing",
+      "x": 3170,
+      "y": -2888.3465
+    },
+    {
+      "net": "/B07_S05_POOL2/IS_V0",
+      "kind": "via-missing",
+      "x": 2510,
+      "y": -1763.3465
+    },
+    {
+      "net": "/B07_S05_POOL2/IS_V0",
+      "kind": "via-missing",
+      "x": 3175,
+      "y": -1763.3465
+    },
+    {
+      "net": "/B07_S05_POOL2/IS_V0",
+      "layer": 1,
+      "kind": "length",
+      "expectedMil": 120.2
+    },
+    {
+      "net": "/B07_S05_POOL2/IS_V0",
+      "layer": 15,
+      "kind": "length",
+      "expectedMil": 231.4
+    },
+    {
+      "net": "/B07_S05_POOL2/IS_V0",
+      "layer": 16,
+      "kind": "length",
+      "expectedMil": 669.1
+    },
+    {
+      "net": "/B07_S05_POOL2/IS_V0",
+      "layer": 17,
+      "kind": "length",
+      "expectedMil": 1777.3
+    },
+    {
+      "net": "/B07_S05_POOL2/NOT_LAST",
+      "kind": "via-missing",
+      "x": 1490,
+      "y": -653.3465000000001
+    },
+    {
+      "net": "/B07_S05_POOL2/NOT_LAST",
+      "kind": "via-missing",
+      "x": 2715,
+      "y": -343.3465000000001
+    },
+    {
+      "net": "/B07_S05_POOL2/NOT_LAST",
+      "layer": 1,
+      "kind": "length",
+      "expectedMil": 270
+    },
+    {
+      "net": "/B07_S05_POOL2/NOT_LAST",
+      "layer": 2,
+      "kind": "length",
+      "expectedMil": 1464
+    },
+    {
+      "net": "/B07_S05_POOL2/NOT_LAST",
+      "layer": 17,
+      "kind": "length",
+      "expectedMil": 433.5
+    },
+    {
+      "net": "/B07_S05_POOL2/NV_LAST",
+      "kind": "via-missing",
+      "x": 2885,
+      "y": -618.3465000000001
+    },
+    {
+      "net": "/B07_S05_POOL2/NV_LAST",
+      "kind": "via-missing",
+      "x": 3195,
+      "y": -1153.3465
+    },
+    {
+      "net": "/B07_S05_POOL2/NV_LAST",
+      "layer": 1,
+      "kind": "length",
+      "expectedMil": 371.3
+    },
+    {
+      "net": "/B07_S05_POOL2/NV_LAST",
+      "layer": 18,
+      "kind": "length",
+      "expectedMil": 1120.3
+    },
+    {
+      "net": "/B07_S05_POOL2/POOL_BUSY_N_INT",
+      "kind": "via-missing",
+      "x": 1685,
+      "y": -1168.3465
+    },
+    {
+      "net": "/B07_S05_POOL2/POOL_BUSY_N_INT",
+      "kind": "via-missing",
+      "x": 1980,
+      "y": -1313.3465
+    },
+    {
+      "net": "/B07_S05_POOL2/POOL_BUSY_N_INT",
+      "layer": 1,
+      "kind": "length",
+      "expectedMil": 57.1
+    },
+    {
+      "net": "/B07_S05_POOL2/POOL_BUSY_N_INT",
+      "layer": 2,
+      "kind": "length",
+      "expectedMil": 355.1
+    },
+    {
+      "net": "/B07_S05_POOL2/POOL_BUSY_N_INT",
+      "layer": 18,
+      "kind": "length",
+      "expectedMil": 1632.7
+    },
+    {
+      "net": "/B07_S05_POOL2/POOL_START",
+      "kind": "via-missing",
+      "x": 2970,
+      "y": -2168.3465
+    },
+    {
+      "net": "/B07_S05_POOL2/POOL_START",
+      "layer": 1,
+      "kind": "length",
+      "expectedMil": 537.8
+    },
+    {
+      "net": "/B07_S05_POOL2/POOL_START",
+      "layer": 2,
+      "kind": "length",
+      "expectedMil": 532.3
+    },
+    {
+      "net": "/B07_S05_POOL2/WB3",
+      "kind": "via-missing",
+      "x": 700,
+      "y": -1563.3465
+    },
+    {
+      "net": "/B07_S05_POOL2/WB3",
+      "kind": "via-missing",
+      "x": 420,
+      "y": -2023.3465
+    },
+    {
+      "net": "/B07_S05_POOL2/WB3",
+      "kind": "via-missing",
+      "x": 700,
+      "y": -2038.3465
+    },
+    {
+      "net": "/B07_S05_POOL2/WB3",
+      "layer": 1,
+      "kind": "length",
+      "expectedMil": 293.6
+    },
+    {
+      "net": "/B07_S05_POOL2/WB3",
+      "layer": 15,
+      "kind": "length",
+      "expectedMil": 212.4
+    },
+    {
+      "net": "/B07_S05_POOL2/WB3",
+      "layer": 16,
+      "kind": "length",
+      "expectedMil": 728.2
+    },
+    {
+      "net": "/B07_S05_POOL2/WB3",
+      "layer": 17,
+      "kind": "length",
+      "expectedMil": 475
+    },
+    {
+      "net": "/B07_S05_POOL2/WBN0",
+      "kind": "via-missing",
+      "x": 835,
+      "y": -2468.3465
+    },
+    {
+      "net": "/B07_S05_POOL2/WBN0",
+      "kind": "via-missing",
+      "x": 1260,
+      "y": -2313.3465
+    },
+    {
+      "net": "/B07_S05_POOL2/WBN0",
+      "layer": 1,
+      "kind": "length",
+      "expectedMil": 491.1
+    },
+    {
+      "net": "/B07_S05_POOL2/WBN0",
+      "layer": 18,
+      "kind": "length",
+      "expectedMil": 733.1
+    },
+    {
+      "net": "/B07_S05_POOL2/WBN1",
+      "kind": "via-missing",
+      "x": 775,
+      "y": -2648.3465
+    },
+    {
+      "net": "/B07_S05_POOL2/WBN1",
+      "kind": "via-missing",
+      "x": 1010,
+      "y": -2723.3465
+    },
+    {
+      "net": "/B07_S05_POOL2/WBN1",
+      "kind": "via-missing",
+      "x": 1200,
+      "y": -2273.3465
+    },
+    {
+      "net": "/B07_S05_POOL2/WBN1",
+      "layer": 1,
+      "kind": "length",
+      "expectedMil": 457.7
+    },
+    {
+      "net": "/B07_S05_POOL2/WBN1",
+      "layer": 2,
+      "kind": "length",
+      "expectedMil": 558
+    },
+    {
+      "net": "/B07_S05_POOL2/WBN1",
+      "layer": 16,
+      "kind": "length",
+      "expectedMil": 270.2
+    },
+    {
+      "net": "/B07_S05_POOL2/WBN2",
+      "kind": "via-missing",
+      "x": 855,
+      "y": -2108.3465
+    },
+    {
+      "net": "/B07_S05_POOL2/WBN2",
+      "kind": "via-missing",
+      "x": 1115,
+      "y": -1618.3465
+    },
+    {
+      "net": "/B07_S05_POOL2/WBN2",
+      "layer": 1,
+      "kind": "length",
+      "expectedMil": 311.1
+    },
+    {
+      "net": "/B07_S05_POOL2/WBN2",
+      "layer": 15,
+      "kind": "length",
+      "expectedMil": 253.6
+    },
+    {
+      "net": "/B07_S05_POOL2/WBN2",
+      "layer": 18,
+      "kind": "length",
+      "expectedMil": 901.6
+    },
+    {
+      "net": "/B07_S05_POOL2/WBN4",
+      "kind": "via-missing",
+      "x": 670,
+      "y": -1938.3465
+    },
+    {
+      "net": "/B07_S05_POOL2/WBN4",
+      "kind": "via-missing",
+      "x": 1005,
+      "y": -1788.3465
+    },
+    {
+      "net": "/B07_S05_POOL2/WBN4",
+      "layer": 1,
+      "kind": "length",
+      "expectedMil": 62.4
+    },
+    {
+      "net": "/B07_S05_POOL2/WBN4",
+      "layer": 2,
+      "kind": "length",
+      "expectedMil": 397.1
+    },
+    {
+      "net": "/B07_S05_POOL2/WBN4",
+      "layer": 18,
+      "kind": "length",
+      "expectedMil": 1084.1
+    },
+    {
+      "net": "/B07_S05_POOL2/WBN6",
+      "kind": "via-missing",
+      "x": 575,
+      "y": -2308.3465
+    },
+    {
+      "net": "/B07_S05_POOL2/WBN6",
+      "kind": "via-missing",
+      "x": 300,
+      "y": -2533.3465
+    },
+    {
+      "net": "/B07_S05_POOL2/WBN6",
+      "kind": "via-missing",
+      "x": 895,
+      "y": -2108.3465
+    },
+    {
+      "net": "/B07_S05_POOL2/WBN6",
+      "kind": "via-missing",
+      "x": 1000,
+      "y": -2093.3465
+    },
+    {
+      "net": "/B07_S05_POOL2/WBN6",
+      "layer": 1,
+      "kind": "length",
+      "expectedMil": 462.3
+    },
+    {
+      "net": "/B07_S05_POOL2/WBN6",
+      "layer": 2,
+      "kind": "length",
+      "expectedMil": 479.4
+    },
+    {
+      "net": "/B07_S05_POOL2/WBN6",
+      "layer": 17,
+      "kind": "length",
+      "expectedMil": 381.1
+    }
+  ]
+}

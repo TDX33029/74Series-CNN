@@ -1,0 +1,37 @@
+[05:48:02] resume: keeping 30 successful records, processing boards[30..46] = 17 boards, W=1a2aee89-0886-41b4-aaeb-44292874cdae
+[05:48:02] === [31/47] B09-2_FC2 (4712cbb3e3f11a83) ===
+[05:48:14] dump attempt 1 rc=0 out=
+[05:48:18] drc rc=1 stdout_bytes=1505812 stderr=pcb drc: native verdict failed; inspect the returned violations
+[05:48:18] B09-2_FC2 -> needs_route=True sig=580 nets=234 clr=0 other=0 passed=False
+[05:48:19] === [32/47] B09-3_FC2 (4236c1ccc276d795) ===
+[05:48:28] dump attempt 1 rc=0 out=
+[05:48:32] drc rc=1 stdout_bytes=1456493 stderr=pcb drc: native verdict failed; inspect the returned violations
+[05:48:32] B09-3_FC2 -> needs_route=True sig=571 nets=218 clr=0 other=0 passed=False
+[05:48:33] === [33/47] B09-4_FC2 (357e1e067f4cd1fb) ===
+[05:48:47] dump attempt 1 rc=0 out=
+[05:48:50] drc rc=1 stdout_bytes=1288232 stderr=pcb drc: native verdict failed; inspect the returned violations
+[05:48:50] B09-4_FC2 -> needs_route=True sig=431 nets=173 clr=0 other=0 passed=False
+[05:48:52] === [34/47] B09-5_FC2 (b94e38305e494377) ===
+[05:49:07] dump attempt 1 rc=0 out=
+[05:49:10] drc rc=1 stdout_bytes=1418019 stderr=pcb drc: native verdict failed; inspect the returned violations
+[05:49:10] B09-5_FC2 -> needs_route=True sig=452 nets=182 clr=0 other=0 passed=False
+[05:49:11] === [35/47] B09-6_FC2 (dc4f2f8110611757) ===
+[05:49:28] dump attempt 1 rc=0 out=
+[05:49:32] drc rc=1 stdout_bytes=412792 stderr=pcb drc: native verdict failed; inspect the returned violations
+[05:49:32] B09-6_FC2 -> needs_route=False sig=0 nets=0 clr=0 other=0 passed=False
+[05:49:33] === [36/47] B10-1_ARGMAX (69883b70d43d1c78) ===
+[05:49:52] dump attempt 1 rc=0 out=
+[05:49:58] drc rc=1 stdout_bytes=1664341 stderr=pcb drc: native verdict failed; inspect the returned violations
+[05:49:58] B10-1_ARGMAX -> needs_route=True sig=602 nets=247 clr=0 other=1 passed=False
+[05:49:59] === [37/47] B10-2_ARGMAX (fbb1615f3c6c77ed) ===
+[05:50:20] dump attempt 1 rc=0 out=
+[05:50:24] drc rc=1 stdout_bytes=1577259 stderr=pcb drc: native verdict failed; inspect the returned violations
+[05:50:24] B10-2_ARGMAX -> needs_route=True sig=605 nets=247 clr=0 other=0 passed=False
+[05:50:26] === [38/47] B11-1_BUSFAB (5f343c18d39c83a3) ===
+[05:50:34] dump attempt 1 rc=1 out=
+[05:50:34] dump failed (attempt1: rc=1 err=fetch PCB components: --doc guard: open PCB98: document.open failed: connector disconnected before responding; target UUID not confirmed by readback (read error: document.current failed: no EasyEDA connector is available — no connector registered for window "1a2aee89-0886-41b4-aaeb-44292874cdae", an); retrying once
+[05:50:35] dump attempt 2 rc=1 out=
+[05:50:36] B11-1_BUSFAB DUMP ERROR: attempt2: rc=1 err=fetch PCB components: --doc guard: document.current failed: no EasyEDA connector is available — no connector registered for window "1a2aee89-0886-41b4-aaeb-44292874cdae", and no window is connected at all — check `easyeda health`
+[05:50:36] === [39/47] B11-2_BUSFAB (2e26629e9e9ccc81) ===
+[05:50:39] health gate: #1 status=found wins=[] | #2 status=found wins=[]
+[05:50:40] STOP immediately: STOP: EDA disconnected/window changed; seen=[] (expected 1a2aee89-0886-41b4-aaeb-44292874cdae)
