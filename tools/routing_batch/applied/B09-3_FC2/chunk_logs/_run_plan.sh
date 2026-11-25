@@ -1,0 +1,50 @@
+#!/usr/bin/env bash
+# Run exactly ONE arbitrary plan: selfcheck -> dry-run -> apply -> gate -> save -> health.
+# Usage: bash _run_plan.sh <tag> <plan-relative-path>
+set -u
+TAG="$1"
+PLAN="$2"
+WW="281c2965-187c-46b8-a91f-2d6cca53f24c"
+DOC="4236c1ccc276d795"
+C="tools/routing_batch/applied/B09-3_FC2/chunk_logs/${TAG}"
+LM="0=1,1=2,2=15,3=16,4=17,5=18"
+PU="86c1d8c59be2462ebb49fab075a5c297"
+echo "===== ${TAG} START $(date '+%H:%M:%S') ====="
+python -I tools/routing_batch/_selfcheck/check_plan2.py "$PLAN" > "${C}_selfcheck.log" 2>&1
+SC=$(grep '^RESULT:' "${C}_selfcheck.log")
+echo "selfcheck: $SC"
+if [ "$SC" != "RESULT: PASS" ]; then echo "STOP: selfcheck failed"; exit 10; fi
+easyeda pcb plan-apply --plan "$PLAN" --project-uuid "$PU" --layer-map "$LM" --doc "$DOC" --window "$WW" --project 74CNN-BRD --dry-run > "${C}_dryrun.log" 2>&1
+echo "dryrun exit=$?"
+easyeda pcb plan-apply --plan "$PLAN" --project-uuid "$PU" --layer-map "$LM" --doc "$DOC" --window "$WW" --project 74CNN-BRD > "${C}_apply.log" 2>&1
+echo $? > "${C}.exit"
+echo "apply exit=$(cat "${C}.exit")"
+python -I -c "
+import json,sys
+s=open(sys.argv[1],encoding='utf-8').read(); d=json.JSONDecoder().raw_decode(s[s.index('{'):])[0]
+print('apply ok=%s reconciled=%s dryRun=%s passes=%s linesCreated=%s viasCreated=%s mismatches=%d otherNetsIntact=%s'%(d.get('ok'),d.get('reconciled'),d.get('dryRun'),d.get('passes'),d.get('linesCreated'),d.get('viasCreated'),len(d.get('mismatches',[])),d.get('otherNetsIntact')))
+" "${C}_apply.log" 2>&1 || echo "apply log parse FAILED"
+python -I -c "
+import json,sys
+s=open(sys.argv[1],encoding='utf-8').read(); d=json.JSONDecoder().raw_decode(s[s.index('{'):])[0]
+ec=int(open(sys.argv[2],encoding='utf-8').read().strip())
+sys.exit(0 if (d.get('ok') is True and d.get('reconciled') is True and ec==0) else 1)
+" "${C}_apply.log" "${C}.exit"
+if [ $? -ne 0 ]; then
+  echo "STOP: apply gate failed (ok/reconciled/exit). No save issued."
+  easyeda health --project 74CNN-BRD > "${C}_health.log" 2>&1
+  exit 11
+fi
+easyeda pcb save --doc "$DOC" --window "$WW" --project 74CNN-BRD > "${C}_save.log" 2>&1
+echo "save exit=$?"
+python -I -c "
+import sys
+s=open(sys.argv[1],encoding='utf-8').read()
+saved='\"saved\": true' in s
+print('saved=', saved)
+sys.exit(0 if saved else 1)
+" "${C}_save.log" || { echo "STOP: save did not report saved=true"; exit 12; }
+easyeda health --project 74CNN-BRD > "${C}_health.log" 2>&1
+NW=$(grep -c '✓ connector' "${C}_health.log")
+echo "health connector check: $NW; windows=$(grep -c '\"windowId\"' "${C}_health.log")"
+echo "===== ${TAG} END $(date '+%H:%M:%S') ====="

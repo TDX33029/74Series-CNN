@@ -1,0 +1,23 @@
+=== DRC SUMMARY ===
+pre-149nets: total=634 signal=463 clearance=0 netlist_error=1
+149 applied:  total=272 signal=98 clearance=3 netlist_error=1
+after cleanup:total=313 signal=142 clearance=0 netlist_error=1 passed=False
+counts after: {"Connection Error": 312, "Netlist Error": 1}
+CLEARANCE: 0 (must be 0) OK
+SIGNAL UNCONNECTED: applied=98 + newly broken {"$2N2392": 13, "/B08_S09_FC1/FC_POINT_LAST": 21, "FC1_REQ_START": 10} (=44) = expected 142 ; actual 142 OK
+NOTE new broken points are counted from DRC after reload; nets completely absent from the final DRC are not counted (checked separately below).
+=== FIXED OBJECTS (before backup vs after reload) ===
+components 109/22b98b312a1fa982 vs 109/22b98b312a1fa982 MATCH
+outline 3/785f2eecddfcdf2c vs 3/785f2eecddfcdf2c MATCH
+silk 328/73e6981a14ba1fc8 vs 328/73e6981a14ba1fc8 MATCH
+rules 10/4d48420623a64bc0 vs 10/4d48420623a64bc0 MATCH
+copperLayers 6 vs 6
+=== OTHER 146 NETS residual connection errors: 0 {}
+=== COPPER after reload: lines 2469->2385 vias 304->290 ; kept-net hash mismatches=0
+removed net '$2N2392': lines=0 vias=0 OK
+removed net '/B08_S09_FC1/FC_POINT_LAST': lines=0 vias=0 OK
+removed net 'FC1_REQ_START': lines=0 vias=0 OK
+nets with copper after reload=146 extra=[]
+NETLIST ERROR: pre=1 applied=1 final=1 OK
+OTHER RULES after: []
+FINAL VERDICT: PASS

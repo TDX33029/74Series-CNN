@@ -1,0 +1,210 @@
+{
+  "ok": true,
+  "dryRun": true,
+  "reconciled": false,
+  "replaceNets": [
+    "/B10_S06_ARGMAX/EQ5",
+    "/B10_S06_ARGMAX/SCORE3",
+    "/B10_S06_ARGMAX/SCORE7",
+    "ARGMAX_START",
+    "SCORE_ADDR2",
+    "SCORE_DATA6"
+  ],
+  "passes": 0,
+  "linesDeleted": 0,
+  "viasDeleted": 0,
+  "linesCreated": 122,
+  "viasCreated": 14,
+  "leftoverSweeps": 0,
+  "otherNetsIntact": true,
+  "mismatches": [
+    {
+      "net": "/B10_S06_ARGMAX/EQ5",
+      "kind": "via-missing",
+      "x": 2280,
+      "y": -2538.3465
+    },
+    {
+      "net": "/B10_S06_ARGMAX/EQ5",
+      "layer": 1,
+      "kind": "length",
+      "expectedMil": 60.4
+    },
+    {
+      "net": "/B10_S06_ARGMAX/EQ5",
+      "layer": 2,
+      "kind": "length",
+      "expectedMil": 2192.2
+    },
+    {
+      "net": "/B10_S06_ARGMAX/EQ5",
+      "layer": 17,
+      "kind": "length",
+      "expectedMil": 1120.6
+    },
+    {
+      "net": "/B10_S06_ARGMAX/SCORE3",
+      "kind": "via-missing",
+      "x": 2180,
+      "y": -1713.3465
+    },
+    {
+      "net": "/B10_S06_ARGMAX/SCORE3",
+      "kind": "via-missing",
+      "x": 795,
+      "y": -1678.3465
+    },
+    {
+      "net": "/B10_S06_ARGMAX/SCORE3",
+      "kind": "via-missing",
+      "x": 1660,
+      "y": -1848.3465
+    },
+    {
+      "net": "/B10_S06_ARGMAX/SCORE3",
+      "kind": "via-missing",
+      "x": 1215,
+      "y": -1878.3465
+    },
+    {
+      "net": "/B10_S06_ARGMAX/SCORE3",
+      "layer": 1,
+      "kind": "length",
+      "expectedMil": 583.4
+    },
+    {
+      "net": "/B10_S06_ARGMAX/SCORE3",
+      "layer": 2,
+      "kind": "length",
+      "expectedMil": 1078.8
+    },
+    {
+      "net": "/B10_S06_ARGMAX/SCORE3",
+      "layer": 16,
+      "kind": "length",
+      "expectedMil": 334.4
+    },
+    {
+      "net": "/B10_S06_ARGMAX/SCORE7",
+      "kind": "via-missing",
+      "x": 1030,
+      "y": -2333.3465
+    },
+    {
+      "net": "/B10_S06_ARGMAX/SCORE7",
+      "kind": "via-missing",
+      "x": 1030,
+      "y": -1433.3465
+    },
+    {
+      "net": "/B10_S06_ARGMAX/SCORE7",
+      "layer": 1,
+      "kind": "length",
+      "expectedMil": 1450.2
+    },
+    {
+      "net": "/B10_S06_ARGMAX/SCORE7",
+      "layer": 2,
+      "kind": "length",
+      "expectedMil": 692.4
+    },
+    {
+      "net": "/B10_S06_ARGMAX/SCORE7",
+      "layer": 17,
+      "kind": "length",
+      "expectedMil": 900
+    },
+    {
+      "net": "ARGMAX_START",
+      "kind": "via-missing",
+      "x": 415,
+      "y": -2018.3465
+    },
+    {
+      "net": "ARGMAX_START",
+      "kind": "via-missing",
+      "x": 2400,
+      "y": -2013.3465
+    },
+    {
+      "net": "ARGMAX_START",
+      "layer": 2,
+      "kind": "length",
+      "expectedMil": 1622
+    },
+    {
+      "net": "ARGMAX_START",
+      "layer": 15,
+      "kind": "length",
+      "expectedMil": 2003.6
+    },
+    {
+      "net": "SCORE_ADDR2",
+      "kind": "via-missing",
+      "x": 320,
+      "y": -888.3465000000001
+    },
+    {
+      "net": "SCORE_ADDR2",
+      "kind": "via-missing",
+      "x": 3080,
+      "y": -908.3465000000001
+    },
+    {
+      "net": "SCORE_ADDR2",
+      "layer": 2,
+      "kind": "length",
+      "expectedMil": 733.1
+    },
+    {
+      "net": "SCORE_ADDR2",
+      "layer": 16,
+      "kind": "length",
+      "expectedMil": 2780.7
+    },
+    {
+      "net": "SCORE_DATA6",
+      "kind": "via-missing",
+      "x": 715,
+      "y": -428.3465000000001
+    },
+    {
+      "net": "SCORE_DATA6",
+      "kind": "via-missing",
+      "x": 300,
+      "y": -388.3465000000001
+    },
+    {
+      "net": "SCORE_DATA6",
+      "kind": "via-missing",
+      "x": 70,
+      "y": -718.3465000000001
+    },
+    {
+      "net": "SCORE_DATA6",
+      "layer": 1,
+      "kind": "length",
+      "expectedMil": 138.1
+    },
+    {
+      "net": "SCORE_DATA6",
+      "layer": 2,
+      "kind": "length",
+      "expectedMil": 475.1
+    },
+    {
+      "net": "SCORE_DATA6",
+      "layer": 15,
+      "kind": "length",
+      "expectedMil": 431.6
+    },
+    {
+      "net": "SCORE_DATA6",
+      "layer": 17,
+      "kind": "length",
+      "expectedMil": 927.7
+    }
+  ]
+}
+⚠ staleRisk: PCB was mutated by pcb.via.create since the last reload — pcb.line.list (and DRC) may read stale engine state; authoritative workflows should save, run `easyeda doc reload`, then read back; if refresh fails, treat the data as unavailable
+⚠ staleRisk: PCB was mutated by pcb.via.create since the last reload — pcb.via.list (and DRC) may read stale engine state; authoritative workflows should save, run `easyeda doc reload`, then read back; if refresh fails, treat the data as unavailable

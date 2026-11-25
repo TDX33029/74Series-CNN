@@ -1,0 +1,25 @@
+⚠ staleRisk: PCB was mutated by pcb.line.create since the last reload — pcb.line.list (and DRC) may read stale engine state; authoritative workflows should save, run `easyeda doc reload`, then read back; if refresh fails, treat the data as unavailable
+⚠ staleRisk: PCB was mutated by pcb.line.create since the last reload — pcb.via.list (and DRC) may read stale engine state; authoritative workflows should save, run `easyeda doc reload`, then read back; if refresh fails, treat the data as unavailable
+{
+  "ok": true,
+  "dryRun": true,
+  "reconciled": false,
+  "replaceNets": [
+    "$2N2448"
+  ],
+  "passes": 0,
+  "linesDeleted": 0,
+  "viasDeleted": 0,
+  "linesCreated": 3,
+  "viasCreated": 0,
+  "leftoverSweeps": 0,
+  "otherNetsIntact": true,
+  "mismatches": [
+    {
+      "net": "$2N2448",
+      "layer": 2,
+      "kind": "length",
+      "expectedMil": 75.4
+    }
+  ]
+}

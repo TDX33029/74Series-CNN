@@ -1,0 +1,92 @@
+⚠ staleRisk: PCB was mutated by pcb.via.create since the last reload — pcb.line.list (and DRC) may read stale engine state; authoritative workflows should save, run `easyeda doc reload`, then read back; if refresh fails, treat the data as unavailable
+⚠ staleRisk: PCB was mutated by pcb.via.create since the last reload — pcb.via.list (and DRC) may read stale engine state; authoritative workflows should save, run `easyeda doc reload`, then read back; if refresh fails, treat the data as unavailable
+{
+  "ok": true,
+  "dryRun": true,
+  "reconciled": false,
+  "replaceNets": [
+    "/B09_S09_FC2/FC_OUT_DATA1",
+    "FC2_ACC17"
+  ],
+  "passes": 0,
+  "linesDeleted": 0,
+  "viasDeleted": 0,
+  "linesCreated": 99,
+  "viasCreated": 6,
+  "leftoverSweeps": 0,
+  "otherNetsIntact": true,
+  "mismatches": [
+    {
+      "net": "/B09_S09_FC2/FC_OUT_DATA1",
+      "kind": "via-missing",
+      "x": 2855,
+      "y": -1173.3465
+    },
+    {
+      "net": "/B09_S09_FC2/FC_OUT_DATA1",
+      "kind": "via-missing",
+      "x": 855,
+      "y": -2043.3465
+    },
+    {
+      "net": "/B09_S09_FC2/FC_OUT_DATA1",
+      "kind": "via-missing",
+      "x": 1085,
+      "y": -698.3465000000001
+    },
+    {
+      "net": "/B09_S09_FC2/FC_OUT_DATA1",
+      "kind": "via-missing",
+      "x": 2560,
+      "y": -373.3465000000001
+    },
+    {
+      "net": "/B09_S09_FC2/FC_OUT_DATA1",
+      "kind": "via-missing",
+      "x": 2800,
+      "y": -563.3465000000001
+    },
+    {
+      "net": "/B09_S09_FC2/FC_OUT_DATA1",
+      "layer": 1,
+      "kind": "length",
+      "expectedMil": 141.6
+    },
+    {
+      "net": "/B09_S09_FC2/FC_OUT_DATA1",
+      "layer": 2,
+      "kind": "length",
+      "expectedMil": 318.7
+    },
+    {
+      "net": "/B09_S09_FC2/FC_OUT_DATA1",
+      "layer": 15,
+      "kind": "length",
+      "expectedMil": 2234.4
+    },
+    {
+      "net": "/B09_S09_FC2/FC_OUT_DATA1",
+      "layer": 18,
+      "kind": "length",
+      "expectedMil": 2111.1
+    },
+    {
+      "net": "FC2_ACC17",
+      "kind": "via-missing",
+      "x": 2440,
+      "y": -1413.3465
+    },
+    {
+      "net": "FC2_ACC17",
+      "layer": 1,
+      "kind": "length",
+      "expectedMil": 1899.7
+    },
+    {
+      "net": "FC2_ACC17",
+      "layer": 2,
+      "kind": "length",
+      "expectedMil": 1767.5
+    }
+  ]
+}

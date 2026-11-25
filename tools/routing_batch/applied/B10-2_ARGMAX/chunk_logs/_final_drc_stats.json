@@ -1,0 +1,165 @@
+{
+  "total": 245,
+  "passed": false,
+  "counts": {
+    "Clearance Error": 7,
+    "Connection Error": 238
+  },
+  "signal_unconnected": 78,
+  "signal_nets": 30,
+  "signal_net_counts": {
+    "$5N3331": 2,
+    "$5N3394": 2,
+    "$5N3415": 2,
+    "$5N3422": 2,
+    "$5N3429": 2,
+    "/B10_S06_ARGMAX/EQ0": 3,
+    "/B10_S06_ARGMAX/EQ4": 3,
+    "/B10_S06_ARGMAX/EQ6": 2,
+    "/B10_S06_ARGMAX/GT0": 2,
+    "/B10_S06_ARGMAX/GT5": 2,
+    "/B10_S06_ARGMAX/GT6": 2,
+    "/B10_S06_ARGMAX/MAX0": 3,
+    "/B10_S06_ARGMAX/MAX27": 3,
+    "/B10_S06_ARGMAX/MAX29": 3,
+    "/B10_S06_ARGMAX/MAX4": 3,
+    "/B10_S06_ARGMAX/MAX5": 3,
+    "/B10_S06_ARGMAX/MAX6": 3,
+    "/B10_S06_ARGMAX/MAXD2": 2,
+    "/B10_S06_ARGMAX/MAXD23": 2,
+    "/B10_S06_ARGMAX/MAXD3": 2,
+    "/B10_S06_ARGMAX/MAXD4": 2,
+    "/B10_S06_ARGMAX/SCORE1": 3,
+    "/B10_S06_ARGMAX/SCORE2": 3,
+    "/B10_S06_ARGMAX/SCORE26": 3,
+    "/B10_S06_ARGMAX/SCORE30": 3,
+    "/B10_S12B_SCORELATCH/SCORE_L3": 3,
+    "DATA6": 4,
+    "SCORE_DATA16": 3,
+    "SCORE_DATA24": 3,
+    "SCORE_DATA3": 3
+  },
+  "power_unconnected": 160,
+  "power_breakdown": {
+    "+5V": 28,
+    "+VLED": 37,
+    "GND": 95
+  },
+  "clearance": 7,
+  "clearance_messages": [
+    "(/B10_S06_ARGMAX/SCORE19): e197 to (/B10_S06_ARGMAX/SCORE19): e196 distance is 0mm, should be >= 0.3mm",
+    ": e1 to (/B10_S12B_SCORELATCH/SCORE_L2): e206 distance is 0.127mm, should be >= 0.3mm",
+    ": e1 to (/B10_S12B_SCORELATCH/SCORE_L2): e205 distance is 0.127mm, should be >= 0.3mm",
+    ": e1 to (/B10_S12B_SCORELATCH/SCORE_L2): e207 distance is 0.127mm, should be >= 0.3mm",
+    ": e1 to (/B10_S12B_SCORELATCH/SCORE_L2): e32 distance is 0mm, should be >= 0.3mm",
+    ": e1 to (/B10_S12B_SCORELATCH/SCORE_L2): e32 distance is 0.102mm, should be >= 0.176mm",
+    "(DATA7): e209 to (DATA7): e210 distance is 0mm, should be >= 0.3mm"
+  ],
+  "clearance_raw": [
+    {
+      "rule": "Clearance Error",
+      "objType": "Hole to Hole",
+      "ruleName": "otherClearance",
+      "net": "/B10_S06_ARGMAX/SCORE19",
+      "x": 2046,
+      "y": -1163.35,
+      "layer": "Multi-Layer",
+      "objs": [
+        "b91f08300e563d04",
+        "6111500d146da758"
+      ],
+      "message": "(/B10_S06_ARGMAX/SCORE19): e197 to (/B10_S06_ARGMAX/SCORE19): e196 distance is 0mm, should be >= 0.3mm",
+      "globalIndex": "err5"
+    },
+    {
+      "rule": "Clearance Error",
+      "objType": "Board Outline to Track",
+      "ruleName": "copperThickness1oz",
+      "net": "/B10_S12B_SCORELATCH/SCORE_L2",
+      "x": 5,
+      "y": -2003.35,
+      "layer": "Top Layer",
+      "objs": [
+        "8c1a69ba06b7d20c",
+        "4c95c07998fea33c"
+      ],
+      "message": ": e1 to (/B10_S12B_SCORELATCH/SCORE_L2): e206 distance is 0.127mm, should be >= 0.3mm",
+      "globalIndex": "err0"
+    },
+    {
+      "rule": "Clearance Error",
+      "objType": "Board Outline to Track",
+      "ruleName": "copperThickness1oz",
+      "net": "/B10_S12B_SCORELATCH/SCORE_L2",
+      "x": 5,
+      "y": -2003.35,
+      "layer": "Top Layer",
+      "objs": [
+        "8c1a69ba06b7d20c",
+        "ec52154a7ec6bf3e"
+      ],
+      "message": ": e1 to (/B10_S12B_SCORELATCH/SCORE_L2): e205 distance is 0.127mm, should be >= 0.3mm",
+      "globalIndex": "err1"
+    },
+    {
+      "rule": "Clearance Error",
+      "objType": "Board Outline to Track",
+      "ruleName": "copperThickness1oz",
+      "net": "/B10_S12B_SCORELATCH/SCORE_L2",
+      "x": 5,
+      "y": -2008.35,
+      "layer": "Inner1",
+      "objs": [
+        "8c1a69ba06b7d20c",
+        "4fa5f68263758d70"
+      ],
+      "message": ": e1 to (/B10_S12B_SCORELATCH/SCORE_L2): e207 distance is 0.127mm, should be >= 0.3mm",
+      "globalIndex": "err2"
+    },
+    {
+      "rule": "Clearance Error",
+      "objType": "Board Outline to Via",
+      "ruleName": "copperThickness1oz",
+      "net": "/B10_S12B_SCORELATCH/SCORE_L2",
+      "x": 0,
+      "y": -2008.35,
+      "layer": "Top Layer",
+      "objs": [
+        "8c1a69ba06b7d20c",
+        "e032252f5e88c5d3"
+      ],
+      "message": ": e1 to (/B10_S12B_SCORELATCH/SCORE_L2): e32 distance is 0mm, should be >= 0.3mm",
+      "globalIndex": "err3"
+    },
+    {
+      "rule": "Clearance Error",
+      "objType": "Board Outline to Hole",
+      "ruleName": "copperThickness1oz",
+      "net": "/B10_S12B_SCORELATCH/SCORE_L2",
+      "x": 2,
+      "y": -2008.35,
+      "layer": "Multi-Layer",
+      "objs": [
+        "8c1a69ba06b7d20c",
+        "e032252f5e88c5d3"
+      ],
+      "message": ": e1 to (/B10_S12B_SCORELATCH/SCORE_L2): e32 distance is 0.102mm, should be >= 0.176mm",
+      "globalIndex": "err4"
+    },
+    {
+      "rule": "Clearance Error",
+      "objType": "Hole to Hole",
+      "ruleName": "otherClearance",
+      "net": "DATA7",
+      "x": 385,
+      "y": -2245.85,
+      "layer": "Multi-Layer",
+      "objs": [
+        "246634d286545d31",
+        "1d0f0d1ba7c06085"
+      ],
+      "message": "(DATA7): e209 to (DATA7): e210 distance is 0mm, should be >= 0.3mm",
+      "globalIndex": "err6"
+    }
+  ]
+}

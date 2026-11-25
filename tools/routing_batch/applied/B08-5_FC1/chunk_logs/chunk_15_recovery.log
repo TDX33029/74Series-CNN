@@ -1,0 +1,17 @@
+=== recover ===
+=== EDA 卡死检测 ===
+判定: 正常 - health ok windows=['7ab99e9c-971c-461e-9240-3de77965b6db']
+当前 lceda-pro 进程数: 5
+EDA 未卡死,不执行恢复
+
+NEW W = 7ab99e9c-971c-461e-9240-3de77965b6db
+=== project open ===
+ looks DEGRADED under load (recent EFFECT failure rate 20%, 4 consecutive failures) — this write may have LANDED despite the failure (假失败定律): verify with a light read before resending, and do NOT blind-retry
+⚠ project.open got no answer within 58000ms; write state is UNKNOWN (it may still land) — read back before any retry
+project.open failed: connector did not respond — context deadline exceeded
+
+doc ls ready after 0s
+open: ⚠ connector looks DEGRADED under load (recent EFFECT failure rate 30%, 6 consecutive failures) — insert a light read + short pause before retrying; consider `easyeda doc reload` if this persists. Wors
+ready: ⚠ connector looks DEGRADED under load (recent EFFECT failure rate 35%, 7 consecutive failures) — insert a light read + short pause before retrying; consider `easyeda doc reload` if this persists. Worst road(s): document.current
+document readiness doc
+FINAL_W 7ab99e9c-971c-461e-9240-3de77965b6db

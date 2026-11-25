@@ -1,0 +1,92 @@
+{
+  "ok": true,
+  "dryRun": true,
+  "reconciled": false,
+  "replaceNets": [
+    "/B10_S06_ARGMAX/BYTE_INC",
+    "DATA1"
+  ],
+  "passes": 0,
+  "linesDeleted": 0,
+  "viasDeleted": 0,
+  "linesCreated": 94,
+  "viasCreated": 7,
+  "leftoverSweeps": 0,
+  "otherNetsIntact": true,
+  "mismatches": [
+    {
+      "net": "/B10_S06_ARGMAX/BYTE_INC",
+      "kind": "via-missing",
+      "x": 605,
+      "y": -2108.3465
+    },
+    {
+      "net": "/B10_S06_ARGMAX/BYTE_INC",
+      "kind": "via-missing",
+      "x": 1250,
+      "y": -943.3465000000001
+    },
+    {
+      "net": "/B10_S06_ARGMAX/BYTE_INC",
+      "kind": "via-missing",
+      "x": 1400,
+      "y": -1118.3465
+    },
+    {
+      "net": "/B10_S06_ARGMAX/BYTE_INC",
+      "kind": "via-missing",
+      "x": 2050,
+      "y": -1848.3465
+    },
+    {
+      "net": "/B10_S06_ARGMAX/BYTE_INC",
+      "layer": 1,
+      "kind": "length",
+      "expectedMil": 2542.5
+    },
+    {
+      "net": "/B10_S06_ARGMAX/BYTE_INC",
+      "layer": 2,
+      "kind": "length",
+      "expectedMil": 1302.7
+    },
+    {
+      "net": "/B10_S06_ARGMAX/BYTE_INC",
+      "layer": 17,
+      "kind": "length",
+      "expectedMil": 1662.6
+    },
+    {
+      "net": "DATA1",
+      "kind": "via-missing",
+      "x": 25,
+      "y": -1818.3465
+    },
+    {
+      "net": "DATA1",
+      "kind": "via-missing",
+      "x": 3050,
+      "y": -248.3465000000001
+    },
+    {
+      "net": "DATA1",
+      "kind": "via-missing",
+      "x": 3190,
+      "y": -198.3465000000001
+    },
+    {
+      "net": "DATA1",
+      "layer": 1,
+      "kind": "length",
+      "expectedMil": 219
+    },
+    {
+      "net": "DATA1",
+      "layer": 2,
+      "kind": "length",
+      "expectedMil": 5303.1
+    }
+  ]
+}
+⚠ staleRisk: PCB was mutated by pcb.via.create since the last reload — pcb.line.list (and DRC) may read stale engine state; authoritative workflows should save, run `easyeda doc reload`, then read back; if refresh fails, treat the data as unavailable
+⚠ staleRisk: PCB was mutated by pcb.via.create since the last reload — pcb.via.list (and DRC) may read stale engine state; authoritative workflows should save, run `easyeda doc reload`, then read back; if refresh fails, treat the data as unavailable

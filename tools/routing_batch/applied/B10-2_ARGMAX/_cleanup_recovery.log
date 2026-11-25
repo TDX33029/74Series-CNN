@@ -1,0 +1,26 @@
+=== EDA 卡死检测 ===
+判定: 卡死 - force-recover
+当前 lceda-pro 进程数: 5
+
+=== 执行恢复 ===
+  尝试 pcb save (best-effort)...
+  closing lceda-pro.exe processes...
+    �ɹ�: ����ֹ���� "lceda-pro.exe"���� PID Ϊ 32984��
+�ɹ�: ����ֹ���� "lceda-pro.exe"���� PID Ϊ 10740��
+�ɹ�: ����ֹ���� "lceda-pro.exe"���� PID Ϊ 13800��
+�ɹ�: ����ֹ���� "lceda-pro.exe"���� PID Ϊ 35168��
+�ɹ�: ����ֹ���� "lceda-pro.exe"���� PID Ϊ 19516��
+  launching C:\Program Files\lceda-pro\lceda-pro.exe
+   launched
+  waiting for connector (max 120s)...
+   connector up, windows=['c2ad79aa-a451-4c37-977b-97402420e222']
+  opening project 74CNN-BRD
+   project open FAIL ⚠ no checkpoint before project.open: active document unreadable: document.current failed: No active document. (the write continues; this step cannot be rolled back)
+project.open failed: Official openP
+doc ls: FAIL (no openable documents — is a project open in this window?)
+
+  fresh dump 验证板 fbb1615f3c6c77ed
+    fetch PCB components: --doc "fbb1615f3c6c77ed": no document named or with uuid "fbb1615f3c6c77ed" (run `easyeda doc ls` to see options)
+
+
+=== 恢复完成 ===

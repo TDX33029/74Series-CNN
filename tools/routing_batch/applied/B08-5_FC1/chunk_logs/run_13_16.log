@@ -1,0 +1,12 @@
+DRIVER board=B08-5_FC1 tags=13,14,15,16 apply_timeout=1800 W=7ab99e9c-971c-461e-9240-3de77965b6db DOC=ddfb9317af5b3188
+chunk 13 selfcheck PASS
+chunk 13 dryrun ok created=[133, 17]
+chunk 13 APPLY ok reconciled created=[133, 17] nets=7
+chunk 13 SAVED health=ok
+chunk 14 selfcheck PASS
+chunk 14 dryrun ok created=[124, 16]
+chunk 14 APPLY ok reconciled created=[124, 16] nets=7
+chunk 14 SAVED health=ok
+chunk 15 selfcheck PASS
+chunk 15 dryrun ok created=[125, 24]
+STOP chunk 15: apply failed: exit=1 ok=False reconciled=False mismatches=[{'net': '$2N2371', 'kind': 'via-missing', 'x': 3635, 'y': -2153.3465}, {'net': '$2N2371', 'kind': 'via-missing', 'x': 3900, 'y': -1828.3465}, {'net': '$2N2371', 'kind': 'via-missing', 'x': 3895, 'y': -2153.3465}, {'net': '$2N2371', 'layer': 1, 'kind': 'length', 'expectedMil': 364.4}, {'net': '$2N2371', 'layer': 2, 'kind': 'length', 'expectedMil': 120.4}, {'net': '$2N2371', 'layer': 15, 'kind': 'l

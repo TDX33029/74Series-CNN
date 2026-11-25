@@ -1,0 +1,62 @@
+{
+  "ok": true,
+  "dryRun": true,
+  "reconciled": false,
+  "replaceNets": [
+    "/B10_S06_ARGMAX/BYTE0",
+    "RESET_N"
+  ],
+  "passes": 0,
+  "linesDeleted": 0,
+  "viasDeleted": 0,
+  "linesCreated": 110,
+  "viasCreated": 3,
+  "leftoverSweeps": 0,
+  "otherNetsIntact": true,
+  "mismatches": [
+    {
+      "net": "/B10_S06_ARGMAX/BYTE0",
+      "kind": "via-missing",
+      "x": 930,
+      "y": -2163.3465
+    },
+    {
+      "net": "/B10_S06_ARGMAX/BYTE0",
+      "layer": 1,
+      "kind": "length",
+      "expectedMil": 3802
+    },
+    {
+      "net": "/B10_S06_ARGMAX/BYTE0",
+      "layer": 2,
+      "kind": "length",
+      "expectedMil": 1620.5
+    },
+    {
+      "net": "RESET_N",
+      "kind": "via-missing",
+      "x": 600,
+      "y": -1163.3465
+    },
+    {
+      "net": "RESET_N",
+      "kind": "via-missing",
+      "x": 1645,
+      "y": -1618.3465
+    },
+    {
+      "net": "RESET_N",
+      "layer": 1,
+      "kind": "length",
+      "expectedMil": 1631.2
+    },
+    {
+      "net": "RESET_N",
+      "layer": 2,
+      "kind": "length",
+      "expectedMil": 5174
+    }
+  ]
+}
+⚠ staleRisk: PCB was mutated by pcb.via.create since the last reload — pcb.line.list (and DRC) may read stale engine state; authoritative workflows should save, run `easyeda doc reload`, then read back; if refresh fails, treat the data as unavailable
+⚠ staleRisk: PCB was mutated by pcb.via.create since the last reload — pcb.via.list (and DRC) may read stale engine state; authoritative workflows should save, run `easyeda doc reload`, then read back; if refresh fails, treat the data as unavailable

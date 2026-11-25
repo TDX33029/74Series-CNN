@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "status": "partial",
+  "windowId": "b6676a78-6cae-4a9a-b8f7-d64611928d46",
+  "target": "357e1e067f4cd1fb",
+  "documentType": "pcb",
+  "saved": true,
+  "closed": true,
+  "reloaded": "",
+  "activeRestored": "",
+  "startedAt": "2026-11-24T23:02:55.3199372Z",
+  "completedAt": "2026-11-24T23:03:26.6394201Z",
+  "timeSource": "cli-host-observation",
+  "failedStage": "reopen",
+  "error": "reopen after close failed for 357e1e067f4cd1fb (the target tab was closed; reopen completion is unconfirmed and automatic retry was suppressed because the first open may still complete): document.open failed: connector did not respond — context deadline exceeded — retain this failure and inspect typed connection/context evidence before any further write",
+  "targetContext": {
+    "projectUuid": "86c1d8c59be2462ebb49fab075a5c297",
+    "projectName": "74CNN-BRD",
+    "documentUuid": "357e1e067f4cd1fb",
+    "documentType": "pcb",
+    "tabId": "357e1e067f4cd1fb@86c1d8c59be2462ebb49fab075a5c297"
+  },
+  "steps": [
+    {
+      "stage": "inspect",
+      "action": "document.current",
+      "startedAt": "2026-11-24T23:02:55.3199372Z",
+      "completedAt": "2026-11-24T23:02:55.5086154Z",
+      "requestId": "req_128675",
+      "responseCreatedAt": "2026-11-24T23:02:55.5079898Z",
+      "context": {
+        "projectUuid": "86c1d8c59be2462ebb49fab075a5c297",
+        "projectName": "74CNN-BRD",
+        "documentUuid": "357e1e067f4cd1fb",
+        "documentType": "pcb",
+        "tabId": "357e1e067f4cd1fb@86c1d8c59be2462ebb49fab075a5c297"
+      },
+      "ok": true
+    },
+    {
+      "stage": "save",
+      "action": "pcb.save",
+      "startedAt": "2026-11-24T23:02:55.5086154Z",
+      "completedAt": "2026-11-24T23:02:55.9362651Z",
+      "requestId": "req_128677",
+      "responseCreatedAt": "2026-11-24T23:02:55.9357082Z",
+      "context": {
+        "projectUuid": "86c1d8c59be2462ebb49fab075a5c297",
+        "projectName": "74CNN-BRD",
+        "documentUuid": "357e1e067f4cd1fb",
+        "documentType": "pcb",
+        "tabId": "357e1e067f4cd1fb@86c1d8c59be2462ebb49fab075a5c297"
+      },
+      "ok": true
+    },
+    {
+      "stage": "close",
+      "action": "document.close",
+      "startedAt": "2026-11-24T23:02:55.9362651Z",
+      "completedAt": "2026-11-24T23:02:56.4931315Z",
+      "requestId": "req_128678",
+      "responseCreatedAt": "2026-11-24T23:02:56.4926065Z",
+      "context": {
+        "projectUuid": "86c1d8c59be2462ebb49fab075a5c297",
+        "projectName": "74CNN-BRD"
+      },
+      "ok": true
+    },
+    {
+      "stage": "close-settle",
+      "action": "document.current",
+      "startedAt": "2026-11-24T23:02:56.4931315Z",
+      "completedAt": "2026-11-24T23:02:56.6338739Z",
+      "requestId": "req_128679",
+      "responseCreatedAt": "2026-11-24T23:02:56.6331651Z",
+      "ok": false,
+      "error": "document.current failed: No active document."
+    },
+    {
+      "stage": "reopen",
+      "action": "document.open",
+      "startedAt": "2026-11-24T23:02:56.6338739Z",
+      "completedAt": "2026-11-24T23:03:26.6394201Z",
+      "requestId": "req_128680",
+      "responseCreatedAt": "2026-11-24T23:03:26.6370037Z",
+      "ok": false,
+      "error": "reopen after close failed for 357e1e067f4cd1fb (the target tab was closed; reopen completion is unconfirmed and automatic retry was suppressed because the first open may still complete): document.open failed: connector did not respond — context deadline exceeded — retain this failure and inspect typed connection/context evidence before any further write"
+    }
+  ]
+}
+reopen after close failed for 357e1e067f4cd1fb (the target tab was closed; reopen completion is unconfirmed and automatic retry was suppressed because the first open may still complete): document.open failed: connector did not respond — context deadline exceeded — retain this failure and inspect typed connection/context evidence before any further write

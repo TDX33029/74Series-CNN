@@ -1,0 +1,61 @@
+=== DRC ===
+total: before=634 after=272
+counts: before={'Connection Error': 633, 'Netlist Error': 1} after={'Clearance Error': 3, 'Connection Error': 268, 'Netlist Error': 1}
+signal_unconnected: before=463 after=98
+signal_nets: before=183 after=34
+power: before=170 after=170
+clearance: before=0 after=3
+clearance_by_rule: before={} after={'copperThickness1oz': 2, 'otherClearance': 1}
+clearance_nets: before={} after={'$2N2392': 1, '/B08_S09_FC1/FC_POINT_LAST': 1, 'FC1_REQ_START': 1}
+remaining signal unconnected nets (34):
+  /B08_S09_FC1/FC_BM17 9
+  /B08_S09_FC1/FC_INDEX_LAST 6
+  /B08_S09_FC1/FC_ACC_EN 5
+  /B08_S09_FC1/FC_ST2 5
+  /B08_S09_FC1/FC_BYTE_LAST 4
+  /B08_S09_FC1/FC_CNT_RESET_N 4
+  /B08_S09_FC1/FC_DONE_I 4
+  FC1_ACC23 4
+  /B08_S09_FC1/FC_ACC_LD 3
+  /B08_S09_FC1/FC_REQ_START_N 3
+  /B08_S09_FC1/FC_S34_16 3
+  FC1_ACC19 3
+  FC1_ACC22 3
+  $2N2394 2
+  $2N2399 2
+  $2N2406 2
+  $2N2413 2
+  $2N2415 2
+  $2N2427 2
+  $2N2429 2
+  $2N2434 2
+  $2N2436 2
+  $2N2443 2
+  $2N2462 2
+  $2N2469 2
+  /B08_S09_FC1/FC_BYTE1 2
+  /B08_S09_FC1/FC_B_LOAD 2
+  /B08_S09_FC1/FC_INDEX_PE_N 2
+  /B08_S09_FC1/FC_LANE0 2
+  /B08_S09_FC1/FC_MC2_2 2
+  /B08_S09_FC1/FC_NEURON_PE_N 2
+  /B08_S09_FC1/FC_OUT_BUF_N 2
+  /B08_S09_FC1/FC_PSUM_C3 2
+  /B08_S09_FC1/FC_SHIFT_EN 2
+clearance details after:
+  ["$2N2392", "Board Outline to Via", "copperThickness1oz", 3932, -1928.35, ": e1 to ($2N2392): e92 distance is 0.254mm, should be >= 0.3mm"]
+  ["/B08_S09_FC1/FC_POINT_LAST", "Hole to Hole", "otherClearance", 3495, -1450.85, "(/B08_S09_FC1/FC_POINT_LAST): e74 to (/B08_S09_FC1/FC_POINT_LAST): e75 distance is 0mm, should be >= 0.3mm"]
+  ["FC1_REQ_START", "Board Outline to Via", "copperThickness1oz", 4, -523.35, ": e1 to (FC1_REQ_START): e146 distance is 0.203mm, should be >= 0.3mm"]
+other rules after:
+  ["Netlist Error", null, "PCB and schematic netlist does not match. You can click on the rule name \"Import Changes\" to view the difference."]
+=== TARGET NETS ===
+after lines=2469 vias=304
+target nets=149 missing copper=0 []
+non-target nets with copper=0 []
+target nets with residual connection errors={}
+=== FIXED OBJECTS ===
+components before=109/22b98b312a1fa982 after=109/22b98b312a1fa982 MATCH
+outline before=3/785f2eecddfcdf2c after=3/785f2eecddfcdf2c MATCH
+silk before=328/73e6981a14ba1fc8 after=328/73e6981a14ba1fc8 MATCH
+rules before=10/4d48420623a64bc0 after=10/4d48420623a64bc0 MATCH
+copperLayers before=6 after=6

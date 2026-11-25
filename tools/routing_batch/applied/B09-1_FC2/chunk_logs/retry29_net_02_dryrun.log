@@ -1,0 +1,43 @@
+⚠ staleRisk: PCB was mutated by pcb.via.create since the last reload — pcb.line.list (and DRC) may read stale engine state; authoritative workflows should save, run `easyeda doc reload`, then read back; if refresh fails, treat the data as unavailable
+⚠ staleRisk: PCB was mutated by pcb.via.create since the last reload — pcb.via.list (and DRC) may read stale engine state; authoritative workflows should save, run `easyeda doc reload`, then read back; if refresh fails, treat the data as unavailable
+{
+  "ok": true,
+  "dryRun": true,
+  "reconciled": false,
+  "replaceNets": [
+    "FC2_REQ_Q7"
+  ],
+  "passes": 0,
+  "linesDeleted": 0,
+  "viasDeleted": 0,
+  "linesCreated": 17,
+  "viasCreated": 2,
+  "leftoverSweeps": 0,
+  "otherNetsIntact": true,
+  "mismatches": [
+    {
+      "net": "FC2_REQ_Q7",
+      "kind": "via-missing",
+      "x": 2175,
+      "y": -1288.3465
+    },
+    {
+      "net": "FC2_REQ_Q7",
+      "kind": "via-missing",
+      "x": 1735,
+      "y": -1468.3465
+    },
+    {
+      "net": "FC2_REQ_Q7",
+      "layer": 1,
+      "kind": "length",
+      "expectedMil": 977.5
+    },
+    {
+      "net": "FC2_REQ_Q7",
+      "layer": 16,
+      "kind": "length",
+      "expectedMil": 523.3
+    }
+  ]
+}

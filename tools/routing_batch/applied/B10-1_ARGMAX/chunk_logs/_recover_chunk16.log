@@ -1,0 +1,22 @@
+=== EDA 卡死检测 ===
+判定: 卡死 - windows=[] health fail x2 + doc ls fail
+当前 lceda-pro 进程数: 4
+
+=== 执行恢复 ===
+  尝试 pcb save (best-effort)...
+  closing lceda-pro.exe processes...
+    �ɹ�: ����ֹ���� "lceda-pro.exe"���� PID Ϊ 8��
+�ɹ�: ����ֹ���� "lceda-pro.exe"���� PID Ϊ 14944��
+�ɹ�: ����ֹ���� "lceda-pro.exe"���� PID Ϊ 11872��
+�ɹ�: ����ֹ���� "lceda-pro.exe"���� PID Ϊ 7628��
+  launching C:\Program Files\lceda-pro\lceda-pro.exe
+   launched
+  waiting for connector (max 120s)...
+   connector up, windows=['baf8aa87-2c82-427b-b960-a62574cf2a67']
+  opening project 74CNN-BRD
+   project open FAIL ⚠ no checkpoint before project.open: active document unreadable: document.current failed: No active document. (the write continues; this step cannot be rolled back)
+project.open failed: Official openP
+doc ls: FAIL (no openable documents — is a project open in this window?)
+
+
+=== 恢复完成 ===

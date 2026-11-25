@@ -1,0 +1,50 @@
+===== CONT chunk_03_split_02 2026-11-25T06:26:31 =====
+{"ts": "2026-11-25T06:27:02", "chunk": "chunk_03_split_02", "nets": 1, "cumulative_nets": 6, "window": "f20ef3c4-f4c9-402a-9903-dd29b5d8a8fc", "result": "PASS", "exit": 0, "apply_ok": true, "reconciled": true, "linesCreated": 60, "viasCreated": 7, "mismatches": 0, "anomaly": null, "attempt": 1}
+===== PLAN chunk_03_split_02 START 06:26:31 window=f20ef3c4-f4c9-402a-9903-dd29b5d8a8fc =====
+selfcheck: RESULT: PASS
+dryrun exit=0
+apply exit=0
+apply ok=True reconciled=True dryRun=False passes=1 linesCreated=60 viasCreated=7 mismatches=0 otherNetsIntact=True
+save exit=0
+saved= True
+health: 5 checks OK; windows=75
+===== PLAN chunk_03_split_02 END 06:27:02 =====
+
+===== CONT 04 2026-11-25T06:27:02 =====
+attempt 1 failed: rc=0 ok=None recon=None mismatches=0
+===== CHUNK 04 START 06:27:02 window=f20ef3c4-f4c9-402a-9903-dd29b5d8a8fc =====
+selfcheck: RESULT: PASS
+dryrun exit=0
+apply exit=0
+apply ok=True reconciled=True dryRun=False passes=1 linesCreated=123 viasCreated=7 mismatches=0 otherNetsIntact=True
+save exit=0
+saved= True
+health: 5 checks OK; windows=75
+===== CHUNK 04 END 06:28:00 =====
+
+=== RECOVER ===
+attempt 2 failed: rc=0 ok=None recon=None mismatches=0
+===== CHUNK 04 START 06:28:10 window=f20ef3c4-f4c9-402a-9903-dd29b5d8a8fc =====
+selfcheck: RESULT: PASS
+dryrun exit=0
+apply exit=0
+apply ok=True reconciled=True dryRun=False passes=0 linesCreated=0 viasCreated=0 mismatches=0 otherNetsIntact=True
+save exit=0
+saved= True
+health: 5 checks OK; windows=75
+===== CHUNK 04 END 06:28:12 =====
+
+=== RECOVER ===
+attempt 3 failed: rc=0 ok=None recon=None mismatches=0
+===== CHUNK 04 START 06:28:24 window=f20ef3c4-f4c9-402a-9903-dd29b5d8a8fc =====
+selfcheck: RESULT: PASS
+dryrun exit=0
+apply exit=0
+apply ok=True reconciled=True dryRun=False passes=0 linesCreated=0 viasCreated=0 mismatches=0 otherNetsIntact=True
+save exit=0
+saved= True
+health: 5 checks OK; windows=75
+===== CHUNK 04 END 06:28:26 =====
+
+{"ts": "2026-11-25T06:28:26", "chunk": "04", "nets": 2, "cumulative_nets": 6, "window": "f20ef3c4-f4c9-402a-9903-dd29b5d8a8fc", "result": "FAIL", "exit": 0, "apply_ok": null, "reconciled": null, "linesCreated": null, "viasCreated": null, "mismatches": 0, "anomaly": "apply gate failed after 3 attempts; see 04_apply.log"}
+STOP: 04 failed after retries; no save for this plan. Driver halted.

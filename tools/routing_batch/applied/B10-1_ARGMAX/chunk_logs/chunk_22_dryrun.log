@@ -1,0 +1,209 @@
+{
+  "ok": true,
+  "dryRun": true,
+  "reconciled": false,
+  "replaceNets": [
+    "/B10_S06_ARGMAX/D_INIT",
+    "/B10_S06_ARGMAX/MAX10",
+    "ARGMAX_BUSY_N",
+    "SCORE_ADDR0",
+    "SCORE_DATA8"
+  ],
+  "passes": 0,
+  "linesDeleted": 0,
+  "viasDeleted": 0,
+  "linesCreated": 112,
+  "viasCreated": 15,
+  "leftoverSweeps": 0,
+  "otherNetsIntact": true,
+  "mismatches": [
+    {
+      "net": "/B10_S06_ARGMAX/D_INIT",
+      "kind": "via-missing",
+      "x": 1320,
+      "y": -1693.3465
+    },
+    {
+      "net": "/B10_S06_ARGMAX/D_INIT",
+      "kind": "via-missing",
+      "x": 3470,
+      "y": -2248.3465
+    },
+    {
+      "net": "/B10_S06_ARGMAX/D_INIT",
+      "kind": "via-missing",
+      "x": 3470,
+      "y": -1913.3465
+    },
+    {
+      "net": "/B10_S06_ARGMAX/D_INIT",
+      "layer": 1,
+      "kind": "length",
+      "expectedMil": 881.7
+    },
+    {
+      "net": "/B10_S06_ARGMAX/D_INIT",
+      "layer": 16,
+      "kind": "length",
+      "expectedMil": 2202.9
+    },
+    {
+      "net": "/B10_S06_ARGMAX/D_INIT",
+      "layer": 17,
+      "kind": "length",
+      "expectedMil": 335
+    },
+    {
+      "net": "/B10_S06_ARGMAX/MAX10",
+      "kind": "via-missing",
+      "x": 1675,
+      "y": -2668.3465
+    },
+    {
+      "net": "/B10_S06_ARGMAX/MAX10",
+      "kind": "via-missing",
+      "x": 2505,
+      "y": -2818.3465
+    },
+    {
+      "net": "/B10_S06_ARGMAX/MAX10",
+      "kind": "via-missing",
+      "x": 2515,
+      "y": -558.3465000000001
+    },
+    {
+      "net": "/B10_S06_ARGMAX/MAX10",
+      "layer": 1,
+      "kind": "length",
+      "expectedMil": 288.5
+    },
+    {
+      "net": "/B10_S06_ARGMAX/MAX10",
+      "layer": 2,
+      "kind": "length",
+      "expectedMil": 1265.4
+    },
+    {
+      "net": "/B10_S06_ARGMAX/MAX10",
+      "layer": 18,
+      "kind": "length",
+      "expectedMil": 2272.4
+    },
+    {
+      "net": "ARGMAX_BUSY_N",
+      "kind": "via-missing",
+      "x": 3250,
+      "y": -1998.3465
+    },
+    {
+      "net": "ARGMAX_BUSY_N",
+      "kind": "via-missing",
+      "x": 200,
+      "y": -2023.3465
+    },
+    {
+      "net": "ARGMAX_BUSY_N",
+      "kind": "via-missing",
+      "x": 2855,
+      "y": -1983.3465
+    },
+    {
+      "net": "ARGMAX_BUSY_N",
+      "layer": 1,
+      "kind": "length",
+      "expectedMil": 77.8
+    },
+    {
+      "net": "ARGMAX_BUSY_N",
+      "layer": 2,
+      "kind": "length",
+      "expectedMil": 134
+    },
+    {
+      "net": "ARGMAX_BUSY_N",
+      "layer": 15,
+      "kind": "length",
+      "expectedMil": 3078.3
+    },
+    {
+      "net": "SCORE_ADDR0",
+      "kind": "via-missing",
+      "x": 890,
+      "y": -1253.3465
+    },
+    {
+      "net": "SCORE_ADDR0",
+      "kind": "via-missing",
+      "x": 90,
+      "y": -1113.3465
+    },
+    {
+      "net": "SCORE_ADDR0",
+      "kind": "via-missing",
+      "x": 380,
+      "y": -1273.3465
+    },
+    {
+      "net": "SCORE_ADDR0",
+      "layer": 1,
+      "kind": "length",
+      "expectedMil": 63.6
+    },
+    {
+      "net": "SCORE_ADDR0",
+      "layer": 2,
+      "kind": "length",
+      "expectedMil": 368
+    },
+    {
+      "net": "SCORE_ADDR0",
+      "layer": 16,
+      "kind": "length",
+      "expectedMil": 563.8
+    },
+    {
+      "net": "SCORE_ADDR0",
+      "layer": 18,
+      "kind": "length",
+      "expectedMil": 896.4
+    },
+    {
+      "net": "SCORE_DATA8",
+      "kind": "via-missing",
+      "x": 305,
+      "y": -678.3465000000001
+    },
+    {
+      "net": "SCORE_DATA8",
+      "kind": "via-missing",
+      "x": 305,
+      "y": -2203.3465
+    },
+    {
+      "net": "SCORE_DATA8",
+      "kind": "via-missing",
+      "x": 1330,
+      "y": -2808.3465
+    },
+    {
+      "net": "SCORE_DATA8",
+      "layer": 1,
+      "kind": "length",
+      "expectedMil": 1058.7
+    },
+    {
+      "net": "SCORE_DATA8",
+      "layer": 2,
+      "kind": "length",
+      "expectedMil": 931.5
+    },
+    {
+      "net": "SCORE_DATA8",
+      "layer": 17,
+      "kind": "length",
+      "expectedMil": 1525
+    }
+  ]
+}
+⚠ staleRisk: PCB was mutated by pcb.via.create since the last reload — pcb.line.list (and DRC) may read stale engine state; authoritative workflows should save, run `easyeda doc reload`, then read back; if refresh fails, treat the data as unavailable
+⚠ staleRisk: PCB was mutated by pcb.via.create since the last reload — pcb.via.list (and DRC) may read stale engine state; authoritative workflows should save, run `easyeda doc reload`, then read back; if refresh fails, treat the data as unavailable

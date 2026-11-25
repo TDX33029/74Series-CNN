@@ -1,0 +1,23 @@
+===== RESUME chunk_03_split_01 2026-11-25T06:13:41 =====
+{"ts": "2026-11-25T06:14:18", "chunk": "chunk_03_split_01", "nets": 1, "cumulative_nets": 5, "window": "6d4695d1-2d1f-4c3f-98b4-203ed6952924", "result": "PASS", "exit": 0, "apply_ok": true, "reconciled": true, "linesCreated": 60, "viasCreated": 9, "mismatches": 0, "anomaly": null}
+===== PLAN chunk_03_split_01 START 06:13:41 window=6d4695d1-2d1f-4c3f-98b4-203ed6952924 =====
+selfcheck: RESULT: PASS
+dryrun exit=0
+apply exit=0
+apply ok=True reconciled=True dryRun=False passes=1 linesCreated=60 viasCreated=9 mismatches=0 otherNetsIntact=True
+save exit=0
+saved= True
+health: 5 checks OK; windows=74
+===== PLAN chunk_03_split_01 END 06:14:18 =====
+
+===== RESUME chunk_03_split_02 2026-11-25T06:14:18 =====
+{"ts": "2026-11-25T06:14:45", "chunk": "chunk_03_split_02", "nets": 1, "cumulative_nets": 5, "window": "6d4695d1-2d1f-4c3f-98b4-203ed6952924", "result": "FAIL", "exit": 11, "apply_ok": false, "reconciled": false, "linesCreated": 47, "viasCreated": 0, "mismatches": 12, "anomaly": "apply gate failed; see chunk_03_split_02_apply.log"}
+===== PLAN chunk_03_split_02 START 06:14:18 window=6d4695d1-2d1f-4c3f-98b4-203ed6952924 =====
+selfcheck: RESULT: PASS
+dryrun exit=0
+apply exit=1
+apply ok=False reconciled=False dryRun=False passes=1 linesCreated=47 viasCreated=0 mismatches=12 otherNetsIntact=True
+STOP: apply gate failed (ok/reconciled/exit). No save issued.
+health snapshot written
+
+STOP: chunk_03_split_02 failed; no save for this plan. Driver halted.

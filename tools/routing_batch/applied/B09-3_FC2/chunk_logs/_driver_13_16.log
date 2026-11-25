@@ -1,0 +1,23 @@
+===== DRIVER chunk 13 2026-11-25T04:32:07 =====
+{"ts": "2026-11-25T04:33:30", "chunk": "13", "nets": 3, "cumulative_nets": 26, "window": "c37c10ab-4c11-4546-b905-55449bbe7923", "result": "PASS", "exit": 0, "apply_ok": true, "reconciled": true, "linesCreated": 128, "viasCreated": 17, "mismatches": 0, "anomaly": null}
+===== CHUNK 13 START 04:32:07 =====
+selfcheck: RESULT: PASS
+dryrun exit=0
+apply exit=0
+apply ok=True reconciled=True dryRun=False passes=1 linesCreated=128 viasCreated=17 mismatches=0 otherNetsIntact=True
+save exit=0
+saved= True
+health: 5 checks OK; windows=68
+===== CHUNK 13 END 04:33:30 =====
+
+===== DRIVER chunk 14 2026-11-25T04:33:30 =====
+{"ts": "2026-11-25T04:34:44", "chunk": "14", "nets": 3, "cumulative_nets": 26, "window": "c37c10ab-4c11-4546-b905-55449bbe7923", "result": "FAIL", "exit": 11, "apply_ok": false, "reconciled": false, "linesCreated": 121, "viasCreated": 7, "mismatches": 33, "anomaly": "apply gate failed; see chunk_14_apply.log"}
+===== CHUNK 14 START 04:33:30 =====
+selfcheck: RESULT: PASS
+dryrun exit=0
+apply exit=1
+apply ok=False reconciled=False dryRun=False passes=1 linesCreated=121 viasCreated=7 mismatches=33 otherNetsIntact=True
+STOP: apply gate failed (ok/reconciled/exit). No save issued.
+health snapshot written
+
+STOP: chunk 14 failed; no save for this chunk. Driver halted.

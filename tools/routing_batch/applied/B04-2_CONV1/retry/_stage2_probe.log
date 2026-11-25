@@ -1,0 +1,17 @@
+targets 65, order=hard, inset=30 mil, max-states=2000000
+grid 776x634 x 6 layers; bbox x 30.0..3907.0 y -3198.3..-30.0
+seeded 0 protected copper objects over 0 nets
+[10/65] C1_B_LAT_D2 OK tracks=354 vias=37 fail=0 7.5s
+[20/65] C1_P2_5 OK tracks=501 vias=49 fail=0 0.1s
+[30/65] C1_A1_D4 OK tracks=606 vias=66 fail=0 0.3s
+[31/65] C1_P2_10 FAIL:unreachable tracks=606 vias=66 fail=1 0.2s
+[36/65] $2N2775 FAIL:unreachable tracks=633 vias=69 fail=2 0.2s
+[37/65] $2N2782 FAIL:unreachable tracks=633 vias=69 fail=3 0.3s
+[38/65] $2N2796 FAIL:unreachable tracks=633 vias=69 fail=4 0.3s
+[39/65] $2N2803 FAIL:unreachable tracks=633 vias=69 fail=5 0.2s
+[40/65] $2N2810 FAIL:unreachable tracks=633 vias=69 fail=6 0.2s
+[50/65] $2N2758 OK tracks=685 vias=71 fail=6 0.0s
+[60/65] $2N2765 OK tracks=736 vias=71 fail=6 0.0s
+pass done 60.2s routed=59 failed=6
+plan nets 59 -> tools/routing_batch/applied/B04-2_CONV1/retry/_stage2_plan_probe.json
+FAILED 6: /B04_S07_CONV1/C1_P2_10,$2N2775,$2N2782,$2N2796,$2N2803,$2N2810

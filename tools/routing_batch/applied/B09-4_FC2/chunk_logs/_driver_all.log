@@ -1,0 +1,35 @@
+===== DRIVER chunk 01 2026-11-25T05:58:21 =====
+{"ts": "2026-11-25T05:59:37", "chunk": "01", "nets": 2, "cumulative_nets": 2, "window": "6d4695d1-2d1f-4c3f-98b4-203ed6952924", "result": "PASS", "exit": 0, "apply_ok": true, "reconciled": true, "linesCreated": 136, "viasCreated": 12, "mismatches": 0, "anomaly": null}
+===== CHUNK 01 START 05:58:21 window=6d4695d1-2d1f-4c3f-98b4-203ed6952924 =====
+selfcheck: RESULT: PASS
+dryrun exit=0
+apply exit=0
+apply ok=True reconciled=True dryRun=False passes=1 linesCreated=136 viasCreated=12 mismatches=0 otherNetsIntact=True
+save exit=0
+saved= True
+health: 5 checks OK; windows=74
+===== CHUNK 01 END 05:59:37 =====
+
+===== DRIVER chunk 02 2026-11-25T05:59:37 =====
+{"ts": "2026-11-25T06:01:43", "chunk": "02", "nets": 2, "cumulative_nets": 4, "window": "6d4695d1-2d1f-4c3f-98b4-203ed6952924", "result": "PASS", "exit": 0, "apply_ok": true, "reconciled": true, "linesCreated": 128, "viasCreated": 13, "mismatches": 0, "anomaly": null}
+===== CHUNK 02 START 05:59:37 window=6d4695d1-2d1f-4c3f-98b4-203ed6952924 =====
+selfcheck: RESULT: PASS
+dryrun exit=0
+apply exit=0
+apply ok=True reconciled=True dryRun=False passes=1 linesCreated=128 viasCreated=13 mismatches=0 otherNetsIntact=True
+save exit=0
+saved= True
+health: 5 checks OK; windows=74
+===== CHUNK 02 END 06:01:43 =====
+
+===== DRIVER chunk 03 2026-11-25T06:01:43 =====
+{"ts": "2026-11-25T06:02:04", "chunk": "03", "nets": 2, "cumulative_nets": 4, "window": "6d4695d1-2d1f-4c3f-98b4-203ed6952924", "result": "FAIL", "exit": 11, "apply_ok": false, "reconciled": false, "linesCreated": 0, "viasCreated": 0, "mismatches": 0, "anomaly": "apply gate failed; see chunk_03_apply.log"}
+===== CHUNK 03 START 06:01:43 window=6d4695d1-2d1f-4c3f-98b4-203ed6952924 =====
+selfcheck: RESULT: PASS
+dryrun exit=0
+apply exit=1
+apply ok=False reconciled=False dryRun=False passes=0 linesCreated=0 viasCreated=0 mismatches=0 otherNetsIntact=False
+STOP: apply gate failed (ok/reconciled/exit). No save issued.
+health snapshot written
+
+STOP: chunk 03 failed; no save for this chunk. Driver halted.
