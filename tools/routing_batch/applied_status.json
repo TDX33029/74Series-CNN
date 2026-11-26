@@ -1,0 +1,330 @@
+{
+ "B03-3_MEMORY": {
+  "status": "success_with_teardrop_artifacts",
+  "reason": "plan_fixed修复后4网应用成功，目标网焊盘断线清零；残余为孤立Teardrop对象，按最后一次尝试约定不再处理",
+  "signal_unconn_after": 32,
+  "evidence": "tools/routing_batch/applied/B03-3_MEMORY/_FINAL_RETRY_REPORT.md"
+ },
+ "B04-1_CONV1": {
+  "status": "deepseek_partial_success",
+  "reason": "DeepSeek用export-dsn取得真实板框(登ie bbox虚假外扩5mil是上次失败根因)，内缩30mil重规划，8/9网布通，信号未连接26->2(仅C1_ACC21两焊盘：一为物理无出线通道，一为DRC对旋转ELLIPSE通孔焊盘误判但net-path证明连通)，Clearance=0，固定对象零变动",
+  "signal_unconn_before": 26,
+  "signal_unconn_after": 2,
+  "nets_applied": 8,
+  "clearance": 0,
+  "fixed_objects_intact": true,
+  "saved": true,
+  "evidence": "tools/routing_batch/applied/B04-1_CONV1/_RETRY2_REPORT.md"
+ },
+ "B04-3_CONV1": {
+  "status": "success_after_fix",
+  "reason": "plan_fixed.json 修复共线重叠段后重试成功",
+  "signal_unconn_before": 254,
+  "signal_unconn_after": 101,
+  "evidence": "tools/routing_batch/applied/B04-3_CONV1/_RETRY_REPORT.md"
+ },
+ "B04-2_CONV1": {
+  "status": "deepseek_layout_fix_success",
+  "reason": "DeepSeek按B06-2已验证列坐标平移25片DIP(TH Pad Clearance 151->0，额外修正U7186)，再按真实板框分32批重布183网；信号未连接940->106(40个unreachable网+电源网留用户)，Clearance=0；非DIP固定对象(LED/Q/R/RP/J/板框)零变动，DIP位移属本任务授权",
+  "signal_unconn_before": 940,
+  "signal_unconn_after": 106,
+  "nets_applied": 183,
+  "clearance": 0,
+  "fixed_objects_intact": true,
+  "saved": true,
+  "evidence": "tools/routing_batch/applied/B04-2_CONV1/_RETRY_LAYOUT_REPORT.md"
+ },
+ "B09-5_FC2": {
+  "status": "success",
+  "reason": "20批全部成功(前置核验6层)，180目标网全部归零，信号未连接 452→6（2个计划外网留待用户），Clearance=0无违规，固定对象零变动",
+  "signal_unconn_before": 452,
+  "signal_unconn_after": 6,
+  "nets_applied": 180,
+  "clearance": 0,
+  "fixed_objects_intact": true,
+  "saved": true,
+  "evidence": "tools/routing_batch/applied/B09-5_FC2/_CHUNKS_REPORT.md"
+ },
+ "B09-4_FC2": {
+  "status": "success",
+  "reason": "28批全部成功(前置核验6层)，140目标网全部归零，信号未连接 431→76（33个计划外网留待用户），Clearance=0无违规，固定对象零变动",
+  "signal_unconn_before": 431,
+  "signal_unconn_after": 76,
+  "nets_applied": 140,
+  "clearance": 0,
+  "fixed_objects_intact": true,
+  "saved": true,
+  "evidence": "tools/routing_batch/applied/B09-4_FC2/_CHUNKS_REPORT.md"
+ },
+ "B09-3_FC2": {
+  "status": "deepseek_success",
+  "reason": "[主流程]层叠升级6层后27批138网(571→203,2网留用户)；[DeepSeek追加]定位旧路由器13mil掩膜过保守(实测10.98mil)致假性unreachable，重规划门禁PASS后独占EDA应用49网chunks，46网落地，3网因FC_B_LAT7基线幽灵泪滴0mm碰撞及过孔距板框回退(未删泪滴)；最终203→108点/80→34网，Clearance=0，固定对象零变动，saved=true",
+  "signal_unconn_before": 571,
+  "signal_unconn_after": 108,
+  "nets_applied": 184,
+  "clearance": 0,
+  "fixed_objects_intact": true,
+  "saved": true,
+  "evidence": "tools/routing_batch/applied/B09-3_FC2/B09-3_FC2_ROUTE_REPORT.md"
+ },
+ "B09-2_FC2": {
+  "status": "teardrop_artifacts_cleared_by_user",
+  "reason": "[DeepSeek计划否决回滚]199项Clearance(24真短路)整体回滚，铜哈希与基线一致但误删健康泪滴致U9285_3多1点；[用户修复]清空全部103个孤立Teardrop Connection Error(泪滴假象)，权威DRC total 403->313、信号未连接262->172点/63网、Clearance=0；铜线2769/过孔387与基线逐对象哈希一致，器件/板框/丝印/规则全等。剩余U9285_3为TH Pad disconnected(非泪滴对象),net-path因该网0线0孔且排除泪滴无法证明，交用户确认",
+  "signal_unconn_before": 580,
+  "signal_unconn_after": 172,
+  "nets_applied": 171,
+  "clearance": 0,
+  "fixed_objects_intact": true,
+  "saved": true,
+  "evidence": "tools/routing_batch/applied/B09-2_FC2/_user_fix_verify_drc.json",
+  "previous": {
+   "status": "deepseek_plan_rejected_rolledback",
+   "reason": "DeepSeek离线计划数值上261->35，但应用后权威DRC引入199项Clearance(含24项0mm真短路，涉及45/55网、108冲突对)，无法定向少量回退，整体回滚；copper/components/outline/silk/rules逐对象哈希与基线一致，Clearance=0；遗留1点U9285_3断线系回滚时误删基线健康泪滴(pcb rip-up不删泪滴且dump不含泪滴)，留用户处理",
+   "signal_unconn_after": 262,
+   "nets_applied": 171
+  }
+ },
+ "B09-1_FC2": {
+  "status": "partial_success_violation_nets_left_to_user",
+  "reason": "37批全部应用后232目标网全部归零，但终检122项Clearance全为真实网间间距违规(非板框近似)；按冲突图最小顶点覆盖分两轮回退9网(FC_ACC_MR_N等5网+FC2_REQ_Q4等4网)使Clearance=0；其余223网保持，9网留待用户手动处理",
+  "signal_unconn_before": 617,
+  "signal_unconn_after": 103,
+  "nets_applied": 223,
+  "clearance": 0,
+  "fixed_objects_intact": true,
+  "saved": true,
+  "evidence": "tools/routing_batch/applied/B09-1_FC2/_CLEANUP2_REPORT.md"
+ },
+ "B06-5_CONV2": {
+  "status": "partial_success_outline_nets_left_to_user",
+  "reason": "21批+15拆8子批全部成功(2次force-recover)，185目标网中179网连通；C2_MX1_9等6网因bbox板框近似导致8项Clearance，已仅回退这6网使Clearance=0，留待用户手动处理",
+  "signal_unconn_before": 430,
+  "signal_unconn_after": 57,
+  "nets_applied": 179,
+  "clearance": 0,
+  "fixed_objects_intact": true,
+  "saved": true,
+  "evidence": "tools/routing_batch/applied/B06-5_CONV2/_CLEANUP_REPORT.md"
+ },
+ "B06-4_CONV2": {
+  "status": "partial_success_outline_net_left_to_user",
+  "reason": "21批+15拆6子批全部成功(期间3次断连/超时均force-recover)，131目标网中130网连通；C2_ADD_SEL1因bbox板框近似导致1项Clearance，已仅回退该网使Clearance=0，留待用户手动处理",
+  "signal_unconn_before": 441,
+  "signal_unconn_after": 99,
+  "nets_applied": 130,
+  "clearance": 0,
+  "fixed_objects_intact": true,
+  "saved": true,
+  "evidence": "tools/routing_batch/applied/B06-4_CONV2/_CLEANUP_REPORT.md"
+ },
+ "B06-3_CONV2": {
+  "status": "success_with_teardrop_artifacts",
+  "reason": "plan_fixed 13网应用成功，信号未连接 51→21；12网归零，C2_RQ_HIGH_L2_0残余6项全为Teardrop假象，net-path证明焊盘connected:true，Clearance=0，不重试",
+  "signal_unconn_before": 51,
+  "signal_unconn_after": 21,
+  "nets_applied": 13,
+  "clearance": 0,
+  "fixed_objects_intact": true,
+  "saved": true,
+  "evidence": "tools/routing_batch/applied/B06-3_CONV2/_REPORT.md"
+ },
+ "B08-5_FC1": {
+  "status": "partial_success_violation_nets_left_to_user",
+  "reason": "21批(批次12拆6子批、15拆8子批、15f断连重跑)全部成功，149目标网中146网连通；$2N2392/FC_POINT_LAST/FC1_REQ_START因bbox板框近似及同网过孔重叠导致3项Clearance，已仅回退这3网使Clearance=0，留待用户手动处理",
+  "signal_unconn_before": 463,
+  "signal_unconn_after": 142,
+  "nets_applied": 146,
+  "clearance": 0,
+  "fixed_objects_intact": true,
+  "saved": true,
+  "evidence": "tools/routing_batch/applied/B08-5_FC1/_CLEANUP_REPORT.md"
+ },
+ "B08-4_FC1": {
+  "status": "partial_success_outline_net_left_to_user",
+  "reason": "25批(批次11/18/23各遇18s超时，按授权force-recover+rip-up+拆每网1批重跑)全部成功，176目标网中175网连通；FC_MAC_EN因bbox板框近似导致1项Clearance，已仅回退该网使Clearance=0，留待用户手动处理；最终信号74点中含该网12个孤立Teardrop对象",
+  "signal_unconn_before": 475,
+  "signal_unconn_after": 74,
+  "nets_applied": 175,
+  "clearance": 0,
+  "fixed_objects_intact": true,
+  "saved": true,
+  "evidence": "tools/routing_batch/applied/B08-4_FC1/_CLEANUP_REPORT.md"
+ },
+ "B08-3_FC1": {
+  "status": "deepseek_partial_success_teardrop_skipped_2_nets",
+  "reason": "[主流程]26批138网(570→216,2网AABB板框留用户)；[DeepSeek追加]冻结42网快照门禁PASS后分8批应用，40网落地(932线/120孔)，2网(FC_MEM_STAT_NWE/FC_P1_15)因基线幽灵泪滴0mm/0.089mm冲突仅rip-up触发网跳过、泪滴未删；最终216→156点/80→40网，Clearance=0，固定对象零变动，saved=true",
+  "signal_unconn_before": 570,
+  "signal_unconn_after": 156,
+  "signal_unconn_after_excluding_skipped": 129,
+  "signal_nets_after": 40,
+  "signal_nets_after_excluding_skipped": 38,
+  "nets_applied": 178,
+  "nets_planned": 42,
+  "skipped_nets": [
+   "/B08_S09_FC1/FC_MEM_STAT_NWE",
+   "/B08_S09_FC1/FC_P1_15"
+  ],
+  "clearance": 0,
+  "fixed_objects_intact": true,
+  "saved": true,
+  "window": "5adf5b61-e21f-4f17-824f-174e98216f78",
+  "doc": "02934d45a8fe13ce",
+  "plan": "tools/routing_batch/plans/B08-3_FC1/frozen/deepseek_plan_FROZEN.json",
+  "plan_sha256": "1cb7b1d3f3240c072b74a0361697294b62504d0f60e5e889587b95e431f8f8d2",
+  "evidence": "tools/routing_batch/applied/B08-3_FC1/B08-3_FC1_ROUTE_REPORT.md",
+  "previous": {
+   "status": "partial_success_outline_nets_left_to_user",
+   "reason": "26批(含05拆2子批、20拆6子批)全部成功，140目标网中138网连通；FC_A_LAT5/FC_B1_D5因bbox板框近似导致8项Clearance，已仅回退这2网使Clearance=0，留待用户手动处理；信号残余216点属计划外网及该2网",
+   "signal_unconn_before": 570,
+   "signal_unconn_after": 216,
+   "nets_applied": 138,
+   "clearance": 0,
+   "fixed_objects_intact": true,
+   "saved": true,
+   "evidence": "tools/routing_batch/applied/B08-3_FC1/_CLEANUP_REPORT.md"
+  }
+ },
+ "B08-2_FC1": {
+  "status": "partial_success_outline_nets_left_to_user",
+  "reason": "18批(含05拆5子批、14拆15子批)全部成功，194目标网中192网连通；FC_BM5/FC_BM8因bbox板框近似导致6项Clearance，已仅回退这2网使Clearance=0，留待用户手动处理；信号残余140点属计划外网及该2网",
+  "signal_unconn_before": 580,
+  "signal_unconn_after": 140,
+  "nets_applied": 192,
+  "clearance": 0,
+  "fixed_objects_intact": true,
+  "saved": true,
+  "evidence": "tools/routing_batch/applied/B08-2_FC1/_CLEANUP_REPORT.md"
+ },
+ "B08-1_FC1": {
+  "status": "success",
+  "reason": "16批全部成功(首次chunk02因代理自设300s超时被杀，精确rip-up该4网后重跑成功)，228目标网全部归零，信号未连接 594→84（21个计划外网留待用户），Clearance=0，固定对象零变动；终检DRC断连后新窗口只读完成",
+  "signal_unconn_before": 594,
+  "signal_unconn_after": 84,
+  "nets_applied": 228,
+  "clearance": 0,
+  "fixed_objects_intact": true,
+  "saved": true,
+  "evidence": "tools/routing_batch/applied/B08-1_FC1/_CHUNKS_REPORT.md"
+ },
+ "B07-2_POOL2": {
+  "status": "success",
+  "reason": "plan_fixed 2网应用成功，信号未连接 4→0，Clearance=0，固定对象零变动",
+  "signal_unconn_before": 4,
+  "signal_unconn_after": 0,
+  "nets_applied": 2,
+  "clearance": 0,
+  "fixed_objects_intact": true,
+  "saved": true,
+  "evidence": "tools/routing_batch/applied/B07-2_POOL2/_REPORT.md"
+ },
+ "B07-1_POOL2": {
+  "status": "success",
+  "reason": "16批全部成功，230目标网全部归零，信号未连接 584→36（剩8个计划外网留待用户），Clearance=0，固定对象零变动",
+  "signal_unconn_before": 584,
+  "signal_unconn_after": 36,
+  "nets_applied": 230,
+  "clearance": 0,
+  "fixed_objects_intact": true,
+  "saved": true,
+  "evidence": "tools/routing_batch/applied/B07-1_POOL2/_CHUNKS_REPORT.md"
+ },
+ "B06-7_CONV2": {
+  "status": "success",
+  "reason": "plan_fixed 1网应用成功，信号未连接 2→0，Clearance=0，固定对象零变动",
+  "signal_unconn_before": 2,
+  "signal_unconn_after": 0,
+  "nets_applied": 1,
+  "clearance": 0,
+  "fixed_objects_intact": true,
+  "saved": true,
+  "evidence": "tools/routing_batch/applied/B06-7_CONV2/_REPORT.md"
+ },
+ "B06-6_CONV2": {
+  "status": "success_with_teardrop_artifacts",
+  "reason": "plan_fixed 2网应用成功：$5N8080归零；C2_OY3残余4项全为Teardrop假象，几何复核3焊盘均接触铜箔(0.98–2.10mil)，Clearance=0，不重试",
+  "signal_unconn_before": 8,
+  "signal_unconn_after": 8,
+  "nets_applied": 2,
+  "clearance": 0,
+  "fixed_objects_intact": true,
+  "saved": true,
+  "evidence": "tools/routing_batch/applied/B06-6_CONV2/_REPORT.md"
+ },
+ "B06-2_CONV2": {
+  "status": "partial_success_outline_net_left_to_user",
+  "reason": "整批apply因连接器18s超时失败未保存，回滚基线后17批重试成功：64目标网中63网连通；C2_BM2因bbox板框近似导致4项Clearance，已仅回退该网使Clearance=0，留待用户手动处理；其余189信号点属规划阶段未解出的73网，亦留待用户",
+  "signal_unconn_before": 376,
+  "signal_unconn_after": 202,
+  "nets_applied": 63,
+  "clearance": 0,
+  "fixed_objects_intact": true,
+  "saved": true,
+  "evidence": "tools/routing_batch/applied/B06-2_CONV2/_CLEANUP_REPORT.md"
+ },
+ "B06-1_CONV2": {
+  "status": "success_with_teardrop_artifacts",
+  "reason": "plan_fixed 25网应用成功，信号未连接 66→17；24网归零，C2_A3_3 残余8项全为Teardrop(7)+Via(1)假象，4焊盘经独立几何复核均接触网络铜箔(1.1–3.3mil)，按B03-3同类特例不再重试",
+  "signal_unconn_before": 66,
+  "signal_unconn_after": 17,
+  "nets_applied": 25,
+  "clearance": 0,
+  "fixed_objects_intact": true,
+  "saved": true,
+  "evidence": "tools/routing_batch/applied/B06-1_CONV2/_REPORT.md"
+ },
+ "B05-2_POOL1": {
+  "status": "success",
+  "reason": "plan_fixed.json 1网(POOL1_IN_ADDR8)一次成功，信号未连接 2→0，Clearance=0，固定对象零变动",
+  "signal_unconn_before": 2,
+  "signal_unconn_after": 0,
+  "nets_applied": 1,
+  "clearance": 0,
+  "fixed_objects_intact": true,
+  "saved": true,
+  "evidence": "tools/routing_batch/applied/B05-2_POOL1/_REPORT.md"
+ },
+ "B05-1_POOL1": {
+  "status": "success",
+  "reason": "plan_fixed.json 9 网一次成功，信号未连接 30→6，剩余3信号网为规划标记留待用户处理；电源网未动",
+  "signal_unconn_before": 30,
+  "signal_unconn_after": 6,
+  "nets_applied": 9,
+  "clearance": 0,
+  "fixed_objects_intact": true,
+  "saved": true,
+  "evidence": "tools/routing_batch/applied/B05-1_POOL1/_REPORT.md"
+ },
+ "B10-1_ARGMAX": {
+  "status": "success_with_two_split_retries",
+  "reason": "32/32 manifest chunks complete, 180/180 target nets plan-apply ok+reconciled; chunk16 (27 via-missing/length mismatches) and chunk30 (49 mismatches) failed non-timeout with connector loss, no save, fresh dump confirmed zero copper, split to per-net batches (4+14) all PASS; initial force-recover authorized; signal unconn 602->148 (non-target nets), clearance=0, all fixed objects unchanged, copperLayers=6",
+  "signal_unconn_before": 602,
+  "signal_unconn_after": 148,
+  "nets_applied": 180,
+  "clearance": 0,
+  "fixed_objects_intact": true,
+  "saved": true,
+  "evidence": "tools/routing_batch/applied/B10-1_ARGMAX/_CHUNKS_REPORT.md"
+ },
+ "B10-2_ARGMAX": {
+  "status": "partial_success_violation_nets_left_to_user",
+  "reason": "35批全部成功(17/30拆单网批重跑)，217目标网中214网连通；SCORE19/DATA7同网过孔重叠+SCORE_L2板框近似共7项Clearance，仅回退这3网使Clearance=0，留待用户手动处理；SCORE19有18个孤立Teardrop幽灵对象",
+  "signal_unconn_before": 605,
+  "signal_unconn_after": 105,
+  "nets_applied": 214,
+  "clearance": 0,
+  "fixed_objects_intact": true,
+  "saved": true,
+  "evidence": "tools/routing_batch/applied/B10-2_ARGMAX/_CLEANUP_REPORT.md"
+ },
+ "B12-1_HOSTIO": {
+  "status": "success_with_teardrop_artifacts",
+  "reason": "3网应用成功；基线信号20中18项为Teardrop，终检17项全为Teardrop假象(H_MEM_SEL4清零、LOAD_EN 2、MEM_SEL3 11为泪滴重分布非真实断网)，Clearance=0，固定对象零变动",
+  "signal_unconn_before": 20,
+  "signal_unconn_after": 17,
+  "nets_applied": 3,
+  "clearance": 0,
+  "fixed_objects_intact": true,
+  "saved": true,
+  "evidence": "tools/routing_batch/applied/B12-1_HOSTIO/_REPORT.md"
+ }
+}

@@ -1,0 +1,58 @@
+grid 790x648 (5.0 mil step) pads=726 protected_nets=171 seeded_objects=3156 targets=63
+[2/63] CLK                                      OK       7.7s states=606255 tracks=102 vias=14 fail=0
+[3/63] FC_S12_16                                OK      15.7s states=1182964 tracks=161 vias=18 fail=0
+[4/63] FC_PSUM17                                OK      15.6s states=1182007 tracks=195 vias=24 fail=0
+[5/63] FC_PSUM16                                OK      16.4s states=1250589 tracks=233 vias=27 fail=0
+[6/63] FC_S12_9                                 OK       6.2s states=451039 tracks=257 vias=29 fail=0
+[7/63] FC_S12_10                                FAIL:unreachable    0.4s states=190 tracks=257 vias=29 fail=1
+[8/63] FC_S12_11                                FAIL:unreachable    0.4s states=179 tracks=257 vias=29 fail=2
+[10/63] FC_S12_8                                 OK       7.0s states=533711 tracks=329 vias=34 fail=2
+[11/63] FC_PSUM9                                 OK       5.1s states=403016 tracks=372 vias=40 fail=2
+[13/63] FC_S12_3                                 OK      12.0s states=899446 tracks=446 vias=52 fail=2
+[14/63] FC2_SAT_FLAG                             FAIL:unreachable    0.4s states=37 tracks=446 vias=52 fail=3
+[15/63] FC_PSUM10                                OK      16.0s states=1183846 tracks=510 vias=56 fail=3
+[16/63] FC_PSUM11                                OK      14.1s states=986828 tracks=573 vias=62 fail=3
+[17/63] FC2_ACC19                                OK       6.8s states=450136 tracks=606 vias=66 fail=3
+[20/63] FC_PSUM3                                 OK       9.8s states=747540 tracks=744 vias=85 fail=3
+[21/63] FC_S12_6                                 OK      10.0s states=793950 tracks=804 vias=92 fail=3
+[22/63] FC_B2_7                                  OK       7.3s states=646463 tracks=893 vias=102 fail=3
+[23/63] FC_S34_12                                FAIL:unreachable    1.7s states=114384 tracks=893 vias=102 fail=4
+[25/63] FC_A3_6                                  OK      17.3s states=1450834 tracks=1008 vias=121 fail=4
+[26/63] FC_A2_3                                  FAIL:unreachable    0.5s states=3585 tracks=1008 vias=121 fail=5
+[27/63] FC_S34_15                                FAIL:unreachable    1.6s states=114286 tracks=1008 vias=121 fail=6
+[28/63] FC_PSUM4                                 OK       7.2s states=547557 tracks=1052 vias=125 fail=6
+[30/63] FC_S34_14                                FAIL:unreachable    1.6s states=114384 tracks=1115 vias=135 fail=7
+[31/63] FC_B3_6                                  OK       8.1s states=630551 tracks=1166 vias=141 fail=7
+[32/63] FC_PSUM6                                 OK      11.9s states=883193 tracks=1200 vias=146 fail=7
+[34/63] FC_PSUM5                                 OK      10.9s states=898817 tracks=1312 vias=162 fail=7
+[36/63] FC_A3_0                                  FAIL:unreachable    2.0s states=122350 tracks=1358 vias=167 fail=8
+[40/63] FC_P4_6                                  OK       5.5s states=418155 tracks=1446 vias=178 fail=8
+[50/63] FC_P4_14                                 OK       0.8s states=77564 tracks=1679 vias=205 fail=8
+[52/63] FC_BM7                                   FAIL:unreachable    2.8s states=224262 tracks=1700 vias=207 fail=9
+[53/63] FC_B1_7                                  FAIL:unreachable    1.6s states=110855 tracks=1700 vias=207 fail=10
+[56/63] FC_B1_3                                  FAIL:unreachable    1.5s states=111039 tracks=1735 vias=210 fail=11
+[59/63] $3N10112                                 FAIL:unreachable    0.5s states=263 tracks=1769 vias=213 fail=12
+[60/63] $3N10165                                 FAIL:unreachable    0.5s states=220 tracks=1769 vias=213 fail=13
+[61/63] $3N10200                                 FAIL:unreachable    0.5s states=165 tracks=1769 vias=213 fail=14
+[62/63] $3N10207                                 FAIL:unreachable    0.5s states=192 tracks=1769 vias=213 fail=15
+[63/63] $3N10228                                 FAIL:unreachable    0.5s states=143 tracks=1769 vias=213 fail=16
+pass1 280.5s routed=47 failed=16 states=21565075
+plan nets 47 -> tools/routing_batch/plans/B09-2_FC2/_runs/v2_span.json (tracks=1769 vias=213 length=189764 mil)
+stats {'searches': 103, 'tracks': 1769, 'length': 189764.31847234568, 'vias': 213, 'nets': 47, 'unreachable': 16}
+FAILED 16: /B09_S09_FC2/FC_S12_10,/B09_S09_FC2/FC_S12_11,FC2_SAT_FLAG,/B09_S09_FC2/FC_S34_12,/B09_S09_FC2/FC_A2_3,/B09_S09_FC2/FC_S34_15,/B09_S09_FC2/FC_S34_14,/B09_S09_FC2/FC_A3_0,/B09_S09_FC2/FC_BM7,/B09_S09_FC2/FC_B1_7,/B09_S09_FC2/FC_B1_3,$3N10112,$3N10165,$3N10200,$3N10207,$3N10228
+  /B09_S09_FC2/FC_S12_10                     unreachable
+  /B09_S09_FC2/FC_S12_11                     unreachable
+  FC2_SAT_FLAG                               unreachable
+  /B09_S09_FC2/FC_S34_12                     unreachable
+  /B09_S09_FC2/FC_A2_3                       unreachable
+  /B09_S09_FC2/FC_S34_15                     unreachable
+  /B09_S09_FC2/FC_S34_14                     unreachable
+  /B09_S09_FC2/FC_A3_0                       unreachable
+  /B09_S09_FC2/FC_BM7                        unreachable
+  /B09_S09_FC2/FC_B1_7                       unreachable
+  /B09_S09_FC2/FC_B1_3                       unreachable
+  $3N10112                                   unreachable
+  $3N10165                                   unreachable
+  $3N10200                                   unreachable
+  $3N10207                                   unreachable
+  $3N10228                                   unreachable

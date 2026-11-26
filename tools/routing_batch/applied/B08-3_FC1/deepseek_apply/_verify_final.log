@@ -1,0 +1,40 @@
+== dumps ==
+before sha256 d7c7b3ad7031e3f9ecab994cb05d1bea129b41d150bcc25010fb87627c06cf1f
+final  sha256 05f88e6edc369034537733cdf62921a83b19ad5f0bc014fdbd7fc64c10174667
+final semanticSha256 75444dbcacea1bc35506d249138f8bee8d2a65e0797a860eb0bdce49221b644e identityVerified True staleRisk None
+
+== fixed objects (before -> final) ==
+components  d0cf9974fa8c96b7 MATCH
+outline     785f2eecddfcdf2c MATCH
+silk        d8cfd32b5e80d79e MATCH
+rules       4d48420623a64bc0 MATCH
+copperLayers 6 -> 6
+  prefix J    count 1
+  prefix LED  count 21
+  prefix Q    count 20
+  prefix R    count 41
+  prefix RP   count 1
+component/pad diffs: []
+
+== copper ==
+total lines 2862 -> 3794, vias 379 -> 499
+pours 0->0 fills 0->0 regions 0->0 arcs 0->0
+applied 40 skipped 2 mismatch []
+skipped: ['/B08_S09_FC1/FC_MEM_STAT_NWE', '/B08_S09_FC1/FC_P1_15']
+created on applied nets: lines 932 (plan 932), vias 120 (plan 120)
+non-plan nets changed: []
+power GND   lines 0->0 vias 0->0
+power +5V   lines 0->0 vias 0->0
+power +VLED lines 0->0 vias 0->0
+
+== DRC ==
+before      passed=False total=346 counts={'Connection Error': 346} signal_points=216 signal_nets=80 clearance=0
+final       passed=False total=286 counts={'Connection Error': 286} signal_points=156 signal_nets=40 clearance=0
+final_run2  passed=False total=286 counts={'Connection Error': 286} signal_points=156 signal_nets=40 clearance=0
+final teardrop connection rows: 40 {'/B08_S09_FC1/FC_A_LAT5': 6, '/B08_S09_FC1/FC_B1_D5': 8, '/B08_S09_FC1/FC_MEM_STAT_NWE': 10, '/B08_S09_FC1/FC_P1_15': 16}
+run1 vs run2 identical violation multiset: True
+signal points 216 -> 156 (-60), nets 80 -> 40
+excluding skipped nets: points 129, nets 38
+skipped-net residual: {'/B08_S09_FC1/FC_P1_15': 17, '/B08_S09_FC1/FC_MEM_STAT_NWE': 10}
+kept applied nets with residual: []
+nets that got WORSE (excluding skipped): {}

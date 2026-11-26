@@ -1,0 +1,52 @@
+grid 790x648 (5.0 mil step) pads=726 protected_nets=171 seeded_objects=3156 targets=63
+[1/63] FC2_SAT_FLAG                             FAIL:unreachable    0.4s states=37 tracks=0 vias=0 fail=1
+[4/63] CLK                                      OK       7.5s states=606255 tracks=125 vias=18 fail=1
+[9/63] FC_S12_9                                 OK       8.0s states=598752 tracks=273 vias=33 fail=1
+[10/63] FC_S12_8                                 OK       6.5s states=489978 tracks=311 vias=39 fail=1
+[13/63] FC_S12_4                                 OK       5.3s states=442073 tracks=446 vias=53 fail=1
+[14/63] FC_S12_5                                 OK       5.5s states=475519 tracks=504 vias=57 fail=1
+[16/63] FC_S12_16                                OK      16.0s states=1264514 tracks=607 vias=65 fail=1
+[17/63] FC_S12_11                                OK      18.6s states=1442094 tracks=661 vias=73 fail=1
+[18/63] FC_S12_10                                FAIL:unreachable    0.4s states=190 tracks=661 vias=73 fail=2
+[19/63] FC_PSUM9                                 OK       5.1s states=446355 tracks=713 vias=77 fail=2
+[20/63] FC_PSUM3                                 OK       8.9s states=711205 tracks=750 vias=83 fail=2
+[21/63] FC_PSUM17                                FAIL:unreachable    0.4s states=134 tracks=750 vias=83 fail=3
+[22/63] FC_PSUM16                                FAIL:unreachable    0.5s states=286 tracks=750 vias=83 fail=4
+[23/63] FC_PSUM11                                OK      18.2s states=1337524 tracks=815 vias=89 fail=4
+[24/63] FC_PSUM10                                FAIL:unreachable    0.4s states=231 tracks=815 vias=89 fail=5
+[28/63] FC_B1_7                                  FAIL:unreachable   18.8s states=1405545 tracks=902 vias=101 fail=6
+[30/63] FC_ACC_LD                                OK       2.0s states=164756 tracks=933 vias=106 fail=6
+[31/63] FC_B2_7                                  FAIL:unreachable   17.6s states=1398743 tracks=933 vias=106 fail=7
+[32/63] FC_A2_3                                  FAIL:unreachable    0.5s states=3580 tracks=933 vias=106 fail=8
+[33/63] FC_A3_6                                  OK      13.5s states=1129395 tracks=1005 vias=117 fail=8
+[34/63] FC_B3_7                                  OK       6.3s states=520039 tracks=1044 vias=124 fail=8
+[35/63] FC_B3_6                                  OK       7.3s states=597146 tracks=1123 vias=134 fail=8
+[36/63] FC_B3_5                                  FAIL:unreachable   15.3s states=1202703 tracks=1123 vias=134 fail=9
+[38/63] FC_A3_0                                  FAIL:unreachable    1.7s states=112776 tracks=1184 vias=139 fail=10
+[40/63] FC_PSUM4                                 OK       8.3s states=619630 tracks=1250 vias=146 fail=10
+[41/63] FC_PSUM6                                 OK       9.1s states=709804 tracks=1287 vias=151 fail=10
+[42/63] FC_PSUM5                                 OK       7.0s states=534582 tracks=1325 vias=155 fail=10
+[47/63] FC_P4_6                                  OK       6.1s states=472633 tracks=1429 vias=167 fail=10
+[50/63] FC_B3_D6                                 OK       2.0s states=180586 tracks=1494 vias=173 fail=10
+[60/63] $3N10165                                 FAIL:unreachable    0.5s states=297 tracks=1625 vias=186 fail=11
+[61/63] $3N10200                                 FAIL:unreachable    0.5s states=163 tracks=1625 vias=186 fail=12
+[62/63] $3N10207                                 FAIL:unreachable    0.5s states=192 tracks=1625 vias=186 fail=13
+[63/63] $3N10228                                 FAIL:unreachable    0.5s states=143 tracks=1625 vias=186 fail=14
+pass1 275.0s routed=49 failed=14 states=21484877
+plan nets 49 -> tools/routing_batch/plans/B09-2_FC2/_runs/v2_conn.json (tracks=1625 vias=186 length=174664 mil)
+stats {'searches': 96, 'unreachable': 14, 'tracks': 1625, 'length': 174664.45953115664, 'vias': 186, 'nets': 49}
+FAILED 14: FC2_SAT_FLAG,/B09_S09_FC2/FC_S12_10,/B09_S09_FC2/FC_PSUM17,/B09_S09_FC2/FC_PSUM16,/B09_S09_FC2/FC_PSUM10,/B09_S09_FC2/FC_B1_7,/B09_S09_FC2/FC_B2_7,/B09_S09_FC2/FC_A2_3,/B09_S09_FC2/FC_B3_5,/B09_S09_FC2/FC_A3_0,$3N10165,$3N10200,$3N10207,$3N10228
+  FC2_SAT_FLAG                               unreachable
+  /B09_S09_FC2/FC_S12_10                     unreachable
+  /B09_S09_FC2/FC_PSUM17                     unreachable
+  /B09_S09_FC2/FC_PSUM16                     unreachable
+  /B09_S09_FC2/FC_PSUM10                     unreachable
+  /B09_S09_FC2/FC_B1_7                       unreachable
+  /B09_S09_FC2/FC_B2_7                       unreachable
+  /B09_S09_FC2/FC_A2_3                       unreachable
+  /B09_S09_FC2/FC_B3_5                       unreachable
+  /B09_S09_FC2/FC_A3_0                       unreachable
+  $3N10165                                   unreachable
+  $3N10200                                   unreachable
+  $3N10207                                   unreachable
+  $3N10228                                   unreachable

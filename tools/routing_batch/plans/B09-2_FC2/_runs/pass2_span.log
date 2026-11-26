@@ -1,0 +1,33 @@
+grid 790x648 (5.0 mil step) pads=726 protected_nets=220 seeded_objects=4960 targets=14
+[1/14] FC_PSUM17                                FAIL:unreachable    0.6s states=134 tracks=0 vias=0 fail=1
+[2/14] FC_PSUM16                                FAIL:unreachable    0.6s states=286 tracks=0 vias=0 fail=2
+[3/14] FC_S12_10                                FAIL:unreachable    0.6s states=190 tracks=0 vias=0 fail=3
+[4/14] FC2_SAT_FLAG                             FAIL:unreachable    0.6s states=37 tracks=0 vias=0 fail=4
+[5/14] FC_PSUM10                                FAIL:unreachable    0.6s states=231 tracks=0 vias=0 fail=5
+[6/14] FC_B2_7                                  FAIL:unreachable   14.8s states=1230880 tracks=0 vias=0 fail=6
+[7/14] FC_A2_3                                  FAIL:unreachable    0.6s states=3580 tracks=0 vias=0 fail=7
+[8/14] FC_B3_5                                  FAIL:unreachable   12.6s states=1082924 tracks=0 vias=0 fail=8
+[9/14] FC_A3_0                                  FAIL:unreachable    2.0s states=112776 tracks=7 vias=0 fail=9
+[10/14] FC_B1_7                                  FAIL:unreachable    2.3s states=149003 tracks=7 vias=0 fail=10
+[11/14] $3N10165                                 FAIL:unreachable    0.6s states=297 tracks=7 vias=0 fail=11
+[12/14] $3N10200                                 FAIL:unreachable    0.5s states=163 tracks=7 vias=0 fail=12
+[13/14] $3N10207                                 FAIL:unreachable    0.6s states=192 tracks=7 vias=0 fail=13
+[14/14] $3N10228                                 FAIL:unreachable    0.6s states=143 tracks=7 vias=0 fail=14
+pass1 37.6s routed=0 failed=14 states=2580836
+plan nets 0 -> tools/routing_batch/plans/B09-2_FC2/_runs/pass2_span.json (tracks=7 vias=0 length=501 mil)
+stats {'searches': 15, 'unreachable': 14, 'tracks': 7, 'length': 500.77164466275354}
+FAILED 14: /B09_S09_FC2/FC_PSUM17,/B09_S09_FC2/FC_PSUM16,/B09_S09_FC2/FC_S12_10,FC2_SAT_FLAG,/B09_S09_FC2/FC_PSUM10,/B09_S09_FC2/FC_B2_7,/B09_S09_FC2/FC_A2_3,/B09_S09_FC2/FC_B3_5,/B09_S09_FC2/FC_A3_0,/B09_S09_FC2/FC_B1_7,$3N10165,$3N10200,$3N10207,$3N10228
+  /B09_S09_FC2/FC_PSUM17                     unreachable
+  /B09_S09_FC2/FC_PSUM16                     unreachable
+  /B09_S09_FC2/FC_S12_10                     unreachable
+  FC2_SAT_FLAG                               unreachable
+  /B09_S09_FC2/FC_PSUM10                     unreachable
+  /B09_S09_FC2/FC_B2_7                       unreachable
+  /B09_S09_FC2/FC_A2_3                       unreachable
+  /B09_S09_FC2/FC_B3_5                       unreachable
+  /B09_S09_FC2/FC_A3_0                       unreachable
+  /B09_S09_FC2/FC_B1_7                       unreachable
+  $3N10165                                   unreachable
+  $3N10200                                   unreachable
+  $3N10207                                   unreachable
+  $3N10228                                   unreachable

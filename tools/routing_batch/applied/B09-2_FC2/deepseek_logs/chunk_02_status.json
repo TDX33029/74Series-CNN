@@ -1,0 +1,58 @@
+{
+  "chunk": "02",
+  "board": "B09-2_FC2",
+  "window": "5adf5b61-e21f-4f17-824f-174e98216f78",
+  "doc": "4712cbb3e3f11a83",
+  "at": "2026-11-26T06:16:05.869214",
+  "run": "run_chunks_b09_2_deepseek.py",
+  "plan": "tools/routing_batch/plans/B09-2_FC2/chunks/chunk_02.json",
+  "plan_guard": {
+    "match": true
+  },
+  "selfcheck": {
+    "exit": 0,
+    "pass": true
+  },
+  "dryrun": {
+    "exit": 0,
+    "ok": true,
+    "dryRun": true,
+    "created": [
+      85,
+      8
+    ],
+    "deleted": [
+      0,
+      0
+    ],
+    "otherNetsIntact": true,
+    "nets": [
+      "/B09_S09_FC2/FC_S12_5"
+    ]
+  },
+  "apply": {
+    "exit": null,
+    "ok": null,
+    "reconciled": null,
+    "created": [
+      85,
+      8
+    ],
+    "nets": [
+      "/B09_S09_FC2/FC_S12_5"
+    ]
+  },
+  "save": {
+    "exit": 0,
+    "saved": true
+  },
+  "health": {
+    "ok": true,
+    "windows": [
+      "5adf5b61-e21f-4f17-824f-174e98216f78"
+    ]
+  },
+  "anomaly": "driver process killed by caller-side 600s foreground cap while apply was in flight (after dry-run PASS). Fresh dump _diag_after_kill.json confirmed net FC_S12_5 copper = 85 lines / 8 vias exactly per plan (whole-board totals 2937/405 = chunk01+chunk02). Board then explicitly saved (ok=true, saved=true) and health verified. No partial/extra copper observed.",
+  "result": "PASS_RECOVERED",
+  "at_end": "2026-11-26T06:16:05.869214"
+}

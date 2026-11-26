@@ -1,0 +1,21 @@
+grid 790x648 (5.0 mil step) pads=726 protected_nets=226 seeded_objects=5267 targets=8
+[1/8] $3N10165                                 FAIL:unreachable    0.5s states=213 tracks=0 vias=0 fail=1
+[2/8] FC_A2_3                                  FAIL:unreachable    0.6s states=10275 tracks=0 vias=0 fail=2
+[3/8] FC_B2_7                                  FAIL:unreachable    2.1s states=174645 tracks=19 vias=2 fail=3
+[4/8] FC_PSUM16                                FAIL:unreachable    0.5s states=128 tracks=19 vias=2 fail=4
+[5/8] FC_PSUM17                                FAIL:unreachable    0.5s states=134 tracks=19 vias=2 fail=5
+[6/8] FC_S12_10                                FAIL:unreachable    0.5s states=190 tracks=19 vias=2 fail=6
+[7/8] FC_S34_10                                FAIL:unreachable    0.5s states=184 tracks=19 vias=2 fail=7
+[8/8] FC2_SAT_FLAG                             FAIL:unreachable    0.5s states=37 tracks=19 vias=2 fail=8
+pass1 5.7s routed=0 failed=8 states=185806
+plan nets 0 -> tools/routing_batch/plans/B09-2_FC2/_runs/add7.json (tracks=19 vias=2 length=1270 mil)
+stats {'searches': 9, 'unreachable': 8, 'tracks': 19, 'length': 1270.035713374682, 'vias': 2}
+FAILED 8: $3N10165,/B09_S09_FC2/FC_A2_3,/B09_S09_FC2/FC_B2_7,/B09_S09_FC2/FC_PSUM16,/B09_S09_FC2/FC_PSUM17,/B09_S09_FC2/FC_S12_10,/B09_S09_FC2/FC_S34_10,FC2_SAT_FLAG
+  $3N10165                                   unreachable
+  /B09_S09_FC2/FC_A2_3                       unreachable
+  /B09_S09_FC2/FC_B2_7                       unreachable
+  /B09_S09_FC2/FC_PSUM16                     unreachable
+  /B09_S09_FC2/FC_PSUM17                     unreachable
+  /B09_S09_FC2/FC_S12_10                     unreachable
+  /B09_S09_FC2/FC_S34_10                     unreachable
+  FC2_SAT_FLAG                               unreachable

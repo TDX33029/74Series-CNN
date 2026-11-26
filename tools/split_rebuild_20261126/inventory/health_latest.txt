@@ -1,0 +1,190 @@
+{
+  "status": "found",
+  "host": "127.0.0.1",
+  "ports": "60832-60841",
+  "found": {
+    "port": 60832,
+    "service": "easyeda-agent",
+    "raw": {
+      "pid": 28572,
+      "service": "easyeda-agent",
+      "version": "v1.19.0",
+      "status": "ok",
+      "port": 60832,
+      "windows": [
+        {
+          "windowId": "30699b15-1fcb-420b-b5b9-b0e4346e8962",
+          "connectorVersion": "1.19.0",
+          "easyedaVersion": "4.1.105",
+          "capabilities": [
+            "schematic.v1",
+            "pcb.v1"
+          ],
+          "host": {
+            "kind": "electron",
+            "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) JLCEDAPro/4.1.105.0339a6cd Chrome/146.0.7680.188 Electron/41.2.1-jlc-sa-win-x64.6 Safari/537.36"
+          },
+          "context": {
+            "documentUuid": "af41eacfd0e7736e",
+            "documentType": "pcb",
+            "tabId": "af41eacfd0e7736e@86c1d8c59be2462ebb49fab075a5c297",
+            "pageVisibility": "visible"
+          },
+          "connectedAt": "2026-11-26T13:50:20.5726585Z",
+          "lastSeen": "2026-11-26T14:27:57.5203344Z",
+          "connectorVersionOk": true
+        },
+        {
+          "windowId": "be995033-1ad8-46b2-a3d1-22fec7ecc22b",
+          "connectorVersion": "1.19.0",
+          "easyedaVersion": "4.1.105",
+          "capabilities": [
+            "schematic.v1",
+            "pcb.v1"
+          ],
+          "host": {
+            "kind": "electron",
+            "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) JLCEDAPro/4.1.105.0339a6cd Chrome/146.0.7680.188 Electron/41.2.1-jlc-sa-win-x64.6 Safari/537.36"
+          },
+          "context": {
+            "documentUuid": "af41eacfd0e7736e",
+            "documentType": "pcb",
+            "tabId": "af41eacfd0e7736e@86c1d8c59be2462ebb49fab075a5c297",
+            "pageVisibility": "visible"
+          },
+          "connectedAt": "2026-11-26T13:50:23.7609787Z",
+          "lastSeen": "2026-11-26T14:27:59.4331479Z",
+          "connectorVersionOk": true
+        },
+        {
+          "windowId": "e65426d8-1917-41b9-9abe-578ccb417cb5",
+          "connectorVersion": "1.19.0",
+          "easyedaVersion": "4.1.105",
+          "capabilities": [
+            "schematic.v1",
+            "pcb.v1"
+          ],
+          "host": {
+            "kind": "browser",
+            "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) JLCEDAPro/4.1.105.0339a6cd Chrome/146.0.7680.188 -jlc-sa-win-x64.6 Safari/537.36"
+          },
+          "context": {
+            "projectUuid": "1c6b50b208534df7bb3c760dbdc351bb",
+            "projectName": "BM1746N1",
+            "documentUuid": "c8cb4739071f6070",
+            "documentType": "schematic",
+            "tabId": "c8cb4739071f6070@1c6b50b208534df7bb3c760dbdc351bb",
+            "pageVisibility": "visible"
+          },
+          "connectedAt": "2026-11-26T13:51:04.5354286Z",
+          "lastSeen": "2026-11-26T14:27:58.3803185Z",
+          "connectorVersionOk": true
+        }
+      ]
+    }
+  },
+  "versionGate": {
+    "cli": "v1.19.0",
+    "daemon": "v1.19.0",
+    "connectors": [
+      "1.19.0"
+    ],
+    "verdict": "ok",
+    "findings": [
+      {
+        "component": "daemon",
+        "version": "v1.19.0",
+        "severity": "ok",
+        "reason": "与 CLI 同版 v1.19.0"
+      },
+      {
+        "component": "connector",
+        "version": "1.19.0",
+        "severity": "ok",
+        "reason": "与 CLI 同版 v1.19.0"
+      }
+    ]
+  },
+  "hostCompatibility": {
+    "baseline": "4.0.0",
+    "recommended": "4.1.60",
+    "verdict": "ok",
+    "findings": [
+      {
+        "windowId": "30699b15-1fcb-420b-b5b9-b0e4346e8962",
+        "version": "4.1.105",
+        "severity": "ok",
+        "reason": "EasyEDA Pro 4.1.105 满足 V4 主线基线"
+      },
+      {
+        "windowId": "be995033-1ad8-46b2-a3d1-22fec7ecc22b",
+        "version": "4.1.105",
+        "severity": "ok",
+        "reason": "EasyEDA Pro 4.1.105 满足 V4 主线基线"
+      },
+      {
+        "windowId": "e65426d8-1917-41b9-9abe-578ccb417cb5",
+        "version": "4.1.105",
+        "severity": "ok",
+        "reason": "EasyEDA Pro 4.1.105 满足 V4 主线基线"
+      }
+    ]
+  },
+  "checks": [
+    {
+      "name": "daemon",
+      "status": "ok",
+      "detail": "v1.19.0 运行在端口 60832"
+    },
+    {
+      "name": "connector",
+      "status": "warn",
+      "detail": "3 个窗口已连接（连接器 v1.19.0, v1.19.0, v1.19.0）",
+      "fix": "多个窗口同时连接：命令加 `--project \u003c工程名\u003e` 指定目标，或关掉多余的 EasyEDA 标签页"
+    },
+    {
+      "name": "versions",
+      "status": "ok",
+      "detail": "版本一致性:CLI / daemon 同版,connector major.minor 兼容 v1.19.0"
+    },
+    {
+      "name": "easyeda",
+      "status": "ok",
+      "detail": "EasyEDA 宿主:V4 主线（推荐基线 4.1.60）"
+    },
+    {
+      "name": "project",
+      "status": "warn",
+      "detail": "窗口 30699b15-1fcb-420b-b5b9-b0e4346e8962 没有打开工程",
+      "fix": "在 EasyEDA 里打开要操作的工程"
+    },
+    {
+      "name": "project",
+      "status": "warn",
+      "detail": "窗口 be995033-1ad8-46b2-a3d1-22fec7ecc22b 没有打开工程",
+      "fix": "在 EasyEDA 里打开要操作的工程"
+    },
+    {
+      "name": "project",
+      "status": "ok",
+      "detail": "BM1746N1（当前 schematic）"
+    }
+  ],
+  "checked": [
+    {
+      "port": 60832,
+      "status": "ok"
+    }
+  ]
+}
+✓ daemon    v1.19.0 运行在端口 60832
+⚠ connector 3 个窗口已连接（连接器 v1.19.0, v1.19.0, v1.19.0）
+            → 多个窗口同时连接：命令加 `--project <工程名>` 指定目标，或关掉多余的 EasyEDA 标签页
+✓ versions  版本一致性:CLI / daemon 同版,connector major.minor 兼容 v1.19.0
+✓ easyeda   EasyEDA 宿主:V4 主线（推荐基线 4.1.60）
+⚠ project   窗口 30699b15-1fcb-420b-b5b9-b0e4346e8962 没有打开工程
+            → 在 EasyEDA 里打开要操作的工程
+⚠ project   窗口 be995033-1ad8-46b2-a3d1-22fec7ecc22b 没有打开工程
+            → 在 EasyEDA 里打开要操作的工程
+✓ project   BM1746N1（当前 schematic）
+就绪：可以开始操作 EasyEDA。

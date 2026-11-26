@@ -1,0 +1,128 @@
+targets 78 budget 3000s
+model grid 790x648 N=511920 layers=6 pads=702 nets=221 seed=3241
+
+=== pass 1: sequential ===
+[ 1/78] $2N2425                              FAIL unreachable  st= 1500226  10.6s
+[ 2/78] $2N2474                              OK   ok           st=   27286   0.3s
+[ 3/78] $2N2404                              OK   ok           st=   14217   0.2s
+[ 4/78] $2N2439                              OK   ok           st=   15864   0.2s
+[ 5/78] $2N2453                              OK   ok           st=   12487   0.2s
+[ 6/78] $2N2390                              OK   ok           st=   12546   0.1s
+[ 7/78] $4N185                               OK   ok           st=   15785   0.2s
+[ 8/78] $2N2432                              OK   ok           st=   19312   0.2s
+[ 9/78] FC1_REQ_QSTB                         OK   ok           st= 1089037   8.5s
+[10/78] FC_MEM_STAT_NWE                      OK   ok           st= 1066590   8.3s
+[11/78] FC_S12_15                            OK   ok           st=  257554   1.8s
+[12/78] FC_S12_4                             OK   ok           st=  108063   0.9s
+[13/78] FC_PSUM_C0                           FAIL unreachable  st= 1805447  13.4s
+[14/78] FC_S34_0                             OK   ok           st=  208152   1.5s
+[15/78] FC_S12_6                             OK   ok           st=  170434   1.5s
+[16/78] FC_S12_11                            OK   ok           st=  168715   1.5s
+[17/78] FC_S12_8                             OK   ok           st=  221121   1.8s
+[18/78] FC_PSUM0                             OK   ok           st=  700293   4.7s
+[19/78] FC_S12_C1                            OK   ok           st=   15579   0.2s
+[20/78] FC_S12_12                            OK   ok           st=  909910   6.5s
+[21/78] FC_S34_1                             OK   ok           st=  591867   4.3s
+[22/78] FC_PSUM3                             FAIL unreachable  st= 1998915  14.1s
+[23/78] FC_S12_2                             OK   ok           st=   83854   0.6s
+[24/78] FC_S12_16                            OK   ok           st=  450996   3.7s
+[25/78] FC_A0_D7                             OK   ok           st=  190116   1.5s
+[26/78] FC_A1_D4                             OK   ok           st=  949703   6.6s
+[27/78] FC_S12_10                            OK   ok           st=  283956   2.0s
+[28/78] FC_B_LOAD                            OK   ok           st= 1080640   7.3s
+[29/78] FC_B0_D2                             OK   ok           st=  780464   5.4s
+[30/78] FC_B0_D0                             OK   ok           st=  979760   6.8s
+[31/78] FC_B0_D1                             OK   ok           st=  709104   4.7s
+[32/78] FC_B1_D3                             FAIL unreachable  st= 1445520   9.7s
+[33/78] FC_B_LAT7                            FAIL unreachable  st= 1445156   9.6s
+[34/78] FC_B_LAT3                            FAIL unreachable  st= 1448940  10.9s
+[35/78] FC_B_LAT6                            FAIL unreachable  st= 1445677   9.5s
+[36/78] FC_S12_13                            FAIL unreachable  st= 1445135   9.5s
+[37/78] FC_B_LAT4                            FAIL unreachable  st= 1445240   9.8s
+[38/78] FC_B_LAT5                            FAIL unreachable  st= 1445268   9.3s
+[39/78] FC_P1_14                             OK   ok           st=   43957   0.3s
+[40/78] FC_P2_14                             OK   ok           st=   92861   0.6s
+[41/78] FC_P1_13                             FAIL unreachable  st= 1441103   8.3s
+[42/78] FC_P1_12                             FAIL unreachable  st= 1441733   8.0s
+[43/78] FC_P1_11                             OK   ok           st=  112291   0.6s
+[44/78] FC_P2_13                             FAIL unreachable  st= 1440735   7.7s
+[45/78] FC_P2_12                             FAIL unreachable  st= 1441878   7.7s
+[46/78] FC_S12_5                             OK   ok           st=  380292   2.1s
+[47/78] FC_P2_8                              OK   ok           st=  204528   1.0s
+[48/78] FC_P1_3                              FAIL unreachable  st= 1381709   6.9s
+[49/78] FC_P2_9                              OK   ok           st=  209351   1.0s
+[50/78] FC_P2_11                             OK   ok           st=  190314   1.0s
+[51/78] FC_P1_7                              OK   ok           st=   33655   0.2s
+[52/78] FC_P1_5                              OK   ok           st=   52884   0.3s
+[53/78] FC_P2_10                             OK   ok           st=  239867   1.2s
+[54/78] FC_P2_3                              FAIL unreachable  st= 1365230   7.1s
+[55/78] FC_P1_4                              FAIL unreachable  st= 1367198   6.4s
+[56/78] FC_P2_0                              FAIL unreachable  st= 1364519   6.6s
+[57/78] FC_P2_1                              FAIL unreachable  st= 1364528   6.6s
+[58/78] FC_P2_2                              FAIL unreachable  st= 1364945   6.5s
+[59/78] FC_P2_5                              OK   ok           st=  119961   0.7s
+[60/78] FC_S12_9                             OK   ok           st=  400084   2.0s
+[61/78] FC_P1_6                              OK   ok           st=   13969   0.1s
+[62/78] FC_P2_6                              OK   ok           st=  159284   0.8s
+[63/78] FC_PSUM1                             FAIL unreachable  st= 2300104  11.3s
+[64/78] DATA0                                FAIL unreachable  st= 1954823   9.9s
+[65/78] DATA6                                FAIL unreachable  st=  826599   4.4s
+[66/78] FC_P2_15                             FAIL unreachable  st= 2227892  10.8s
+[67/78] DATA2                                FAIL unreachable  st= 1942456   9.8s
+[68/78] DATA3                                FAIL unreachable  st= 1939854   9.7s
+[69/78] DATA5                                FAIL unreachable  st= 1964580  10.3s
+[70/78] DATA1                                FAIL unreachable  st= 1951822  10.1s
+[71/78] FC_P1_15                             OK   ok           st=  569465   3.0s
+[72/78] FC_B1_6                              FAIL unreachable  st= 2994367  15.6s
+[73/78] FC_B1_4                              FAIL unreachable  st= 2652374  16.2s
+[74/78] CLK                                  FAIL unreachable  st=  973840   6.3s
+[75/78] FC_B1_7                              FAIL unreachable  st= 3216749  19.2s
+[76/78] FC_B0_3                              FAIL unreachable  st=  389789   2.4s
+[77/78] FC_B0_1                              FAIL unreachable  st=  690382   4.1s
+[78/78] FC_SHIFT_EN                          FAIL unreachable  st= 2301808  13.9s
+   [best] 43 nets, cost 132500
+
+=== rip-up k<=3 round 0: 35 failed ===
+     re-route FC_B_LOAD                        OK   ok           6.0s
+     re-route $4N185                           OK   ok           0.1s
+     re-route FC_S12_15                        FAIL unreachable   5.0s
+  FC_B1_D3                             OK after ripping 3 (restored 2/3)   5.7s
+     re-route FC_S12_8                         OK   ok           0.4s
+     re-route FC_S12_6                         OK   ok           1.0s
+     re-route FC1_REQ_QSTB                     FAIL unreachable   8.1s
+  FC_B_LAT5                            OK after ripping 3 (restored 2/3)   3.6s
+     re-route FC_S34_1                         OK   ok           2.8s
+     re-route FC_B_LAT5                        FAIL unreachable   8.1s
+     re-route FC_S12_6                         OK   ok           1.2s
+  FC_B_LAT6                            OK after ripping 3 (restored 2/3)   3.2s
+     re-route FC_S34_0                         FAIL unreachable   4.5s
+     re-route FC_S12_8                         OK   ok           0.3s
+     re-route FC_S12_C1                        OK   ok           0.1s
+  FC_B_LAT7                            OK after ripping 3 (restored 2/3)   4.5s
+     re-route FC_B_LAT6                        FAIL unreachable   7.8s
+     re-route FC_P1_11                         OK   ok           0.5s
+     re-route FC_P2_10                         OK   ok           1.4s
+  FC_P1_12                             OK after ripping 3 (restored 2/3)   5.7s
+     re-route FC_B_LOAD                        FAIL unreachable   8.6s
+     re-route FC_P2_8                          OK   ok           1.4s
+     re-route FC_P1_15                         OK   ok           3.2s
+  FC_P2_0                              OK after ripping 3 (restored 2/3)   2.3s
+     re-route FC_P1_11                         OK   ok           1.1s
+     re-route FC_B0_D0                         OK   ok           5.9s
+     re-route FC_A1_D4                         FAIL unreachable   7.4s
+  FC_P2_12                             OK after ripping 3 (restored 2/3)   5.2s
+     re-route FC_P1_11                         OK   ok           1.0s
+     re-route FC_B0_D0                         FAIL unreachable   6.7s
+     re-route FC_P2_10                         OK   ok           1.1s
+  FC_P2_13                             OK after ripping 3 (restored 2/3)   5.2s
+     re-route $2N2453                          OK   ok           0.1s
+     re-route FC_S12_16                        FAIL unreachable   7.2s
+     re-route $2N2404                          OK   ok           0.1s
+  FC_PSUM1                             OK after ripping 3 (restored 2/3)   4.5s
+     re-route FC_B0_D1                         FAIL unreachable   3.9s
+     re-route $2N2439                          OK   ok           0.1s
+     re-route $2N2453                          OK   ok           0.1s
+  DATA1                                OK after ripping 3 (restored 2/3)   5.0s
+   no improvement this round
+
+=== combo rip-up: 35 failed ===

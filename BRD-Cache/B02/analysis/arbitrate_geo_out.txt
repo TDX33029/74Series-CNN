@@ -1,0 +1,169 @@
+  Inner1: flashes by section: {'pad': 308, 'via': 94}
+  Inner1: G36 regions by section: {'copper': 3, 'tear': 38}
+  Inner1: tracks by section: {'copper': 215906, 'tear': 690, 'track': 89}
+  Inner3: flashes by section: {'pad': 308, 'via': 94}
+  Inner3: G36 regions by section: {'copper': 2, 'tear': 38}
+  Inner3: tracks by section: {'copper': 212633, 'tear': 960, 'track': 81}
+  Inner2: flashes by section: {'pad': 308, 'via': 94}
+  Inner2: G36 regions by section: {'copper': 1, 'tear': 64}
+  Inner2: tracks by section: {'copper': 219325, 'tear': 1202, 'track': 129}
+  Inner4: flashes by section: {'pad': 308, 'via': 94}
+  Inner4: G36 regions by section: {'copper': 1, 'tear': 60}
+  Inner4: tracks by section: {'copper': 192504, 'tear': 1280, 'track': 145}
+  Bottom: flashes by section: {'pad': 464, 'via': 94}
+  Bottom: G36 regions by section: {'copper': 25, 'tear': 236}
+  Bottom: tracks by section: {'copper': 228481, 'tear': 12612, 'track': 299}
+
+==============================================================================
+P1: U2002_20 (+5V) pad center (38.608, -24.130) on Inner1 / Inner3
+==============================================================================
+
+--- Inner1 ---
+ copper-section G36 polygons: n=3; largest areas: 6133.4, 34.9, 12.8
+  G36#0: area= 6133.418mm2 bbox=(0.358, -81.642, 99.642, -0.358) verts=11487 dist(center,poly)=1.253702 contains_center=False
+  G36#1: area=   34.853mm2 bbox=(0.358, -66.975, 7.073, -48.13) verts=204 dist(center,poly)=39.628548 contains_center=False
+  G36#2: area=   12.753mm2 bbox=(5.641, -45.729, 46.228, -2.528) verts=17 dist(center,poly)=9.116054 contains_center=False
+  UNION of all copper-section polygons: dist(center)=1.253702, contains=False
+  connectivity G36#1 vs G36#0(main): dist=0.970280, intersects=False, area#1=34.853mm2
+  connectivity G36#2 vs G36#0(main): dist=0.000000, intersects=True, area#2=12.753mm2
+  copper-section D01 tracks touching both main polygon and a secondary island: 768
+ non-copper-section G36 polygons: n=38; sections={'tear': 38}
+   near: sec=tear area=2.042 bbox=(38.321, -26.285, 82.769, -23.37) dist=2.056895 contains=False
+   near: sec=tear area=0.923 bbox=(37.652, -26.209, 38.664, -1.214) dist=0.325920 contains=False
+ D03 flashes within 0.01mm of center: 1
+   at (38.608000,-24.130000) D13=('C', 1.8, 1.8) section=pad line=14675 geom_area=2.5444mm2
+     flash¡Écopper_union area=0.000000mm2; distance(flash,copper_union)=0.353702; intersects=False
+     flash¡ÉG36#0 area=0.000000mm2; dist=0.353702
+ D01 segments ending/starting within 1.5mm of center: 658
+   line=13731 D11=('C', 0.254, 0.254) w=0.2540mm section=copper (38.608000,-24.130000)->(38.608000,-25.286540) dist(center,seg)=0.000000
+   line=13733 D11=('C', 0.254, 0.254) w=0.2540mm section=copper (38.608000,-24.130000)->(38.608000,-22.973460) dist(center,seg)=0.000000
+   line=13735 D11=('C', 0.254, 0.254) w=0.2540mm section=copper (38.608000,-24.130000)->(39.764540,-24.130000) dist(center,seg)=0.000000
+   line=15126 D11=('C', 0.254, 0.254) w=0.2540mm section=track (37.399120,-25.160670)->(37.399120,-2.478780) dist(center,seg)=1.208880
+   line=11524 D10=('C', 0.2032, 0.2032) w=0.2032mm section=copper (39.709520,-23.522090)->(39.592410,-23.346520) dist(center,seg)=1.253702
+   line=11514 D10=('C', 0.2032, 0.2032) w=0.2032mm section=copper (39.092920,-25.290930)->(39.280150,-25.193540) dist(center,seg)=1.253702
+   line=11513 D10=('C', 0.2032, 0.2032) w=0.2032mm section=copper (38.892050,-25.355650)->(39.092920,-25.290930) dist(center,seg)=1.253702
+   line=11512 D10=('C', 0.2032, 0.2032) w=0.2032mm section=copper (38.683180,-25.385890)->(38.892050,-25.355650) dist(center,seg)=1.253703
+ thermal spokes (copper section, starting at pad center): 3
+    line=13731 D11 w=0.2540mm end=(38.608000,-25.286540) len=1.156540mm dist(spoke-end,main copper)=0.097504 spoke-buffer¡Écopper=0.003280mm2 intersects=True
+    line=13733 D11 w=0.2540mm end=(38.608000,-22.973460) len=1.156540mm dist(spoke-end,main copper)=0.097530 spoke-buffer¡Écopper=0.003277mm2 intersects=True
+    line=13735 D11 w=0.2540mm end=(39.764540,-24.130000) len=1.156540mm dist(spoke-end,main copper)=0.101198 spoke-buffer¡Écopper=0.003179mm2 intersects=True
+  (PTH pad flash = D13, diameter 1.8mm; via-in-pad through all layers)
+
+--- Inner3 ---
+ copper-section G36 polygons: n=2; largest areas: 6042.4, 57.8
+  G36#0: area= 6042.391mm2 bbox=(0.358, -81.642, 99.642, -0.358) verts=11367 dist(center,poly)=1.876203 contains_center=False
+  G36#1: area=   57.783mm2 bbox=(33.167, -27.694, 41.873, -2.528) verts=132 dist(center,poly)=1.253460 contains_center=False
+  UNION of all copper-section polygons: dist(center)=1.253460, contains=False
+  connectivity G36#1 vs G36#0(main): dist=0.000000, intersects=True, area#1=57.783mm2
+  copper-section D01 tracks touching both main polygon and a secondary island: 605
+ non-copper-section G36 polygons: n=38; sections={'tear': 38}
+   near: sec=tear area=0.340 bbox=(31.228, -37.388, 81.296, -23.353) dist=1.242678 contains=False
+   near: sec=tear area=1.715 bbox=(32.961, -63.696, 80.901, -20.634) dist=1.172799 contains=False
+ D03 flashes within 0.01mm of center: 1
+   at (38.608000,-24.130000) D13=('C', 1.8, 1.8) section=pad line=14412 geom_area=2.5444mm2
+     flash¡Écopper_union area=0.000000mm2; distance(flash,copper_union)=0.353463; intersects=False
+     flash¡ÉG36#1 area=0.000000mm2; dist=0.353463
+ D01 segments ending/starting within 1.5mm of center: 810
+   line=13527 D11=('C', 0.254, 0.254) w=0.2540mm section=copper (38.608000,-24.130000)->(38.608000,-22.973460) dist(center,seg)=0.000000
+   line=13529 D11=('C', 0.254, 0.254) w=0.2540mm section=copper (38.608000,-24.130000)->(37.451460,-24.130000) dist(center,seg)=0.000000
+   line=13531 D11=('C', 0.254, 0.254) w=0.2540mm section=copper (38.608000,-24.130000)->(39.764540,-24.130000) dist(center,seg)=0.000000
+   line=11713 D10=('C', 0.2032, 0.2032) w=0.2032mm section=copper (37.460500,-24.645890)->(37.566030,-24.835120) dist(center,seg)=1.253460
+   line=11714 D10=('C', 0.2032, 0.2032) w=0.2032mm section=copper (37.566030,-24.835120)->(37.702460,-25.003440) dist(center,seg)=1.253460
+   line=11700 D10=('C', 0.2032, 0.2032) w=0.2032mm section=copper (38.917110,-22.910430)->(38.703290,-22.875480) dist(center,seg)=1.253461
+   line=11712 D10=('C', 0.2032, 0.2032) w=0.2032mm section=copper (37.389000,-24.441360)->(37.460500,-24.645890) dist(center,seg)=1.253462
+   line=11699 D10=('C', 0.2032, 0.2032) w=0.2032mm section=copper (39.121780,-22.981550)->(38.917110,-22.910430) dist(center,seg)=1.253462
+ thermal spokes (copper section, starting at pad center): 3
+    line=13527 D11 w=0.2540mm end=(38.608000,-22.973460) len=1.156540mm dist(spoke-end,main copper)=0.096985 spoke-buffer¡Écopper=0.003341mm2 intersects=True
+    line=13529 D11 w=0.2540mm end=(37.451460,-24.130000) len=1.156540mm dist(spoke-end,main copper)=0.096969 spoke-buffer¡Écopper=0.003366mm2 intersects=True
+    line=13531 D11 w=0.2540mm end=(39.764540,-24.130000) len=1.156540mm dist(spoke-end,main copper)=0.097426 spoke-buffer¡Écopper=0.003297mm2 intersects=True
+  (PTH pad flash = D13, diameter 1.8mm; via-in-pad through all layers)
+
+==============================================================================
+R2029_1: Bottom SMD pad center (84.098, -21.51)
+==============================================================================
+ D03 flashes within 0.02mm: 1
+   at (84.098380,-21.509990) D28=('R', 0.56566, 0.54) section=pad line=19361 area=0.3055mm2
+ total via-section flashes on Bottom: 94; apertures={29: 49, 30: 45} ([(29, ('C', 0.61011, 0.61011)), (30, ('C', 0.61, 0.61))])
+ D01 track-section segments incident on pad center: 1
+ track chain from pad (BFS, 2 segments):
+   line=19986 D11 aperture=('C', 0.254, 0.254) width=0.2540mm (84.098000,-21.510000)->(83.971380,-21.636990) len=0.179330mm
+   line=19987 D11 aperture=('C', 0.254, 0.254) width=0.2540mm (83.971380,-21.636990)->(83.971380,-22.920710) len=1.283720mm
+ total track length pad->end = 1.463050mm
+ TERMINAL VIA (83.971380,-22.920710) D30=('C', 0.61, 0.61) section=19547; dist(pad center,via center)=1.416381mm; dist(pad geom,via geom)=0.835720; pad¡Évia=0.000000mm2
+ nearest 5 real vias to pad center:
+   (83.971380,-22.920710) D30=('C', 0.61, 0.61) d=1.416381mm
+   (82.641740,-22.954680) D29=('C', 0.61011, 0.61011) d=2.051291mm
+   (83.927240,-19.348140) D30=('C', 0.61, 0.61) d=2.168593mm
+   (84.098380,-24.003000) D30=('C', 0.61, 0.61) d=2.493000mm
+   (82.881260,-19.000420) D29=('C', 0.61011, 0.61011) d=2.788987mm
+
+--- Inner2/Inner4 coverage at R2029_1 (84.098,-21.51) ---
+ Inner2: copper G36 n=1, union dist(center)=0.593660, contains=False
+    G36#0: area=5938.1 dist=0.593660 contains=False
+    D03 flashes within 0.02mm: []
+    nearest via flash (83.971380,-22.920710) D27 d=1.416381
+    nearest via flash (82.641740,-22.954680) D26 d=2.051291
+    nearest via flash (83.927240,-19.348140) D27 d=2.168593
+ Inner4: copper G36 n=1, union dist(center)=0.000000, contains=True
+    G36#0: area=4656.9 dist=0.000000 contains=True
+    D03 flashes within 0.02mm: []
+    nearest via flash (83.971380,-22.920710) D27 d=1.416381
+    nearest via flash (82.641740,-22.954680) D26 d=2.051291
+    nearest via flash (83.927240,-19.348140) D27 d=2.168593
+
+--- Via-to-plane check for R2029_1 terminal via (83.971380,-22.920710) ---
+ Inner2 (aperture D30=None):
+   dist(via center, main G36 copper)=0.000000, contains(via center)=True
+   dist(via flash, main G36 copper)=0.000000, via flash ¡É main copper area=0.031390mm2
+   D01 track-section spokes at via center: 0
+   copper coverage in 0.305-1.2mm ring around via = 0.474
+ Inner4 (aperture D30=None):
+   dist(via center, main G36 copper)=0.000000, contains(via center)=True
+   dist(via flash, main G36 copper)=0.000000, via flash ¡É main copper area=0.031413mm2
+   D01 track-section spokes at via center: 0
+   copper coverage in 0.305-1.2mm ring around via = 0.639
+
+==============================================================================
+R2031_1: Bottom SMD pad center (84.098, -18.411)
+==============================================================================
+ D03 flashes within 0.02mm: 1
+   at (84.098380,-18.411190) D28=('R', 0.56566, 0.54) section=pad line=19365 area=0.3055mm2
+ total via-section flashes on Bottom: 94; apertures={29: 49, 30: 45} ([(29, ('C', 0.61011, 0.61011)), (30, ('C', 0.61, 0.61))])
+ D01 track-section segments incident on pad center: 1
+ track chain from pad (BFS, 2 segments):
+   line=19989 D11 aperture=('C', 0.254, 0.254) width=0.2540mm (84.098000,-18.411000)->(83.927240,-18.582330) len=0.241894mm
+   line=19990 D11 aperture=('C', 0.254, 0.254) width=0.2540mm (83.927240,-18.582330)->(83.927240,-19.348140) len=0.765810mm
+ total track length pad->end = 1.007704mm
+ TERMINAL VIA (83.927240,-19.348140) D30=('C', 0.61, 0.61) section=19548; dist(pad center,via center)=0.952570mm; dist(pad geom,via geom)=0.361950; pad¡Évia=0.000000mm2
+ nearest 5 real vias to pad center:
+   (83.927240,-19.348140) D30=('C', 0.61, 0.61) d=0.952570mm
+   (82.881260,-19.000420) D29=('C', 0.61011, 0.61011) d=1.351988mm
+   (84.098380,-14.732000) D30=('C', 0.61, 0.61) d=3.679000mm
+   (82.881260,-14.732720) D29=('C', 0.61011, 0.61011) d=3.874300mm
+   (87.878190,-20.509940) D29=('C', 0.61011, 0.61011) d=4.323816mm
+
+--- Inner2/Inner4 coverage at R2031_1 (84.098,-18.411) ---
+ Inner2: copper G36 n=1, union dist(center)=0.000000, contains=True
+    G36#0: area=5938.1 dist=0.000000 contains=True
+    D03 flashes within 0.02mm: []
+    nearest via flash (83.927240,-19.348140) D27 d=0.952570
+    nearest via flash (82.881260,-19.000420) D26 d=1.351988
+    nearest via flash (84.098380,-14.732000) D27 d=3.679000
+ Inner4: copper G36 n=1, union dist(center)=0.285736, contains=False
+    G36#0: area=4656.9 dist=0.285736 contains=False
+    D03 flashes within 0.02mm: []
+    nearest via flash (83.927240,-19.348140) D27 d=0.952570
+    nearest via flash (82.881260,-19.000420) D26 d=1.351988
+    nearest via flash (84.098380,-14.732000) D27 d=3.679000
+
+--- Via-to-plane check for R2031_1 terminal via (83.927240,-19.348140) ---
+ Inner2 (aperture D30=None):
+   dist(via center, main G36 copper)=0.000000, contains(via center)=True
+   dist(via flash, main G36 copper)=0.000000, via flash ¡É main copper area=0.031413mm2
+   D01 track-section spokes at via center: 0
+   copper coverage in 0.305-1.2mm ring around via = 0.828
+ Inner4 (aperture D30=None):
+   dist(via center, main G36 copper)=0.000000, contains(via center)=True
+   dist(via flash, main G36 copper)=0.000000, via flash ¡É main copper area=0.031390mm2
+   D01 track-section spokes at via center: 0
+   copper coverage in 0.305-1.2mm ring around via = 0.368

@@ -1,0 +1,29 @@
+grid 790x648 init 1.5s
+  pass short    routed=41 failed=37 173s
+    *** best 41
+  pass hard     routed=35 failed=43 146s
+  pass rand0    routed=40 failed=38 64s
+  pass rand1    routed=37 failed=41 63s
+  pass rand2    routed=40 failed=38 63s
+  pass rand3    routed=39 failed=39 64s
+  pass rand4    routed=39 failed=39 67s
+  pass rand5    routed=35 failed=43 61s
+
+--- rip-up phase from short (41 routed, 37 failed) ---
+  [1] FC_P1_13 routed; FC_P1_12 displaced -> 41 routed
+  [1] FC_P2_13 routed; FC_P1_13 displaced -> 41 routed
+  [1] FC_A1_D2 routed; FC_P2_13 displaced -> 41 routed
+  [1] FC_B1_D3 routed; FC_A1_D2 displaced -> 41 routed
+  [1] FC_A1_D0 routed; FC_B0_3 displaced -> 41 routed
+  [1] FC_B1_D2 routed; FC_A1_D0 displaced -> 41 routed
+  [1] FC_A1_D4 routed; FC_B1_D2 displaced -> 41 routed
+  [1] FC_B1_D6 routed; FC_B0_D3 displaced -> 41 routed
+  [1] FC_A1_D5 routed; FC_B1_D6 displaced -> 41 routed
+  [1] FC_A0_2 routed; FC_B_LAT3 displaced -> 41 routed
+  [1] FC_A1_7 routed; FC_A1_D5 displaced -> 41 routed
+  [1] FC_A0_0 routed; FC_A1_7 displaced -> 41 routed
+  [1] FC_A0_1 routed; FC_A0_2 displaced -> 41 routed
+  [1] FC_B0_7 routed; FC_B0_D4 displaced -> 41 routed
+  [1] FC_SHIFT_EN routed; FC_B0_7 displaced -> 41 routed
+  [2] FC_P2_12 routed; FC_A1_D4 displaced -> 41 routed
+  [2] FC_A1_D3 routed; FC_P2_12 displaced -> 41 routed
