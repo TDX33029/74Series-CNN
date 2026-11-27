@@ -1,0 +1,227 @@
+{
+  "status": "found",
+  "host": "127.0.0.1",
+  "ports": "60832-60841",
+  "found": {
+    "port": 60832,
+    "service": "easyeda-agent",
+    "raw": {
+      "pid": 24472,
+      "service": "easyeda-agent",
+      "version": "v1.19.0",
+      "status": "ok",
+      "port": 60832,
+      "windows": [
+        {
+          "windowId": "268288a3-e232-4f5c-8436-ac54a6dde65c",
+          "connectorVersion": "1.19.0",
+          "easyedaVersion": "3.2.212",
+          "capabilities": [
+            "schematic.v1",
+            "pcb.v1"
+          ],
+          "host": {
+            "kind": "electron",
+            "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) JLCEDAPro/3.2.212.cc9e294b Chrome/146.0.7680.188 Electron/41.2.1-jlc-sa-win-x64.6 Safari/537.36"
+          },
+          "context": {
+            "documentUuid": "tab_page1",
+            "documentType": "home",
+            "tabId": "tab_page1",
+            "pageVisibility": "visible"
+          },
+          "connectedAt": "2026-11-27T04:49:53.650323Z",
+          "lastSeen": "2026-11-27T04:52:56.4445831Z",
+          "connectorVersionOk": false
+        },
+        {
+          "windowId": "7880f15a-15ff-4ad4-866a-9f0baa6bba25",
+          "connectorVersion": "1.21.0",
+          "easyedaVersion": "3.2.212",
+          "capabilities": [
+            "schematic.v1",
+            "pcb.v1"
+          ],
+          "host": {
+            "kind": "electron",
+            "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) JLCEDAPro/3.2.212.cc9e294b Chrome/146.0.7680.188 Electron/41.2.1-jlc-sa-win-x64.6 Safari/537.36"
+          },
+          "context": {
+            "documentUuid": "tab_page1",
+            "documentType": "home",
+            "tabId": "tab_page1",
+            "pageVisibility": "visible"
+          },
+          "connectedAt": "2026-11-27T04:49:51.523263Z",
+          "lastSeen": "2026-11-27T04:52:57.3314685Z",
+          "connectorVersionOk": false
+        }
+      ],
+      "writeHealth": {
+        "7880f15a-15ff-4ad4-866a-9f0baa6bba25": {
+          "samples": 3,
+          "failures": 2,
+          "failureRate": 0.6667,
+          "consecutiveFailures": 2,
+          "degraded": false,
+          "verified": 0,
+          "lastFailureAction": "board.list",
+          "lastFailureAt": "2026-11-27T04:52:29Z",
+          "lastFailureError": "INTERNAL_ERROR: Cannot read properties of undefined (reading 'map')",
+          "actions": {
+            "board.list": {
+              "samples": 1,
+              "failures": 1,
+              "failureRate": 1,
+              "consecutiveFailures": 1,
+              "verified": 0,
+              "degraded": false
+            },
+            "project.open": {
+              "samples": 1,
+              "failures": 1,
+              "failureRate": 1,
+              "consecutiveFailures": 1,
+              "verified": 0,
+              "degraded": false
+            }
+          }
+        },
+        "9e09b48f-f41a-4268-80e6-24151af93df8": {
+          "samples": 1,
+          "failures": 1,
+          "failureRate": 1,
+          "consecutiveFailures": 1,
+          "degraded": false,
+          "verified": 0,
+          "lastFailureAction": "schematic.pages.list",
+          "lastFailureAt": "2026-11-27T04:48:22Z",
+          "actions": {
+            "schematic.pages.list": {
+              "samples": 1,
+              "failures": 1,
+              "failureRate": 1,
+              "consecutiveFailures": 1,
+              "verified": 0,
+              "degraded": false
+            }
+          }
+        },
+        "e2cf39e7-d8c6-4275-8ac1-e84e655e9d0e": {
+          "samples": 1,
+          "failures": 1,
+          "failureRate": 1,
+          "consecutiveFailures": 1,
+          "degraded": false,
+          "verified": 0,
+          "lastFailureAction": "board.list",
+          "lastFailureAt": "2026-11-27T04:45:40Z",
+          "actions": {
+            "board.list": {
+              "samples": 1,
+              "failures": 1,
+              "failureRate": 1,
+              "consecutiveFailures": 1,
+              "verified": 0,
+              "degraded": false
+            }
+          }
+        }
+      }
+    }
+  },
+  "versionGate": {
+    "cli": "v1.19.0",
+    "daemon": "v1.19.0",
+    "connectors": [
+      "1.19.0",
+      "1.21.0"
+    ],
+    "verdict": "block",
+    "findings": [
+      {
+        "component": "daemon",
+        "version": "v1.19.0",
+        "severity": "ok",
+        "reason": "与 CLI 同版 v1.19.0"
+      },
+      {
+        "component": "connector",
+        "version": "1.19.0",
+        "severity": "ok",
+        "reason": "与 CLI 同版 v1.19.0"
+      },
+      {
+        "component": "connector",
+        "version": "1.21.0",
+        "severity": "block",
+        "reason": "CLI v1.19.0 ≠ connector v1.21.0(差 minor 及以上)—— 连接器可能根本没有这版 CLI 要调的 handler,动作会静默走偏",
+        "fix": "重装连接器 .eext(跨 major/minor 兼容线时需要):\n  1. 下载 latest .eext:https://github.com/zhoushoujianwork/easyeda-agent/releases/latest\n  2. EasyEDA「扩展管理 → 已安装」**先卸载旧的**(uuid 相同,不卸载直接导入会静默失败)\n  3. 导入新的 .eext\n  4. **完全退出并重启 EasyEDA** —— 重导入不会重载已开窗口,旧窗口会继续跑旧代码并抢 daemon\n  (插件市场版可原地自动更新但可能滞后;同 major.minor 的 patch 差异无需处理。)"
+      }
+    ]
+  },
+  "hostCompatibility": {
+    "baseline": "4.0.0",
+    "recommended": "4.1.60",
+    "verdict": "block",
+    "findings": [
+      {
+        "windowId": "268288a3-e232-4f5c-8436-ac54a6dde65c",
+        "version": "3.2.212",
+        "severity": "block",
+        "reason": "EasyEDA Pro 3.2.212 低于项目 V4 主线基线 4.0.0",
+        "fix": "升级到 EasyEDA Pro V4；推荐使用当前已验证的 4.1.60 或更新 V4 版本。"
+      },
+      {
+        "windowId": "7880f15a-15ff-4ad4-866a-9f0baa6bba25",
+        "version": "3.2.212",
+        "severity": "block",
+        "reason": "EasyEDA Pro 3.2.212 低于项目 V4 主线基线 4.0.0",
+        "fix": "升级到 EasyEDA Pro V4；推荐使用当前已验证的 4.1.60 或更新 V4 版本。"
+      }
+    ]
+  },
+  "checks": [
+    {
+      "name": "daemon",
+      "status": "ok",
+      "detail": "v1.19.0 运行在端口 60832"
+    },
+    {
+      "name": "connector",
+      "status": "warn",
+      "detail": "2 个窗口已连接（连接器 v1.19.0, v1.21.0）",
+      "fix": "多个窗口同时连接：命令加 `--project \u003c工程名\u003e` 指定目标，或关掉多余的 EasyEDA 标签页"
+    },
+    {
+      "name": "versions",
+      "status": "warn",
+      "detail": "版本一致性:存在不兼容差异(仅诊断,不阻塞 action) —— 见 versionGate.findings[].fix",
+      "fix": "运行 `easyeda update --check` 查看差异；按提示 `easyeda update`，连接器需重新导入对应版本 .eext"
+    },
+    {
+      "name": "easyeda",
+      "status": "fail",
+      "detail": "EasyEDA 宿主:低于 V4 主线要求；请升级到 V4，推荐 4.1.60",
+      "fix": "升级 EasyEDA Pro 到 V4（推荐 4.1.60 或更新）"
+    },
+    {
+      "name": "project",
+      "status": "warn",
+      "detail": "窗口 268288a3-e232-4f5c-8436-ac54a6dde65c 没有打开工程",
+      "fix": "在 EasyEDA 里打开要操作的工程"
+    },
+    {
+      "name": "project",
+      "status": "warn",
+      "detail": "窗口 7880f15a-15ff-4ad4-866a-9f0baa6bba25 没有打开工程",
+      "fix": "在 EasyEDA 里打开要操作的工程"
+    }
+  ],
+  "checked": [
+    {
+      "port": 60832,
+      "status": "ok"
+    }
+  ]
+}

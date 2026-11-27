@@ -1,0 +1,9 @@
+checkpoint 20261127T065319442694500-56ac (delta, 534 bytes stored)
+⚠ 8 pre-existing geometry finding(s) retained as diagnostics; this validates this write's changes, not the whole page.
+⚠ Mutation may have landed. No automatic rollback/retry; read the current data and regenerate the repair.
+
+✗ step [5/12] place-U7064 failed: schematic.component.place: schematic geometry guard failed (readback) — New invalid geometry observed after write. Repair the measured state; API success is not validation success. zero-length-wire: wire contains a zero-length segment; zero-length-wire: wire contains a zero-length segment; zero-length-wire: wire contains a zero-length segment; +1 more
+  journal: tools/split_rebuild_20261126/plans/B04-2A/sch_place_remaining.json.journal.jsonl
+  修复后续跑: easyeda sch apply tools/split_rebuild_20261126/plans/B04-2A/sch_place_remaining.json --resume
+  ⚠ 变更类步骤失败/超时:变更可能已生效——先读回校验,再决定恢复步骤
+playbook stopped at step place-U7064 (4 ok, 0 skipped): schematic.component.place: schematic geometry guard failed (readback) — New invalid geometry observed after write. Repair the measured state; API success is not validation success. zero-length-wire: wire contains a zero-length segment; zero-length-wire: wire contains a zero-length segment; zero-length-wire: wire contains a zero-length segment; +1 more

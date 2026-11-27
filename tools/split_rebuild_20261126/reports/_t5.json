@@ -1,0 +1,273 @@
+{
+  "ok": false,
+  "succeeded": [
+    "LED21001:1",
+    "LED21001:2",
+    "LED21007:1"
+  ],
+  "failed": [
+    "LED21007:2",
+    "LED21008:1"
+  ],
+  "connections": [
+    {
+      "pin": "LED21001:1",
+      "net": "$2N2544",
+      "kind": "net_port_bi",
+      "pinX": 130,
+      "pinY": 150,
+      "selected": {
+        "direction": "left",
+        "offset": 18,
+        "endPoint": {
+          "x": 110,
+          "y": 150
+        },
+        "score": -18.2,
+        "reasons": [
+          {
+            "cost": 1.8,
+            "desc": "offset cost"
+          },
+          {
+            "cost": -20,
+            "desc": "matches pin outward side"
+          }
+        ]
+      },
+      "rejected": [
+        {
+          "direction": "down",
+          "offset": 18,
+          "score": 1000000151.8,
+          "reason": "引出方向不沿引脚朝外方向（hard reject）"
+        },
+        {
+          "direction": "up",
+          "offset": 18,
+          "score": 1000000151.8,
+          "reason": "引出方向不沿引脚朝外方向（hard reject）"
+        },
+        {
+          "direction": "right",
+          "offset": 26,
+          "score": 1000001492.6,
+          "reason": "引出方向不沿引脚朝外方向（hard reject）"
+        }
+      ],
+      "dryRun": true,
+      "state": "new"
+    },
+    {
+      "pin": "LED21001:2",
+      "net": "$2N2545",
+      "kind": "net_port_bi",
+      "pinX": 170,
+      "pinY": 150,
+      "selected": {
+        "direction": "right",
+        "offset": 18,
+        "endPoint": {
+          "x": 190,
+          "y": 150
+        },
+        "score": -28.2,
+        "reasons": [
+          {
+            "cost": 1.8,
+            "desc": "offset cost"
+          },
+          {
+            "cost": -20,
+            "desc": "matches pin outward side"
+          },
+          {
+            "cost": -10,
+            "desc": "matches kind default direction"
+          }
+        ]
+      },
+      "rejected": [
+        {
+          "direction": "down",
+          "offset": 18,
+          "score": 1000000151.8,
+          "reason": "引出方向不沿引脚朝外方向（hard reject）"
+        },
+        {
+          "direction": "up",
+          "offset": 18,
+          "score": 1000000151.8,
+          "reason": "引出方向不沿引脚朝外方向（hard reject）"
+        },
+        {
+          "direction": "left",
+          "offset": 34,
+          "score": 1000002603.4,
+          "reason": "引出方向不沿引脚朝外方向（hard reject）"
+        }
+      ],
+      "dryRun": true,
+      "state": "new"
+    },
+    {
+      "pin": "LED21007:1",
+      "net": "$2N2742",
+      "kind": "net_port_bi",
+      "pinX": 450,
+      "pinY": 150,
+      "selected": {
+        "direction": "left",
+        "offset": 18,
+        "endPoint": {
+          "x": 430,
+          "y": 150
+        },
+        "score": -18.2,
+        "reasons": [
+          {
+            "cost": 1.8,
+            "desc": "offset cost"
+          },
+          {
+            "cost": -20,
+            "desc": "matches pin outward side"
+          }
+        ]
+      },
+      "rejected": [
+        {
+          "direction": "down",
+          "offset": 18,
+          "score": 1000000151.8,
+          "reason": "引出方向不沿引脚朝外方向（hard reject）"
+        },
+        {
+          "direction": "up",
+          "offset": 18,
+          "score": 1000000151.8,
+          "reason": "引出方向不沿引脚朝外方向（hard reject）"
+        },
+        {
+          "direction": "right",
+          "offset": 26,
+          "score": 2000001492.6,
+          "reason": "label enters title-block keep-out (hard reject)"
+        }
+      ],
+      "dryRun": true,
+      "state": "new"
+    },
+    {
+      "pin": "LED21007:2",
+      "net": "$2N2740",
+      "kind": "net_port_bi",
+      "pinX": 490,
+      "pinY": 150,
+      "selected": {
+        "direction": "right",
+        "offset": 18,
+        "endPoint": {
+          "x": 510,
+          "y": 150
+        },
+        "score": 999999971.8,
+        "reasons": [
+          {
+            "cost": 1000000000,
+            "desc": "label enters title-block keep-out (hard reject)"
+          },
+          {
+            "cost": 1.8,
+            "desc": "offset cost"
+          },
+          {
+            "cost": -20,
+            "desc": "matches pin outward side"
+          },
+          {
+            "cost": -10,
+            "desc": "matches kind default direction"
+          }
+        ]
+      },
+      "rejected": [
+        {
+          "direction": "up",
+          "offset": 42,
+          "score": 1000000154.2,
+          "reason": "引出方向不沿引脚朝外方向（hard reject）"
+        },
+        {
+          "direction": "left",
+          "offset": 34,
+          "score": 1000002603.4,
+          "reason": "引出方向不沿引脚朝外方向（hard reject）"
+        },
+        {
+          "direction": "down",
+          "offset": 18,
+          "score": 2000000151.8,
+          "reason": "label enters title-block keep-out (hard reject)"
+        }
+      ],
+      "dryRun": true,
+      "error": "no safe candidate: every direction/offset is unsafe (label enters title-block keep-out (hard reject)) — resolve the layout (move the part, clear the wire, or free the title-block corner) and retry",
+      "state": "new"
+    },
+    {
+      "pin": "LED21008:1",
+      "net": "$2N2749",
+      "kind": "net_port_bi",
+      "pinX": 770,
+      "pinY": 150,
+      "selected": {
+        "direction": "left",
+        "offset": 18,
+        "endPoint": {
+          "x": 750,
+          "y": 150
+        },
+        "score": 999999981.8,
+        "reasons": [
+          {
+            "cost": 1000000000,
+            "desc": "label enters title-block keep-out (hard reject)"
+          },
+          {
+            "cost": 1.8,
+            "desc": "offset cost"
+          },
+          {
+            "cost": -20,
+            "desc": "matches pin outward side"
+          }
+        ]
+      },
+      "rejected": [
+        {
+          "direction": "up",
+          "offset": 42,
+          "score": 1000000154.2,
+          "reason": "引出方向不沿引脚朝外方向（hard reject）"
+        },
+        {
+          "direction": "down",
+          "offset": 18,
+          "score": 2000000151.8,
+          "reason": "label enters title-block keep-out (hard reject)"
+        },
+        {
+          "direction": "right",
+          "offset": 26,
+          "score": 2000001492.6,
+          "reason": "label enters title-block keep-out (hard reject)"
+        }
+      ],
+      "dryRun": true,
+      "error": "no safe candidate: every direction/offset is unsafe (label enters title-block keep-out (hard reject)) — resolve the layout (move the part, clear the wire, or free the title-block corner) and retry",
+      "state": "new"
+    }
+  ]
+}
+autoconnect: 2 connection(s) failed

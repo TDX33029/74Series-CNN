@@ -1,0 +1,32 @@
+⚠ connector looks DEGRADED under load (recent EFFECT failure rate 62%, 2 consecutive failures) — insert a light read + short pause before retrying; consider `easyeda doc reload` if this persists
+{
+  "id": "req_63",
+  "type": "response",
+  "version": "v1",
+  "windowId": "7880f15a-15ff-4ad4-866a-9f0baa6bba25",
+  "createdAt": "2026-11-27T04:53:33.1218966Z",
+  "ok": false,
+  "result": {
+    "degraded": {
+      "consecutiveFailures": 2,
+      "degraded": true,
+      "fakeFailures": 0,
+      "fakeSuccesses": 0,
+      "recentFailureRate": 0.625,
+      "recentSamples": 8,
+      "verifiedSamples": 0
+    }
+  },
+  "warnings": [
+    "connector looks DEGRADED under load (recent EFFECT failure rate 62%, 2 consecutive failures) — insert a light read + short pause before retrying; consider `easyeda doc reload` if this persists"
+  ],
+  "error": {
+    "code": "INTERNAL_ERROR",
+    "message": "Cannot read properties of undefined (reading 'map')"
+  },
+  "seq": 6,
+  "seqAbandoned": 1,
+  "abandonedIds": [
+    "req_56"
+  ]
+}

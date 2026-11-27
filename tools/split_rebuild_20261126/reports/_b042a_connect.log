@@ -1,0 +1,7 @@
+checkpoint 20261127T070949825427100-0c94 (same, 0 bytes stored)
+
+✗ step [1/537] conn-LED21002-1 failed: schematic.power.connect_pin: schematic geometry guard failed (preflight) — Rejected before write: fix source pin exit/wire geometry and replan. wire-through-body (LED21002): wire segment 0 (60,780)→(70,780) enters component body; pin-exit-direction (LED21002:1): pin 1 outward rotation 180° requires its first wire segment to leave outward; segment 0 (60,780)→(70,780) does not
+  journal: tools/split_rebuild_20261126/plans/B04-2A/sch_connect_playbook.json.journal.jsonl
+  修复后续跑: easyeda sch apply tools/split_rebuild_20261126/plans/B04-2A/sch_connect_playbook.json --resume
+  ⚠ 变更类步骤失败/超时:变更可能已生效——先读回校验,再决定恢复步骤
+playbook stopped at step conn-LED21002-1 (0 ok, 0 skipped): schematic.power.connect_pin: schematic geometry guard failed (preflight) — Rejected before write: fix source pin exit/wire geometry and replan. wire-through-body (LED21002): wire segment 0 (60,780)→(70,780) enters component body; pin-exit-direction (LED21002:1): pin 1 outward rotation 180° requires its first wire segment to leave outward; segment 0 (60,780)→(70,780) does not

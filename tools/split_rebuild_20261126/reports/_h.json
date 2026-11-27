@@ -1,0 +1,129 @@
+{
+  "status": "found",
+  "host": "127.0.0.1",
+  "ports": "60832-60841",
+  "found": {
+    "port": 60832,
+    "service": "easyeda-agent",
+    "raw": {
+      "pid": 24484,
+      "service": "easyeda-agent",
+      "version": "v1.21.0",
+      "status": "ok",
+      "port": 60832,
+      "windows": [],
+      "writeHealth": {
+        "b48ffbad-9419-4a55-97a8-f043fd535ea6": {
+          "samples": 1,
+          "failures": 1,
+          "failureRate": 1,
+          "consecutiveFailures": 1,
+          "degraded": false,
+          "verified": 0,
+          "lastFailureAction": "schematic.pages.list",
+          "lastFailureAt": "2026-11-27T05:15:45Z",
+          "actions": {
+            "schematic.pages.list": {
+              "samples": 1,
+              "failures": 1,
+              "failureRate": 1,
+              "consecutiveFailures": 1,
+              "verified": 0,
+              "degraded": false
+            }
+          }
+        },
+        "d28a632b-3fb1-4899-bbe3-65936f41ca9e": {
+          "samples": 1,
+          "failures": 1,
+          "failureRate": 1,
+          "consecutiveFailures": 1,
+          "degraded": false,
+          "verified": 0,
+          "lastFailureAction": "document.source.get",
+          "lastFailureAt": "2026-11-27T05:04:57Z",
+          "actions": {
+            "document.source.get": {
+              "samples": 1,
+              "failures": 1,
+              "failureRate": 1,
+              "consecutiveFailures": 1,
+              "verified": 0,
+              "degraded": false
+            }
+          }
+        }
+      },
+      "writeActivity": {
+        "73520206-6733-4afd-99ac-7fda055429e9": {
+          "inFlight": 0,
+          "lastWriteAt": "2026-11-27T05:07:41.8776644Z",
+          "lastAction": "schematic.save"
+        },
+        "b48ffbad-9419-4a55-97a8-f043fd535ea6": {
+          "inFlight": 0,
+          "lastWriteAt": "2026-11-27T05:08:39.9589908Z",
+          "lastAction": "project.open"
+        }
+      },
+      "autosave": [
+        {
+          "windowId": "73520206-6733-4afd-99ac-7fda055429e9",
+          "action": "schematic.save",
+          "context": {
+            "projectUuid": "86c1d8c59be2462ebb49fab075a5c297",
+            "projectName": "74CNN-BRD",
+            "documentUuid": "de8a48eb8426d944",
+            "documentType": "schematic",
+            "tabId": "de8a48eb8426d944@86c1d8c59be2462ebb49fab075a5c297",
+            "pageVisibility": "visible"
+          },
+          "state": "saved",
+          "saved": true,
+          "updatedAt": "2026-11-27T05:07:41.8775932Z"
+        }
+      ]
+    }
+  },
+  "versionGate": {
+    "cli": "v1.21.0",
+    "daemon": "v1.21.0",
+    "verdict": "ok",
+    "findings": [
+      {
+        "component": "daemon",
+        "version": "v1.21.0",
+        "severity": "ok",
+        "reason": "与 CLI 同版 v1.21.0"
+      }
+    ]
+  },
+  "hostCompatibility": {
+    "baseline": "4.0.0",
+    "recommended": "4.1.60",
+    "verdict": "skipped"
+  },
+  "checks": [
+    {
+      "name": "daemon",
+      "status": "ok",
+      "detail": "v1.21.0 运行在端口 60832"
+    },
+    {
+      "name": "connector",
+      "status": "fail",
+      "detail": "没有 EasyEDA 窗口连上 daemon",
+      "fix": "在 EasyEDA Pro 导入连接器 .eext（GitHub Release 或立创插件市场），打开工程，并开启「设置 → 允许外部交互」"
+    }
+  ],
+  "checked": [
+    {
+      "port": 60832,
+      "status": "ok"
+    }
+  ]
+}
+✓ daemon    v1.21.0 运行在端口 60832
+✗ connector 没有 EasyEDA 窗口连上 daemon
+            → 在 EasyEDA Pro 导入连接器 .eext（GitHub Release 或立创插件市场），打开工程，并开启「设置 → 允许外部交互」
+未就绪：按 → 的步骤处理后重跑 `easyeda health`。

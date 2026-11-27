@@ -1,0 +1,69 @@
+{
+ "version": 1,
+ "meta": {
+  "name": "split-rebuild schematic B04-2A",
+  "project": "74CNN-BRD"
+ },
+ "steps": [
+  {
+   "id": "place-LED21002",
+   "action": "schematic.component.place",
+   "payload": {
+    "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+    "uuid": "63d066375075417d84316cf0ed4f9148",
+    "x": 80,
+    "y": 780,
+    "rotation": 0,
+    "designator": "LED21002"
+   }
+  },
+  {
+   "id": "conn-LED21002-1",
+   "action": "schematic.power.connect_pin",
+   "payload": {
+    "pin": "LED21002:1",
+    "kind": "net_label",
+    "net": "$2N2665"
+   }
+  },
+  {
+   "id": "conn-LED21002-2",
+   "action": "schematic.power.connect_pin",
+   "payload": {
+    "pin": "LED21002:2",
+    "kind": "net_label",
+    "net": "$2N2666"
+   }
+  },
+  {
+   "id": "place-LED21003",
+   "action": "schematic.component.place",
+   "payload": {
+    "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+    "uuid": "63d066375075417d84316cf0ed4f9148",
+    "x": 190,
+    "y": 780,
+    "rotation": 0,
+    "designator": "LED21003"
+   }
+  },
+  {
+   "id": "conn-LED21003-1",
+   "action": "schematic.power.connect_pin",
+   "payload": {
+    "pin": "LED21003:1",
+    "kind": "net_label",
+    "net": "$2N2672"
+   }
+  },
+  {
+   "id": "conn-LED21003-2",
+   "action": "schematic.power.connect_pin",
+   "payload": {
+    "pin": "LED21003:2",
+    "kind": "net_label",
+    "net": "$2N2673"
+   }
+  }
+ ]
+}
