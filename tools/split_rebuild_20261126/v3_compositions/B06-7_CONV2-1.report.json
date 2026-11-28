@@ -1,0 +1,922 @@
+{
+  "board": "B06-7_CONV2-1",
+  "netlist": "split_netlists_v3/B06-7_CONV2-1.txt",
+  "partition": "partitions/V3_ALL_20261128.json",
+  "sourceIrs": [
+    "D:\\Document\\tempPrj\\74Series-CNN\\tools\\split_rebuild_20261126\\inventory\\conn_01714cffdc6aa9d2.json",
+    "D:\\Document\\tempPrj\\74Series-CNN\\tools\\split_rebuild_20261126\\inventory\\conn_1257630ab7816e7d.json",
+    "D:\\Document\\tempPrj\\74Series-CNN\\tools\\split_rebuild_20261126\\inventory\\conn_2a94e517c3c443d1.json",
+    "D:\\Document\\tempPrj\\74Series-CNN\\tools\\split_rebuild_20261126\\inventory\\conn_578445ee79b4265c.json",
+    "D:\\Document\\tempPrj\\74Series-CNN\\tools\\split_rebuild_20261126\\inventory\\conn_active.json",
+    "D:\\Document\\tempPrj\\74Series-CNN\\tools\\split_rebuild_20261126\\inventory\\conn_b8eb5837abecd9c8.json",
+    "D:\\Document\\tempPrj\\74Series-CNN\\tools\\split_rebuild_20261126\\inventory\\conn_bc61960b1ca1663f.json",
+    "D:\\Document\\tempPrj\\74Series-CNN\\tools\\split_rebuild_20261126\\inventory\\conn_da29f61ca76c763b.json",
+    "D:\\Document\\tempPrj\\74Series-CNN\\tools\\split_rebuild_20261126\\inventory\\conn_e6d74d8df72e476f.json",
+    "D:\\Document\\tempPrj\\74Series-CNN\\tools\\split_rebuild_20261126\\inventory\\conn_fe550102fbf0e747.json"
+  ],
+  "resolution": {
+    "LEDP1": {
+      "mode": "exact-ref",
+      "sourceRef": "LEDP1",
+      "sourceIr": "conn_active.json"
+    },
+    "LED_ACC23": {
+      "mode": "exact-ref",
+      "sourceRef": "LED_ACC23",
+      "sourceIr": "conn_bc61960b1ca1663f.json"
+    },
+    "LED_ADD_SEL0": {
+      "mode": "exact-ref",
+      "sourceRef": "LED_ADD_SEL0",
+      "sourceIr": "conn_fe550102fbf0e747.json"
+    },
+    "LED_ADD_SEL1": {
+      "mode": "exact-ref",
+      "sourceRef": "LED_ADD_SEL1",
+      "sourceIr": "conn_fe550102fbf0e747.json"
+    },
+    "LED_BUSY_N": {
+      "mode": "exact-ref",
+      "sourceRef": "LED_BUSY_N",
+      "sourceIr": "conn_fe550102fbf0e747.json"
+    },
+    "LED_DATA4": {
+      "mode": "exact-ref",
+      "sourceRef": "LED_DATA4",
+      "sourceIr": "conn_01714cffdc6aa9d2.json"
+    },
+    "LED_DATA5": {
+      "mode": "exact-ref",
+      "sourceRef": "LED_DATA5",
+      "sourceIr": "conn_01714cffdc6aa9d2.json"
+    },
+    "LED_INA_C0": {
+      "mode": "footprint-template",
+      "sourceRef": "LED1",
+      "sourceIr": "conn_active.json",
+      "footprint": "LED-TH_L5.0-W2.0-RD",
+      "note": "synthesized identity/template; uniqueId not verified"
+    },
+    "LED_IN_ADDR0": {
+      "mode": "footprint-template",
+      "sourceRef": "LED1",
+      "sourceIr": "conn_active.json",
+      "footprint": "LED-TH_L5.0-W2.0-RD",
+      "note": "synthesized identity/template; uniqueId not verified"
+    },
+    "LED_IN_ADDR1": {
+      "mode": "footprint-template",
+      "sourceRef": "LED1",
+      "sourceIr": "conn_active.json",
+      "footprint": "LED-TH_L5.0-W2.0-RD",
+      "note": "synthesized identity/template; uniqueId not verified"
+    },
+    "LED_IN_ADDR2": {
+      "mode": "footprint-template",
+      "sourceRef": "LED1",
+      "sourceIr": "conn_active.json",
+      "footprint": "LED-TH_L5.0-W2.0-RD",
+      "note": "synthesized identity/template; uniqueId not verified"
+    },
+    "LED_IN_ADDR3": {
+      "mode": "footprint-template",
+      "sourceRef": "LED1",
+      "sourceIr": "conn_active.json",
+      "footprint": "LED-TH_L5.0-W2.0-RD",
+      "note": "synthesized identity/template; uniqueId not verified"
+    },
+    "LED_KX_LAST_LO_N": {
+      "mode": "footprint-template",
+      "sourceRef": "LED1",
+      "sourceIr": "conn_active.json",
+      "footprint": "LED-TH_L5.0-W2.0-RD",
+      "note": "synthesized identity/template; uniqueId not verified"
+    },
+    "LED_OUT_ADDR0": {
+      "mode": "exact-ref",
+      "sourceRef": "LED_OUT_ADDR0",
+      "sourceIr": "conn_fe550102fbf0e747.json"
+    },
+    "LED_OUT_ADDR1": {
+      "mode": "exact-ref",
+      "sourceRef": "LED_OUT_ADDR1",
+      "sourceIr": "conn_fe550102fbf0e747.json"
+    },
+    "LED_OUT_ADDR2": {
+      "mode": "footprint-template",
+      "sourceRef": "LED1",
+      "sourceIr": "conn_active.json",
+      "footprint": "LED-TH_L5.0-W2.0-RD",
+      "note": "synthesized identity/template; uniqueId not verified"
+    },
+    "LED_SY12_C0": {
+      "mode": "footprint-template",
+      "sourceRef": "LED1",
+      "sourceIr": "conn_active.json",
+      "footprint": "LED-TH_L5.0-W2.0-RD",
+      "note": "synthesized identity/template; uniqueId not verified"
+    },
+    "LED_W_ADDR0": {
+      "mode": "footprint-template",
+      "sourceRef": "LED1",
+      "sourceIr": "conn_active.json",
+      "footprint": "LED-TH_L5.0-W2.0-RD",
+      "note": "synthesized identity/template; uniqueId not verified"
+    },
+    "LED_W_ADDR1": {
+      "mode": "footprint-template",
+      "sourceRef": "LED1",
+      "sourceIr": "conn_active.json",
+      "footprint": "LED-TH_L5.0-W2.0-RD",
+      "note": "synthesized identity/template; uniqueId not verified"
+    },
+    "LED_W_ADDR2": {
+      "mode": "footprint-template",
+      "sourceRef": "LED1",
+      "sourceIr": "conn_active.json",
+      "footprint": "LED-TH_L5.0-W2.0-RD",
+      "note": "synthesized identity/template; uniqueId not verified"
+    },
+    "LED_W_ADDR3": {
+      "mode": "footprint-template",
+      "sourceRef": "LED1",
+      "sourceIr": "conn_active.json",
+      "footprint": "LED-TH_L5.0-W2.0-RD",
+      "note": "synthesized identity/template; uniqueId not verified"
+    },
+    "Q21021": {
+      "mode": "exact-ref",
+      "sourceRef": "Q21021",
+      "sourceIr": "conn_bc61960b1ca1663f.json"
+    },
+    "Q21022": {
+      "mode": "exact-ref",
+      "sourceRef": "Q21022",
+      "sourceIr": "conn_bc61960b1ca1663f.json"
+    },
+    "Q21039": {
+      "mode": "footprint-template",
+      "sourceRef": "Q21001",
+      "sourceIr": "conn_01714cffdc6aa9d2.json",
+      "footprint": "SOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR",
+      "note": "synthesized identity/template; uniqueId not verified"
+    },
+    "Q21040": {
+      "mode": "footprint-template",
+      "sourceRef": "Q21001",
+      "sourceIr": "conn_01714cffdc6aa9d2.json",
+      "footprint": "SOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR",
+      "note": "synthesized identity/template; uniqueId not verified"
+    },
+    "Q21041": {
+      "mode": "footprint-template",
+      "sourceRef": "Q21001",
+      "sourceIr": "conn_01714cffdc6aa9d2.json",
+      "footprint": "SOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR",
+      "note": "synthesized identity/template; uniqueId not verified"
+    },
+    "Q21042": {
+      "mode": "footprint-template",
+      "sourceRef": "Q21001",
+      "sourceIr": "conn_01714cffdc6aa9d2.json",
+      "footprint": "SOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR",
+      "note": "synthesized identity/template; uniqueId not verified"
+    },
+    "Q21043": {
+      "mode": "footprint-template",
+      "sourceRef": "Q21001",
+      "sourceIr": "conn_01714cffdc6aa9d2.json",
+      "footprint": "SOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR",
+      "note": "synthesized identity/template; uniqueId not verified"
+    },
+    "Q21044": {
+      "mode": "footprint-template",
+      "sourceRef": "Q21001",
+      "sourceIr": "conn_01714cffdc6aa9d2.json",
+      "footprint": "SOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR",
+      "note": "synthesized identity/template; uniqueId not verified"
+    },
+    "Q21045": {
+      "mode": "footprint-template",
+      "sourceRef": "Q21001",
+      "sourceIr": "conn_01714cffdc6aa9d2.json",
+      "footprint": "SOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR",
+      "note": "synthesized identity/template; uniqueId not verified"
+    },
+    "Q21046": {
+      "mode": "footprint-template",
+      "sourceRef": "Q21001",
+      "sourceIr": "conn_01714cffdc6aa9d2.json",
+      "footprint": "SOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR",
+      "note": "synthesized identity/template; uniqueId not verified"
+    },
+    "Q21047": {
+      "mode": "footprint-template",
+      "sourceRef": "Q21001",
+      "sourceIr": "conn_01714cffdc6aa9d2.json",
+      "footprint": "SOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR",
+      "note": "synthesized identity/template; uniqueId not verified"
+    },
+    "Q21048": {
+      "mode": "footprint-template",
+      "sourceRef": "Q21001",
+      "sourceIr": "conn_01714cffdc6aa9d2.json",
+      "footprint": "SOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR",
+      "note": "synthesized identity/template; uniqueId not verified"
+    },
+    "Q21049": {
+      "mode": "footprint-template",
+      "sourceRef": "Q21001",
+      "sourceIr": "conn_01714cffdc6aa9d2.json",
+      "footprint": "SOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR",
+      "note": "synthesized identity/template; uniqueId not verified"
+    },
+    "Q21050": {
+      "mode": "footprint-template",
+      "sourceRef": "Q21001",
+      "sourceIr": "conn_01714cffdc6aa9d2.json",
+      "footprint": "SOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR",
+      "note": "synthesized identity/template; uniqueId not verified"
+    },
+    "Q21051": {
+      "mode": "footprint-template",
+      "sourceRef": "Q21001",
+      "sourceIr": "conn_01714cffdc6aa9d2.json",
+      "footprint": "SOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR",
+      "note": "synthesized identity/template; uniqueId not verified"
+    },
+    "Q21052": {
+      "mode": "footprint-template",
+      "sourceRef": "Q21001",
+      "sourceIr": "conn_01714cffdc6aa9d2.json",
+      "footprint": "SOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR",
+      "note": "synthesized identity/template; uniqueId not verified"
+    },
+    "Q21053": {
+      "mode": "footprint-template",
+      "sourceRef": "Q21001",
+      "sourceIr": "conn_01714cffdc6aa9d2.json",
+      "footprint": "SOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR",
+      "note": "synthesized identity/template; uniqueId not verified"
+    },
+    "Q21054": {
+      "mode": "footprint-template",
+      "sourceRef": "Q21001",
+      "sourceIr": "conn_01714cffdc6aa9d2.json",
+      "footprint": "SOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR",
+      "note": "synthesized identity/template; uniqueId not verified"
+    },
+    "Q21055": {
+      "mode": "footprint-template",
+      "sourceRef": "Q21001",
+      "sourceIr": "conn_01714cffdc6aa9d2.json",
+      "footprint": "SOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR",
+      "note": "synthesized identity/template; uniqueId not verified"
+    },
+    "Q21056": {
+      "mode": "footprint-template",
+      "sourceRef": "Q21001",
+      "sourceIr": "conn_01714cffdc6aa9d2.json",
+      "footprint": "SOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR",
+      "note": "synthesized identity/template; uniqueId not verified"
+    },
+    "R1": {
+      "mode": "exact-ref",
+      "sourceRef": "R1",
+      "sourceIr": "conn_active.json"
+    },
+    "R2": {
+      "mode": "exact-ref",
+      "sourceRef": "R2",
+      "sourceIr": "conn_01714cffdc6aa9d2.json"
+    },
+    "R3": {
+      "mode": "exact-ref",
+      "sourceRef": "R3",
+      "sourceIr": "conn_01714cffdc6aa9d2.json"
+    },
+    "R31041": {
+      "mode": "exact-ref",
+      "sourceRef": "R31041",
+      "sourceIr": "conn_bc61960b1ca1663f.json"
+    },
+    "R31042": {
+      "mode": "exact-ref",
+      "sourceRef": "R31042",
+      "sourceIr": "conn_bc61960b1ca1663f.json"
+    },
+    "R31043": {
+      "mode": "exact-ref",
+      "sourceRef": "R31043",
+      "sourceIr": "conn_bc61960b1ca1663f.json"
+    },
+    "R31044": {
+      "mode": "exact-ref",
+      "sourceRef": "R31044",
+      "sourceIr": "conn_bc61960b1ca1663f.json"
+    },
+    "R31077": {
+      "mode": "footprint-template",
+      "sourceRef": "R1",
+      "sourceIr": "conn_active.json",
+      "footprint": "R0402",
+      "note": "synthesized identity/template; uniqueId not verified"
+    },
+    "R31078": {
+      "mode": "footprint-template",
+      "sourceRef": "R1",
+      "sourceIr": "conn_active.json",
+      "footprint": "R0402",
+      "note": "synthesized identity/template; uniqueId not verified"
+    },
+    "R31079": {
+      "mode": "footprint-template",
+      "sourceRef": "R1",
+      "sourceIr": "conn_active.json",
+      "footprint": "R0402",
+      "note": "synthesized identity/template; uniqueId not verified"
+    },
+    "R31080": {
+      "mode": "footprint-template",
+      "sourceRef": "R1",
+      "sourceIr": "conn_active.json",
+      "footprint": "R0402",
+      "note": "synthesized identity/template; uniqueId not verified"
+    },
+    "R31081": {
+      "mode": "footprint-template",
+      "sourceRef": "R1",
+      "sourceIr": "conn_active.json",
+      "footprint": "R0402",
+      "note": "synthesized identity/template; uniqueId not verified"
+    },
+    "R31082": {
+      "mode": "footprint-template",
+      "sourceRef": "R1",
+      "sourceIr": "conn_active.json",
+      "footprint": "R0402",
+      "note": "synthesized identity/template; uniqueId not verified"
+    },
+    "R31083": {
+      "mode": "footprint-template",
+      "sourceRef": "R1",
+      "sourceIr": "conn_active.json",
+      "footprint": "R0402",
+      "note": "synthesized identity/template; uniqueId not verified"
+    },
+    "R31084": {
+      "mode": "footprint-template",
+      "sourceRef": "R1",
+      "sourceIr": "conn_active.json",
+      "footprint": "R0402",
+      "note": "synthesized identity/template; uniqueId not verified"
+    },
+    "R31085": {
+      "mode": "footprint-template",
+      "sourceRef": "R1",
+      "sourceIr": "conn_active.json",
+      "footprint": "R0402",
+      "note": "synthesized identity/template; uniqueId not verified"
+    },
+    "R31086": {
+      "mode": "footprint-template",
+      "sourceRef": "R1",
+      "sourceIr": "conn_active.json",
+      "footprint": "R0402",
+      "note": "synthesized identity/template; uniqueId not verified"
+    },
+    "R31087": {
+      "mode": "footprint-template",
+      "sourceRef": "R1",
+      "sourceIr": "conn_active.json",
+      "footprint": "R0402",
+      "note": "synthesized identity/template; uniqueId not verified"
+    },
+    "R31088": {
+      "mode": "footprint-template",
+      "sourceRef": "R1",
+      "sourceIr": "conn_active.json",
+      "footprint": "R0402",
+      "note": "synthesized identity/template; uniqueId not verified"
+    },
+    "R31089": {
+      "mode": "footprint-template",
+      "sourceRef": "R1",
+      "sourceIr": "conn_active.json",
+      "footprint": "R0402",
+      "note": "synthesized identity/template; uniqueId not verified"
+    },
+    "R31090": {
+      "mode": "footprint-template",
+      "sourceRef": "R1",
+      "sourceIr": "conn_active.json",
+      "footprint": "R0402",
+      "note": "synthesized identity/template; uniqueId not verified"
+    },
+    "R31091": {
+      "mode": "footprint-template",
+      "sourceRef": "R1",
+      "sourceIr": "conn_active.json",
+      "footprint": "R0402",
+      "note": "synthesized identity/template; uniqueId not verified"
+    },
+    "R31092": {
+      "mode": "footprint-template",
+      "sourceRef": "R1",
+      "sourceIr": "conn_active.json",
+      "footprint": "R0402",
+      "note": "synthesized identity/template; uniqueId not verified"
+    },
+    "R31093": {
+      "mode": "footprint-template",
+      "sourceRef": "R1",
+      "sourceIr": "conn_active.json",
+      "footprint": "R0402",
+      "note": "synthesized identity/template; uniqueId not verified"
+    },
+    "R31094": {
+      "mode": "footprint-template",
+      "sourceRef": "R1",
+      "sourceIr": "conn_active.json",
+      "footprint": "R0402",
+      "note": "synthesized identity/template; uniqueId not verified"
+    },
+    "R31095": {
+      "mode": "footprint-template",
+      "sourceRef": "R1",
+      "sourceIr": "conn_active.json",
+      "footprint": "R0402",
+      "note": "synthesized identity/template; uniqueId not verified"
+    },
+    "R31096": {
+      "mode": "footprint-template",
+      "sourceRef": "R1",
+      "sourceIr": "conn_active.json",
+      "footprint": "R0402",
+      "note": "synthesized identity/template; uniqueId not verified"
+    },
+    "R31097": {
+      "mode": "footprint-template",
+      "sourceRef": "R1",
+      "sourceIr": "conn_active.json",
+      "footprint": "R0402",
+      "note": "synthesized identity/template; uniqueId not verified"
+    },
+    "R31098": {
+      "mode": "footprint-template",
+      "sourceRef": "R1",
+      "sourceIr": "conn_active.json",
+      "footprint": "R0402",
+      "note": "synthesized identity/template; uniqueId not verified"
+    },
+    "R31099": {
+      "mode": "footprint-template",
+      "sourceRef": "R1",
+      "sourceIr": "conn_active.json",
+      "footprint": "R0402",
+      "note": "synthesized identity/template; uniqueId not verified"
+    },
+    "R31100": {
+      "mode": "footprint-template",
+      "sourceRef": "R1",
+      "sourceIr": "conn_active.json",
+      "footprint": "R0402",
+      "note": "synthesized identity/template; uniqueId not verified"
+    },
+    "R31101": {
+      "mode": "footprint-template",
+      "sourceRef": "R1",
+      "sourceIr": "conn_active.json",
+      "footprint": "R0402",
+      "note": "synthesized identity/template; uniqueId not verified"
+    },
+    "R31102": {
+      "mode": "footprint-template",
+      "sourceRef": "R1",
+      "sourceIr": "conn_active.json",
+      "footprint": "R0402",
+      "note": "synthesized identity/template; uniqueId not verified"
+    },
+    "R31103": {
+      "mode": "footprint-template",
+      "sourceRef": "R1",
+      "sourceIr": "conn_active.json",
+      "footprint": "R0402",
+      "note": "synthesized identity/template; uniqueId not verified"
+    },
+    "R31104": {
+      "mode": "footprint-template",
+      "sourceRef": "R1",
+      "sourceIr": "conn_active.json",
+      "footprint": "R0402",
+      "note": "synthesized identity/template; uniqueId not verified"
+    },
+    "R31105": {
+      "mode": "footprint-template",
+      "sourceRef": "R1",
+      "sourceIr": "conn_active.json",
+      "footprint": "R0402",
+      "note": "synthesized identity/template; uniqueId not verified"
+    },
+    "R31106": {
+      "mode": "footprint-template",
+      "sourceRef": "R1",
+      "sourceIr": "conn_active.json",
+      "footprint": "R0402",
+      "note": "synthesized identity/template; uniqueId not verified"
+    },
+    "R31107": {
+      "mode": "footprint-template",
+      "sourceRef": "R1",
+      "sourceIr": "conn_active.json",
+      "footprint": "R0402",
+      "note": "synthesized identity/template; uniqueId not verified"
+    },
+    "R31108": {
+      "mode": "footprint-template",
+      "sourceRef": "R1",
+      "sourceIr": "conn_active.json",
+      "footprint": "R0402",
+      "note": "synthesized identity/template; uniqueId not verified"
+    },
+    "R31109": {
+      "mode": "footprint-template",
+      "sourceRef": "R1",
+      "sourceIr": "conn_active.json",
+      "footprint": "R0402",
+      "note": "synthesized identity/template; uniqueId not verified"
+    },
+    "RP1": {
+      "mode": "exact-ref",
+      "sourceRef": "RP1",
+      "sourceIr": "conn_active.json"
+    },
+    "U8012": {
+      "mode": "footprint-template",
+      "sourceRef": "U7005",
+      "sourceIr": "conn_1257630ab7816e7d.json",
+      "footprint": "PDIP-20_L24.5-W6.4-P2.54-LS7.9-BL",
+      "note": "synthesized identity/template; uniqueId not verified"
+    },
+    "U8023": {
+      "mode": "footprint-template",
+      "sourceRef": "U7085",
+      "sourceIr": "conn_01714cffdc6aa9d2.json",
+      "footprint": "DIP-16_L19.8-W6.5-P2.54-LS7.6-BL",
+      "note": "synthesized identity/template; uniqueId not verified"
+    },
+    "U8027": {
+      "mode": "footprint-template",
+      "sourceRef": "U7085",
+      "sourceIr": "conn_01714cffdc6aa9d2.json",
+      "footprint": "DIP-16_L19.8-W6.5-P2.54-LS7.6-BL",
+      "note": "synthesized identity/template; uniqueId not verified"
+    },
+    "U8030": {
+      "mode": "footprint-template",
+      "sourceRef": "U7085",
+      "sourceIr": "conn_01714cffdc6aa9d2.json",
+      "footprint": "DIP-16_L19.8-W6.5-P2.54-LS7.6-BL",
+      "note": "synthesized identity/template; uniqueId not verified"
+    },
+    "U8035": {
+      "mode": "footprint-template",
+      "sourceRef": "U7085",
+      "sourceIr": "conn_01714cffdc6aa9d2.json",
+      "footprint": "DIP-16_L19.8-W6.5-P2.54-LS7.6-BL",
+      "note": "synthesized identity/template; uniqueId not verified"
+    },
+    "U8036": {
+      "mode": "footprint-template",
+      "sourceRef": "U7085",
+      "sourceIr": "conn_01714cffdc6aa9d2.json",
+      "footprint": "DIP-16_L19.8-W6.5-P2.54-LS7.6-BL",
+      "note": "synthesized identity/template; uniqueId not verified"
+    },
+    "U8040": {
+      "mode": "footprint-template",
+      "sourceRef": "U7085",
+      "sourceIr": "conn_01714cffdc6aa9d2.json",
+      "footprint": "DIP-16_L19.8-W6.5-P2.54-LS7.6-BL",
+      "note": "synthesized identity/template; uniqueId not verified"
+    },
+    "U8124": {
+      "mode": "footprint-template",
+      "sourceRef": "U7051",
+      "sourceIr": "conn_01714cffdc6aa9d2.json",
+      "footprint": "DIP-16_L20.4-W5.8-P2.54-LS7.6-BL",
+      "note": "synthesized identity/template; uniqueId not verified"
+    },
+    "U8127": {
+      "mode": "footprint-template",
+      "sourceRef": "U7051",
+      "sourceIr": "conn_01714cffdc6aa9d2.json",
+      "footprint": "DIP-16_L20.4-W5.8-P2.54-LS7.6-BL",
+      "note": "synthesized identity/template; uniqueId not verified"
+    },
+    "U8128": {
+      "mode": "footprint-template",
+      "sourceRef": "U7051",
+      "sourceIr": "conn_01714cffdc6aa9d2.json",
+      "footprint": "DIP-16_L20.4-W5.8-P2.54-LS7.6-BL",
+      "note": "synthesized identity/template; uniqueId not verified"
+    },
+    "U8131": {
+      "mode": "footprint-template",
+      "sourceRef": "U7051",
+      "sourceIr": "conn_01714cffdc6aa9d2.json",
+      "footprint": "DIP-16_L20.4-W5.8-P2.54-LS7.6-BL",
+      "note": "synthesized identity/template; uniqueId not verified"
+    },
+    "U8146": {
+      "mode": "footprint-template",
+      "sourceRef": "U7146",
+      "sourceIr": "conn_fe550102fbf0e747.json",
+      "footprint": "PDIP-20_L26.2-W7.6-P2.54-LS7.9-BL",
+      "note": "synthesized identity/template; uniqueId not verified"
+    },
+    "U8147": {
+      "mode": "footprint-template",
+      "sourceRef": "U7146",
+      "sourceIr": "conn_fe550102fbf0e747.json",
+      "footprint": "PDIP-20_L26.2-W7.6-P2.54-LS7.9-BL",
+      "note": "synthesized identity/template; uniqueId not verified"
+    },
+    "J_B06071": {
+      "mode": "footprint-template",
+      "sourceRef": "J20306",
+      "sourceIr": "conn_active.json",
+      "footprint": "HDR-TH_64P-P2.54-V-M-R2-C32-S2.54-2",
+      "note": "synthesized identity/template; uniqueId not verified"
+    }
+  },
+  "unmapped": [],
+  "connector": {
+    "templateRef": "J20306",
+    "templateIr": "conn_active.json",
+    "deviceUuid": "616d0547bc2cd3c3",
+    "footprint": "HDR-TH_64P-P2.54-V-M-R2-C32-S2.54-2"
+  },
+  "netCount": 156,
+  "componentCount": 96,
+  "connectionCount": 465,
+  "netLabels": [
+    "$5N7897",
+    "$5N7900",
+    "$5N7901",
+    "$5N7904",
+    "$5N7907",
+    "$5N7908",
+    "$5N8023",
+    "$5N8026",
+    "$5N8027",
+    "$5N8037",
+    "$5N8039",
+    "$5N8040",
+    "$5N8043",
+    "$5N8045",
+    "$5N8046",
+    "$5N8049",
+    "$5N8051",
+    "$5N8052",
+    "$5N8055",
+    "$5N8056",
+    "$5N8058",
+    "$5N8061",
+    "$5N8062",
+    "$5N8064",
+    "$5N8067",
+    "$5N8068",
+    "$5N8070",
+    "$5N8073",
+    "$5N8074",
+    "$5N8076",
+    "$5N8079",
+    "$5N8080",
+    "$5N8082",
+    "$5N8085",
+    "$5N8086",
+    "$5N8088",
+    "$5N8091",
+    "$5N8092",
+    "$5N8094",
+    "$5N8097",
+    "$5N8098",
+    "$5N8100",
+    "$5N8103",
+    "$5N8104",
+    "$5N8106",
+    "$5N8109",
+    "$5N8110",
+    "$5N8112",
+    "$5N8115",
+    "$5N8116",
+    "$5N8118",
+    "$5N8121",
+    "$5N8122",
+    "$5N8124",
+    "$5N8127",
+    "$5N8128",
+    "$5N8130",
+    "$5N8133",
+    "$5N8134",
+    "$5N8136",
+    "+5V",
+    "+VLED",
+    "/B06_S08_CONV2/C2_ADD_SEL0",
+    "/B06_S08_CONV2/C2_ADD_SEL1",
+    "/B06_S08_CONV2/C2_INA_C0",
+    "/B06_S08_CONV2/C2_IN_ADDR0",
+    "/B06_S08_CONV2/C2_IN_ADDR1",
+    "/B06_S08_CONV2/C2_IN_ADDR2",
+    "/B06_S08_CONV2/C2_IN_ADDR3",
+    "/B06_S08_CONV2/C2_KX0",
+    "/B06_S08_CONV2/C2_KX1",
+    "/B06_S08_CONV2/C2_KX_LAST_LO_N",
+    "/B06_S08_CONV2/C2_KY0",
+    "/B06_S08_CONV2/C2_KY1",
+    "/B06_S08_CONV2/C2_KY3_0",
+    "/B06_S08_CONV2/C2_KY3_1",
+    "/B06_S08_CONV2/C2_KY3_2",
+    "/B06_S08_CONV2/C2_KYK0",
+    "/B06_S08_CONV2/C2_KYK1",
+    "/B06_S08_CONV2/C2_KYK2",
+    "/B06_S08_CONV2/C2_KYK3",
+    "/B06_S08_CONV2/C2_MX1_0",
+    "/B06_S08_CONV2/C2_MX1_1",
+    "/B06_S08_CONV2/C2_MX1_12",
+    "/B06_S08_CONV2/C2_MX1_13",
+    "/B06_S08_CONV2/C2_MX1_14",
+    "/B06_S08_CONV2/C2_MX1_15",
+    "/B06_S08_CONV2/C2_MX1_2",
+    "/B06_S08_CONV2/C2_MX1_3",
+    "/B06_S08_CONV2/C2_MX2_0",
+    "/B06_S08_CONV2/C2_MX2_1",
+    "/B06_S08_CONV2/C2_MX2_10",
+    "/B06_S08_CONV2/C2_MX2_11",
+    "/B06_S08_CONV2/C2_MX2_12",
+    "/B06_S08_CONV2/C2_MX2_13",
+    "/B06_S08_CONV2/C2_MX2_14",
+    "/B06_S08_CONV2/C2_MX2_15",
+    "/B06_S08_CONV2/C2_MX2_2",
+    "/B06_S08_CONV2/C2_MX2_3",
+    "/B06_S08_CONV2/C2_MX2_4",
+    "/B06_S08_CONV2/C2_MX2_5",
+    "/B06_S08_CONV2/C2_MX2_6",
+    "/B06_S08_CONV2/C2_MX2_7",
+    "/B06_S08_CONV2/C2_MX2_8",
+    "/B06_S08_CONV2/C2_MX2_9",
+    "/B06_S08_CONV2/C2_OUT_ADDR0",
+    "/B06_S08_CONV2/C2_OUT_ADDR1",
+    "/B06_S08_CONV2/C2_OUT_ADDR2",
+    "/B06_S08_CONV2/C2_OUT_ADDR3",
+    "/B06_S08_CONV2/C2_SX0",
+    "/B06_S08_CONV2/C2_SX1",
+    "/B06_S08_CONV2/C2_SX2",
+    "/B06_S08_CONV2/C2_SX3",
+    "/B06_S08_CONV2/C2_SY0",
+    "/B06_S08_CONV2/C2_SY1",
+    "/B06_S08_CONV2/C2_SY12_0",
+    "/B06_S08_CONV2/C2_SY12_1",
+    "/B06_S08_CONV2/C2_SY12_2",
+    "/B06_S08_CONV2/C2_SY12_3",
+    "/B06_S08_CONV2/C2_SY12_C0",
+    "/B06_S08_CONV2/C2_T1_0",
+    "/B06_S08_CONV2/C2_T1_1",
+    "/B06_S08_CONV2/C2_T1_2",
+    "/B06_S08_CONV2/C2_T1_3",
+    "/B06_S08_CONV2/C2_T1_C0",
+    "/B06_S08_CONV2/C2_W1_0",
+    "/B06_S08_CONV2/C2_W1_1",
+    "/B06_S08_CONV2/C2_W1_2",
+    "/B06_S08_CONV2/C2_W1_3",
+    "/B06_S08_CONV2/C2_WA_C0",
+    "/B06_S08_CONV2/C2_W_ADDR0",
+    "/B06_S08_CONV2/C2_W_ADDR1",
+    "/B06_S08_CONV2/C2_W_ADDR2",
+    "/B06_S08_CONV2/C2_W_ADDR3",
+    "C2_ACC23",
+    "C2_ADDR0",
+    "C2_ADDR1",
+    "C2_ADDR10",
+    "C2_ADDR11",
+    "C2_ADDR12",
+    "C2_ADDR13",
+    "C2_ADDR14",
+    "C2_ADDR15",
+    "C2_ADDR2",
+    "C2_ADDR3",
+    "C2_ADDR4",
+    "C2_ADDR5",
+    "C2_ADDR6",
+    "C2_ADDR7",
+    "C2_ADDR8",
+    "C2_ADDR9",
+    "C2_BUSY_N",
+    "DATA4",
+    "DATA5",
+    "GND",
+    "NC_J_B06071_64"
+  ],
+  "netlistRefs": [
+    "LEDP1",
+    "LED_ACC23",
+    "LED_ADD_SEL0",
+    "LED_ADD_SEL1",
+    "LED_BUSY_N",
+    "LED_DATA4",
+    "LED_DATA5",
+    "LED_INA_C0",
+    "LED_IN_ADDR0",
+    "LED_IN_ADDR1",
+    "LED_IN_ADDR2",
+    "LED_IN_ADDR3",
+    "LED_KX_LAST_LO_N",
+    "LED_OUT_ADDR0",
+    "LED_OUT_ADDR1",
+    "LED_OUT_ADDR2",
+    "LED_SY12_C0",
+    "LED_W_ADDR0",
+    "LED_W_ADDR1",
+    "LED_W_ADDR2",
+    "LED_W_ADDR3",
+    "Q21021",
+    "Q21022",
+    "Q21039",
+    "Q21040",
+    "Q21041",
+    "Q21042",
+    "Q21043",
+    "Q21044",
+    "Q21045",
+    "Q21046",
+    "Q21047",
+    "Q21048",
+    "Q21049",
+    "Q21050",
+    "Q21051",
+    "Q21052",
+    "Q21053",
+    "Q21054",
+    "Q21055",
+    "Q21056",
+    "R1",
+    "R2",
+    "R3",
+    "R31041",
+    "R31042",
+    "R31043",
+    "R31044",
+    "R31077",
+    "R31078",
+    "R31079",
+    "R31080",
+    "R31081",
+    "R31082",
+    "R31083",
+    "R31084",
+    "R31085",
+    "R31086",
+    "R31087",
+    "R31088",
+    "R31089",
+    "R31090",
+    "R31091",
+    "R31092",
+    "R31093",
+    "R31094",
+    "R31095",
+    "R31096",
+    "R31097",
+    "R31098",
+    "R31099",
+    "R31100",
+    "R31101",
+    "R31102",
+    "R31103",
+    "R31104",
+    "R31105",
+    "R31106",
+    "R31107",
+    "R31108",
+    "R31109",
+    "RP1",
+    "U8012",
+    "U8023",
+    "U8027",
+    "U8030",
+    "U8035",
+    "U8036",
+    "U8040",
+    "U8124",
+    "U8127",
+    "U8128",
+    "U8131",
+    "U8146",
+    "U8147",
+    "J_B06071"
+  ],
+  "membersFromPartition": 95,
+  "membersNotInNetlist": [],
+  "schemaVersion": 1
+}

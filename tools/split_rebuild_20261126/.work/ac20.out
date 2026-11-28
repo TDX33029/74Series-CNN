@@ -1,0 +1,33 @@
+checkpoint 20261128T012217142997900-26b4 (full, 32280 bytes stored)
+autoconnect: 20 connection(s), mode=connect — 2 new, 0 already-connected, 0 conflict
+  note: designator(s) LED_NEURON31_LO_N collide across schematic pages — their pin→net state is untrustworthy and treated as unknown; rename to unique designators (issue #136)
+  ⚠ PARTIAL: 2 succeeded, 18 failed — retry ONLY the failed pins (U9135:1, U9135:10, U9135:13, U9135:14, U9135:15, U9135:16, U9135:17, U9135:18, U9135:19, U9135:2, U9135:20, U9135:3, U9135:4, U9135:5, U9135:6, U9135:7, U9135:8, U9135:9), then `sch check` for duplicate-net-marker
+  ✗ U9135:1 → GND [net_port_bi]: no pin "U9135:1" found (component "U9135" not placed, or pin number/name mismatch — check `easyeda sch list --include-pins`)
+  ✗ U9135:10 → GND [net_port_bi]: no pin "U9135:10" found (component "U9135" not placed, or pin number/name mismatch — check `easyeda sch list --include-pins`)
+  ✗ U9135:13 → /B08_S09_FC1/FC_MEM_STAT_BUSY [net_port_bi]: no pin "U9135:13" found (component "U9135" not placed, or pin number/name mismatch — check `easyeda sch list --include-pins`)
+  ✗ U9135:14 → /B08_S09_FC1/FC_MEM_STAT_DONE [net_port_bi]: no pin "U9135:14" found (component "U9135" not placed, or pin number/name mismatch — check `easyeda sch list --include-pins`)
+  ✗ U9135:15 → /B08_S09_FC1/FC_MEM_STAT_ACK [net_port_bi]: no pin "U9135:15" found (component "U9135" not placed, or pin number/name mismatch — check `easyeda sch list --include-pins`)
+  ✗ U9135:16 → /B08_S09_FC1/FC_MEM_STAT_NWE [net_port_bi]: no pin "U9135:16" found (component "U9135" not placed, or pin number/name mismatch — check `easyeda sch list --include-pins`)
+  ✗ U9135:17 → /B08_S09_FC1/FC_MEM_STAT_NOE [net_port_bi]: no pin "U9135:17" found (component "U9135" not placed, or pin number/name mismatch — check `easyeda sch list --include-pins`)
+  ✗ U9135:18 → /B08_S09_FC1/FC_MEM_STAT_NCE [net_port_bi]: no pin "U9135:18" found (component "U9135" not placed, or pin number/name mismatch — check `easyeda sch list --include-pins`)
+  ✗ U9135:19 → GND [net_port_bi]: no pin "U9135:19" found (component "U9135" not placed, or pin number/name mismatch — check `easyeda sch list --include-pins`)
+  ✗ U9135:2 → MEM_NCE [net_port_bi]: no pin "U9135:2" found (component "U9135" not placed, or pin number/name mismatch — check `easyeda sch list --include-pins`)
+  ✗ U9135:20 → +5V [net_port_bi]: no pin "U9135:20" found (component "U9135" not placed, or pin number/name mismatch — check `easyeda sch list --include-pins`)
+  ✗ U9135:3 → MEM_NOE [net_port_bi]: no pin "U9135:3" found (component "U9135" not placed, or pin number/name mismatch — check `easyeda sch list --include-pins`)
+  ✗ U9135:4 → MEM_NWE [net_port_bi]: no pin "U9135:4" found (component "U9135" not placed, or pin number/name mismatch — check `easyeda sch list --include-pins`)
+  ✗ U9135:5 → MEM_ACK [net_port_bi]: no pin "U9135:5" found (component "U9135" not placed, or pin number/name mismatch — check `easyeda sch list --include-pins`)
+  ✗ U9135:6 → MEM_DONE [net_port_bi]: no pin "U9135:6" found (component "U9135" not placed, or pin number/name mismatch — check `easyeda sch list --include-pins`)
+  ✗ U9135:7 → MEM_BUSY [net_port_bi]: no pin "U9135:7" found (component "U9135" not placed, or pin number/name mismatch — check `easyeda sch list --include-pins`)
+  ✗ U9135:8 → GND [net_port_bi]: no pin "U9135:8" found (component "U9135" not placed, or pin number/name mismatch — check `easyeda sch list --include-pins`)
+  ✗ U9135:9 → GND [net_port_bi]: no pin "U9135:9" found (component "U9135" not placed, or pin number/name mismatch — check `easyeda sch list --include-pins`)
+  ✓ U9083:1 → /B08_S09_FC1/FC_PSUM17 [net_port_bi]: right offset=18 end=(720.00,320.00) score=71.80
+      wire=2d1047d98b5112cc flag=2a234095d8fa5cc4
+      rejected left  offset=78 score=1000000607.80 — 引出方向不沿引脚朝外方向（hard reject）
+      rejected up    offset=18 score=2000001251.80 — stub crosses a non-target pin (hard reject)
+      rejected down  offset=18 score=3000001251.80 — label enters title-block keep-out (hard reject)
+  ✓ U9083:11 → GND [net_port_bi]: left offset=18 end=(580.00,280.00) score=81.80
+      wire=4e1f883c79a590ea flag=be1e693c8683d428
+      rejected right offset=78 score=1000001597.80 — 引出方向不沿引脚朝外方向（hard reject）
+      rejected up    offset=30 score=2000001153.00 — stub crosses a non-target pin (hard reject)
+      rejected down  offset=18 score=3000001251.80 — label enters title-block keep-out (hard reject)
+autoconnect: 18 connection(s) failed

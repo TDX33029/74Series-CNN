@@ -1,0 +1,3 @@
+MSYS_NO_PATHCONV=1 easyeda sch place --lib 0819f05c4eef4c71ace90d822a990e87 --uuid 0b58c6d6f14741e481378bf157344802 --x 380 --y 700 --rotation 0 --designator J_B08052 --window d0489fea-92c4-4b20-a99a-39f289949ecb
+MSYS_NO_PATHCONV=1 easyeda sch place --lib 0819f05c4eef4c71ace90d822a990e87 --uuid 24dfd645990742eab0857afe7a44e8ff --x 220 --y 260 --rotation 0 --designator U9135 --window d0489fea-92c4-4b20-a99a-39f289949ecb
+MSYS_NO_PATHCONV=1 easyeda sch place --lib 0819f05c4eef4c71ace90d822a990e87 --uuid 4cdc32bf09174d6a8952e3dd3ad3794e --x 480 --y 260 --rotation 0 --designator U9083 --window d0489fea-92c4-4b20-a99a-39f289949ecb

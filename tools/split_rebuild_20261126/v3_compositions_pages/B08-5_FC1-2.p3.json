@@ -1,0 +1,149 @@
+{
+ "schemaVersion": 1,
+ "connectionMode": "net-labels",
+ "sheet": {
+  "minX": 0,
+  "minY": 0,
+  "maxX": 1170,
+  "maxY": 825
+ },
+ "keepouts": [
+  {
+   "minX": 468,
+   "minY": 0,
+   "maxX": 1170,
+   "maxY": 198
+  }
+ ],
+ "connectivity": {
+  "schemaVersion": "1.4",
+  "projectId": "86c1d8c59be2462ebb49fab075a5c297",
+  "documentId": "B08-5_FC1-2-page",
+  "components": [
+   {
+    "id": "cmp-RP1",
+    "ref": "RP1",
+    "device": {
+     "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+     "deviceUuid": "65abbad5fa864933b552e0f016ece0db",
+     "name": "0402WGF1001TCE"
+    },
+    "pins": [
+     {
+      "number": "1",
+      "name": "1",
+      "x": 380,
+      "y": 210
+     },
+     {
+      "number": "2",
+      "name": "2",
+      "x": 420,
+      "y": 210
+     }
+    ],
+    "uniqueId": "gge396",
+    "footprint": "8c53bb5ffb5f0322",
+    "footprintRef": {
+     "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+     "name": "R0402",
+     "uuid": "8c53bb5ffb5f0322"
+    }
+   }
+  ],
+  "connections": [
+   {
+    "componentId": "cmp-RP1",
+    "pinNumber": "1",
+    "netId": "net-24304eaabc9f91e57f67dcd57c78ffde465646ff896acb56e140f1803d4f7650",
+    "kind": "netlist"
+   },
+   {
+    "componentId": "cmp-RP1",
+    "pinNumber": "2",
+    "netId": "net-0a528859dcb60191c0a644e9f994ded8b44a5ff5bce81357b1cc8bbeea0f5da7",
+    "kind": "netlist"
+   }
+  ],
+  "nets": [
+   {
+    "id": "net-24304eaabc9f91e57f67dcd57c78ffde465646ff896acb56e140f1803d4f7650",
+    "name": "+5V",
+    "scope": "local"
+   },
+   {
+    "id": "net-0a528859dcb60191c0a644e9f994ded8b44a5ff5bce81357b1cc8bbeea0f5da7",
+    "name": "LEDPWR_A",
+    "scope": "local"
+   }
+  ],
+  "modules": [
+   {
+    "id": "module-B08-5_FC1-2-p3",
+    "name": "B08-5_FC1-2-p3",
+    "coreComponents": [
+     "cmp-RP1"
+    ],
+    "peripheralComponents": [],
+    "internalNets": [
+     "net-0a528859dcb60191c0a644e9f994ded8b44a5ff5bce81357b1cc8bbeea0f5da7",
+     "net-24304eaabc9f91e57f67dcd57c78ffde465646ff896acb56e140f1803d4f7650"
+    ],
+    "ports": []
+   }
+  ],
+  "issues": []
+ },
+ "modules": [
+  {
+   "id": "module-B08-5_FC1-2-p3",
+   "title": "B08-5_FC1-2 第4页",
+   "placements": [
+    {
+     "primitiveId": "cmp-RP1",
+     "designator": "RP1",
+     "x": 400,
+     "y": 210,
+     "rotation": 0,
+     "mirror": false,
+     "bbox": {
+      "minX": 390,
+      "minY": 200,
+      "maxX": 410,
+      "maxY": 220
+     },
+     "pins": [
+      {
+       "number": "1",
+       "name": "1",
+       "net": "+5V",
+       "x": 380,
+       "y": 210
+      },
+      {
+       "number": "2",
+       "name": "2",
+       "net": "LEDPWR_A",
+       "x": 420,
+       "y": 210
+      }
+     ]
+    }
+   ],
+   "wires": [],
+   "flags": [],
+   "terminals": [
+    {
+     "designator": "RP1",
+     "pin": "1",
+     "direction": "left"
+    },
+    {
+     "designator": "RP1",
+     "pin": "2",
+     "direction": "right"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,77 @@
+{
+  "ok": false,
+  "failed": [
+    "J_B042B:58"
+  ],
+  "connections": [
+    {
+      "pin": "J_B042B:58",
+      "net": "/B04_S07_CONV1/C1_S12_1",
+      "kind": "netport",
+      "pinX": 2080,
+      "pinY": 175,
+      "selected": {
+        "direction": "right",
+        "offset": 388,
+        "endPoint": {
+          "x": 2470,
+          "y": 175
+        },
+        "score": 2000000608.8,
+        "reasons": [
+          {
+            "cost": 1000000000,
+            "desc": "label leaves the usable sheet area (hard reject)"
+          },
+          {
+            "cost": 1000000000,
+            "desc": "stub touches an existing (foreign-net) wire (hard reject)"
+          },
+          {
+            "cost": 500,
+            "desc": "stub passes through a component bbox"
+          },
+          {
+            "cost": 100,
+            "desc": "stub runs close to a pin fanout channel"
+          },
+          {
+            "cost": 38.8,
+            "desc": "offset cost"
+          },
+          {
+            "cost": -20,
+            "desc": "matches pin outward side"
+          },
+          {
+            "cost": -10,
+            "desc": "matches kind default direction"
+          }
+        ]
+      },
+      "rejected": [
+        {
+          "direction": "up",
+          "offset": 18,
+          "score": 2000012251.8,
+          "reason": "stub crosses a non-target pin (hard reject)"
+        },
+        {
+          "direction": "left",
+          "offset": 18,
+          "score": 2000012601.8,
+          "reason": "label enters title-block keep-out (hard reject)"
+        },
+        {
+          "direction": "down",
+          "offset": 170,
+          "score": 4000001267,
+          "reason": "label leaves the usable sheet area (hard reject)"
+        }
+      ],
+      "error": "no safe candidate: every direction/offset is unsafe (label leaves the usable sheet area (hard reject)) — resolve the layout (move the part, clear the wire, or free the title-block corner) and retry",
+      "state": "new"
+    }
+  ]
+}
+autoconnect: 1 connection(s) failed

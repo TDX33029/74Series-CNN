@@ -1,0 +1,1114 @@
+{
+  "requireFullExecution": true,
+  "version": 1,
+  "meta": {
+    "name": "Single-sheet Lib composition",
+    "project": "86c1d8c59be2462ebb49fab075a5c297",
+    "doc": "f30d90f622138ab0"
+  },
+  "defaults": {
+    "timeoutSec": 90,
+    "retry": 0,
+    "continueOnError": false
+  },
+  "steps": [
+    {
+      "id": "verify-project-unique-designators",
+      "action": "schematic.components.list",
+      "payload": {
+        "allPages": true,
+        "tagPages": true
+      },
+      "expectSchematic": {
+        "absentParts": [
+          "RP1"
+        ],
+        "designatorsOnly": true,
+        "parts": {}
+      }
+    },
+    {
+      "id": "verify-source-before-reset",
+      "action": "schematic.components.list",
+      "payload": {
+        "includeBBox": true,
+        "includeConnectivitySummary": true,
+        "includeDeviceIdentity": true,
+        "includePagePrimitives": true,
+        "includePins": true,
+        "includeWires": true
+      },
+      "expectSchematic": {
+        "exactParts": true,
+        "parts": {},
+        "sourceScene": {
+          "components": {
+            "2f398c997e1942ef": {
+              "addIntoBom": true,
+              "addIntoPcb": true,
+              "bbox": {
+                "maxX": 1170,
+                "maxY": 825,
+                "minX": 0,
+                "minY": 0
+              },
+              "component": {
+                "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+                "name": "Drawing-Symbol_A4",
+                "uuid": "62c91e9a1b9eae5b"
+              },
+              "componentType": "sheet",
+              "device": {
+                "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+                "name": "",
+                "uuid": "62c91e9a1b9eae5b"
+              },
+              "mirror": false,
+              "name": "",
+              "net": "",
+              "netlistAvailable": true,
+              "otherProperty": {
+                "@Assembly Variant": "Basic",
+                "@Board Name": "B08-5_FC1_2",
+                "@Create Date": "2026-11-28",
+                "@Create Time": "10:54:22",
+                "@Page Count": "7",
+                "@Page Name": "P7",
+                "@Page No": "7",
+                "@Project Name": "74CNN-BRD",
+                "@Schematic Name": "B08-5_FC1_4",
+                "Blade Width": "10",
+                "Border": "1",
+                "Color": "",
+                "Company": "嘉立创EDA",
+                "Description": "",
+                "Drawed": "",
+                "Height": "825",
+                "Page Size": "A4",
+                "Part Number": "",
+                "Region Start": "1",
+                "Reviewed": "",
+                "Size": "A4",
+                "Title Block": "1",
+                "Title Block Position": "3",
+                "Version": "V1.0",
+                "Width": "1170",
+                "X Region Count": "6",
+                "Y Region Count": "4"
+              },
+              "pins": [],
+              "pinsAvailable": true,
+              "primitiveId": "2f398c997e1942ef",
+              "rotation": 0,
+              "subPartName": "pid8a0e77bacb214e",
+              "symbol": {
+                "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+                "name": "Drawing-Symbol_A4",
+                "uuid": "f7e000de3efb6b77"
+              },
+              "x": 0,
+              "y": 0
+            }
+          },
+          "connectivitySummary": {
+            "buses": 0,
+            "netflags": 0,
+            "netlabels": 0,
+            "netports": 0,
+            "scope": "activePage",
+            "shortSymbols": 0,
+            "wires": 0
+          },
+          "pagePrimitives": {
+            "arcs": [],
+            "attributes": [
+              {
+                "AlignMode": null,
+                "Bold": null,
+                "Color": null,
+                "FillColor": null,
+                "FontName": null,
+                "FontSize": null,
+                "Italic": null,
+                "Key": "Height",
+                "KeyVisible": null,
+                "ParentPrimitiveId": "2f398c997e1942ef",
+                "Rotation": null,
+                "UnderLine": null,
+                "Value": "825",
+                "ValueVisible": null,
+                "X": null,
+                "Y": 0,
+                "primitiveId": "05b8e7c60ae33b2d"
+              },
+              {
+                "AlignMode": 5,
+                "Bold": null,
+                "Color": null,
+                "FillColor": null,
+                "FontName": null,
+                "FontSize": 20,
+                "Italic": null,
+                "Key": "@Project Name",
+                "KeyVisible": false,
+                "ParentPrimitiveId": "2f398c997e1942ef",
+                "Rotation": 0,
+                "UnderLine": null,
+                "Value": "74CNN-BRD",
+                "ValueVisible": false,
+                "X": 961,
+                "Y": 57,
+                "primitiveId": "069d6d0073f3fc3a"
+              },
+              {
+                "AlignMode": 2,
+                "Bold": null,
+                "Color": null,
+                "FillColor": null,
+                "FontName": null,
+                "FontSize": 15,
+                "Italic": null,
+                "Key": "@Create Date",
+                "KeyVisible": false,
+                "ParentPrimitiveId": "2f398c997e1942ef",
+                "Rotation": 0,
+                "UnderLine": null,
+                "Value": "2026-11-28",
+                "ValueVisible": false,
+                "X": 1051,
+                "Y": 117,
+                "primitiveId": "16058c687632548e"
+              },
+              {
+                "AlignMode": null,
+                "Bold": null,
+                "Color": null,
+                "FillColor": null,
+                "FontName": null,
+                "FontSize": null,
+                "Italic": null,
+                "Key": "@Update Time",
+                "KeyVisible": null,
+                "ParentPrimitiveId": "2f398c997e1942ef",
+                "Rotation": null,
+                "UnderLine": null,
+                "Value": null,
+                "ValueVisible": null,
+                "X": null,
+                "Y": 0,
+                "primitiveId": "2523710ebadd7a81"
+              },
+              {
+                "AlignMode": null,
+                "Bold": null,
+                "Color": null,
+                "FillColor": null,
+                "FontName": null,
+                "FontSize": null,
+                "Italic": null,
+                "Key": "X Region Count",
+                "KeyVisible": null,
+                "ParentPrimitiveId": "2f398c997e1942ef",
+                "Rotation": null,
+                "UnderLine": null,
+                "Value": "6",
+                "ValueVisible": null,
+                "X": null,
+                "Y": 0,
+                "primitiveId": "2f4b434697195d50"
+              },
+              {
+                "AlignMode": 5,
+                "Bold": null,
+                "Color": null,
+                "FillColor": null,
+                "FontName": null,
+                "FontSize": 20,
+                "Italic": null,
+                "Key": "Symbol",
+                "KeyVisible": false,
+                "ParentPrimitiveId": "2f398c997e1942ef",
+                "Rotation": 0,
+                "UnderLine": null,
+                "Value": "f7e000de3efb6b77",
+                "ValueVisible": false,
+                "X": 2547,
+                "Y": -159,
+                "primitiveId": "2fd001694d1f4c27"
+              },
+              {
+                "AlignMode": null,
+                "Bold": null,
+                "Color": null,
+                "FillColor": null,
+                "FontName": null,
+                "FontSize": null,
+                "Italic": null,
+                "Key": "Name",
+                "KeyVisible": null,
+                "ParentPrimitiveId": "2f398c997e1942ef",
+                "Rotation": null,
+                "UnderLine": null,
+                "Value": "",
+                "ValueVisible": null,
+                "X": null,
+                "Y": 0,
+                "primitiveId": "31a2f32746fc460e"
+              },
+              {
+                "AlignMode": 2,
+                "Bold": null,
+                "Color": null,
+                "FillColor": null,
+                "FontName": null,
+                "FontSize": 15,
+                "Italic": null,
+                "Key": "@Update Date",
+                "KeyVisible": false,
+                "ParentPrimitiveId": "2f398c997e1942ef",
+                "Rotation": 0,
+                "UnderLine": null,
+                "Value": null,
+                "ValueVisible": false,
+                "X": 1051,
+                "Y": 137,
+                "primitiveId": "3a10f5b070471e60"
+              },
+              {
+                "AlignMode": null,
+                "Bold": null,
+                "Color": null,
+                "FillColor": null,
+                "FontName": null,
+                "FontSize": null,
+                "Italic": null,
+                "Key": "Title Block Position",
+                "KeyVisible": null,
+                "ParentPrimitiveId": "2f398c997e1942ef",
+                "Rotation": null,
+                "UnderLine": null,
+                "Value": "3",
+                "ValueVisible": null,
+                "X": null,
+                "Y": 0,
+                "primitiveId": "3f60a8e35875fcc4"
+              },
+              {
+                "AlignMode": null,
+                "Bold": null,
+                "Color": null,
+                "FillColor": null,
+                "FontName": null,
+                "FontSize": null,
+                "Italic": null,
+                "Key": "@Page No",
+                "KeyVisible": null,
+                "ParentPrimitiveId": "2f398c997e1942ef",
+                "Rotation": null,
+                "UnderLine": null,
+                "Value": "7",
+                "ValueVisible": null,
+                "X": null,
+                "Y": 0,
+                "primitiveId": "6f43f9095ead93c1"
+              },
+              {
+                "AlignMode": null,
+                "Bold": null,
+                "Color": null,
+                "FillColor": null,
+                "FontName": null,
+                "FontSize": null,
+                "Italic": null,
+                "Key": "Blade Width",
+                "KeyVisible": null,
+                "ParentPrimitiveId": "2f398c997e1942ef",
+                "Rotation": null,
+                "UnderLine": null,
+                "Value": "10",
+                "ValueVisible": null,
+                "X": null,
+                "Y": 0,
+                "primitiveId": "7c2b70d17b6ae8b7"
+              },
+              {
+                "AlignMode": null,
+                "Bold": null,
+                "Color": null,
+                "FillColor": null,
+                "FontName": null,
+                "FontSize": null,
+                "Italic": null,
+                "Key": "Color",
+                "KeyVisible": null,
+                "ParentPrimitiveId": "2f398c997e1942ef",
+                "Rotation": null,
+                "UnderLine": null,
+                "Value": "",
+                "ValueVisible": null,
+                "X": null,
+                "Y": 0,
+                "primitiveId": "7d4983a4ed323388"
+              },
+              {
+                "AlignMode": null,
+                "Bold": null,
+                "Color": null,
+                "FillColor": null,
+                "FontName": null,
+                "FontSize": null,
+                "Italic": null,
+                "Key": "Region Start",
+                "KeyVisible": null,
+                "ParentPrimitiveId": "2f398c997e1942ef",
+                "Rotation": null,
+                "UnderLine": null,
+                "Value": "1",
+                "ValueVisible": null,
+                "X": null,
+                "Y": 0,
+                "primitiveId": "80cbd2650b3f8fae"
+              },
+              {
+                "AlignMode": 5,
+                "Bold": null,
+                "Color": null,
+                "FillColor": null,
+                "FontName": null,
+                "FontSize": 15,
+                "Italic": null,
+                "Key": "Page Size",
+                "KeyVisible": false,
+                "ParentPrimitiveId": "2f398c997e1942ef",
+                "Rotation": 0,
+                "UnderLine": null,
+                "Value": "A4",
+                "ValueVisible": false,
+                "X": 841,
+                "Y": -13,
+                "primitiveId": "8867d7dd3f369cfe"
+              },
+              {
+                "AlignMode": 5,
+                "Bold": null,
+                "Color": null,
+                "FillColor": null,
+                "FontName": null,
+                "FontSize": 20,
+                "Italic": null,
+                "Key": "Company",
+                "KeyVisible": false,
+                "ParentPrimitiveId": "2f398c997e1942ef",
+                "Rotation": 0,
+                "UnderLine": null,
+                "Value": "嘉立创EDA",
+                "ValueVisible": false,
+                "X": 1039,
+                "Y": -13,
+                "primitiveId": "8cd87be1f65064f5"
+              },
+              {
+                "AlignMode": 2,
+                "Bold": null,
+                "Color": null,
+                "FillColor": null,
+                "FontName": null,
+                "FontSize": 15,
+                "Italic": null,
+                "Key": "Part Number",
+                "KeyVisible": false,
+                "ParentPrimitiveId": "2f398c997e1942ef",
+                "Rotation": 0,
+                "UnderLine": null,
+                "Value": "",
+                "ValueVisible": true,
+                "X": 1051,
+                "Y": 97,
+                "primitiveId": "8e3dcf4494349722"
+              },
+              {
+                "AlignMode": null,
+                "Bold": null,
+                "Color": null,
+                "FillColor": null,
+                "FontName": null,
+                "FontSize": null,
+                "Italic": null,
+                "Key": "Title Block",
+                "KeyVisible": null,
+                "ParentPrimitiveId": "2f398c997e1942ef",
+                "Rotation": null,
+                "UnderLine": null,
+                "Value": "1",
+                "ValueVisible": null,
+                "X": null,
+                "Y": 0,
+                "primitiveId": "9094b079ddba46c1"
+              },
+              {
+                "AlignMode": null,
+                "Bold": null,
+                "Color": null,
+                "FillColor": null,
+                "FontName": null,
+                "FontSize": null,
+                "Italic": null,
+                "Key": "Y Region Count",
+                "KeyVisible": null,
+                "ParentPrimitiveId": "2f398c997e1942ef",
+                "Rotation": null,
+                "UnderLine": null,
+                "Value": "4",
+                "ValueVisible": null,
+                "X": null,
+                "Y": 0,
+                "primitiveId": "988434a26395a43f"
+              },
+              {
+                "AlignMode": null,
+                "Bold": null,
+                "Color": null,
+                "FillColor": null,
+                "FontName": null,
+                "FontSize": null,
+                "Italic": null,
+                "Key": "Size",
+                "KeyVisible": null,
+                "ParentPrimitiveId": "2f398c997e1942ef",
+                "Rotation": null,
+                "UnderLine": null,
+                "Value": "A4",
+                "ValueVisible": null,
+                "X": null,
+                "Y": 0,
+                "primitiveId": "9c17b42a26fc4491"
+              },
+              {
+                "AlignMode": null,
+                "Bold": null,
+                "Color": null,
+                "FillColor": null,
+                "FontName": null,
+                "FontSize": null,
+                "Italic": null,
+                "Key": "Border",
+                "KeyVisible": null,
+                "ParentPrimitiveId": "2f398c997e1942ef",
+                "Rotation": null,
+                "UnderLine": null,
+                "Value": "1",
+                "ValueVisible": null,
+                "X": null,
+                "Y": 0,
+                "primitiveId": "9c5823b831f9b819"
+              },
+              {
+                "AlignMode": null,
+                "Bold": null,
+                "Color": null,
+                "FillColor": null,
+                "FontName": null,
+                "FontSize": null,
+                "Italic": null,
+                "Key": "Device",
+                "KeyVisible": null,
+                "ParentPrimitiveId": "2f398c997e1942ef",
+                "Rotation": null,
+                "UnderLine": null,
+                "Value": "62c91e9a1b9eae5b",
+                "ValueVisible": null,
+                "X": null,
+                "Y": 0,
+                "primitiveId": "a6c576e9d2f0cf1e"
+              },
+              {
+                "AlignMode": 5,
+                "Bold": null,
+                "Color": null,
+                "FillColor": null,
+                "FontName": null,
+                "FontSize": 15,
+                "Italic": null,
+                "Key": "Version",
+                "KeyVisible": false,
+                "ParentPrimitiveId": "2f398c997e1942ef",
+                "Rotation": 0,
+                "UnderLine": null,
+                "Value": "V1.0",
+                "ValueVisible": false,
+                "X": 759,
+                "Y": -13,
+                "primitiveId": "b34156c673f751d1"
+              },
+              {
+                "AlignMode": null,
+                "Bold": null,
+                "Color": null,
+                "FillColor": null,
+                "FontName": null,
+                "FontSize": null,
+                "Italic": null,
+                "Key": "@Page Count",
+                "KeyVisible": null,
+                "ParentPrimitiveId": "2f398c997e1942ef",
+                "Rotation": null,
+                "UnderLine": null,
+                "Value": "7",
+                "ValueVisible": null,
+                "X": null,
+                "Y": 0,
+                "primitiveId": "b3e4fc6358e496f3"
+              },
+              {
+                "AlignMode": null,
+                "Bold": null,
+                "Color": null,
+                "FillColor": null,
+                "FontName": null,
+                "FontSize": null,
+                "Italic": null,
+                "Key": "Width",
+                "KeyVisible": null,
+                "ParentPrimitiveId": "2f398c997e1942ef",
+                "Rotation": null,
+                "UnderLine": null,
+                "Value": "1170",
+                "ValueVisible": null,
+                "X": null,
+                "Y": 0,
+                "primitiveId": "bf767ff62e6dc6e0"
+              },
+              {
+                "AlignMode": null,
+                "Bold": null,
+                "Color": null,
+                "FillColor": null,
+                "FontName": null,
+                "FontSize": null,
+                "Italic": null,
+                "Key": "Description",
+                "KeyVisible": null,
+                "ParentPrimitiveId": "2f398c997e1942ef",
+                "Rotation": null,
+                "UnderLine": null,
+                "Value": "",
+                "ValueVisible": null,
+                "X": null,
+                "Y": 0,
+                "primitiveId": "c377313f28b8efc9"
+              },
+              {
+                "AlignMode": 2,
+                "Bold": null,
+                "Color": null,
+                "FillColor": null,
+                "FontName": null,
+                "FontSize": 15,
+                "Italic": null,
+                "Key": "Drawed",
+                "KeyVisible": false,
+                "ParentPrimitiveId": "2f398c997e1942ef",
+                "Rotation": 0,
+                "UnderLine": null,
+                "Value": "",
+                "ValueVisible": true,
+                "X": 599,
+                "Y": 77,
+                "primitiveId": "c56fb76bb8f329a4"
+              },
+              {
+                "AlignMode": null,
+                "Bold": null,
+                "Color": null,
+                "FillColor": null,
+                "FontName": null,
+                "FontSize": null,
+                "Italic": null,
+                "Key": "@Schematic Name",
+                "KeyVisible": null,
+                "ParentPrimitiveId": "2f398c997e1942ef",
+                "Rotation": null,
+                "UnderLine": null,
+                "Value": "B08-5_FC1_4",
+                "ValueVisible": null,
+                "X": null,
+                "Y": 0,
+                "primitiveId": "d2d81e97d396f037"
+              },
+              {
+                "AlignMode": null,
+                "Bold": null,
+                "Color": null,
+                "FillColor": null,
+                "FontName": null,
+                "FontSize": null,
+                "Italic": null,
+                "Key": "@Create Time",
+                "KeyVisible": null,
+                "ParentPrimitiveId": "2f398c997e1942ef",
+                "Rotation": null,
+                "UnderLine": null,
+                "Value": "10:54:22",
+                "ValueVisible": null,
+                "X": null,
+                "Y": 0,
+                "primitiveId": "da8d12daeebedbe9"
+              },
+              {
+                "AlignMode": null,
+                "Bold": null,
+                "Color": null,
+                "FillColor": null,
+                "FontName": null,
+                "FontSize": null,
+                "Italic": null,
+                "Key": "@Assembly Variant",
+                "KeyVisible": null,
+                "ParentPrimitiveId": "2f398c997e1942ef",
+                "Rotation": null,
+                "UnderLine": null,
+                "Value": "Basic",
+                "ValueVisible": null,
+                "X": null,
+                "Y": 0,
+                "primitiveId": "e126d5b0eafb4039"
+              },
+              {
+                "AlignMode": null,
+                "Bold": null,
+                "Color": null,
+                "FillColor": null,
+                "FontName": null,
+                "FontSize": null,
+                "Italic": null,
+                "Key": "@Board Name",
+                "KeyVisible": null,
+                "ParentPrimitiveId": "2f398c997e1942ef",
+                "Rotation": null,
+                "UnderLine": null,
+                "Value": "B08-5_FC1_2",
+                "ValueVisible": null,
+                "X": null,
+                "Y": 0,
+                "primitiveId": "e31b791a35bb1e75"
+              },
+              {
+                "AlignMode": null,
+                "Bold": null,
+                "Color": null,
+                "FillColor": null,
+                "FontName": null,
+                "FontSize": null,
+                "Italic": null,
+                "Key": "@Page Name",
+                "KeyVisible": null,
+                "ParentPrimitiveId": "2f398c997e1942ef",
+                "Rotation": null,
+                "UnderLine": null,
+                "Value": "P7",
+                "ValueVisible": null,
+                "X": null,
+                "Y": 0,
+                "primitiveId": "f763e528c1e217ba"
+              },
+              {
+                "AlignMode": 2,
+                "Bold": null,
+                "Color": null,
+                "FillColor": null,
+                "FontName": null,
+                "FontSize": 15,
+                "Italic": null,
+                "Key": "Reviewed",
+                "KeyVisible": false,
+                "ParentPrimitiveId": "2f398c997e1942ef",
+                "Rotation": 0,
+                "UnderLine": null,
+                "Value": "",
+                "ValueVisible": true,
+                "X": 599,
+                "Y": 57,
+                "primitiveId": "fa548a49552eb56a"
+              }
+            ],
+            "buses": [],
+            "circles": [],
+            "components": [
+              {
+                "addIntoBom": true,
+                "addIntoPcb": true,
+                "component": {
+                  "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+                  "name": "Drawing-Symbol_A4",
+                  "uuid": "62c91e9a1b9eae5b"
+                },
+                "componentType": "sheet",
+                "device": {
+                  "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+                  "name": "",
+                  "uuid": "62c91e9a1b9eae5b"
+                },
+                "mirror": false,
+                "name": "",
+                "net": "",
+                "otherProperty": {
+                  "@Assembly Variant": "Basic",
+                  "@Board Name": "B08-5_FC1_2",
+                  "@Create Date": "2026-11-28",
+                  "@Create Time": "10:54:22",
+                  "@Page Count": "7",
+                  "@Page Name": "P7",
+                  "@Page No": "7",
+                  "@Project Name": "74CNN-BRD",
+                  "@Schematic Name": "B08-5_FC1_4",
+                  "Blade Width": "10",
+                  "Border": "1",
+                  "Color": "",
+                  "Company": "嘉立创EDA",
+                  "Description": "",
+                  "Drawed": "",
+                  "Height": "825",
+                  "Page Size": "A4",
+                  "Part Number": "",
+                  "Region Start": "1",
+                  "Reviewed": "",
+                  "Size": "A4",
+                  "Title Block": "1",
+                  "Title Block Position": "3",
+                  "Version": "V1.0",
+                  "Width": "1170",
+                  "X Region Count": "6",
+                  "Y Region Count": "4"
+                },
+                "primitiveId": "2f398c997e1942ef",
+                "rotation": 0,
+                "subPartName": "pid8a0e77bacb214e",
+                "symbol": {
+                  "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+                  "name": "Drawing-Symbol_A4",
+                  "uuid": "f7e000de3efb6b77"
+                },
+                "x": 0,
+                "y": 0
+              }
+            ],
+            "objects": [],
+            "pins": [],
+            "polygons": [],
+            "rectangles": [],
+            "texts": [],
+            "wires": []
+          },
+          "wires": []
+        }
+      }
+    },
+    {
+      "id": "preflight-lib-000",
+      "run": "sch group create",
+      "flags": {
+        "check": true,
+        "if-absent": true,
+        "members": "RP1",
+        "name": "module-B08-5_FC1-2-p3",
+        "replace-overlapping": true
+      }
+    },
+    {
+      "id": "reset-target-preserving-sheet",
+      "run": "sch clear",
+      "flags": {
+        "expect-page-primitives-b64": "eyJhcmNzIjpbXSwiYXR0cmlidXRlcyI6W3siQWxpZ25Nb2RlIjpudWxsLCJCb2xkIjpudWxsLCJDb2xvciI6bnVsbCwiRmlsbENvbG9yIjpudWxsLCJGb250TmFtZSI6bnVsbCwiRm9udFNpemUiOm51bGwsIkl0YWxpYyI6bnVsbCwiS2V5IjoiSGVpZ2h0IiwiS2V5VmlzaWJsZSI6bnVsbCwiUGFyZW50UHJpbWl0aXZlSWQiOiIyZjM5OGM5OTdlMTk0MmVmIiwiUm90YXRpb24iOm51bGwsIlVuZGVyTGluZSI6bnVsbCwiVmFsdWUiOiI4MjUiLCJWYWx1ZVZpc2libGUiOm51bGwsIlgiOm51bGwsIlkiOjAsInByaW1pdGl2ZUlkIjoiMDViOGU3YzYwYWUzM2IyZCJ9LHsiQWxpZ25Nb2RlIjo1LCJCb2xkIjpudWxsLCJDb2xvciI6bnVsbCwiRmlsbENvbG9yIjpudWxsLCJGb250TmFtZSI6bnVsbCwiRm9udFNpemUiOjIwLCJJdGFsaWMiOm51bGwsIktleSI6IkBQcm9qZWN0IE5hbWUiLCJLZXlWaXNpYmxlIjpmYWxzZSwiUGFyZW50UHJpbWl0aXZlSWQiOiIyZjM5OGM5OTdlMTk0MmVmIiwiUm90YXRpb24iOjAsIlVuZGVyTGluZSI6bnVsbCwiVmFsdWUiOiI3NENOTi1CUkQiLCJWYWx1ZVZpc2libGUiOmZhbHNlLCJYIjo5NjEsIlkiOjU3LCJwcmltaXRpdmVJZCI6IjA2OWQ2ZDAwNzNmM2ZjM2EifSx7IkFsaWduTW9kZSI6MiwiQm9sZCI6bnVsbCwiQ29sb3IiOm51bGwsIkZpbGxDb2xvciI6bnVsbCwiRm9udE5hbWUiOm51bGwsIkZvbnRTaXplIjoxNSwiSXRhbGljIjpudWxsLCJLZXkiOiJAQ3JlYXRlIERhdGUiLCJLZXlWaXNpYmxlIjpmYWxzZSwiUGFyZW50UHJpbWl0aXZlSWQiOiIyZjM5OGM5OTdlMTk0MmVmIiwiUm90YXRpb24iOjAsIlVuZGVyTGluZSI6bnVsbCwiVmFsdWUiOiIyMDI2LTExLTI4IiwiVmFsdWVWaXNpYmxlIjpmYWxzZSwiWCI6MTA1MSwiWSI6MTE3LCJwcmltaXRpdmVJZCI6IjE2MDU4YzY4NzYzMjU0OGUifSx7IkFsaWduTW9kZSI6bnVsbCwiQm9sZCI6bnVsbCwiQ29sb3IiOm51bGwsIkZpbGxDb2xvciI6bnVsbCwiRm9udE5hbWUiOm51bGwsIkZvbnRTaXplIjpudWxsLCJJdGFsaWMiOm51bGwsIktleSI6IkBVcGRhdGUgVGltZSIsIktleVZpc2libGUiOm51bGwsIlBhcmVudFByaW1pdGl2ZUlkIjoiMmYzOThjOTk3ZTE5NDJlZiIsIlJvdGF0aW9uIjpudWxsLCJVbmRlckxpbmUiOm51bGwsIlZhbHVlIjpudWxsLCJWYWx1ZVZpc2libGUiOm51bGwsIlgiOm51bGwsIlkiOjAsInByaW1pdGl2ZUlkIjoiMjUyMzcxMGViYWRkN2E4MSJ9LHsiQWxpZ25Nb2RlIjpudWxsLCJCb2xkIjpudWxsLCJDb2xvciI6bnVsbCwiRmlsbENvbG9yIjpudWxsLCJGb250TmFtZSI6bnVsbCwiRm9udFNpemUiOm51bGwsIkl0YWxpYyI6bnVsbCwiS2V5IjoiWCBSZWdpb24gQ291bnQiLCJLZXlWaXNpYmxlIjpudWxsLCJQYXJlbnRQcmltaXRpdmVJZCI6IjJmMzk4Yzk5N2UxOTQyZWYiLCJSb3RhdGlvbiI6bnVsbCwiVW5kZXJMaW5lIjpudWxsLCJWYWx1ZSI6IjYiLCJWYWx1ZVZpc2libGUiOm51bGwsIlgiOm51bGwsIlkiOjAsInByaW1pdGl2ZUlkIjoiMmY0YjQzNDY5NzE5NWQ1MCJ9LHsiQWxpZ25Nb2RlIjo1LCJCb2xkIjpudWxsLCJDb2xvciI6bnVsbCwiRmlsbENvbG9yIjpudWxsLCJGb250TmFtZSI6bnVsbCwiRm9udFNpemUiOjIwLCJJdGFsaWMiOm51bGwsIktleSI6IlN5bWJvbCIsIktleVZpc2libGUiOmZhbHNlLCJQYXJlbnRQcmltaXRpdmVJZCI6IjJmMzk4Yzk5N2UxOTQyZWYiLCJSb3RhdGlvbiI6MCwiVW5kZXJMaW5lIjpudWxsLCJWYWx1ZSI6ImY3ZTAwMGRlM2VmYjZiNzciLCJWYWx1ZVZpc2libGUiOmZhbHNlLCJYIjoyNTQ3LCJZIjotMTU5LCJwcmltaXRpdmVJZCI6IjJmZDAwMTY5NGQxZjRjMjcifSx7IkFsaWduTW9kZSI6bnVsbCwiQm9sZCI6bnVsbCwiQ29sb3IiOm51bGwsIkZpbGxDb2xvciI6bnVsbCwiRm9udE5hbWUiOm51bGwsIkZvbnRTaXplIjpudWxsLCJJdGFsaWMiOm51bGwsIktleSI6Ik5hbWUiLCJLZXlWaXNpYmxlIjpudWxsLCJQYXJlbnRQcmltaXRpdmVJZCI6IjJmMzk4Yzk5N2UxOTQyZWYiLCJSb3RhdGlvbiI6bnVsbCwiVW5kZXJMaW5lIjpudWxsLCJWYWx1ZSI6IiIsIlZhbHVlVmlzaWJsZSI6bnVsbCwiWCI6bnVsbCwiWSI6MCwicHJpbWl0aXZlSWQiOiIzMWEyZjMyNzQ2ZmM0NjBlIn0seyJBbGlnbk1vZGUiOjIsIkJvbGQiOm51bGwsIkNvbG9yIjpudWxsLCJGaWxsQ29sb3IiOm51bGwsIkZvbnROYW1lIjpudWxsLCJGb250U2l6ZSI6MTUsIkl0YWxpYyI6bnVsbCwiS2V5IjoiQFVwZGF0ZSBEYXRlIiwiS2V5VmlzaWJsZSI6ZmFsc2UsIlBhcmVudFByaW1pdGl2ZUlkIjoiMmYzOThjOTk3ZTE5NDJlZiIsIlJvdGF0aW9uIjowLCJVbmRlckxpbmUiOm51bGwsIlZhbHVlIjpudWxsLCJWYWx1ZVZpc2libGUiOmZhbHNlLCJYIjoxMDUxLCJZIjoxMzcsInByaW1pdGl2ZUlkIjoiM2ExMGY1YjA3MDQ3MWU2MCJ9LHsiQWxpZ25Nb2RlIjpudWxsLCJCb2xkIjpudWxsLCJDb2xvciI6bnVsbCwiRmlsbENvbG9yIjpudWxsLCJGb250TmFtZSI6bnVsbCwiRm9udFNpemUiOm51bGwsIkl0YWxpYyI6bnVsbCwiS2V5IjoiVGl0bGUgQmxvY2sgUG9zaXRpb24iLCJLZXlWaXNpYmxlIjpudWxsLCJQYXJlbnRQcmltaXRpdmVJZCI6IjJmMzk4Yzk5N2UxOTQyZWYiLCJSb3RhdGlvbiI6bnVsbCwiVW5kZXJMaW5lIjpudWxsLCJWYWx1ZSI6IjMiLCJWYWx1ZVZpc2libGUiOm51bGwsIlgiOm51bGwsIlkiOjAsInByaW1pdGl2ZUlkIjoiM2Y2MGE4ZTM1ODc1ZmNjNCJ9LHsiQWxpZ25Nb2RlIjpudWxsLCJCb2xkIjpudWxsLCJDb2xvciI6bnVsbCwiRmlsbENvbG9yIjpudWxsLCJGb250TmFtZSI6bnVsbCwiRm9udFNpemUiOm51bGwsIkl0YWxpYyI6bnVsbCwiS2V5IjoiQFBhZ2UgTm8iLCJLZXlWaXNpYmxlIjpudWxsLCJQYXJlbnRQcmltaXRpdmVJZCI6IjJmMzk4Yzk5N2UxOTQyZWYiLCJSb3RhdGlvbiI6bnVsbCwiVW5kZXJMaW5lIjpudWxsLCJWYWx1ZSI6IjciLCJWYWx1ZVZpc2libGUiOm51bGwsIlgiOm51bGwsIlkiOjAsInByaW1pdGl2ZUlkIjoiNmY0M2Y5MDk1ZWFkOTNjMSJ9LHsiQWxpZ25Nb2RlIjpudWxsLCJCb2xkIjpudWxsLCJDb2xvciI6bnVsbCwiRmlsbENvbG9yIjpudWxsLCJGb250TmFtZSI6bnVsbCwiRm9udFNpemUiOm51bGwsIkl0YWxpYyI6bnVsbCwiS2V5IjoiQmxhZGUgV2lkdGgiLCJLZXlWaXNpYmxlIjpudWxsLCJQYXJlbnRQcmltaXRpdmVJZCI6IjJmMzk4Yzk5N2UxOTQyZWYiLCJSb3RhdGlvbiI6bnVsbCwiVW5kZXJMaW5lIjpudWxsLCJWYWx1ZSI6IjEwIiwiVmFsdWVWaXNpYmxlIjpudWxsLCJYIjpudWxsLCJZIjowLCJwcmltaXRpdmVJZCI6IjdjMmI3MGQxN2I2YWU4YjcifSx7IkFsaWduTW9kZSI6bnVsbCwiQm9sZCI6bnVsbCwiQ29sb3IiOm51bGwsIkZpbGxDb2xvciI6bnVsbCwiRm9udE5hbWUiOm51bGwsIkZvbnRTaXplIjpudWxsLCJJdGFsaWMiOm51bGwsIktleSI6IkNvbG9yIiwiS2V5VmlzaWJsZSI6bnVsbCwiUGFyZW50UHJpbWl0aXZlSWQiOiIyZjM5OGM5OTdlMTk0MmVmIiwiUm90YXRpb24iOm51bGwsIlVuZGVyTGluZSI6bnVsbCwiVmFsdWUiOiIiLCJWYWx1ZVZpc2libGUiOm51bGwsIlgiOm51bGwsIlkiOjAsInByaW1pdGl2ZUlkIjoiN2Q0OTgzYTRlZDMyMzM4OCJ9LHsiQWxpZ25Nb2RlIjpudWxsLCJCb2xkIjpudWxsLCJDb2xvciI6bnVsbCwiRmlsbENvbG9yIjpudWxsLCJGb250TmFtZSI6bnVsbCwiRm9udFNpemUiOm51bGwsIkl0YWxpYyI6bnVsbCwiS2V5IjoiUmVnaW9uIFN0YXJ0IiwiS2V5VmlzaWJsZSI6bnVsbCwiUGFyZW50UHJpbWl0aXZlSWQiOiIyZjM5OGM5OTdlMTk0MmVmIiwiUm90YXRpb24iOm51bGwsIlVuZGVyTGluZSI6bnVsbCwiVmFsdWUiOiIxIiwiVmFsdWVWaXNpYmxlIjpudWxsLCJYIjpudWxsLCJZIjowLCJwcmltaXRpdmVJZCI6IjgwY2JkMjY1MGIzZjhmYWUifSx7IkFsaWduTW9kZSI6NSwiQm9sZCI6bnVsbCwiQ29sb3IiOm51bGwsIkZpbGxDb2xvciI6bnVsbCwiRm9udE5hbWUiOm51bGwsIkZvbnRTaXplIjoxNSwiSXRhbGljIjpudWxsLCJLZXkiOiJQYWdlIFNpemUiLCJLZXlWaXNpYmxlIjpmYWxzZSwiUGFyZW50UHJpbWl0aXZlSWQiOiIyZjM5OGM5OTdlMTk0MmVmIiwiUm90YXRpb24iOjAsIlVuZGVyTGluZSI6bnVsbCwiVmFsdWUiOiJBNCIsIlZhbHVlVmlzaWJsZSI6ZmFsc2UsIlgiOjg0MSwiWSI6LTEzLCJwcmltaXRpdmVJZCI6Ijg4NjdkN2RkM2YzNjljZmUifSx7IkFsaWduTW9kZSI6NSwiQm9sZCI6bnVsbCwiQ29sb3IiOm51bGwsIkZpbGxDb2xvciI6bnVsbCwiRm9udE5hbWUiOm51bGwsIkZvbnRTaXplIjoyMCwiSXRhbGljIjpudWxsLCJLZXkiOiJDb21wYW55IiwiS2V5VmlzaWJsZSI6ZmFsc2UsIlBhcmVudFByaW1pdGl2ZUlkIjoiMmYzOThjOTk3ZTE5NDJlZiIsIlJvdGF0aW9uIjowLCJVbmRlckxpbmUiOm51bGwsIlZhbHVlIjoi5ZiJ56uL5YibRURBIiwiVmFsdWVWaXNpYmxlIjpmYWxzZSwiWCI6MTAzOSwiWSI6LTEzLCJwcmltaXRpdmVJZCI6IjhjZDg3YmUxZjY1MDY0ZjUifSx7IkFsaWduTW9kZSI6MiwiQm9sZCI6bnVsbCwiQ29sb3IiOm51bGwsIkZpbGxDb2xvciI6bnVsbCwiRm9udE5hbWUiOm51bGwsIkZvbnRTaXplIjoxNSwiSXRhbGljIjpudWxsLCJLZXkiOiJQYXJ0IE51bWJlciIsIktleVZpc2libGUiOmZhbHNlLCJQYXJlbnRQcmltaXRpdmVJZCI6IjJmMzk4Yzk5N2UxOTQyZWYiLCJSb3RhdGlvbiI6MCwiVW5kZXJMaW5lIjpudWxsLCJWYWx1ZSI6IiIsIlZhbHVlVmlzaWJsZSI6dHJ1ZSwiWCI6MTA1MSwiWSI6OTcsInByaW1pdGl2ZUlkIjoiOGUzZGNmNDQ5NDM0OTcyMiJ9LHsiQWxpZ25Nb2RlIjpudWxsLCJCb2xkIjpudWxsLCJDb2xvciI6bnVsbCwiRmlsbENvbG9yIjpudWxsLCJGb250TmFtZSI6bnVsbCwiRm9udFNpemUiOm51bGwsIkl0YWxpYyI6bnVsbCwiS2V5IjoiVGl0bGUgQmxvY2siLCJLZXlWaXNpYmxlIjpudWxsLCJQYXJlbnRQcmltaXRpdmVJZCI6IjJmMzk4Yzk5N2UxOTQyZWYiLCJSb3RhdGlvbiI6bnVsbCwiVW5kZXJMaW5lIjpudWxsLCJWYWx1ZSI6IjEiLCJWYWx1ZVZpc2libGUiOm51bGwsIlgiOm51bGwsIlkiOjAsInByaW1pdGl2ZUlkIjoiOTA5NGIwNzlkZGJhNDZjMSJ9LHsiQWxpZ25Nb2RlIjpudWxsLCJCb2xkIjpudWxsLCJDb2xvciI6bnVsbCwiRmlsbENvbG9yIjpudWxsLCJGb250TmFtZSI6bnVsbCwiRm9udFNpemUiOm51bGwsIkl0YWxpYyI6bnVsbCwiS2V5IjoiWSBSZWdpb24gQ291bnQiLCJLZXlWaXNpYmxlIjpudWxsLCJQYXJlbnRQcmltaXRpdmVJZCI6IjJmMzk4Yzk5N2UxOTQyZWYiLCJSb3RhdGlvbiI6bnVsbCwiVW5kZXJMaW5lIjpudWxsLCJWYWx1ZSI6IjQiLCJWYWx1ZVZpc2libGUiOm51bGwsIlgiOm51bGwsIlkiOjAsInByaW1pdGl2ZUlkIjoiOTg4NDM0YTI2Mzk1YTQzZiJ9LHsiQWxpZ25Nb2RlIjpudWxsLCJCb2xkIjpudWxsLCJDb2xvciI6bnVsbCwiRmlsbENvbG9yIjpudWxsLCJGb250TmFtZSI6bnVsbCwiRm9udFNpemUiOm51bGwsIkl0YWxpYyI6bnVsbCwiS2V5IjoiU2l6ZSIsIktleVZpc2libGUiOm51bGwsIlBhcmVudFByaW1pdGl2ZUlkIjoiMmYzOThjOTk3ZTE5NDJlZiIsIlJvdGF0aW9uIjpudWxsLCJVbmRlckxpbmUiOm51bGwsIlZhbHVlIjoiQTQiLCJWYWx1ZVZpc2libGUiOm51bGwsIlgiOm51bGwsIlkiOjAsInByaW1pdGl2ZUlkIjoiOWMxN2I0MmEyNmZjNDQ5MSJ9LHsiQWxpZ25Nb2RlIjpudWxsLCJCb2xkIjpudWxsLCJDb2xvciI6bnVsbCwiRmlsbENvbG9yIjpudWxsLCJGb250TmFtZSI6bnVsbCwiRm9udFNpemUiOm51bGwsIkl0YWxpYyI6bnVsbCwiS2V5IjoiQm9yZGVyIiwiS2V5VmlzaWJsZSI6bnVsbCwiUGFyZW50UHJpbWl0aXZlSWQiOiIyZjM5OGM5OTdlMTk0MmVmIiwiUm90YXRpb24iOm51bGwsIlVuZGVyTGluZSI6bnVsbCwiVmFsdWUiOiIxIiwiVmFsdWVWaXNpYmxlIjpudWxsLCJYIjpudWxsLCJZIjowLCJwcmltaXRpdmVJZCI6IjljNTgyM2I4MzFmOWI4MTkifSx7IkFsaWduTW9kZSI6bnVsbCwiQm9sZCI6bnVsbCwiQ29sb3IiOm51bGwsIkZpbGxDb2xvciI6bnVsbCwiRm9udE5hbWUiOm51bGwsIkZvbnRTaXplIjpudWxsLCJJdGFsaWMiOm51bGwsIktleSI6IkRldmljZSIsIktleVZpc2libGUiOm51bGwsIlBhcmVudFByaW1pdGl2ZUlkIjoiMmYzOThjOTk3ZTE5NDJlZiIsIlJvdGF0aW9uIjpudWxsLCJVbmRlckxpbmUiOm51bGwsIlZhbHVlIjoiNjJjOTFlOWExYjllYWU1YiIsIlZhbHVlVmlzaWJsZSI6bnVsbCwiWCI6bnVsbCwiWSI6MCwicHJpbWl0aXZlSWQiOiJhNmM1NzZlOWQyZjBjZjFlIn0seyJBbGlnbk1vZGUiOjUsIkJvbGQiOm51bGwsIkNvbG9yIjpudWxsLCJGaWxsQ29sb3IiOm51bGwsIkZvbnROYW1lIjpudWxsLCJGb250U2l6ZSI6MTUsIkl0YWxpYyI6bnVsbCwiS2V5IjoiVmVyc2lvbiIsIktleVZpc2libGUiOmZhbHNlLCJQYXJlbnRQcmltaXRpdmVJZCI6IjJmMzk4Yzk5N2UxOTQyZWYiLCJSb3RhdGlvbiI6MCwiVW5kZXJMaW5lIjpudWxsLCJWYWx1ZSI6IlYxLjAiLCJWYWx1ZVZpc2libGUiOmZhbHNlLCJYIjo3NTksIlkiOi0xMywicHJpbWl0aXZlSWQiOiJiMzQxNTZjNjczZjc1MWQxIn0seyJBbGlnbk1vZGUiOm51bGwsIkJvbGQiOm51bGwsIkNvbG9yIjpudWxsLCJGaWxsQ29sb3IiOm51bGwsIkZvbnROYW1lIjpudWxsLCJGb250U2l6ZSI6bnVsbCwiSXRhbGljIjpudWxsLCJLZXkiOiJAUGFnZSBDb3VudCIsIktleVZpc2libGUiOm51bGwsIlBhcmVudFByaW1pdGl2ZUlkIjoiMmYzOThjOTk3ZTE5NDJlZiIsIlJvdGF0aW9uIjpudWxsLCJVbmRlckxpbmUiOm51bGwsIlZhbHVlIjoiNyIsIlZhbHVlVmlzaWJsZSI6bnVsbCwiWCI6bnVsbCwiWSI6MCwicHJpbWl0aXZlSWQiOiJiM2U0ZmM2MzU4ZTQ5NmYzIn0seyJBbGlnbk1vZGUiOm51bGwsIkJvbGQiOm51bGwsIkNvbG9yIjpudWxsLCJGaWxsQ29sb3IiOm51bGwsIkZvbnROYW1lIjpudWxsLCJGb250U2l6ZSI6bnVsbCwiSXRhbGljIjpudWxsLCJLZXkiOiJXaWR0aCIsIktleVZpc2libGUiOm51bGwsIlBhcmVudFByaW1pdGl2ZUlkIjoiMmYzOThjOTk3ZTE5NDJlZiIsIlJvdGF0aW9uIjpudWxsLCJVbmRlckxpbmUiOm51bGwsIlZhbHVlIjoiMTE3MCIsIlZhbHVlVmlzaWJsZSI6bnVsbCwiWCI6bnVsbCwiWSI6MCwicHJpbWl0aXZlSWQiOiJiZjc2N2ZmNjJlNmRjNmUwIn0seyJBbGlnbk1vZGUiOm51bGwsIkJvbGQiOm51bGwsIkNvbG9yIjpudWxsLCJGaWxsQ29sb3IiOm51bGwsIkZvbnROYW1lIjpudWxsLCJGb250U2l6ZSI6bnVsbCwiSXRhbGljIjpudWxsLCJLZXkiOiJEZXNjcmlwdGlvbiIsIktleVZpc2libGUiOm51bGwsIlBhcmVudFByaW1pdGl2ZUlkIjoiMmYzOThjOTk3ZTE5NDJlZiIsIlJvdGF0aW9uIjpudWxsLCJVbmRlckxpbmUiOm51bGwsIlZhbHVlIjoiIiwiVmFsdWVWaXNpYmxlIjpudWxsLCJYIjpudWxsLCJZIjowLCJwcmltaXRpdmVJZCI6ImMzNzczMTNmMjhiOGVmYzkifSx7IkFsaWduTW9kZSI6MiwiQm9sZCI6bnVsbCwiQ29sb3IiOm51bGwsIkZpbGxDb2xvciI6bnVsbCwiRm9udE5hbWUiOm51bGwsIkZvbnRTaXplIjoxNSwiSXRhbGljIjpudWxsLCJLZXkiOiJEcmF3ZWQiLCJLZXlWaXNpYmxlIjpmYWxzZSwiUGFyZW50UHJpbWl0aXZlSWQiOiIyZjM5OGM5OTdlMTk0MmVmIiwiUm90YXRpb24iOjAsIlVuZGVyTGluZSI6bnVsbCwiVmFsdWUiOiIiLCJWYWx1ZVZpc2libGUiOnRydWUsIlgiOjU5OSwiWSI6NzcsInByaW1pdGl2ZUlkIjoiYzU2ZmI3NmJiOGYzMjlhNCJ9LHsiQWxpZ25Nb2RlIjpudWxsLCJCb2xkIjpudWxsLCJDb2xvciI6bnVsbCwiRmlsbENvbG9yIjpudWxsLCJGb250TmFtZSI6bnVsbCwiRm9udFNpemUiOm51bGwsIkl0YWxpYyI6bnVsbCwiS2V5IjoiQFNjaGVtYXRpYyBOYW1lIiwiS2V5VmlzaWJsZSI6bnVsbCwiUGFyZW50UHJpbWl0aXZlSWQiOiIyZjM5OGM5OTdlMTk0MmVmIiwiUm90YXRpb24iOm51bGwsIlVuZGVyTGluZSI6bnVsbCwiVmFsdWUiOiJCMDgtNV9GQzFfNCIsIlZhbHVlVmlzaWJsZSI6bnVsbCwiWCI6bnVsbCwiWSI6MCwicHJpbWl0aXZlSWQiOiJkMmQ4MWU5N2QzOTZmMDM3In0seyJBbGlnbk1vZGUiOm51bGwsIkJvbGQiOm51bGwsIkNvbG9yIjpudWxsLCJGaWxsQ29sb3IiOm51bGwsIkZvbnROYW1lIjpudWxsLCJGb250U2l6ZSI6bnVsbCwiSXRhbGljIjpudWxsLCJLZXkiOiJAQ3JlYXRlIFRpbWUiLCJLZXlWaXNpYmxlIjpudWxsLCJQYXJlbnRQcmltaXRpdmVJZCI6IjJmMzk4Yzk5N2UxOTQyZWYiLCJSb3RhdGlvbiI6bnVsbCwiVW5kZXJMaW5lIjpudWxsLCJWYWx1ZSI6IjEwOjU0OjIyIiwiVmFsdWVWaXNpYmxlIjpudWxsLCJYIjpudWxsLCJZIjowLCJwcmltaXRpdmVJZCI6ImRhOGQxMmRhZWViZWRiZTkifSx7IkFsaWduTW9kZSI6bnVsbCwiQm9sZCI6bnVsbCwiQ29sb3IiOm51bGwsIkZpbGxDb2xvciI6bnVsbCwiRm9udE5hbWUiOm51bGwsIkZvbnRTaXplIjpudWxsLCJJdGFsaWMiOm51bGwsIktleSI6IkBBc3NlbWJseSBWYXJpYW50IiwiS2V5VmlzaWJsZSI6bnVsbCwiUGFyZW50UHJpbWl0aXZlSWQiOiIyZjM5OGM5OTdlMTk0MmVmIiwiUm90YXRpb24iOm51bGwsIlVuZGVyTGluZSI6bnVsbCwiVmFsdWUiOiJCYXNpYyIsIlZhbHVlVmlzaWJsZSI6bnVsbCwiWCI6bnVsbCwiWSI6MCwicHJpbWl0aXZlSWQiOiJlMTI2ZDViMGVhZmI0MDM5In0seyJBbGlnbk1vZGUiOm51bGwsIkJvbGQiOm51bGwsIkNvbG9yIjpudWxsLCJGaWxsQ29sb3IiOm51bGwsIkZvbnROYW1lIjpudWxsLCJGb250U2l6ZSI6bnVsbCwiSXRhbGljIjpudWxsLCJLZXkiOiJAQm9hcmQgTmFtZSIsIktleVZpc2libGUiOm51bGwsIlBhcmVudFByaW1pdGl2ZUlkIjoiMmYzOThjOTk3ZTE5NDJlZiIsIlJvdGF0aW9uIjpudWxsLCJVbmRlckxpbmUiOm51bGwsIlZhbHVlIjoiQjA4LTVfRkMxXzIiLCJWYWx1ZVZpc2libGUiOm51bGwsIlgiOm51bGwsIlkiOjAsInByaW1pdGl2ZUlkIjoiZTMxYjc5MWEzNWJiMWU3NSJ9LHsiQWxpZ25Nb2RlIjpudWxsLCJCb2xkIjpudWxsLCJDb2xvciI6bnVsbCwiRmlsbENvbG9yIjpudWxsLCJGb250TmFtZSI6bnVsbCwiRm9udFNpemUiOm51bGwsIkl0YWxpYyI6bnVsbCwiS2V5IjoiQFBhZ2UgTmFtZSIsIktleVZpc2libGUiOm51bGwsIlBhcmVudFByaW1pdGl2ZUlkIjoiMmYzOThjOTk3ZTE5NDJlZiIsIlJvdGF0aW9uIjpudWxsLCJVbmRlckxpbmUiOm51bGwsIlZhbHVlIjoiUDciLCJWYWx1ZVZpc2libGUiOm51bGwsIlgiOm51bGwsIlkiOjAsInByaW1pdGl2ZUlkIjoiZjc2M2U1MjhjMWUyMTdiYSJ9LHsiQWxpZ25Nb2RlIjoyLCJCb2xkIjpudWxsLCJDb2xvciI6bnVsbCwiRmlsbENvbG9yIjpudWxsLCJGb250TmFtZSI6bnVsbCwiRm9udFNpemUiOjE1LCJJdGFsaWMiOm51bGwsIktleSI6IlJldmlld2VkIiwiS2V5VmlzaWJsZSI6ZmFsc2UsIlBhcmVudFByaW1pdGl2ZUlkIjoiMmYzOThjOTk3ZTE5NDJlZiIsIlJvdGF0aW9uIjowLCJVbmRlckxpbmUiOm51bGwsIlZhbHVlIjoiIiwiVmFsdWVWaXNpYmxlIjp0cnVlLCJYIjo1OTksIlkiOjU3LCJwcmltaXRpdmVJZCI6ImZhNTQ4YTQ5NTUyZWI1NmEifV0sImJ1c2VzIjpbXSwiY2lyY2xlcyI6W10sImNvbXBvbmVudHMiOlt7ImFkZEludG9Cb20iOnRydWUsImFkZEludG9QY2IiOnRydWUsImNvbXBvbmVudCI6eyJsaWJyYXJ5VXVpZCI6IjA4MTlmMDVjNGVlZjRjNzFhY2U5MGQ4MjJhOTkwZTg3IiwibmFtZSI6IkRyYXdpbmctU3ltYm9sX0E0IiwidXVpZCI6IjYyYzkxZTlhMWI5ZWFlNWIifSwiY29tcG9uZW50VHlwZSI6InNoZWV0IiwiZGV2aWNlIjp7ImxpYnJhcnlVdWlkIjoiMDgxOWYwNWM0ZWVmNGM3MWFjZTkwZDgyMmE5OTBlODciLCJuYW1lIjoiIiwidXVpZCI6IjYyYzkxZTlhMWI5ZWFlNWIifSwibWlycm9yIjpmYWxzZSwibmFtZSI6IiIsIm5ldCI6IiIsIm90aGVyUHJvcGVydHkiOnsiQEFzc2VtYmx5IFZhcmlhbnQiOiJCYXNpYyIsIkBCb2FyZCBOYW1lIjoiQjA4LTVfRkMxXzIiLCJAQ3JlYXRlIERhdGUiOiIyMDI2LTExLTI4IiwiQENyZWF0ZSBUaW1lIjoiMTA6NTQ6MjIiLCJAUGFnZSBDb3VudCI6IjciLCJAUGFnZSBOYW1lIjoiUDciLCJAUGFnZSBObyI6IjciLCJAUHJvamVjdCBOYW1lIjoiNzRDTk4tQlJEIiwiQFNjaGVtYXRpYyBOYW1lIjoiQjA4LTVfRkMxXzQiLCJCbGFkZSBXaWR0aCI6IjEwIiwiQm9yZGVyIjoiMSIsIkNvbG9yIjoiIiwiQ29tcGFueSI6IuWYieeri+WIm0VEQSIsIkRlc2NyaXB0aW9uIjoiIiwiRHJhd2VkIjoiIiwiSGVpZ2h0IjoiODI1IiwiUGFnZSBTaXplIjoiQTQiLCJQYXJ0IE51bWJlciI6IiIsIlJlZ2lvbiBTdGFydCI6IjEiLCJSZXZpZXdlZCI6IiIsIlNpemUiOiJBNCIsIlRpdGxlIEJsb2NrIjoiMSIsIlRpdGxlIEJsb2NrIFBvc2l0aW9uIjoiMyIsIlZlcnNpb24iOiJWMS4wIiwiV2lkdGgiOiIxMTcwIiwiWCBSZWdpb24gQ291bnQiOiI2IiwiWSBSZWdpb24gQ291bnQiOiI0In0sInByaW1pdGl2ZUlkIjoiMmYzOThjOTk3ZTE5NDJlZiIsInJvdGF0aW9uIjowLCJzdWJQYXJ0TmFtZSI6InBpZDhhMGU3N2JhY2IyMTRlIiwic3ltYm9sIjp7ImxpYnJhcnlVdWlkIjoiMDgxOWYwNWM0ZWVmNGM3MWFjZTkwZDgyMmE5OTBlODciLCJuYW1lIjoiRHJhd2luZy1TeW1ib2xfQTQiLCJ1dWlkIjoiZjdlMDAwZGUzZWZiNmI3NyJ9LCJ4IjowLCJ5IjowfV0sIm9iamVjdHMiOltdLCJwaW5zIjpbXSwicG9seWdvbnMiOltdLCJyZWN0YW5nbGVzIjpbXSwidGV4dHMiOltdLCJ3aXJlcyI6W119"
+      }
+    },
+    {
+      "id": "verify-no-residual-primitives",
+      "run": "sch clear",
+      "flags": {
+        "dry-run": true,
+        "expect-empty": true
+      }
+    },
+    {
+      "id": "verify-cleared-target",
+      "action": "schematic.components.list",
+      "payload": {
+        "includeBBox": true,
+        "includeConnectivitySummary": true,
+        "includeDeviceIdentity": true,
+        "includePagePrimitives": true,
+        "includePins": true,
+        "includeWires": true
+      },
+      "assert": {
+        "$.count": "==1"
+      },
+      "expectSchematic": {
+        "exactParts": true,
+        "parts": {}
+      }
+    },
+    {
+      "id": "place-000",
+      "action": "schematic.component.place",
+      "payload": {
+        "designator": "RP1",
+        "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+        "mirror": false,
+        "rotation": 0,
+        "uuid": "65abbad5fa864933b552e0f016ece0db",
+        "x": 120,
+        "y": 755
+      },
+      "capture": {
+        "part_000": "$.primitiveId"
+      }
+    },
+    {
+      "id": "orient-000",
+      "action": "schematic.component.modify",
+      "payload": {
+        "patch": {
+          "designator": "RP1",
+          "mirror": false,
+          "otherProperty": {
+            "EasyEDA Agent Component ID": "cmp-RP1"
+          },
+          "rotation": 0,
+          "x": 120,
+          "y": 755
+        },
+        "primitiveId": "${part_000}"
+      },
+      "assert": {
+        "$.component.designator": "==RP1",
+        "$.component.otherProperty.EasyEDA Agent Component ID": "==cmp-RP1"
+      }
+    },
+    {
+      "id": "verify-physical-pins-before-wiring",
+      "action": "schematic.components.list",
+      "payload": {
+        "includeBBox": true,
+        "includeConnectivitySummary": true,
+        "includeDeviceIdentity": true,
+        "includePagePrimitives": true,
+        "includePins": true,
+        "includeWires": true
+      },
+      "expectSchematic": {
+        "exactParts": true,
+        "parts": {
+          "RP1": {
+            "device": {
+              "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+              "uuid": "65abbad5fa864933b552e0f016ece0db"
+            },
+            "x": 120,
+            "y": 755,
+            "rotation": 0,
+            "mirror": false,
+            "bbox": {
+              "minX": 110,
+              "minY": 745,
+              "maxX": 130,
+              "maxY": 765
+            },
+            "pins": {
+              "1": {
+                "x": 100,
+                "y": 755
+              },
+              "2": {
+                "x": 140,
+                "y": 755
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "save-placed-parts",
+      "action": "schematic.save",
+      "assert": {
+        "$.saved": "true"
+      }
+    },
+    {
+      "id": "marker-000",
+      "action": "schematic.power.connect_pin",
+      "payload": {
+        "direction": "left",
+        "kind": "net_port_bi",
+        "net": "+5V",
+        "offset": 10,
+        "pinX": 100,
+        "pinY": 755
+      }
+    },
+    {
+      "id": "marker-001",
+      "action": "schematic.power.connect_pin",
+      "payload": {
+        "direction": "right",
+        "kind": "net_port_bi",
+        "net": "LEDPWR_A",
+        "offset": 10,
+        "pinX": 140,
+        "pinY": 755
+      }
+    },
+    {
+      "id": "register-lib-000",
+      "run": "sch group create",
+      "flags": {
+        "if-absent": true,
+        "members": "RP1",
+        "name": "module-B08-5_FC1-2-p3",
+        "replace-overlapping": true
+      }
+    },
+    {
+      "id": "apply-module-frames",
+      "run": "sch frame apply",
+      "flags": {
+        "data": "{\"schemaVersion\":1,\"documentId\":\"f30d90f622138ab0\",\"frames\":[{\"id\":\"module-B08-5_FC1-2-p3\",\"title\":\"B08-5_FC1-2 第4页\",\"rect\":{\"minX\":10,\"minY\":715,\"maxX\":260,\"maxY\":815},\"titleX\":20,\"titleY\":805,\"fontSize\":20,\"color\":\"#AA00AA\",\"lineType\":1,\"titleLayout\":{\"width\":215,\"height\":20,\"clearance\":5,\"obstacles\":[{\"minX\":110,\"minY\":725,\"maxX\":130,\"maxY\":780},{\"minX\":130,\"minY\":725,\"maxX\":166,\"maxY\":780},{\"minX\":99.5,\"minY\":754.5,\"maxX\":110.5,\"maxY\":755.5},{\"minX\":129.5,\"minY\":754.5,\"maxX\":140.5,\"maxY\":755.5},{\"minX\":49.5,\"minY\":749.5,\"maxX\":80.5,\"maxY\":760.5},{\"minX\":23.5,\"minY\":749.5,\"maxX\":49.5,\"maxY\":760.5},{\"minX\":89.5,\"minY\":754.5,\"maxX\":100.5,\"maxY\":755.5},{\"minX\":159.5,\"minY\":749.5,\"maxX\":190.5,\"maxY\":760.5},{\"minX\":190.5,\"minY\":749.5,\"maxX\":246.5,\"maxY\":760.5},{\"minX\":139.5,\"minY\":754.5,\"maxX\":150.5,\"maxY\":755.5}]}}]}"
+      },
+      "assert": {
+        "$.verified": "true"
+      }
+    },
+    {
+      "id": "verify-module-frames",
+      "run": "sch frame check",
+      "flags": {
+        "data": "{\"schemaVersion\":1,\"documentId\":\"f30d90f622138ab0\",\"frames\":[{\"id\":\"module-B08-5_FC1-2-p3\",\"title\":\"B08-5_FC1-2 第4页\",\"rect\":{\"minX\":10,\"minY\":715,\"maxX\":260,\"maxY\":815},\"titleX\":20,\"titleY\":805,\"fontSize\":20,\"color\":\"#AA00AA\",\"lineType\":1,\"titleLayout\":{\"width\":215,\"height\":20,\"clearance\":5,\"obstacles\":[{\"minX\":110,\"minY\":725,\"maxX\":130,\"maxY\":780},{\"minX\":130,\"minY\":725,\"maxX\":166,\"maxY\":780},{\"minX\":99.5,\"minY\":754.5,\"maxX\":110.5,\"maxY\":755.5},{\"minX\":129.5,\"minY\":754.5,\"maxX\":140.5,\"maxY\":755.5},{\"minX\":49.5,\"minY\":749.5,\"maxX\":80.5,\"maxY\":760.5},{\"minX\":23.5,\"minY\":749.5,\"maxX\":49.5,\"maxY\":760.5},{\"minX\":89.5,\"minY\":754.5,\"maxX\":100.5,\"maxY\":755.5},{\"minX\":159.5,\"minY\":749.5,\"maxX\":190.5,\"maxY\":760.5},{\"minX\":190.5,\"minY\":749.5,\"maxX\":246.5,\"maxY\":760.5},{\"minX\":139.5,\"minY\":754.5,\"maxX\":150.5,\"maxY\":755.5}]}}]}"
+      },
+      "assert": {
+        "$.verified": "true"
+      }
+    },
+    {
+      "id": "verify-all-pins-nets-nc",
+      "action": "schematic.components.list",
+      "payload": {
+        "includeBBox": true,
+        "includeConnectivitySummary": true,
+        "includeDeviceIdentity": true,
+        "includePagePrimitives": true,
+        "includePins": true,
+        "includeWires": true
+      },
+      "expectSchematic": {
+        "exactParts": true,
+        "parts": {
+          "RP1": {
+            "device": {
+              "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+              "uuid": "65abbad5fa864933b552e0f016ece0db"
+            },
+            "x": 120,
+            "y": 755,
+            "rotation": 0,
+            "mirror": false,
+            "bbox": {
+              "minX": 110,
+              "minY": 745,
+              "maxX": 130,
+              "maxY": 765
+            },
+            "pins": {
+              "1": {
+                "x": 100,
+                "y": 755,
+                "net": "+5V",
+                "noConnected": false
+              },
+              "2": {
+                "x": 140,
+                "y": 755,
+                "net": "LEDPWR_A",
+                "noConnected": false
+              }
+            }
+          }
+        },
+        "drawing": {
+          "wires": null,
+          "flags": [
+            {
+              "net": "+5V",
+              "kind": "net_port_bi",
+              "pinX": 100,
+              "pinY": 755,
+              "direction": "left",
+              "offset": 10
+            },
+            {
+              "net": "LEDPWR_A",
+              "kind": "net_port_bi",
+              "pinX": 140,
+              "pinY": 755,
+              "direction": "right",
+              "offset": 10
+            }
+          ]
+        },
+        "ownership": {
+          "componentIds": {
+            "RP1": "cmp-RP1"
+          },
+          "modules": [
+            {
+              "id": "module-B08-5_FC1-2-p3",
+              "name": "B08-5_FC1-2-p3",
+              "coreComponents": [
+                "cmp-RP1"
+              ],
+              "internalNets": [
+                "net-0a528859dcb60191c0a644e9f994ded8b44a5ff5bce81357b1cc8bbeea0f5da7",
+                "net-24304eaabc9f91e57f67dcd57c78ffde465646ff896acb56e140f1803d4f7650"
+              ]
+            }
+          ],
+          "netRoles": {
+            "+5V": "power",
+            "LEDPWR_A": "signal"
+          },
+          "connectionMode": "net-labels"
+        }
+      }
+    },
+    {
+      "id": "electrical-check",
+      "action": "schematic.check",
+      "assert": {
+        "$.passed": "true"
+      }
+    },
+    {
+      "id": "wire-tree-check",
+      "action": "schematic.bridgeCheck",
+      "assert": {
+        "$.passed": "true"
+      }
+    },
+    {
+      "id": "strict-schematic-gate",
+      "run": "sch gate",
+      "flags": {
+        "drc-page": "f30d90f622138ab0",
+        "json": true,
+        "strict": true
+      }
+    },
+    {
+      "id": "save-composition",
+      "action": "schematic.save",
+      "assert": {
+        "$.saved": "true"
+      }
+    }
+  ]
+}

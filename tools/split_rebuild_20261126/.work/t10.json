@@ -1,0 +1,13 @@
+{"version":1,"meta":{"name":"full seq","project":"74CNN-BRD"},
+ "steps":[
+  {"id":"p","action":"schematic.component.place",
+   "payload":{"libraryUuid":"0819f05c4eef4c71ace90d822a990e87","uuid":"a10c3d4db2894ee1a1ab1145cf64b6fa","x":1800,"y":1200,"rotation":0},
+   "capture":{"PRIM":"result.result.primitiveId"}},
+  {"id":"m","action":"schematic.component.modify",
+   "payload":{"primitiveId":"${PRIM}","patch":{"designator":"QPROBE10"}}},
+  {"id":"c1","action":"schematic.power.connect_pin",
+   "payload":{"pin":"QPROBE10:1","kind":"net_label","net":"N_TEST_A"}},
+  {"id":"c2","action":"schematic.power.connect_pin",
+   "payload":{"pin":"QPROBE10:2","kind":"net_label","net":"GND"}},
+  {"id":"c3","action":"schematic.power.connect_pin",
+   "payload":{"pin":"QPROBE10:3","kind":"net_label","net":"N_TEST_B"}}]}

@@ -1,0 +1,30 @@
+{
+  "_comment": "4 个库器件在 create 时必然 wedged 宿主（实测各 3-5 次，跨 EDA 重启）。以下替代品均已实测可放置且引脚/封装兼容。",
+  "_verified": "2026-11-28",
+  "substitutes": {
+    "f017e985ca4d46cc97403cf6ffb571f1": {
+      "badName": "CD74HC74E", "badLcsc": "C354059",
+      "uuid": "00b2a89fc7904ef9b77eb6489298c0c5", "name": "CD74HC74EE4",
+      "lcsc": "C20345322", "footprintName": "PDIP-14_L19.3-W6.4-P2.54-LS9.0-BL",
+      "reason": "同型号不同厂版本，DIP-14，双 D 触发器引脚一致"
+    },
+    "91a2612de3e3479bbbf64adbcfa73f93": {
+      "badName": "Res_0402", "badLcsc": null,
+      "uuid": "efd28924f5504a0384d7746589d0da1f", "name": "1.66K-RES_0402",
+      "lcsc": null, "footprintName": "R0402",
+      "reason": "通用无值符号（权威网表 901 处 VALUE 全为空），R0402 焊盘一致，阻值由 BOM 决定"
+    },
+    "19cbdd966f174763acafb09641d60f4c": {
+      "badName": "S8050", "badLcsc": "C2931719",
+      "uuid": "a10c3d4db2894ee1a1ab1145cf64b6fa", "name": "S8050(0.5A)",
+      "lcsc": "C3014350", "footprintName": "SOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR",
+      "reason": "同封装同 pin 定义(1=B 2=E 3=C)，同为 NPN Ic=500mA"
+    },
+    "0d0c8f2aa8a04af8ba13e444b486633f": {
+      "badName": "SN74HC86N", "badLcsc": "C2903",
+      "uuid": "0f5518352f294546a0bcf219700580e3", "name": "SN74HC86NE4",
+      "lcsc": "C4469030", "footprintName": "PDIP-14_L19.6-W6.5-P2.54-LS7.9-BL",
+      "reason": "同型号不同厂版本，DIP-14 四异或门引脚一致"
+    }
+  }
+}

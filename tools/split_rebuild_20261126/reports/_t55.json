@@ -1,0 +1,67 @@
+checkpoint 20261127T171808155065400-50ac (same, 0 bytes stored)
+⚠ 30 pre-existing geometry finding(s) retained as diagnostics; this validates this write's changes, not the whole page.
+{
+  "ok": true,
+  "succeeded": [
+    "J_B042B:55"
+  ],
+  "connections": [
+    {
+      "pin": "J_B042B:55",
+      "net": "/B04_S07_CONV1/C1_P2_9",
+      "kind": "netport",
+      "pinX": 930,
+      "pinY": 415,
+      "selected": {
+        "direction": "right",
+        "offset": 54,
+        "endPoint": {
+          "x": 985,
+          "y": 415
+        },
+        "score": 75.4,
+        "reasons": [
+          {
+            "cost": 100,
+            "desc": "stub runs close to a pin fanout channel"
+          },
+          {
+            "cost": 5.4,
+            "desc": "offset cost"
+          },
+          {
+            "cost": -20,
+            "desc": "matches pin outward side"
+          },
+          {
+            "cost": -10,
+            "desc": "matches kind default direction"
+          }
+        ]
+      },
+      "rejected": [
+        {
+          "direction": "left",
+          "offset": 48,
+          "score": 1000002604.8,
+          "reason": "引出方向不沿引脚朝外方向（hard reject）"
+        },
+        {
+          "direction": "up",
+          "offset": 376,
+          "score": 3000000787.6,
+          "reason": "stub crosses a non-target pin (hard reject)"
+        },
+        {
+          "direction": "down",
+          "offset": 18,
+          "score": 3000001251.8,
+          "reason": "stub crosses a non-target pin (hard reject)"
+        }
+      ],
+      "wirePrimitiveId": "adec8a12ce879061",
+      "flagPrimitiveId": "75e137db483ef31a",
+      "state": "new"
+    }
+  ]
+}

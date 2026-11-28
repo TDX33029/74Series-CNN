@@ -1,0 +1,519 @@
+checkpoint 20261127T195221088782100-7c9c (delta, 1961 bytes stored)
+⚠ 40 pre-existing geometry finding(s) retained as diagnostics; this validates this write's changes, not the whole page.
+{
+  "ok": false,
+  "partial": true,
+  "succeeded": [
+    "R31032:1"
+  ],
+  "failed": [
+    "Q21018:1",
+    "Q21018:2",
+    "Q21018:3",
+    "R31032:2",
+    "R31033:1",
+    "R31033:2",
+    "R31034:1",
+    "R31034:2"
+  ],
+  "connections": [
+    {
+      "pin": "Q21018:1",
+      "net": "$2N2722",
+      "kind": "net_label",
+      "pinX": 2360,
+      "pinY": 200,
+      "selected": {
+        "direction": "left",
+        "offset": 45,
+        "endPoint": {
+          "x": 2315,
+          "y": 200
+        },
+        "score": 1000010084.5,
+        "reasons": [
+          {
+            "cost": 10000,
+            "desc": "label overlaps a text note (电路说明)"
+          },
+          {
+            "cost": 1000000000,
+            "desc": "label leaves the usable sheet area (hard reject)"
+          },
+          {
+            "cost": 100,
+            "desc": "stub runs close to a pin fanout channel"
+          },
+          {
+            "cost": 4.5,
+            "desc": "offset cost"
+          },
+          {
+            "cost": -20,
+            "desc": "matches pin outward side"
+          }
+        ]
+      },
+      "rejected": [
+        {
+          "direction": "down",
+          "offset": 45,
+          "score": 2000000994.5,
+          "reason": "label leaves the usable sheet area (hard reject)"
+        },
+        {
+          "direction": "right",
+          "offset": 45,
+          "score": 2000010504.5,
+          "reason": "label leaves the usable sheet area (hard reject)"
+        },
+        {
+          "direction": "up",
+          "offset": 45,
+          "score": 2000011104.5,
+          "reason": "label leaves the usable sheet area (hard reject)"
+        }
+      ],
+      "error": "no safe candidate: every direction/offset is unsafe (label leaves the usable sheet area (hard reject)) — resolve the layout (move the part, clear the wire, or free the title-block corner) and retry",
+      "state": "new"
+    },
+    {
+      "pin": "Q21018:2",
+      "net": "GND",
+      "kind": "gnd",
+      "pinX": 2380,
+      "pinY": 180,
+      "selected": {
+        "direction": "down",
+        "offset": 18,
+        "endPoint": {
+          "x": 2380,
+          "y": 160
+        },
+        "score": 999999971.8,
+        "reasons": [
+          {
+            "cost": 1000000000,
+            "desc": "label leaves the usable sheet area (hard reject)"
+          },
+          {
+            "cost": 1.8,
+            "desc": "offset cost"
+          },
+          {
+            "cost": -20,
+            "desc": "matches pin outward side"
+          },
+          {
+            "cost": -10,
+            "desc": "matches kind default direction"
+          }
+        ]
+      },
+      "rejected": [
+        {
+          "direction": "right",
+          "offset": 18,
+          "score": 2000000001.8,
+          "reason": "label leaves the usable sheet area (hard reject)"
+        },
+        {
+          "direction": "up",
+          "offset": 24,
+          "score": 2000001502.4,
+          "reason": "label leaves the usable sheet area (hard reject)"
+        },
+        {
+          "direction": "left",
+          "offset": 18,
+          "score": 2000010001.8,
+          "reason": "label leaves the usable sheet area (hard reject)"
+        }
+      ],
+      "error": "no safe candidate: every direction/offset is unsafe (label leaves the usable sheet area (hard reject)) — resolve the layout (move the part, clear the wire, or free the title-block corner) and retry",
+      "state": "new"
+    },
+    {
+      "pin": "Q21018:3",
+      "net": "$2N2720",
+      "kind": "net_label",
+      "pinX": 2380,
+      "pinY": 220,
+      "selected": {
+        "direction": "up",
+        "offset": 45,
+        "endPoint": {
+          "x": 2380,
+          "y": 265
+        },
+        "score": 1000000484.5,
+        "reasons": [
+          {
+            "cost": 1000000000,
+            "desc": "label leaves the usable sheet area (hard reject)"
+          },
+          {
+            "cost": 500,
+            "desc": "stub passes through a component bbox"
+          },
+          {
+            "cost": 4.5,
+            "desc": "offset cost"
+          },
+          {
+            "cost": -20,
+            "desc": "matches pin outward side"
+          }
+        ]
+      },
+      "rejected": [
+        {
+          "direction": "left",
+          "offset": 45,
+          "score": 2000000004.5,
+          "reason": "label leaves the usable sheet area (hard reject)"
+        },
+        {
+          "direction": "right",
+          "offset": 45,
+          "score": 2000010004.5,
+          "reason": "label leaves the usable sheet area (hard reject)"
+        },
+        {
+          "direction": "down",
+          "offset": 45,
+          "score": 3000001494.5,
+          "reason": "label leaves the usable sheet area (hard reject)"
+        }
+      ],
+      "error": "no safe candidate: every direction/offset is unsafe (label leaves the usable sheet area (hard reject)) — resolve the layout (move the part, clear the wire, or free the title-block corner) and retry",
+      "state": "new"
+    },
+    {
+      "pin": "R31032:1",
+      "net": "+VLED",
+      "kind": "power",
+      "pinX": 2360,
+      "pinY": 250,
+      "selected": {
+        "direction": "left",
+        "offset": 66,
+        "endPoint": {
+          "x": 2295,
+          "y": 250
+        },
+        "score": -13.4,
+        "reasons": [
+          {
+            "cost": 6.6,
+            "desc": "offset cost"
+          },
+          {
+            "cost": -20,
+            "desc": "matches pin outward side"
+          }
+        ]
+      },
+      "rejected": [
+        {
+          "direction": "up",
+          "offset": 18,
+          "score": 1999999991.8,
+          "reason": "label leaves the usable sheet area (hard reject)"
+        },
+        {
+          "direction": "down",
+          "offset": 18,
+          "score": 2000010001.8,
+          "reason": "label leaves the usable sheet area (hard reject)"
+        },
+        {
+          "direction": "right",
+          "offset": 18,
+          "score": 2000011501.8,
+          "reason": "label leaves the usable sheet area (hard reject)"
+        }
+      ],
+      "wirePrimitiveId": "75f62ae9ab154036",
+      "flagPrimitiveId": "fe75b80b11aec499",
+      "state": "new"
+    },
+    {
+      "pin": "R31032:2",
+      "net": "$2N2802",
+      "kind": "net_label",
+      "pinX": 2400,
+      "pinY": 250,
+      "selected": {
+        "direction": "right",
+        "offset": 45,
+        "endPoint": {
+          "x": 2445,
+          "y": 250
+        },
+        "score": 1000010984.5,
+        "reasons": [
+          {
+            "cost": 10000,
+            "desc": "label overlaps a part bbox"
+          },
+          {
+            "cost": 1000000000,
+            "desc": "label leaves the usable sheet area (hard reject)"
+          },
+          {
+            "cost": 1000,
+            "desc": "stub or label blocks another pin's exit"
+          },
+          {
+            "cost": 4.5,
+            "desc": "offset cost"
+          },
+          {
+            "cost": -20,
+            "desc": "matches pin outward side"
+          }
+        ]
+      },
+      "rejected": [
+        {
+          "direction": "up",
+          "offset": 45,
+          "score": 2000000004.5,
+          "reason": "label leaves the usable sheet area (hard reject)"
+        },
+        {
+          "direction": "down",
+          "offset": 45,
+          "score": 2000009994.5,
+          "reason": "label leaves the usable sheet area (hard reject)"
+        },
+        {
+          "direction": "left",
+          "offset": 45,
+          "score": 4000011504.5,
+          "reason": "label leaves the usable sheet area (hard reject)"
+        }
+      ],
+      "error": "no safe candidate: every direction/offset is unsafe (label leaves the usable sheet area (hard reject)) — resolve the layout (move the part, clear the wire, or free the title-block corner) and retry",
+      "state": "new"
+    },
+    {
+      "pin": "R31033:1",
+      "net": "$2N2806",
+      "kind": "net_label",
+      "pinX": 2460,
+      "pinY": 250,
+      "selected": {
+        "direction": "left",
+        "offset": 45,
+        "endPoint": {
+          "x": 2415,
+          "y": 250
+        },
+        "score": 1000000984.5,
+        "reasons": [
+          {
+            "cost": 1000000000,
+            "desc": "label leaves the usable sheet area (hard reject)"
+          },
+          {
+            "cost": 1000,
+            "desc": "stub or label blocks another pin's exit"
+          },
+          {
+            "cost": 4.5,
+            "desc": "offset cost"
+          },
+          {
+            "cost": -20,
+            "desc": "matches pin outward side"
+          }
+        ]
+      },
+      "rejected": [
+        {
+          "direction": "up",
+          "offset": 45,
+          "score": 2000000004.5,
+          "reason": "label leaves the usable sheet area (hard reject)"
+        },
+        {
+          "direction": "down",
+          "offset": 45,
+          "score": 2000010094.5,
+          "reason": "label leaves the usable sheet area (hard reject)"
+        },
+        {
+          "direction": "right",
+          "offset": 45,
+          "score": 3000001504.5,
+          "reason": "label leaves the usable sheet area (hard reject)"
+        }
+      ],
+      "error": "no safe candidate: every direction/offset is unsafe (label leaves the usable sheet area (hard reject)) — resolve the layout (move the part, clear the wire, or free the title-block corner) and retry",
+      "state": "new"
+    },
+    {
+      "pin": "R31033:2",
+      "net": "/B04_S07_CONV1/C1_ACCSUM_C1",
+      "kind": "net_label",
+      "pinX": 2500,
+      "pinY": 250,
+      "selected": {
+        "direction": "up",
+        "offset": 135,
+        "endPoint": {
+          "x": 2500,
+          "y": 385
+        },
+        "score": 2000000013.5,
+        "reasons": [
+          {
+            "cost": 1000000000,
+            "desc": "label leaves the usable sheet area (hard reject)"
+          },
+          {
+            "cost": 13.5,
+            "desc": "offset cost"
+          },
+          {
+            "cost": 1000000000,
+            "desc": "引出方向不沿引脚朝外方向（hard reject）"
+          }
+        ]
+      },
+      "rejected": [
+        {
+          "direction": "down",
+          "offset": 135,
+          "score": 2000001003.5,
+          "reason": "label leaves the usable sheet area (hard reject)"
+        },
+        {
+          "direction": "right",
+          "offset": 135,
+          "score": 2000001493.5,
+          "reason": "label leaves the usable sheet area (hard reject)"
+        },
+        {
+          "direction": "left",
+          "offset": 135,
+          "score": 3000011613.5,
+          "reason": "label leaves the usable sheet area (hard reject)"
+        }
+      ],
+      "error": "no safe candidate: every direction/offset is unsafe (label leaves the usable sheet area (hard reject)) — resolve the layout (move the part, clear the wire, or free the title-block corner) and retry",
+      "state": "new"
+    },
+    {
+      "pin": "R31034:1",
+      "net": "+VLED",
+      "kind": "power",
+      "pinX": 2560,
+      "pinY": 250,
+      "selected": {
+        "direction": "left",
+        "offset": 24,
+        "endPoint": {
+          "x": 2535,
+          "y": 250
+        },
+        "score": 1000000982.4,
+        "reasons": [
+          {
+            "cost": 1000000000,
+            "desc": "label leaves the usable sheet area (hard reject)"
+          },
+          {
+            "cost": 1000,
+            "desc": "stub or label blocks another pin's exit"
+          },
+          {
+            "cost": 2.4,
+            "desc": "offset cost"
+          },
+          {
+            "cost": -20,
+            "desc": "matches pin outward side"
+          }
+        ]
+      },
+      "rejected": [
+        {
+          "direction": "up",
+          "offset": 18,
+          "score": 1999999991.8,
+          "reason": "label leaves the usable sheet area (hard reject)"
+        },
+        {
+          "direction": "down",
+          "offset": 46,
+          "score": 2000001004.6,
+          "reason": "label leaves the usable sheet area (hard reject)"
+        },
+        {
+          "direction": "right",
+          "offset": 18,
+          "score": 2000010501.8,
+          "reason": "label leaves the usable sheet area (hard reject)"
+        }
+      ],
+      "error": "no safe candidate: every direction/offset is unsafe (label leaves the usable sheet area (hard reject)) — resolve the layout (move the part, clear the wire, or free the title-block corner) and retry",
+      "state": "new"
+    },
+    {
+      "pin": "R31034:2",
+      "net": "$2N2725",
+      "kind": "net_label",
+      "pinX": 2600,
+      "pinY": 250,
+      "selected": {
+        "direction": "right",
+        "offset": 45,
+        "endPoint": {
+          "x": 2645,
+          "y": 250
+        },
+        "score": 999999984.5,
+        "reasons": [
+          {
+            "cost": 1000000000,
+            "desc": "label leaves the usable sheet area (hard reject)"
+          },
+          {
+            "cost": 4.5,
+            "desc": "offset cost"
+          },
+          {
+            "cost": -20,
+            "desc": "matches pin outward side"
+          }
+        ]
+      },
+      "rejected": [
+        {
+          "direction": "up",
+          "offset": 45,
+          "score": 2000000004.5,
+          "reason": "label leaves the usable sheet area (hard reject)"
+        },
+        {
+          "direction": "down",
+          "offset": 45,
+          "score": 2000009994.5,
+          "reason": "label leaves the usable sheet area (hard reject)"
+        },
+        {
+          "direction": "left",
+          "offset": 45,
+          "score": 3000011504.5,
+          "reason": "label leaves the usable sheet area (hard reject)"
+        }
+      ],
+      "error": "no safe candidate: every direction/offset is unsafe (label leaves the usable sheet area (hard reject)) — resolve the layout (move the part, clear the wire, or free the title-block corner) and retry",
+      "state": "new"
+    }
+  ]
+}
+autoconnect: 8 connection(s) failed

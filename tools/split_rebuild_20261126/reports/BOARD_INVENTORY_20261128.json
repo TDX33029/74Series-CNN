@@ -1,0 +1,5524 @@
+{
+  "generated": "2026-11-28",
+  "project": "74CNN-BRD",
+  "projectUuid": "86c1d8c59be2462ebb49fab075a5c297",
+  "boardCount": 93,
+  "pageCount": 185,
+  "classification": {
+    "A_original": 46,
+    "B_split_suffix": 42,
+    "C_special_naming": 3,
+    "D_suspicious": 2
+  },
+  "sources": {
+    "boards": "D:/Document/tempPrj/74Series-CNN/.work_20261128/boards.json (easyeda board list snapshot)",
+    "pages": "D:/Document/tempPrj/74Series-CNN/.work_inventory_20261128/pages.json (easyeda sch pages --project 74CNN-BRD, 2026-11-28)",
+    "plan_map": "D:/Document/tempPrj/74Series-CNN/.work_20261128/board_pages.json",
+    "netlists_original": "D:/Document/tempPrj/74Series-CNN/Simulation/eda_export/boards/*.txt and .work_20261128/sim_boards_93/*.txt",
+    "netlists_current": "D:/Document/tempPrj/74Series-CNN/.work_20261128/enets/*.enet, enets2/*.enet, .easyeda/artifacts/*.enet",
+    "component_lists": "D:/Document/tempPrj/74Series-CNN/.work_20261128/a_geom.json,b_geom.json,c2_geom*.json,c_geom*.json (easyeda sch list snapshots)"
+  },
+  "notes": [
+    "EDA connector had 0 connected windows during live query; B10-2_ARGMAX_2 has no offline snapshot and no live read.",
+    "Component counts from netlists represent authored/exported netlist components; page component counts may differ due to redundant aliases and connector replacements."
+  ],
+  "boards": [
+    {
+      "name": "B13_LUT_REF",
+      "schematicUuid": "cb48ed9c1e928322",
+      "pcbName": "B13",
+      "pcbUuid": "af41eacfd0e7736e",
+      "pages": 1,
+      "page_detail": [
+        [
+          "S_LUT_Mult_1",
+          "6374f5fd06e29d61"
+        ]
+      ],
+      "class": "A",
+      "stats": {
+        "devices": 104
+      },
+      "source": "sim",
+      "source_file": ".work_20261128/sim_boards_93\\B13_LUT_REF.txt",
+      "plan_name": null,
+      "dangling": {
+        "kind": "sim",
+        "info": {
+          "nets": 95,
+          "single_all": 26,
+          "single_named": 26,
+          "sample": [
+            [
+              "A6",
+              "U11003-8 CD74HCT574EE4-D6 Passive"
+            ],
+            [
+              "A7",
+              "U11003-9 CD74HCT574EE4-D7 Passive"
+            ],
+            [
+              "B0",
+              "U11004-2 CD74HCT574EE4-D0 Passive"
+            ],
+            [
+              "B1",
+              "U11004-3 CD74HCT574EE4-D1 Passive"
+            ],
+            [
+              "B2",
+              "U11004-4 CD74HCT574EE4-D2 Passive"
+            ],
+            [
+              "B3",
+              "U11004-5 CD74HCT574EE4-D3 Passive"
+            ],
+            [
+              "B4",
+              "U11004-6 CD74HCT574EE4-D4 Passive"
+            ],
+            [
+              "B5",
+              "U11004-7 CD74HCT574EE4-D5 Passive"
+            ]
+          ]
+        }
+      },
+      "flags": [],
+      "device_types": {},
+      "is_d": false,
+      "single_pin_nets": 26,
+      "net_count": 95,
+      "single_pin_source": ".work_20261128/sim_boards_93\\B13_LUT_REF.txt"
+    },
+    {
+      "name": "B02_TIMING",
+      "schematicUuid": "986bb9b4d58e9e0a",
+      "pcbName": "B02",
+      "pcbUuid": "a8a7bb9eb952a5f7",
+      "pages": 2,
+      "page_detail": [
+        [
+          "S02_Timing",
+          "073c5b9a369532e2"
+        ],
+        [
+          "B02_Conn",
+          "9d213a6e8ad3ddbd"
+        ]
+      ],
+      "class": "A",
+      "stats": {
+        "devices": 102
+      },
+      "source": "sim",
+      "source_file": ".work_20261128/sim_boards_93\\B02_TIMING.txt",
+      "plan_name": null,
+      "dangling": {
+        "kind": "sim",
+        "info": {
+          "nets": 84,
+          "single_all": 19,
+          "single_named": 19,
+          "sample": [
+            [
+              "UNCONNECTED-(U2002-Q3-PAD9)",
+              "U2002-9 SN74HCT273N-4Q Passive"
+            ],
+            [
+              "UNCONNECTED-(U2002-Q4-PAD12)",
+              "U2002-12 SN74HCT273N-5Q Passive"
+            ],
+            [
+              "UNCONNECTED-(U2002-Q5-PAD15)",
+              "U2002-15 SN74HCT273N-6Q Passive"
+            ],
+            [
+              "UNCONNECTED-(U2002-Q6-PAD16)",
+              "U2002-16 SN74HCT273N-7Q Passive"
+            ],
+            [
+              "UNCONNECTED-(U2002-Q7-PAD19)",
+              "U2002-19 SN74HCT273N-8Q Passive"
+            ],
+            [
+              "/B02_S02_TIMING/MC_REG2",
+              "U2003-17 CD74HCT574EE4-Q2 Passive"
+            ],
+            [
+              "/B02_S02_TIMING/MC_REG1",
+              "U2003-18 CD74HCT574EE4-Q1 Passive"
+            ],
+            [
+              "/B02_S02_TIMING/MC_REG0",
+              "U2003-19 CD74HCT574EE4-Q0 Passive"
+            ]
+          ]
+        }
+      },
+      "flags": [],
+      "device_types": {},
+      "is_d": false,
+      "single_pin_nets": 19,
+      "net_count": 84,
+      "single_pin_source": ".work_20261128/sim_boards_93\\B02_TIMING.txt"
+    },
+    {
+      "name": "B01_SUPERVISOR",
+      "schematicUuid": "bc2b7e7c4ae566c3",
+      "pcbName": "B01",
+      "pcbUuid": "564310954c577de3",
+      "pages": 2,
+      "page_detail": [
+        [
+          "S01_Supervisor",
+          "888fcfc01b919dd3"
+        ],
+        [
+          "B01_Conn",
+          "65e69a0a66a39a79"
+        ]
+      ],
+      "class": "A",
+      "stats": {
+        "devices": 125
+      },
+      "source": "sim",
+      "source_file": ".work_20261128/sim_boards_93\\B01_SUPERVISOR.txt",
+      "plan_name": null,
+      "dangling": {
+        "kind": "sim",
+        "info": {
+          "nets": 174,
+          "single_all": 25,
+          "single_named": 25,
+          "sample": [
+            [
+              "UNCONNECTED-(U1003-Q5-PAD15)",
+              "U1003-15 SN74HCT273N-6Q Passive"
+            ],
+            [
+              "UNCONNECTED-(U1003-Q6-PAD16)",
+              "U1003-16 SN74HCT273N-7Q Passive"
+            ],
+            [
+              "UNCONNECTED-(U1003-Q7-PAD19)",
+              "U1003-19 SN74HCT273N-8Q Passive"
+            ],
+            [
+              "/B01_S01_SUPERVISOR/MCR4",
+              "U1004-15 CD74HCT574EE4-Q4 Passive"
+            ],
+            [
+              "/B01_S01_SUPERVISOR/MCR3",
+              "U1004-16 CD74HCT574EE4-Q3 Passive"
+            ],
+            [
+              "/B01_S01_SUPERVISOR/MCR2",
+              "U1004-17 CD74HCT574EE4-Q2 Passive"
+            ],
+            [
+              "/B01_S01_SUPERVISOR/MCR1",
+              "U1004-18 CD74HCT574EE4-Q1 Passive"
+            ],
+            [
+              "/B01_S01_SUPERVISOR/MCR0",
+              "U1004-19 CD74HCT574EE4-Q0 Passive"
+            ]
+          ]
+        }
+      },
+      "flags": [],
+      "device_types": {},
+      "is_d": false,
+      "single_pin_nets": 25,
+      "net_count": 174,
+      "single_pin_source": ".work_20261128/sim_boards_93\\B01_SUPERVISOR.txt"
+    },
+    {
+      "name": "B04-2A_CONV1",
+      "schematicUuid": "676a3d61d2c7e3ce",
+      "pcbName": "PCB122",
+      "pcbUuid": "59e57ef1bb7a3bde",
+      "pages": 1,
+      "page_detail": [
+        [
+          "P1",
+          "e4620f23d743e5a7"
+        ]
+      ],
+      "class": "C",
+      "stats": {
+        "devices": 45
+      },
+      "source": "sim",
+      "source_file": ".work_20261128/sim_boards_93\\B04-2A.txt",
+      "plan_name": "B04-2A",
+      "dangling": {
+        "kind": "sim",
+        "info": {
+          "nets": 158,
+          "single_all": 5,
+          "single_named": 5,
+          "sample": [
+            [
+              "/B04_S07_CONV1/C1_S12_C1",
+              "U7086-9 CD74HC283E-COUT Output"
+            ],
+            [
+              "DATA0",
+              "U7049-2 CD74HCT574EE4-D0 Passive"
+            ],
+            [
+              "DATA1",
+              "U7049-3 CD74HCT574EE4-D1 Passive"
+            ],
+            [
+              "DATA2",
+              "U7049-4 CD74HCT574EE4-D2 Passive"
+            ],
+            [
+              "DATA3",
+              "U7049-5 CD74HCT574EE4-D3 Passive"
+            ]
+          ]
+        }
+      },
+      "flags": [],
+      "device_types": {},
+      "is_d": false,
+      "single_pin_nets": 5,
+      "net_count": 158,
+      "single_pin_source": ".work_20261128/sim_boards_93\\B04-2A.txt"
+    },
+    {
+      "name": "B10-1_ARGMAX_1",
+      "schematicUuid": "4a4f64445c9b8bd8",
+      "pcbName": null,
+      "pcbUuid": null,
+      "pages": 2,
+      "page_detail": [
+        [
+          "S06_Argmax",
+          "4935207d62da3ce9"
+        ],
+        [
+          "B10_Conn",
+          "da4a32aceedf8c4c"
+        ]
+      ],
+      "class": "D",
+      "stats": {
+        "devices": 103
+      },
+      "source": "sim",
+      "source_file": ".work_20261128/sim_boards_93\\B10-1B_ARGMAX.txt",
+      "plan_name": "B10-1B_ARGMAX",
+      "dangling": {
+        "kind": "sim",
+        "info": {
+          "nets": 88,
+          "single_all": 3,
+          "single_named": 3,
+          "sample": [
+            [
+              "SCORE_RD",
+              "J20901-57 X6522WV-2x32H-C60D30-E80-57 Passive"
+            ],
+            [
+              "SCORE_DATA25",
+              "J20901-52 X6522WV-2x32H-C60D30-E80-52 Passive"
+            ],
+            [
+              "SCORE_DATA29",
+              "J20901-53 X6522WV-2x32H-C60D30-E80-53 Passive"
+            ]
+          ]
+        }
+      },
+      "flags": [
+        "NO_PCB"
+      ],
+      "device_types": {},
+      "is_d": true,
+      "single_pin_nets": 3,
+      "net_count": 88,
+      "single_pin_source": ".work_20261128/sim_boards_93\\B10-1B_ARGMAX.txt"
+    },
+    {
+      "name": "B04-2B_CONV1",
+      "schematicUuid": "d41911ec2148a283",
+      "pcbName": "PCB124",
+      "pcbUuid": "3c423c0a8b9c49e7",
+      "pages": 1,
+      "page_detail": [
+        [
+          "P1",
+          "43496f78df1f9f9f"
+        ]
+      ],
+      "class": "C",
+      "stats": {
+        "devices": 65
+      },
+      "source": "sim",
+      "source_file": ".work_20261128/sim_boards_93\\B04-2B.txt",
+      "plan_name": "B04-2B",
+      "dangling": {
+        "kind": "sim",
+        "info": {
+          "nets": 122,
+          "single_all": 7,
+          "single_named": 7,
+          "sample": [
+            [
+              "/B04_S07_CONV1/C1_S12_3",
+              "J20302-48 X6522WV-2x32H-C60D30-E80-48 Passive"
+            ],
+            [
+              "/B04_S07_CONV1/C1_S12_2",
+              "J20302-47 X6522WV-2x32H-C60D30-E80-47 Passive"
+            ],
+            [
+              "/B04_S07_CONV1/C1_S12_5",
+              "J20302-50 X6522WV-2x32H-C60D30-E80-50 Passive"
+            ],
+            [
+              "/B04_S07_CONV1/C1_S12_4",
+              "J20302-49 X6522WV-2x32H-C60D30-E80-49 Passive"
+            ],
+            [
+              "/B04_S07_CONV1/C1_S12_C1",
+              "U7087-7 CD74HC283E-CIN Passive"
+            ],
+            [
+              "/B04_S07_CONV1/C1_S12_7",
+              "J20302-52 X6522WV-2x32H-C60D30-E80-52 Passive"
+            ],
+            [
+              "/B04_S07_CONV1/C1_S12_6",
+              "J20302-51 X6522WV-2x32H-C60D30-E80-51 Passive"
+            ]
+          ]
+        }
+      },
+      "flags": [],
+      "device_types": {},
+      "is_d": false,
+      "single_pin_nets": 7,
+      "net_count": 122,
+      "single_pin_source": ".work_20261128/sim_boards_93\\B04-2B.txt"
+    },
+    {
+      "name": "B09-6_FC2_1",
+      "schematicUuid": "ee6c330043f9b83a",
+      "pcbName": "PCB120_1",
+      "pcbUuid": "fb76366eee929455",
+      "pages": 2,
+      "page_detail": [
+        [
+          "s17_fc2",
+          "8896381dde8d8203"
+        ],
+        [
+          "b09_conn",
+          "1e73ccfd68cf39e3"
+        ]
+      ],
+      "class": "B",
+      "stats": {
+        "devices": 43
+      },
+      "source": "sim",
+      "source_file": ".work_20261128/sim_boards_93\\B09-6A_FC2.txt",
+      "plan_name": "B09-6A_FC2",
+      "dangling": {
+        "kind": "sim",
+        "info": {
+          "nets": 114,
+          "single_all": 12,
+          "single_named": 12,
+          "sample": [
+            [
+              "UNCONNECTED-(U9228-ZC-PAD9)",
+              "U9228-9 SN74HC157N-3Y Passive"
+            ],
+            [
+              "UNCONNECTED-(U9228-ZD-PAD12)",
+              "U9228-12 SN74HC157N-4Y Passive"
+            ],
+            [
+              "UNCONNECTED-(U9220-S4-PAD10)",
+              "U9220-10 CD74HC283E-S3 Output"
+            ],
+            [
+              "UNCONNECTED-(U9220-S3-PAD13)",
+              "U9220-13 CD74HC283E-S2 Output"
+            ],
+            [
+              "UNCONNECTED-(U9224-C4-PAD9)",
+              "U9224-9 CD74HC283E-COUT Output"
+            ],
+            [
+              "UNCONNECTED-(U9224-S4-PAD10)",
+              "U9224-10 CD74HC283E-S3 Output"
+            ],
+            [
+              "UNCONNECTED-(U9224-S3-PAD13)",
+              "U9224-13 CD74HC283E-S2 Output"
+            ],
+            [
+              "UNCONNECTED-(U9232-C4-PAD9)",
+              "U9232-9 CD74HC283E-COUT Output"
+            ]
+          ]
+        }
+      },
+      "flags": [],
+      "device_types": {},
+      "is_d": false,
+      "single_pin_nets": 12,
+      "net_count": 114,
+      "single_pin_source": ".work_20261128/sim_boards_93\\B09-6A_FC2.txt"
+    },
+    {
+      "name": "B10-1A_ARGMAX",
+      "schematicUuid": "9d040855d7ff72d0",
+      "pcbName": "PCB96_2",
+      "pcbUuid": "af00c8c6ed54ed24",
+      "pages": 2,
+      "page_detail": [
+        [
+          "S06_Argmax",
+          "5be0d3e9a4d110d5"
+        ],
+        [
+          "B10_Conn",
+          "8981986c73ed9193"
+        ]
+      ],
+      "class": "C",
+      "stats": {
+        "devices": 70
+      },
+      "source": "sim",
+      "source_file": ".work_20261128/sim_boards_93\\B10-1A_ARGMAX.txt",
+      "plan_name": "B10-1A_ARGMAX",
+      "dangling": {
+        "kind": "sim",
+        "info": {
+          "nets": 161,
+          "single_all": 28,
+          "single_named": 28,
+          "sample": [
+            [
+              "UNCONNECTED-(U6001-TC-PAD15)",
+              "U6001-15 SN74HC161N-RCO Passive"
+            ],
+            [
+              "UNCONNECTED-(U6012-Q7-PAD12)",
+              "U6012-12 CD74HCT574EE4-Q7 Passive"
+            ],
+            [
+              "UNCONNECTED-(U6012-Q6-PAD13)",
+              "U6012-13 CD74HCT574EE4-Q6 Passive"
+            ],
+            [
+              "UNCONNECTED-(U6012-Q5-PAD14)",
+              "U6012-14 CD74HCT574EE4-Q5 Passive"
+            ],
+            [
+              "UNCONNECTED-(U6012-Q4-PAD15)",
+              "U6012-15 CD74HCT574EE4-Q4 Passive"
+            ],
+            [
+              "UNCONNECTED-(U6030-Q6-PAD16)",
+              "U6030-16 SN74HCT273N-7Q Passive"
+            ],
+            [
+              "UNCONNECTED-(U6030-Q7-PAD19)",
+              "U6030-19 SN74HCT273N-8Q Passive"
+            ],
+            [
+              "UNCONNECTED-(U6031-Q4-PAD12)",
+              "U6031-12 SN74HCT273N-5Q Passive"
+            ]
+          ]
+        }
+      },
+      "flags": [],
+      "device_types": {},
+      "is_d": false,
+      "single_pin_nets": 28,
+      "net_count": 161,
+      "single_pin_source": ".work_20261128/sim_boards_93\\B10-1A_ARGMAX.txt"
+    },
+    {
+      "name": "B06-3_CONV2_2",
+      "schematicUuid": "3729c963e8d8f588",
+      "pcbName": "PCB87_2",
+      "pcbUuid": "b3724be5201cb937",
+      "pages": 2,
+      "page_detail": [
+        [
+          "S08_Conv2",
+          "927d822f9bd25d24"
+        ],
+        [
+          "B06_Conn",
+          "e73c096c1ba4dff8"
+        ]
+      ],
+      "class": "B",
+      "stats": {
+        "devices": 72
+      },
+      "source": "sim",
+      "source_file": ".work_20261128/sim_boards_93\\B06-3B_CONV2.txt",
+      "plan_name": "B06-3B_CONV2",
+      "dangling": {
+        "kind": "sim",
+        "info": {
+          "nets": 114,
+          "single_all": 19,
+          "single_named": 19,
+          "sample": [
+            [
+              "C2_ACC31",
+              "J20503-41 X6522WV-2x32H-C60D30-E80-41 Passive"
+            ],
+            [
+              "CLK",
+              "J20503-47 X6522WV-2x32H-C60D30-E80-47 Passive"
+            ],
+            [
+              "C2_REQ_QSTB",
+              "J20503-44 X6522WV-2x32H-C60D30-E80-44 Passive"
+            ],
+            [
+              "C2_REQ_Q0",
+              "U15011-19 CD74HCT574EE4-Q0 Passive"
+            ],
+            [
+              "C2_REQ_Q1",
+              "U15011-18 CD74HCT574EE4-Q1 Passive"
+            ],
+            [
+              "C2_REQ_Q2",
+              "U15011-17 CD74HCT574EE4-Q2 Passive"
+            ],
+            [
+              "C2_REQ_Q3",
+              "U15011-16 CD74HCT574EE4-Q3 Passive"
+            ],
+            [
+              "C2_REQ_Q4",
+              "U15011-15 CD74HCT574EE4-Q4 Passive"
+            ]
+          ]
+        }
+      },
+      "flags": [],
+      "device_types": {},
+      "is_d": false,
+      "single_pin_nets": 19,
+      "net_count": 114,
+      "single_pin_source": ".work_20261128/sim_boards_93\\B06-3B_CONV2.txt"
+    },
+    {
+      "name": "B09-3_FC2_2",
+      "schematicUuid": "cae761d8bb02f34c",
+      "pcbName": "PCB117_2",
+      "pcbUuid": "b0436d16ef053daa",
+      "pages": 2,
+      "page_detail": [
+        [
+          "s09_fc2",
+          "7d883ee8a23dbbea"
+        ],
+        [
+          "b09_conn",
+          "24e0a6c23ea24fe2"
+        ]
+      ],
+      "class": "B",
+      "stats": {
+        "devices": 63
+      },
+      "source": "sim",
+      "source_file": ".work_20261128/sim_boards_93\\B09-3A_FC2.txt",
+      "plan_name": "B09-3A_FC2",
+      "dangling": {
+        "kind": "sim",
+        "info": {
+          "nets": 51,
+          "single_all": 0,
+          "single_named": 0,
+          "sample": []
+        }
+      },
+      "flags": [],
+      "device_types": {},
+      "is_d": false,
+      "single_pin_nets": 0,
+      "net_count": 51,
+      "single_pin_source": ".work_20261128/sim_boards_93\\B09-3A_FC2.txt"
+    },
+    {
+      "name": "B09-3_FC2_1",
+      "schematicUuid": "fdab775ae07b6c65",
+      "pcbName": "PCB117_1",
+      "pcbUuid": "d63a38f0604307fa",
+      "pages": 2,
+      "page_detail": [
+        [
+          "s09_fc2",
+          "e2e537a0600229fe"
+        ],
+        [
+          "b09_conn",
+          "22cf905865c971bd"
+        ]
+      ],
+      "class": "B",
+      "stats": {
+        "devices": 46
+      },
+      "source": "sim",
+      "source_file": ".work_20261128/sim_boards_93\\B09-3B_FC2.txt",
+      "plan_name": "B09-3B_FC2",
+      "dangling": {
+        "kind": "sim",
+        "info": {
+          "nets": 175,
+          "single_all": 0,
+          "single_named": 0,
+          "sample": []
+        }
+      },
+      "flags": [],
+      "device_types": {},
+      "is_d": false,
+      "single_pin_nets": 0,
+      "net_count": 175,
+      "single_pin_source": ".work_20261128/sim_boards_93\\B09-3B_FC2.txt"
+    },
+    {
+      "name": "B09-4_FC2_1",
+      "schematicUuid": "9ad5f3909281bb0c",
+      "pcbName": "PCB118_3",
+      "pcbUuid": "94c57d1caad1abcd",
+      "pages": 2,
+      "page_detail": [
+        [
+          "s09_fc2",
+          "f3165ba85f88fc49"
+        ],
+        [
+          "b09_conn",
+          "a4c715f2e528dc38"
+        ]
+      ],
+      "class": "B",
+      "stats": {
+        "devices": 48
+      },
+      "source": "sim",
+      "source_file": ".work_20261128/sim_boards_93\\B09-4A_FC2.txt",
+      "plan_name": "B09-4A_FC2",
+      "dangling": {
+        "kind": "sim",
+        "info": {
+          "nets": 152,
+          "single_all": 44,
+          "single_named": 44,
+          "sample": [
+            [
+              "UNCONNECTED-(U9212-TC-PAD15)",
+              "U9212-15 SN74HC161N-RCO Passive"
+            ],
+            [
+              "UNCONNECTED-(U9212-Q2-PAD12)",
+              "U9212-12 SN74HC161N-QC Passive"
+            ],
+            [
+              "UNCONNECTED-(U9212-Q3-PAD11)",
+              "U9212-11 SN74HC161N-QD Passive"
+            ],
+            [
+              "UNCONNECTED-(U9327-TC-PAD15)",
+              "U9327-15 SN74HC161N-RCO Passive"
+            ],
+            [
+              "UNCONNECTED-(U9327-Q2-PAD12)",
+              "U9327-12 SN74HC161N-QC Passive"
+            ],
+            [
+              "UNCONNECTED-(U9327-Q3-PAD11)",
+              "U9327-11 SN74HC161N-QD Passive"
+            ],
+            [
+              "UNCONNECTED-(U9205-ZB-PAD7)",
+              "U9205-7 SN74HC157N-2Y Passive"
+            ],
+            [
+              "UNCONNECTED-(U9205-ZC-PAD9)",
+              "U9205-9 SN74HC157N-3Y Passive"
+            ]
+          ]
+        }
+      },
+      "flags": [],
+      "device_types": {},
+      "is_d": false,
+      "single_pin_nets": 44,
+      "net_count": 152,
+      "single_pin_source": ".work_20261128/sim_boards_93\\B09-4A_FC2.txt"
+    },
+    {
+      "name": "B09-4_FC2_2",
+      "schematicUuid": "301089e3126b6b8e",
+      "pcbName": "PCB118_2",
+      "pcbUuid": "fa4878ae5101fc2e",
+      "pages": 2,
+      "page_detail": [
+        [
+          "s09_fc2",
+          "f2b19b9b2f8d3814"
+        ],
+        [
+          "b09_conn",
+          "dfecf9c0f43fc41e"
+        ]
+      ],
+      "class": "B",
+      "stats": {
+        "devices": 66
+      },
+      "source": "sim",
+      "source_file": ".work_20261128/sim_boards_93\\B09-4B_FC2.txt",
+      "plan_name": "B09-4B_FC2",
+      "dangling": {
+        "kind": "sim",
+        "info": {
+          "nets": 118,
+          "single_all": 13,
+          "single_named": 13,
+          "sample": [
+            [
+              "MEM_ACK",
+              "J20804-55 X6522WV-2x32H-C60D30-E80-55 Passive"
+            ],
+            [
+              "FC2_MEM_REQ",
+              "J20804-50 X6522WV-2x32H-C60D30-E80-50 Passive"
+            ],
+            [
+              "FC2_MEM_WE",
+              "J20804-51 X6522WV-2x32H-C60D30-E80-51 Passive"
+            ],
+            [
+              "MEM_DONE",
+              "J20804-57 X6522WV-2x32H-C60D30-E80-57 Passive"
+            ],
+            [
+              "FC2_START",
+              "J20804-54 X6522WV-2x32H-C60D30-E80-54 Passive"
+            ],
+            [
+              "MEM_NCE",
+              "J20804-58 X6522WV-2x32H-C60D30-E80-58 Passive"
+            ],
+            [
+              "FC2_MEM_NCE_Q",
+              "J20804-48 X6522WV-2x32H-C60D30-E80-48 Passive"
+            ],
+            [
+              "FC2_MEM_NCE_W",
+              "J20804-49 X6522WV-2x32H-C60D30-E80-49 Passive"
+            ]
+          ]
+        }
+      },
+      "flags": [],
+      "device_types": {},
+      "is_d": false,
+      "single_pin_nets": 13,
+      "net_count": 118,
+      "single_pin_source": ".work_20261128/sim_boards_93\\B09-4B_FC2.txt"
+    },
+    {
+      "name": "B09-5_FC2_1",
+      "schematicUuid": "3fde7936b8a8ee58",
+      "pcbName": "PCB119_1",
+      "pcbUuid": "5be38f36e40a0196",
+      "pages": 2,
+      "page_detail": [
+        [
+          "s09_fc2",
+          "3cd8086f95440b1b"
+        ],
+        [
+          "b09_conn",
+          "9311321b987b9b63"
+        ]
+      ],
+      "class": "B",
+      "stats": {
+        "devices": 47
+      },
+      "source": "sim",
+      "source_file": ".work_20261128/sim_boards_93\\B09-5A_FC2.txt",
+      "plan_name": "B09-5A_FC2",
+      "dangling": {
+        "kind": "sim",
+        "info": {
+          "nets": 111,
+          "single_all": 11,
+          "single_named": 11,
+          "sample": [
+            [
+              "UNCONNECTED-(U9202-TC-PAD15)",
+              "U9202-15 SN74HC161N-RCO Passive"
+            ],
+            [
+              "UNCONNECTED-(U9202-Q1-PAD13)",
+              "U9202-13 SN74HC161N-QB Passive"
+            ],
+            [
+              "UNCONNECTED-(U9202-Q2-PAD12)",
+              "U9202-12 SN74HC161N-QC Passive"
+            ],
+            [
+              "UNCONNECTED-(U9202-Q3-PAD11)",
+              "U9202-11 SN74HC161N-QD Passive"
+            ],
+            [
+              "UNCONNECTED-(U9208-TC-PAD15)",
+              "U9208-15 SN74HC161N-RCO Passive"
+            ],
+            [
+              "UNCONNECTED-(U9208-Q1-PAD13)",
+              "U9208-13 SN74HC161N-QB Passive"
+            ],
+            [
+              "UNCONNECTED-(U9208-Q2-PAD12)",
+              "U9208-12 SN74HC161N-QC Passive"
+            ],
+            [
+              "UNCONNECTED-(U9208-Q3-PAD11)",
+              "U9208-11 SN74HC161N-QD Passive"
+            ]
+          ]
+        }
+      },
+      "flags": [],
+      "device_types": {},
+      "is_d": false,
+      "single_pin_nets": 11,
+      "net_count": 111,
+      "single_pin_source": ".work_20261128/sim_boards_93\\B09-5A_FC2.txt"
+    },
+    {
+      "name": "B08-6_FC1_1",
+      "schematicUuid": "3fceed88b93c00a2",
+      "pcbName": "PCB115_1",
+      "pcbUuid": "109be74971f83cd6",
+      "pages": 2,
+      "page_detail": [
+        [
+          "s09_fc1",
+          "19ef10042a3a247a"
+        ],
+        [
+          "b08_conn",
+          "ad8f1708e57f3f6c"
+        ]
+      ],
+      "class": "B",
+      "stats": {
+        "devices": 44
+      },
+      "source": "sim",
+      "source_file": ".work_20261128/sim_boards_93\\B08-6B_FC1.txt",
+      "plan_name": "B08-6B_FC1",
+      "dangling": {
+        "kind": "sim",
+        "info": {
+          "nets": 113,
+          "single_all": 16,
+          "single_named": 16,
+          "sample": [
+            [
+              "UNCONNECTED-(U9002-TC-PAD15)",
+              "U9002-15 SN74HC161N-RCO Passive"
+            ],
+            [
+              "UNCONNECTED-(U9002-Q1-PAD13)",
+              "U9002-13 SN74HC161N-QB Passive"
+            ],
+            [
+              "UNCONNECTED-(U9002-Q2-PAD12)",
+              "U9002-12 SN74HC161N-QC Passive"
+            ],
+            [
+              "UNCONNECTED-(U9002-Q3-PAD11)",
+              "U9002-11 SN74HC161N-QD Passive"
+            ],
+            [
+              "UNCONNECTED-(U9028-ZC-PAD9)",
+              "U9028-9 SN74HC157N-3Y Passive"
+            ],
+            [
+              "UNCONNECTED-(U9028-ZD-PAD12)",
+              "U9028-12 SN74HC157N-4Y Passive"
+            ],
+            [
+              "UNCONNECTED-(U9020-S4-PAD10)",
+              "U9020-10 CD74HC283E-S3 Output"
+            ],
+            [
+              "UNCONNECTED-(U9020-S3-PAD13)",
+              "U9020-13 CD74HC283E-S2 Output"
+            ]
+          ]
+        }
+      },
+      "flags": [],
+      "device_types": {},
+      "is_d": false,
+      "single_pin_nets": 16,
+      "net_count": 113,
+      "single_pin_source": ".work_20261128/sim_boards_93\\B08-6B_FC1.txt"
+    },
+    {
+      "name": "B09-1_FC2_1",
+      "schematicUuid": "8766029cec6fa09e",
+      "pcbName": "PCB116_3",
+      "pcbUuid": "2802ab487bdc0952",
+      "pages": 2,
+      "page_detail": [
+        [
+          "s17_fc2",
+          "e3f31ac59aae9100"
+        ],
+        [
+          "b09_conn",
+          "2dd98c11d36ea61b"
+        ]
+      ],
+      "class": "B",
+      "stats": {
+        "devices": 57
+      },
+      "source": "sim",
+      "source_file": ".work_20261128/sim_boards_93\\B09-1A_FC2.txt",
+      "plan_name": "B09-1A_FC2",
+      "dangling": {
+        "kind": "sim",
+        "info": {
+          "nets": 147,
+          "single_all": 12,
+          "single_named": 12,
+          "sample": [
+            [
+              "FC2_BYTE0",
+              "R9004-2 Res_0402-2 Input"
+            ],
+            [
+              "FC2_REQ_Q0",
+              "U9305-3 SN74HC157N-1B Passive"
+            ],
+            [
+              "FC2_REQ_Q1",
+              "U9305-6 SN74HC157N-2B Passive"
+            ],
+            [
+              "FC2_REQ_Q2",
+              "U9305-10 SN74HC157N-3B Passive"
+            ],
+            [
+              "FC2_REQ_Q3",
+              "U9305-13 SN74HC157N-4B Passive"
+            ],
+            [
+              "FC2_REQ_Q4",
+              "U9306-3 SN74HC157N-1B Passive"
+            ],
+            [
+              "FC2_REQ_Q5",
+              "U9306-6 SN74HC157N-2B Passive"
+            ],
+            [
+              "FC2_REQ_Q6",
+              "U9306-10 SN74HC157N-3B Passive"
+            ]
+          ]
+        }
+      },
+      "flags": [],
+      "device_types": {},
+      "is_d": false,
+      "single_pin_nets": 12,
+      "net_count": 147,
+      "single_pin_source": ".work_20261128/sim_boards_93\\B09-1A_FC2.txt"
+    },
+    {
+      "name": "B09-1_FC2_2",
+      "schematicUuid": "de4bb89d4c2b8c21",
+      "pcbName": "PCB116_2",
+      "pcbUuid": "4410534457dbe23d",
+      "pages": 2,
+      "page_detail": [
+        [
+          "s17_fc2",
+          "ea90bf2723b6e988"
+        ],
+        [
+          "b09_conn",
+          "2d34d815a5e7b39d"
+        ]
+      ],
+      "class": "B",
+      "stats": {
+        "devices": 60
+      },
+      "source": "sim",
+      "source_file": ".work_20261128/sim_boards_93\\B09-1B_FC2.txt",
+      "plan_name": "B09-1B_FC2",
+      "dangling": {
+        "kind": "sim",
+        "info": {
+          "nets": 163,
+          "single_all": 10,
+          "single_named": 10,
+          "sample": [
+            [
+              "FC2_ACC0",
+              "U16212-2 SN74HC157N-1A Passive"
+            ],
+            [
+              "FC2_ACC8",
+              "U16212-3 SN74HC157N-1B Passive"
+            ],
+            [
+              "FC2_ACC1",
+              "U16212-5 SN74HC157N-2A Passive"
+            ],
+            [
+              "FC2_ACC2",
+              "U16212-11 SN74HC157N-3A Passive"
+            ],
+            [
+              "FC2_ACC3",
+              "U16212-14 SN74HC157N-4A Passive"
+            ],
+            [
+              "FC2_ACC4",
+              "U16213-2 SN74HC157N-1A Passive"
+            ],
+            [
+              "FC2_ACC5",
+              "U16213-5 SN74HC157N-2A Passive"
+            ],
+            [
+              "FC2_ACC6",
+              "U16213-11 SN74HC157N-3A Passive"
+            ]
+          ]
+        }
+      },
+      "flags": [],
+      "device_types": {},
+      "is_d": false,
+      "single_pin_nets": 10,
+      "net_count": 163,
+      "single_pin_source": ".work_20261128/sim_boards_93\\B09-1B_FC2.txt"
+    },
+    {
+      "name": "B09-2_FC2_1",
+      "schematicUuid": "a9962ccf0f6e131e",
+      "pcbName": "PCB44_1",
+      "pcbUuid": "cd0ee167bd7942da",
+      "pages": 2,
+      "page_detail": [
+        [
+          "S09_FC2",
+          "bb98cf33a8b114fa"
+        ],
+        [
+          "B09_Conn",
+          "e98a70edc720328a"
+        ]
+      ],
+      "class": "B",
+      "stats": {
+        "devices": 44
+      },
+      "source": "sim",
+      "source_file": ".work_20261128/sim_boards_93\\B09-2B_FC2.txt",
+      "plan_name": "B09-2B_FC2",
+      "dangling": {
+        "kind": "sim",
+        "info": {
+          "nets": 191,
+          "single_all": 4,
+          "single_named": 4,
+          "sample": [
+            [
+              "UNCONNECTED-(U9283-S4-PAD10)",
+              "U9283-10 CD74HC283E-S3 Output"
+            ],
+            [
+              "UNCONNECTED-(U9283-S3-PAD13)",
+              "U9283-13 CD74HC283E-S2 Output"
+            ],
+            [
+              "FC2_ACC19",
+              "J20802-63 X6522WV-2x32H-C60D30-E80-63 Passive"
+            ],
+            [
+              "FC2_SAT_FLAG",
+              "J20802-64 X6522WV-2x32H-C60D30-E80-64 Passive"
+            ]
+          ]
+        }
+      },
+      "flags": [],
+      "device_types": {},
+      "is_d": false,
+      "single_pin_nets": 4,
+      "net_count": 191,
+      "single_pin_source": ".work_20261128/sim_boards_93\\B09-2B_FC2.txt"
+    },
+    {
+      "name": "B08-3_FC1_6",
+      "schematicUuid": "ea673a695b6da988",
+      "pcbName": "PCB113_6",
+      "pcbUuid": "1bc1b89131b543e8",
+      "pages": 2,
+      "page_detail": [
+        [
+          "s09_fc1",
+          "c5d87b5b678cc107"
+        ],
+        [
+          "b08_conn",
+          "92bf0e8b1009fc03"
+        ]
+      ],
+      "class": "B",
+      "stats": {
+        "devices": 46
+      },
+      "source": "sim",
+      "source_file": ".work_20261128/sim_boards_93\\B08-3B_FC1.txt",
+      "plan_name": "B08-3B_FC1",
+      "dangling": {
+        "kind": "sim",
+        "info": {
+          "nets": 175,
+          "single_all": 1,
+          "single_named": 1,
+          "sample": [
+            [
+              "FC1_REQ_QSTB",
+              "J20703-62 X6522WV-2x32H-C60D30-E80-62 Passive"
+            ]
+          ]
+        }
+      },
+      "flags": [],
+      "device_types": {},
+      "is_d": false,
+      "single_pin_nets": 1,
+      "net_count": 175,
+      "single_pin_source": ".work_20261128/sim_boards_93\\B08-3B_FC1.txt"
+    },
+    {
+      "name": "B08-4_FC1_1",
+      "schematicUuid": "73c68d8e42c278f2",
+      "pcbName": "PCB114_1",
+      "pcbUuid": "965f8affe5e206a7",
+      "pages": 2,
+      "page_detail": [
+        [
+          "s09_fc1",
+          "54e18fce93a0f35f"
+        ],
+        [
+          "b08_conn",
+          "a5f8be3c17ba2372"
+        ]
+      ],
+      "class": "B",
+      "stats": {
+        "devices": 71
+      },
+      "source": "sim",
+      "source_file": ".work_20261128/sim_boards_93\\B08-4A_FC1.txt",
+      "plan_name": "B08-4A_FC1",
+      "dangling": {
+        "kind": "sim",
+        "info": {
+          "nets": 59,
+          "single_all": 0,
+          "single_named": 0,
+          "sample": []
+        }
+      },
+      "flags": [],
+      "device_types": {},
+      "is_d": false,
+      "single_pin_nets": 0,
+      "net_count": 59,
+      "single_pin_source": ".work_20261128/sim_boards_93\\B08-4A_FC1.txt"
+    },
+    {
+      "name": "B08-4_FC1_3",
+      "schematicUuid": "9bf30797f7885269",
+      "pcbName": "PCB114_3",
+      "pcbUuid": "e9b83854b366ce97",
+      "pages": 2,
+      "page_detail": [
+        [
+          "s09_fc1",
+          "280df0673d59e963"
+        ],
+        [
+          "b08_conn",
+          "d01d52d883994c3b"
+        ]
+      ],
+      "class": "B",
+      "stats": {
+        "devices": 45
+      },
+      "source": "sim",
+      "source_file": ".work_20261128/sim_boards_93\\B08-4B_FC1.txt",
+      "plan_name": "B08-4B_FC1",
+      "dangling": {
+        "kind": "sim",
+        "info": {
+          "nets": 155,
+          "single_all": 12,
+          "single_named": 12,
+          "sample": [
+            [
+              "UNCONNECTED-(U9008-TC-PAD15)",
+              "U9008-15 SN74HC161N-RCO Passive"
+            ],
+            [
+              "UNCONNECTED-(U9008-Q1-PAD13)",
+              "U9008-13 SN74HC161N-QB Passive"
+            ],
+            [
+              "UNCONNECTED-(U9008-Q2-PAD12)",
+              "U9008-12 SN74HC161N-QC Passive"
+            ],
+            [
+              "UNCONNECTED-(U9008-Q3-PAD11)",
+              "U9008-11 SN74HC161N-QD Passive"
+            ],
+            [
+              "UNCONNECTED-(U9011-ZB-PAD7)",
+              "U9011-7 SN74HC157N-2Y Passive"
+            ],
+            [
+              "UNCONNECTED-(U9011-ZC-PAD9)",
+              "U9011-9 SN74HC157N-3Y Passive"
+            ],
+            [
+              "UNCONNECTED-(U9011-ZD-PAD12)",
+              "U9011-12 SN74HC157N-4Y Passive"
+            ],
+            [
+              "UNCONNECTED-(U9036-ZD-PAD12)",
+              "U9036-12 SN74HC157N-4Y Passive"
+            ]
+          ]
+        }
+      },
+      "flags": [],
+      "device_types": {},
+      "is_d": false,
+      "single_pin_nets": 12,
+      "net_count": 155,
+      "single_pin_source": ".work_20261128/sim_boards_93\\B08-4B_FC1.txt"
+    },
+    {
+      "name": "B08-5_FC1_2",
+      "schematicUuid": "6b393eb34f30434f",
+      "pcbName": "PCB38_4",
+      "pcbUuid": "9fb036b89e3e2127",
+      "pages": 2,
+      "page_detail": [
+        [
+          "B08-5_FC1",
+          "26789477254a252a"
+        ],
+        [
+          "P2",
+          "00500041e01727d4"
+        ]
+      ],
+      "class": "B",
+      "stats": {
+        "devices": 65
+      },
+      "source": "sim",
+      "source_file": ".work_20261128/sim_boards_93\\B08-5B_FC1.txt",
+      "plan_name": "B08-5B_FC1",
+      "dangling": {
+        "kind": "sim",
+        "info": {
+          "nets": 123,
+          "single_all": 17,
+          "single_named": 17,
+          "sample": [
+            [
+              "/B08_S09_FC1/FC_IMAGE_HOLD",
+              "J_B085B-27 Conn_02x32-P27 Passive"
+            ],
+            [
+              "FC1_DONE",
+              "J20705-50 X6522WV-2x32H-C60D30-E80-50 Passive"
+            ],
+            [
+              "/B08_S09_FC1/FC_NOT_FC_SEL",
+              "J_B085B-46 Conn_02x32-P46 Passive"
+            ],
+            [
+              "FC1_FC2_DONE_NC",
+              "U9131-3 SN74HC08N-1Y Passive"
+            ],
+            [
+              "FC1_MEM_REQ",
+              "J20705-51 X6522WV-2x32H-C60D30-E80-51 Passive"
+            ],
+            [
+              "FC1_MEM_WE",
+              "J20705-52 X6522WV-2x32H-C60D30-E80-52 Passive"
+            ],
+            [
+              "FC1_REQ_START",
+              "J20705-54 X6522WV-2x32H-C60D30-E80-54 Passive"
+            ],
+            [
+              "FC1_BUSY_N",
+              "J20705-49 X6522WV-2x32H-C60D30-E80-49 Passive"
+            ]
+          ]
+        }
+      },
+      "flags": [],
+      "device_types": {},
+      "is_d": false,
+      "single_pin_nets": 17,
+      "net_count": 123,
+      "single_pin_source": ".work_20261128/sim_boards_93\\B08-5B_FC1.txt"
+    },
+    {
+      "name": "B08-5_FC1_1",
+      "schematicUuid": "ba4a717d95e76cda",
+      "pcbName": "PCB38_1",
+      "pcbUuid": "63f563a98e241e75",
+      "pages": 2,
+      "page_detail": [
+        [
+          "B08-5_FC1",
+          "c2ef42060b3007c1"
+        ],
+        [
+          "P2",
+          "74a76a9a73923363"
+        ]
+      ],
+      "class": "B",
+      "stats": {
+        "devices": 46
+      },
+      "source": "sim",
+      "source_file": ".work_20261128/sim_boards_93\\B08-5A_FC1.txt",
+      "plan_name": "B08-5A_FC1",
+      "dangling": {
+        "kind": "sim",
+        "info": {
+          "nets": 157,
+          "single_all": 39,
+          "single_named": 39,
+          "sample": [
+            [
+              "UNCONNECTED-(U9005-ZB-PAD7)",
+              "U9005-7 SN74HC157N-2Y Passive"
+            ],
+            [
+              "UNCONNECTED-(U9005-ZC-PAD9)",
+              "U9005-9 SN74HC157N-3Y Passive"
+            ],
+            [
+              "UNCONNECTED-(U9005-ZD-PAD12)",
+              "U9005-12 SN74HC157N-4Y Passive"
+            ],
+            [
+              "UNCONNECTED-(U9088-ZC-PAD9)",
+              "U9088-9 SN74HC157N-3Y Passive"
+            ],
+            [
+              "UNCONNECTED-(U9088-ZD-PAD12)",
+              "U9088-12 SN74HC157N-4Y Passive"
+            ],
+            [
+              "UNCONNECTED-(U9012-TC-PAD15)",
+              "U9012-15 SN74HC161N-RCO Passive"
+            ],
+            [
+              "UNCONNECTED-(U9012-Q2-PAD12)",
+              "U9012-12 SN74HC161N-QC Passive"
+            ],
+            [
+              "UNCONNECTED-(U9012-Q3-PAD11)",
+              "U9012-11 SN74HC161N-QD Passive"
+            ]
+          ]
+        }
+      },
+      "flags": [],
+      "device_types": {},
+      "is_d": false,
+      "single_pin_nets": 39,
+      "net_count": 157,
+      "single_pin_source": ".work_20261128/sim_boards_93\\B08-5A_FC1.txt"
+    },
+    {
+      "name": "B08-6_FC1_2",
+      "schematicUuid": "e3e9926b0d2454cc",
+      "pcbName": "PCB115_3",
+      "pcbUuid": "049f5aa179f68f37",
+      "pages": 2,
+      "page_detail": [
+        [
+          "s09_fc1",
+          "5cf21d95dcb4ad5e"
+        ],
+        [
+          "b08_conn",
+          "96f1da65aa17a403"
+        ]
+      ],
+      "class": "B",
+      "stats": {
+        "devices": 59
+      },
+      "source": "sim",
+      "source_file": ".work_20261128/sim_boards_93\\B08-6A_FC1.txt",
+      "plan_name": "B08-6A_FC1",
+      "dangling": {
+        "kind": "sim",
+        "info": {
+          "nets": 46,
+          "single_all": 0,
+          "single_named": 0,
+          "sample": []
+        }
+      },
+      "flags": [],
+      "device_types": {},
+      "is_d": false,
+      "single_pin_nets": 0,
+      "net_count": 46,
+      "single_pin_source": ".work_20261128/sim_boards_93\\B08-6A_FC1.txt"
+    },
+    {
+      "name": "B07-1_POOL2_2",
+      "schematicUuid": "cd6df38b7fa49c61",
+      "pcbName": "PCB32_3",
+      "pcbUuid": "e5f8b0642ccdb3c3",
+      "pages": 2,
+      "page_detail": [
+        [
+          "B07-1_POOL2",
+          "57abec7ea6246892"
+        ],
+        [
+          "P2",
+          "6d133dcff70c6dfb"
+        ]
+      ],
+      "class": "B",
+      "stats": {
+        "devices": 98
+      },
+      "source": "sim",
+      "source_file": ".work_20261128/sim_boards_93\\B07-1B.txt",
+      "plan_name": "B07-1B",
+      "dangling": {
+        "kind": "sim",
+        "info": {
+          "nets": 69,
+          "single_all": 0,
+          "single_named": 0,
+          "sample": []
+        }
+      },
+      "flags": [],
+      "device_types": {},
+      "is_d": false,
+      "single_pin_nets": 0,
+      "net_count": 69,
+      "single_pin_source": ".work_20261128/sim_boards_93\\B07-1B.txt"
+    },
+    {
+      "name": "B08-1_FC1_1",
+      "schematicUuid": "84404abcbac5f361",
+      "pcbName": "PCB111_1",
+      "pcbUuid": "7f4932757b154871",
+      "pages": 2,
+      "page_detail": [
+        [
+          "s17_fc1",
+          "889dcf8a3129eb69"
+        ],
+        [
+          "b08_conn",
+          "daab3e66540d7fc5"
+        ]
+      ],
+      "class": "B",
+      "stats": {
+        "devices": 59
+      },
+      "source": "sim",
+      "source_file": ".work_20261128/sim_boards_93\\B08-1A_FC1.txt",
+      "plan_name": "B08-1A_FC1",
+      "dangling": {
+        "kind": "sim",
+        "info": {
+          "nets": 141,
+          "single_all": 10,
+          "single_named": 10,
+          "sample": [
+            [
+              "FC1_BYTE0",
+              "R8004-2 Res_0402-2 Input"
+            ],
+            [
+              "FC1_REQ_Q0",
+              "U9105-3 SN74HC157N-1B Passive"
+            ],
+            [
+              "FC1_REQ_Q1",
+              "U9105-6 SN74HC157N-2B Passive"
+            ],
+            [
+              "FC1_REQ_Q2",
+              "U9105-10 SN74HC157N-3B Passive"
+            ],
+            [
+              "FC1_REQ_Q3",
+              "U9105-13 SN74HC157N-4B Passive"
+            ],
+            [
+              "FC1_REQ_Q4",
+              "U9106-3 SN74HC157N-1B Passive"
+            ],
+            [
+              "FC1_REQ_Q5",
+              "U9106-6 SN74HC157N-2B Passive"
+            ],
+            [
+              "FC1_REQ_Q6",
+              "U9106-10 SN74HC157N-3B Passive"
+            ]
+          ]
+        }
+      },
+      "flags": [],
+      "device_types": {},
+      "is_d": false,
+      "single_pin_nets": 10,
+      "net_count": 141,
+      "single_pin_source": ".work_20261128/sim_boards_93\\B08-1A_FC1.txt"
+    },
+    {
+      "name": "B08-1_FC1_4",
+      "schematicUuid": "df6ec523d31f8349",
+      "pcbName": "PCB111_4",
+      "pcbUuid": "45e8299a6e4fc4c7",
+      "pages": 2,
+      "page_detail": [
+        [
+          "s17_fc1",
+          "e313f271cecfe286"
+        ],
+        [
+          "b08_conn",
+          "ca533836ee03217c"
+        ]
+      ],
+      "class": "B",
+      "stats": {
+        "devices": 59
+      },
+      "source": "sim",
+      "source_file": ".work_20261128/sim_boards_93\\B08-1B_FC1.txt",
+      "plan_name": "B08-1B_FC1",
+      "dangling": {
+        "kind": "sim",
+        "info": {
+          "nets": 160,
+          "single_all": 17,
+          "single_named": 17,
+          "sample": [
+            [
+              "FC1_ACC29",
+              "U16015-6 SN74HC157N-2B Passive"
+            ],
+            [
+              "FC1_ACC30",
+              "U16015-10 SN74HC157N-3B Passive"
+            ],
+            [
+              "FC1_SAT_FLAG",
+              "U16006-8 SN74HC08N-3Y Passive"
+            ],
+            [
+              "FC1_ACC8",
+              "U16012-3 SN74HC157N-1B Passive"
+            ],
+            [
+              "FC1_ACC3",
+              "U16012-14 SN74HC157N-4A Passive"
+            ],
+            [
+              "FC1_ACC4",
+              "U16013-2 SN74HC157N-1A Passive"
+            ],
+            [
+              "FC1_ACC5",
+              "U16013-5 SN74HC157N-2A Passive"
+            ],
+            [
+              "FC1_ACC6",
+              "U16013-11 SN74HC157N-3A Passive"
+            ]
+          ]
+        }
+      },
+      "flags": [],
+      "device_types": {},
+      "is_d": false,
+      "single_pin_nets": 17,
+      "net_count": 160,
+      "single_pin_source": ".work_20261128/sim_boards_93\\B08-1B_FC1.txt"
+    },
+    {
+      "name": "B08-2_FC1_1",
+      "schematicUuid": "851a195d43631f05",
+      "pcbName": "PCB112_1",
+      "pcbUuid": "e8a19acec680714a",
+      "pages": 2,
+      "page_detail": [
+        [
+          "s09_fc1",
+          "2a1f5d4e2d75385b"
+        ],
+        [
+          "b08_conn",
+          "7065f20e6d31ab6e"
+        ]
+      ],
+      "class": "B",
+      "stats": {
+        "devices": 67
+      },
+      "source": "sim",
+      "source_file": ".work_20261128/sim_boards_93\\B08-2A_FC1.txt",
+      "plan_name": "B08-2A_FC1",
+      "dangling": {
+        "kind": "sim",
+        "info": {
+          "nets": 54,
+          "single_all": 0,
+          "single_named": 0,
+          "sample": []
+        }
+      },
+      "flags": [],
+      "device_types": {},
+      "is_d": false,
+      "single_pin_nets": 0,
+      "net_count": 54,
+      "single_pin_source": ".work_20261128/sim_boards_93\\B08-2A_FC1.txt"
+    },
+    {
+      "name": "B08-2_FC1_3",
+      "schematicUuid": "47c923079d08e232",
+      "pcbName": "PCB112_3",
+      "pcbUuid": "108ad7e87830754c",
+      "pages": 2,
+      "page_detail": [
+        [
+          "s09_fc1",
+          "9a3a97601dcebfa9"
+        ],
+        [
+          "b08_conn",
+          "ed3513a0e813b2c6"
+        ]
+      ],
+      "class": "B",
+      "stats": {
+        "devices": 44
+      },
+      "source": "sim",
+      "source_file": ".work_20261128/sim_boards_93\\B08-2B_FC1.txt",
+      "plan_name": "B08-2B_FC1",
+      "dangling": {
+        "kind": "sim",
+        "info": {
+          "nets": 189,
+          "single_all": 0,
+          "single_named": 0,
+          "sample": []
+        }
+      },
+      "flags": [],
+      "device_types": {},
+      "is_d": false,
+      "single_pin_nets": 0,
+      "net_count": 189,
+      "single_pin_source": ".work_20261128/sim_boards_93\\B08-2B_FC1.txt"
+    },
+    {
+      "name": "B08-3_FC1_1",
+      "schematicUuid": "e665e20ee3d4c948",
+      "pcbName": "PCB113_1",
+      "pcbUuid": "53755b2c6f307bd6",
+      "pages": 2,
+      "page_detail": [
+        [
+          "s09_fc1",
+          "2e569b17b0e52f84"
+        ],
+        [
+          "b08_conn",
+          "246da6de14253ea1"
+        ]
+      ],
+      "class": "B",
+      "stats": {
+        "devices": 63
+      },
+      "source": "sim",
+      "source_file": ".work_20261128/sim_boards_93\\B08-3A_FC1.txt",
+      "plan_name": "B08-3A_FC1",
+      "dangling": {
+        "kind": "sim",
+        "info": {
+          "nets": 51,
+          "single_all": 0,
+          "single_named": 0,
+          "sample": []
+        }
+      },
+      "flags": [],
+      "device_types": {},
+      "is_d": false,
+      "single_pin_nets": 0,
+      "net_count": 51,
+      "single_pin_source": ".work_20261128/sim_boards_93\\B08-3A_FC1.txt"
+    },
+    {
+      "name": "B06-5_CONV2_2",
+      "schematicUuid": "6898620d13baf77a",
+      "pcbName": "PCB88_3",
+      "pcbUuid": "967eb5d28023bb05",
+      "pages": 2,
+      "page_detail": [
+        [
+          "S08_Conv2",
+          "3c542cdec90c172e"
+        ],
+        [
+          "B06_Conn",
+          "dc5731b69e72f6b2"
+        ]
+      ],
+      "class": "B",
+      "stats": {
+        "devices": 70
+      },
+      "source": "sim",
+      "source_file": ".work_20261128/sim_boards_93\\B06-5B_CONV2.txt",
+      "plan_name": "B06-5B_CONV2",
+      "dangling": {
+        "kind": "sim",
+        "info": {
+          "nets": 94,
+          "single_all": 1,
+          "single_named": 1,
+          "sample": [
+            [
+              "/B06_S08_CONV2/C2_SP_LAST_LO_N",
+              "J_B065B-44 Conn_02x32-P44 Passive"
+            ]
+          ]
+        }
+      },
+      "flags": [],
+      "device_types": {},
+      "is_d": false,
+      "single_pin_nets": 1,
+      "net_count": 94,
+      "single_pin_source": ".work_20261128/sim_boards_93\\B06-5B_CONV2.txt"
+    },
+    {
+      "name": "B06-6_CONV2_1",
+      "schematicUuid": "283525ce4ccfa3fd",
+      "pcbName": "PCB89_1",
+      "pcbUuid": "baaa6325283a16a2",
+      "pages": 2,
+      "page_detail": [
+        [
+          "S08_Conv2",
+          "01c0743fc66577eb"
+        ],
+        [
+          "B06_Conn",
+          "07e3464217360631"
+        ]
+      ],
+      "class": "B",
+      "stats": {
+        "devices": 41
+      },
+      "source": "sim",
+      "source_file": ".work_20261128/sim_boards_93\\B06-6A_CONV2.txt",
+      "plan_name": "B06-6A_CONV2",
+      "dangling": {
+        "kind": "sim",
+        "info": {
+          "nets": 89,
+          "single_all": 11,
+          "single_named": 11,
+          "sample": [
+            [
+              "UNCONNECTED-(U8003-TC-PAD15)",
+              "U8003-15 SN74HC161N-RCO Passive"
+            ],
+            [
+              "UNCONNECTED-(U8005-TC-PAD15)",
+              "U8005-15 SN74HC161N-RCO Passive"
+            ],
+            [
+              "UNCONNECTED-(U8021-C4-PAD9)",
+              "U8021-9 CD74HC283E-COUT Output"
+            ],
+            [
+              "UNCONNECTED-(U8022-C4-PAD9)",
+              "U8022-9 CD74HC283E-COUT Output"
+            ],
+            [
+              "UNCONNECTED-(U8024-C4-PAD9)",
+              "U8024-9 CD74HC283E-COUT Output"
+            ],
+            [
+              "UNCONNECTED-(U8045-S2-PAD1)",
+              "U8045-1 CD74HC283E-S1 Output"
+            ],
+            [
+              "UNCONNECTED-(U8045-C4-PAD9)",
+              "U8045-9 CD74HC283E-COUT Output"
+            ],
+            [
+              "UNCONNECTED-(U8045-S4-PAD10)",
+              "U8045-10 CD74HC283E-S3 Output"
+            ]
+          ]
+        }
+      },
+      "flags": [],
+      "device_types": {},
+      "is_d": false,
+      "single_pin_nets": 11,
+      "net_count": 89,
+      "single_pin_source": ".work_20261128/sim_boards_93\\B06-6A_CONV2.txt"
+    },
+    {
+      "name": "B06-6_CONV2_2",
+      "schematicUuid": "293aa7cb310aebb4",
+      "pcbName": "PCB89_3",
+      "pcbUuid": "ce971e697a4f89cc",
+      "pages": 2,
+      "page_detail": [
+        [
+          "S08_Conv2",
+          "640282dce0af42d7"
+        ],
+        [
+          "B06_Conn",
+          "b969ce095123e787"
+        ]
+      ],
+      "class": "B",
+      "stats": {
+        "devices": 57
+      },
+      "source": "sim",
+      "source_file": ".work_20261128/sim_boards_93\\B06-6B_CONV2.txt",
+      "plan_name": "B06-6B_CONV2",
+      "dangling": {
+        "kind": "sim",
+        "info": {
+          "nets": 59,
+          "single_all": 0,
+          "single_named": 0,
+          "sample": []
+        }
+      },
+      "flags": [],
+      "device_types": {},
+      "is_d": false,
+      "single_pin_nets": 0,
+      "net_count": 59,
+      "single_pin_source": ".work_20261128/sim_boards_93\\B06-6B_CONV2.txt"
+    },
+    {
+      "name": "B06-7_CONV2_1",
+      "schematicUuid": "320b9ed3ba4efa02",
+      "pcbName": "PCB90_1",
+      "pcbUuid": "e36c2866ce1d19ba",
+      "pages": 2,
+      "page_detail": [
+        [
+          "S08_Conv2",
+          "95c669f17a3dd5d8"
+        ],
+        [
+          "B06_Conn",
+          "9d62c4cb6af6348b"
+        ]
+      ],
+      "class": "B",
+      "stats": {
+        "devices": 41
+      },
+      "source": "sim",
+      "source_file": ".work_20261128/sim_boards_93\\B06-7A_CONV2.txt",
+      "plan_name": "B06-7A_CONV2",
+      "dangling": {
+        "kind": "sim",
+        "info": {
+          "nets": 102,
+          "single_all": 3,
+          "single_named": 3,
+          "sample": [
+            [
+              "UNCONNECTED-(U8035-C4-PAD9)",
+              "U8035-9 CD74HC283E-COUT Output"
+            ],
+            [
+              "UNCONNECTED-(U8035-S4-PAD10)",
+              "U8035-10 CD74HC283E-S3 Output"
+            ],
+            [
+              "UNCONNECTED-(U8036-C4-PAD9)",
+              "U8036-9 CD74HC283E-COUT Output"
+            ]
+          ]
+        }
+      },
+      "flags": [],
+      "device_types": {},
+      "is_d": false,
+      "single_pin_nets": 3,
+      "net_count": 102,
+      "single_pin_source": ".work_20261128/sim_boards_93\\B06-7A_CONV2.txt"
+    },
+    {
+      "name": "B06-7_CONV2_2",
+      "schematicUuid": "9b98ad8bdd72262f",
+      "pcbName": "PCB90_3",
+      "pcbUuid": "7f4127da84b4094e",
+      "pages": 2,
+      "page_detail": [
+        [
+          "S08_Conv2",
+          "7c650b2b2408f5d3"
+        ],
+        [
+          "B06_Conn",
+          "b77eaf72de2ae63b"
+        ]
+      ],
+      "class": "B",
+      "stats": {
+        "devices": 57
+      },
+      "source": "sim",
+      "source_file": ".work_20261128/sim_boards_93\\B06-7B_CONV2.txt",
+      "plan_name": "B06-7B_CONV2",
+      "dangling": {
+        "kind": "sim",
+        "info": {
+          "nets": 59,
+          "single_all": 0,
+          "single_named": 0,
+          "sample": []
+        }
+      },
+      "flags": [],
+      "device_types": {},
+      "is_d": false,
+      "single_pin_nets": 0,
+      "net_count": 59,
+      "single_pin_source": ".work_20261128/sim_boards_93\\B06-7B_CONV2.txt"
+    },
+    {
+      "name": "B07-1_POOL2_1",
+      "schematicUuid": "21077610672a8a2b",
+      "pcbName": "PCB32_1",
+      "pcbUuid": "8f6ef52afa36dc27",
+      "pages": 2,
+      "page_detail": [
+        [
+          "B07-1_POOL2",
+          "b81fe0a1acf8ad68"
+        ],
+        [
+          "P2",
+          "68a753e5d4beb599"
+        ]
+      ],
+      "class": "B",
+      "stats": {
+        "devices": 62
+      },
+      "source": "sim",
+      "source_file": ".work_20261128/sim_boards_93\\B07-1A.txt",
+      "plan_name": "B07-1A",
+      "dangling": {
+        "kind": "sim",
+        "info": {
+          "nets": 155,
+          "single_all": 18,
+          "single_named": 18,
+          "sample": [
+            [
+              "UNCONNECTED-(U5101-TC-PAD15)",
+              "U5101-15 SN74HC161N-RCO Passive"
+            ],
+            [
+              "UNCONNECTED-(U5102-TC-PAD15)",
+              "U5102-15 SN74HC161N-RCO Passive"
+            ],
+            [
+              "UNCONNECTED-(U5103-TC-PAD15)",
+              "U5103-15 SN74HC161N-RCO Passive"
+            ],
+            [
+              "UNCONNECTED-(U5104-TC-PAD15)",
+              "U5104-15 SN74HC161N-RCO Passive"
+            ],
+            [
+              "UNCONNECTED-(U5104-Q2-PAD12)",
+              "U5104-12 SN74HC161N-QC Passive"
+            ],
+            [
+              "UNCONNECTED-(U5104-Q3-PAD11)",
+              "U5104-11 SN74HC161N-QD Passive"
+            ],
+            [
+              "UNCONNECTED-(U5145-PAD12)",
+              "U5145-12 SN74HC04N-6Y Passive"
+            ],
+            [
+              "UNCONNECTED-(U5130A-~{Q}-PAD6)",
+              "U5130-6 CD74HC74E-1Q# Passive"
+            ]
+          ]
+        }
+      },
+      "flags": [],
+      "device_types": {},
+      "is_d": false,
+      "single_pin_nets": 18,
+      "net_count": 155,
+      "single_pin_source": ".work_20261128/sim_boards_93\\B07-1A.txt"
+    },
+    {
+      "name": "B06-2_CONV2_1",
+      "schematicUuid": "b41d1285aac28ca3",
+      "pcbName": "PCB86_1",
+      "pcbUuid": "bd8423a791da74fb",
+      "pages": 2,
+      "page_detail": [
+        [
+          "S08_Conv2",
+          "09ed2b9e674a7d47"
+        ],
+        [
+          "B06_Conn",
+          "6e5086e475579731"
+        ]
+      ],
+      "class": "B",
+      "stats": {
+        "devices": 45
+      },
+      "source": "sim",
+      "source_file": ".work_20261128/sim_boards_93\\B06-2A_CONV2.txt",
+      "plan_name": "B06-2A_CONV2",
+      "dangling": {
+        "kind": "sim",
+        "info": {
+          "nets": 152,
+          "single_all": 0,
+          "single_named": 0,
+          "sample": []
+        }
+      },
+      "flags": [],
+      "device_types": {},
+      "is_d": false,
+      "single_pin_nets": 0,
+      "net_count": 152,
+      "single_pin_source": ".work_20261128/sim_boards_93\\B06-2A_CONV2.txt"
+    },
+    {
+      "name": "B06-2_CONV2_2",
+      "schematicUuid": "6850225c424fba5e",
+      "pcbName": "PCB86_2",
+      "pcbUuid": "0f40be56083158c7",
+      "pages": 2,
+      "page_detail": [
+        [
+          "S08_Conv2",
+          "9fd4e173d9cb2a4b"
+        ],
+        [
+          "B06_Conn",
+          "ceab5fd1682e25c3"
+        ]
+      ],
+      "class": "B",
+      "stats": {
+        "devices": 65
+      },
+      "source": "sim",
+      "source_file": ".work_20261128/sim_boards_93\\B06-2B_CONV2.txt",
+      "plan_name": "B06-2B_CONV2",
+      "dangling": {
+        "kind": "sim",
+        "info": {
+          "nets": 111,
+          "single_all": 5,
+          "single_named": 5,
+          "sample": [
+            [
+              "DATA1",
+              "J20502-58 X6522WV-2x32H-C60D30-E80-58 Passive"
+            ],
+            [
+              "DATA2",
+              "J20502-59 X6522WV-2x32H-C60D30-E80-59 Passive"
+            ],
+            [
+              "DATA3",
+              "J20502-60 X6522WV-2x32H-C60D30-E80-60 Passive"
+            ],
+            [
+              "DATA4",
+              "J20502-61 X6522WV-2x32H-C60D30-E80-61 Passive"
+            ],
+            [
+              "DATA7",
+              "J20502-64 X6522WV-2x32H-C60D30-E80-64 Passive"
+            ]
+          ]
+        }
+      },
+      "flags": [],
+      "device_types": {},
+      "is_d": false,
+      "single_pin_nets": 5,
+      "net_count": 111,
+      "single_pin_source": ".work_20261128/sim_boards_93\\B06-2B_CONV2.txt"
+    },
+    {
+      "name": "B06-3_CONV2_3",
+      "schematicUuid": "c77146a292ed0f26",
+      "pcbName": "PCB87_3",
+      "pcbUuid": "92a08750955cd156",
+      "pages": 2,
+      "page_detail": [
+        [
+          "S08_Conv2",
+          "5b1524259348bc64"
+        ],
+        [
+          "B06_Conn",
+          "84ae522b16aff3ef"
+        ]
+      ],
+      "class": "B",
+      "stats": {
+        "devices": 44
+      },
+      "source": "sim",
+      "source_file": ".work_20261128/sim_boards_93\\B06-3A_CONV2.txt",
+      "plan_name": "B06-3A_CONV2",
+      "dangling": {
+        "kind": "sim",
+        "info": {
+          "nets": 185,
+          "single_all": 20,
+          "single_named": 20,
+          "sample": [
+            [
+              "UNCONNECTED-(U8103-ZC-PAD9)",
+              "U8103-9 SN74HC157N-3Y Passive"
+            ],
+            [
+              "UNCONNECTED-(U8103-ZD-PAD12)",
+              "U8103-12 SN74HC157N-4Y Passive"
+            ],
+            [
+              "UNCONNECTED-(U8111-C4-PAD9)",
+              "U8111-9 CD74HC283E-COUT Output"
+            ],
+            [
+              "C2_REQ_Q0",
+              "U8120-3 SN74HC157N-1B Passive"
+            ],
+            [
+              "C2_REQ_Q1",
+              "U8120-6 SN74HC157N-2B Passive"
+            ],
+            [
+              "C2_REQ_Q2",
+              "U8120-10 SN74HC157N-3B Passive"
+            ],
+            [
+              "C2_REQ_Q3",
+              "U8120-13 SN74HC157N-4B Passive"
+            ],
+            [
+              "C2_REQ_Q4",
+              "U8121-3 SN74HC157N-1B Passive"
+            ]
+          ]
+        }
+      },
+      "flags": [],
+      "device_types": {},
+      "is_d": false,
+      "single_pin_nets": 20,
+      "net_count": 185,
+      "single_pin_source": ".work_20261128/sim_boards_93\\B06-3A_CONV2.txt"
+    },
+    {
+      "name": "B06-4_CONV2_1",
+      "schematicUuid": "e3b30fc954d849e0",
+      "pcbName": "PCB28_31",
+      "pcbUuid": "d8972b4a6c8a82b5",
+      "pages": 2,
+      "page_detail": [
+        [
+          "B06-4_CONV2",
+          "fd70848dab0495b1"
+        ],
+        [
+          "P1",
+          "13513337438e8d77"
+        ]
+      ],
+      "class": "B",
+      "stats": {
+        "devices": 43
+      },
+      "source": "sim",
+      "source_file": ".work_20261128/sim_boards_93\\B06-4B_CONV2.txt",
+      "plan_name": "B06-4B_CONV2",
+      "dangling": {
+        "kind": "sim",
+        "info": {
+          "nets": 158,
+          "single_all": 36,
+          "single_named": 36,
+          "sample": [
+            [
+              "UNCONNECTED-(U8007-TC-PAD15)",
+              "U8007-15 SN74HC161N-RCO Passive"
+            ],
+            [
+              "UNCONNECTED-(U8007-Q3-PAD11)",
+              "U8007-11 SN74HC161N-QD Passive"
+            ],
+            [
+              "UNCONNECTED-(U8009-TC-PAD15)",
+              "U8009-15 SN74HC161N-RCO Passive"
+            ],
+            [
+              "UNCONNECTED-(U8009-Q2-PAD12)",
+              "U8009-12 SN74HC161N-QC Passive"
+            ],
+            [
+              "UNCONNECTED-(U8009-Q3-PAD11)",
+              "U8009-11 SN74HC161N-QD Passive"
+            ],
+            [
+              "UNCONNECTED-(U8011-TC-PAD15)",
+              "U8011-15 SN74HC161N-RCO Passive"
+            ],
+            [
+              "UNCONNECTED-(U8011-Q2-PAD12)",
+              "U8011-12 SN74HC161N-QC Passive"
+            ],
+            [
+              "UNCONNECTED-(U8011-Q3-PAD11)",
+              "U8011-11 SN74HC161N-QD Passive"
+            ]
+          ]
+        }
+      },
+      "flags": [],
+      "device_types": {},
+      "is_d": false,
+      "single_pin_nets": 36,
+      "net_count": 158,
+      "single_pin_source": ".work_20261128/sim_boards_93\\B06-4B_CONV2.txt"
+    },
+    {
+      "name": "B06-5_CONV2_1",
+      "schematicUuid": "349ccba9b1ee775f",
+      "pcbName": "PCB88_1",
+      "pcbUuid": "1b4560ab3daa489e",
+      "pages": 2,
+      "page_detail": [
+        [
+          "S08_Conv2",
+          "8917cf625a67c7fc"
+        ],
+        [
+          "B06_Conn",
+          "34f123fc44a01a1d"
+        ]
+      ],
+      "class": "B",
+      "stats": {
+        "devices": 43
+      },
+      "source": "sim",
+      "source_file": ".work_20261128/sim_boards_93\\B06-5A_CONV2.txt",
+      "plan_name": "B06-5A_CONV2",
+      "dangling": {
+        "kind": "sim",
+        "info": {
+          "nets": 148,
+          "single_all": 21,
+          "single_named": 21,
+          "sample": [
+            [
+              "UNCONNECTED-(U8001-TC-PAD15)",
+              "U8001-15 SN74HC161N-RCO Passive"
+            ],
+            [
+              "UNCONNECTED-(U8014-TC-PAD15)",
+              "U8014-15 SN74HC161N-RCO Passive"
+            ],
+            [
+              "UNCONNECTED-(U8014-Q3-PAD11)",
+              "U8014-11 SN74HC161N-QD Passive"
+            ],
+            [
+              "UNCONNECTED-(U8026-C4-PAD9)",
+              "U8026-9 CD74HC283E-COUT Output"
+            ],
+            [
+              "UNCONNECTED-(U8026-S4-PAD10)",
+              "U8026-10 CD74HC283E-S3 Output"
+            ],
+            [
+              "UNCONNECTED-(U8026-S3-PAD13)",
+              "U8026-13 CD74HC283E-S2 Output"
+            ],
+            [
+              "UNCONNECTED-(U8029-C4-PAD9)",
+              "U8029-9 CD74HC283E-COUT Output"
+            ],
+            [
+              "UNCONNECTED-(U8029-S4-PAD10)",
+              "U8029-10 CD74HC283E-S3 Output"
+            ]
+          ]
+        }
+      },
+      "flags": [],
+      "device_types": {},
+      "is_d": false,
+      "single_pin_nets": 21,
+      "net_count": 148,
+      "single_pin_source": ".work_20261128/sim_boards_93\\B06-5A_CONV2.txt"
+    },
+    {
+      "name": "B04-3_CONV1_4",
+      "schematicUuid": "ae3f966976944d33",
+      "pcbName": "PCB108_4",
+      "pcbUuid": "2e7751718137b02a",
+      "pages": 2,
+      "page_detail": [
+        [
+          "s07_conv1",
+          "7dda43d3ca7125b1"
+        ],
+        [
+          "b04_conn",
+          "f9736fad2d4c3515"
+        ]
+      ],
+      "class": "B",
+      "stats": {
+        "devices": 54
+      },
+      "source": "sim",
+      "source_file": ".work_20261128/sim_boards_93\\B04-2C.txt",
+      "plan_name": "B04-2C",
+      "dangling": {
+        "kind": "sim",
+        "info": {
+          "nets": 131,
+          "single_all": 19,
+          "single_named": 19,
+          "sample": [
+            [
+              "/B04_S07_CONV1/C1_P4_1",
+              "U7083-12 AT27C512R-70PU-O1 Passive"
+            ],
+            [
+              "/B04_S07_CONV1/C1_P4_0",
+              "U7083-11 AT27C512R-70PU-O0 Passive"
+            ],
+            [
+              "/B04_S07_CONV1/C1_S34_C0",
+              "R1-2 0402WGF1002TCE-2 Input"
+            ],
+            [
+              "/B04_S07_CONV1/C1_P4_3",
+              "U7083-15 AT27C512R-70PU-O3 Passive"
+            ],
+            [
+              "/B04_S07_CONV1/C1_P4_2",
+              "U7083-13 AT27C512R-70PU-O2 Passive"
+            ],
+            [
+              "/B04_S07_CONV1/C1_P4_5",
+              "U7083-17 AT27C512R-70PU-O5 Passive"
+            ],
+            [
+              "/B04_S07_CONV1/C1_P4_4",
+              "U7083-16 AT27C512R-70PU-O4 Passive"
+            ],
+            [
+              "/B04_S07_CONV1/C1_S34_C1",
+              "R2-2 0402WGF1002TCE-2 Input"
+            ]
+          ]
+        }
+      },
+      "flags": [],
+      "device_types": {},
+      "is_d": false,
+      "single_pin_nets": 19,
+      "net_count": 131,
+      "single_pin_source": ".work_20261128/sim_boards_93\\B04-2C.txt"
+    },
+    {
+      "name": "B04-3_CONV1_3",
+      "schematicUuid": "f07df19a17cf8af3",
+      "pcbName": "PCB108_3",
+      "pcbUuid": "a0d86686ef68616f",
+      "pages": 2,
+      "page_detail": [
+        [
+          "s07_conv1",
+          "2d29e307429cf1dc"
+        ],
+        [
+          "b04_conn",
+          "45f347cf8fcbed7f"
+        ]
+      ],
+      "class": "B",
+      "stats": {
+        "devices": 59
+      },
+      "source": "sim",
+      "source_file": ".work_20261128/sim_boards_93\\B04-2D.txt",
+      "plan_name": "B04-2D",
+      "dangling": {
+        "kind": "sim",
+        "info": {
+          "nets": 164,
+          "single_all": 34,
+          "single_named": 34,
+          "sample": [
+            [
+              "/B04_S07_CONV1/C1_P4_1",
+              "U7089-2 CD74HC283E-B1 Passive"
+            ],
+            [
+              "/B04_S07_CONV1/C1_P4_0",
+              "U7089-6 CD74HC283E-B0 Passive"
+            ],
+            [
+              "/B04_S07_CONV1/C1_P4_3",
+              "U7089-11 CD74HC283E-B3 Passive"
+            ],
+            [
+              "/B04_S07_CONV1/C1_P4_2",
+              "U7089-15 CD74HC283E-B2 Passive"
+            ],
+            [
+              "/B04_S07_CONV1/C1_P4_5",
+              "U7090-2 CD74HC283E-B1 Passive"
+            ],
+            [
+              "/B04_S07_CONV1/C1_P4_4",
+              "U7090-6 CD74HC283E-B0 Passive"
+            ],
+            [
+              "/B04_S07_CONV1/C1_P4_7",
+              "U7090-11 CD74HC283E-B3 Passive"
+            ],
+            [
+              "/B04_S07_CONV1/C1_P4_6",
+              "U7090-15 CD74HC283E-B2 Passive"
+            ]
+          ]
+        }
+      },
+      "flags": [],
+      "device_types": {},
+      "is_d": false,
+      "single_pin_nets": 34,
+      "net_count": 164,
+      "single_pin_source": ".work_20261128/sim_boards_93\\B04-2D.txt"
+    },
+    {
+      "name": "B06-1_CONV2_1",
+      "schematicUuid": "0e36430229eaac0e",
+      "pcbName": "PCB83_1",
+      "pcbUuid": "09d0a65f14f6f6c7",
+      "pages": 2,
+      "page_detail": [
+        [
+          "S08_Conv2",
+          "0810ae9d862ccbab"
+        ],
+        [
+          "B06_Conn",
+          "07eac9b51db9e0a0"
+        ]
+      ],
+      "class": "B",
+      "stats": {
+        "devices": 46
+      },
+      "source": "sim",
+      "source_file": ".work_20261128/sim_boards_93\\B06-1A_CONV2.txt",
+      "plan_name": "B06-1A_CONV2",
+      "dangling": {
+        "kind": "sim",
+        "info": {
+          "nets": 170,
+          "single_all": 2,
+          "single_named": 2,
+          "sample": [
+            [
+              "/B06_S08_CONV2/C2_S34_3",
+              "U8090-10 CD74HC283E-S3 Output"
+            ],
+            [
+              "/B06_S08_CONV2/C2_S34_C4",
+              "U8093-9 CD74HC283E-COUT Output"
+            ]
+          ]
+        }
+      },
+      "flags": [],
+      "device_types": {},
+      "is_d": false,
+      "single_pin_nets": 2,
+      "net_count": 170,
+      "single_pin_source": ".work_20261128/sim_boards_93\\B06-1A_CONV2.txt"
+    },
+    {
+      "name": "B06-1_CONV2_2",
+      "schematicUuid": "85aa5b3b1b250010",
+      "pcbName": "PCB83_2",
+      "pcbUuid": "8aee2d774d6d1485",
+      "pages": 2,
+      "page_detail": [
+        [
+          "S08_Conv2",
+          "d721eeed836eadc7"
+        ],
+        [
+          "B06_Conn",
+          "6a5e9e561f665390"
+        ]
+      ],
+      "class": "B",
+      "stats": {
+        "devices": 65
+      },
+      "source": "sim",
+      "source_file": ".work_20261128/sim_boards_93\\B06-1B_CONV2.txt",
+      "plan_name": "B06-1B_CONV2",
+      "dangling": {
+        "kind": "sim",
+        "info": {
+          "nets": 113,
+          "single_all": 9,
+          "single_named": 9,
+          "sample": [
+            [
+              "/B06_S08_CONV2/C2_S34_3",
+              "J20501-60 X6522WV-2x32H-C60D30-E80-60 Passive"
+            ],
+            [
+              "/B06_S08_CONV2/C2_S34_2",
+              "J20501-59 X6522WV-2x32H-C60D30-E80-59 Passive"
+            ],
+            [
+              "/B06_S08_CONV2/C2_S34_12",
+              "J_B061B-64 Conn_02x32-P64 Passive"
+            ],
+            [
+              "/B06_S08_CONV2/C2_S34_C4",
+              "U8187-5 SN74HC86N-2B Passive"
+            ],
+            [
+              "UNCONNECTED-(U8098-S4-PAD10)",
+              "U8098-10 CD74HC283E-S3 Output"
+            ],
+            [
+              "UNCONNECTED-(U8098-S3-PAD13)",
+              "U8098-13 CD74HC283E-S2 Output"
+            ],
+            [
+              "UNCONNECTED-(U8144A-~{Q}-PAD6)",
+              "U8144-6 CD74HC74E-1Q# Passive"
+            ],
+            [
+              "UNCONNECTED-(U8144B-~{Q}-PAD8)",
+              "U8144-8 CD74HC74E-2Q# Passive"
+            ]
+          ]
+        }
+      },
+      "flags": [],
+      "device_types": {},
+      "is_d": false,
+      "single_pin_nets": 9,
+      "net_count": 113,
+      "single_pin_source": ".work_20261128/sim_boards_93\\B06-1B_CONV2.txt"
+    },
+    {
+      "name": "B09-5_FC2_2",
+      "schematicUuid": "8570306bb8d92ff2",
+      "pcbName": "PCB119_2",
+      "pcbUuid": "cf388458f107a82d",
+      "pages": 3,
+      "page_detail": [
+        [
+          "s09_fc2",
+          "a18f419a60f4daec"
+        ],
+        [
+          "b09_conn",
+          "e5c8297780d5ed0d"
+        ],
+        [
+          "P1",
+          "9080932a9e999725"
+        ]
+      ],
+      "class": "B",
+      "stats": {
+        "devices": 66
+      },
+      "source": "sim",
+      "source_file": ".work_20261128/sim_boards_93\\B09-5B_FC2.txt",
+      "plan_name": "B09-5B_FC2",
+      "dangling": {
+        "kind": "sim",
+        "info": {
+          "nets": 113,
+          "single_all": 10,
+          "single_named": 10,
+          "sample": [
+            [
+              "/B09_S09_FC2/FC_OUT_ADDR0",
+              "J_B095B-44 Conn_02x32-P44 Passive"
+            ],
+            [
+              "/B09_S09_FC2/FC_OUT_ADDR1",
+              "J_B095B-45 Conn_02x32-P45 Passive"
+            ],
+            [
+              "/B09_S09_FC2/FC_OUT_ADDR2",
+              "J_B095B-46 Conn_02x32-P46 Passive"
+            ],
+            [
+              "/B09_S09_FC2/FC_OUT_ADDR3",
+              "J_B095B-47 Conn_02x32-P47 Passive"
+            ],
+            [
+              "/B09_S09_FC2/FC_MX1_0",
+              "J_B095B-21 Conn_02x32-P21 Passive"
+            ],
+            [
+              "/B09_S09_FC2/FC_MX1_1",
+              "J_B095B-22 Conn_02x32-P22 Passive"
+            ],
+            [
+              "/B09_S09_FC2/FC_MX1_2",
+              "J_B095B-23 Conn_02x32-P23 Passive"
+            ],
+            [
+              "/B09_S09_FC2/FC_MX1_3",
+              "J_B095B-24 Conn_02x32-P24 Passive"
+            ]
+          ]
+        }
+      },
+      "flags": [],
+      "device_types": {},
+      "is_d": false,
+      "single_pin_nets": 10,
+      "net_count": 113,
+      "single_pin_source": ".work_20261128/sim_boards_93\\B09-5B_FC2.txt"
+    },
+    {
+      "name": "B10-2_ARGMAX_3",
+      "schematicUuid": "0ba4926d6ed9353d",
+      "pcbName": "PCB97_10",
+      "pcbUuid": "5674591e63fc441c",
+      "pages": 2,
+      "page_detail": [
+        [
+          "S06_Argmax",
+          "9ae25a43e3e23a3d"
+        ],
+        [
+          "B10_Conn",
+          "57bd1b1e6e1089e3"
+        ]
+      ],
+      "class": "B",
+      "stats": {
+        "devices": 94
+      },
+      "source": "sim",
+      "source_file": ".work_20261128/sim_boards_93\\B10-2B_ARGMAX.txt",
+      "plan_name": "B10-2B_ARGMAX",
+      "dangling": {
+        "kind": "sim",
+        "info": {
+          "nets": 90,
+          "single_all": 4,
+          "single_named": 4,
+          "sample": [
+            [
+              "UNCONNECTED-(U13205-Y4-PAD11)",
+              "U13205-11 CD74HC238E-Y4 Passive"
+            ],
+            [
+              "UNCONNECTED-(U13205-Y5-PAD10)",
+              "U13205-10 CD74HC238E-Y5 Passive"
+            ],
+            [
+              "UNCONNECTED-(U13205-Y6-PAD9)",
+              "U13205-9 CD74HC238E-Y6 Passive"
+            ],
+            [
+              "UNCONNECTED-(U13205-Y7-PAD7)",
+              "U13205-7 CD74HC238E-Y7 Passive"
+            ]
+          ]
+        }
+      },
+      "flags": [],
+      "device_types": {},
+      "is_d": false,
+      "single_pin_nets": 4,
+      "net_count": 90,
+      "single_pin_source": ".work_20261128/sim_boards_93\\B10-2B_ARGMAX.txt"
+    },
+    {
+      "name": "B10-2_ARGMAX_2",
+      "schematicUuid": "6a0321dcc822cdd7",
+      "pcbName": "PCB97_9",
+      "pcbUuid": "80ee6ec80c7e3468",
+      "pages": 2,
+      "page_detail": [
+        [
+          "S06_Argmax",
+          "7461e02b14b131c6"
+        ],
+        [
+          "B10_Conn",
+          "224add93dfddc1f4"
+        ]
+      ],
+      "class": "D",
+      "stats": null,
+      "source": null,
+      "source_file": null,
+      "plan_name": null,
+      "dangling": {
+        "kind": null,
+        "info": null
+      },
+      "flags": [
+        "NO_SNAPSHOT_EDA_UNAVAILABLE"
+      ],
+      "device_types": {},
+      "is_d": true,
+      "single_pin_nets": null,
+      "net_count": null,
+      "single_pin_source": null
+    },
+    {
+      "name": "B10-2_ARGMAX_1",
+      "schematicUuid": "f5a20ab54bf9a670",
+      "pcbName": "PCB97_7",
+      "pcbUuid": "be389a283e27e5a8",
+      "pages": 2,
+      "page_detail": [
+        [
+          "S06_Argmax",
+          "6b9a29afc5556a98"
+        ],
+        [
+          "B10_Conn",
+          "2d542e1dca0b4758"
+        ]
+      ],
+      "class": "B",
+      "stats": {
+        "devices": 73
+      },
+      "source": "sim",
+      "source_file": ".work_20261128/sim_boards_93\\B10-2A_ARGMAX.txt",
+      "plan_name": "B10-2A_ARGMAX",
+      "dangling": {
+        "kind": "sim",
+        "info": {
+          "nets": 115,
+          "single_all": 0,
+          "single_named": 0,
+          "sample": []
+        }
+      },
+      "flags": [],
+      "device_types": {},
+      "is_d": false,
+      "single_pin_nets": 0,
+      "net_count": 115,
+      "single_pin_source": ".work_20261128/sim_boards_93\\B10-2A_ARGMAX.txt"
+    },
+    {
+      "name": "B09-6_FC2_2",
+      "schematicUuid": "dc9379e3349f1ba5",
+      "pcbName": "PCB120_4",
+      "pcbUuid": "773095275fc0944b",
+      "pages": 2,
+      "page_detail": [
+        [
+          "s17_fc2",
+          "6abd124ae1d9fac6"
+        ],
+        [
+          "b09_conn",
+          "3ca964e008c54619"
+        ]
+      ],
+      "class": "B",
+      "stats": {
+        "devices": 63
+      },
+      "source": "sim",
+      "source_file": ".work_20261128/sim_boards_93\\B09-6B_FC2.txt",
+      "plan_name": "B09-6B_FC2",
+      "dangling": {
+        "kind": "sim",
+        "info": {
+          "nets": 110,
+          "single_all": 10,
+          "single_named": 10,
+          "sample": [
+            [
+              "FC2_ACC9",
+              "J20806-47 X6522WV-2x32H-C60D30-E80-47 Passive"
+            ],
+            [
+              "RESET_N",
+              "J20806-57 X6522WV-2x32H-C60D30-E80-57 Passive"
+            ],
+            [
+              "FC2_ADDR15",
+              "J20806-53 X6522WV-2x32H-C60D30-E80-53 Passive"
+            ],
+            [
+              "FC2_ADDR14",
+              "J20806-52 X6522WV-2x32H-C60D30-E80-52 Passive"
+            ],
+            [
+              "FC2_ADDR13",
+              "J20806-51 X6522WV-2x32H-C60D30-E80-51 Passive"
+            ],
+            [
+              "FC2_ADDR12",
+              "J20806-50 X6522WV-2x32H-C60D30-E80-50 Passive"
+            ],
+            [
+              "FC2_ADDR11",
+              "J20806-49 X6522WV-2x32H-C60D30-E80-49 Passive"
+            ],
+            [
+              "FC2_ADDR10",
+              "J20806-48 X6522WV-2x32H-C60D30-E80-48 Passive"
+            ]
+          ]
+        }
+      },
+      "flags": [],
+      "device_types": {},
+      "is_d": false,
+      "single_pin_nets": 10,
+      "net_count": 110,
+      "single_pin_source": ".work_20261128/sim_boards_93\\B09-6B_FC2.txt"
+    },
+    {
+      "name": "B04-4_CONV1",
+      "schematicUuid": "5cb12aadc3d4fc1c",
+      "pcbName": "PCB109",
+      "pcbUuid": "927fcbdb96452313",
+      "pages": 3,
+      "page_detail": [
+        [
+          "s07_conv1",
+          "1257630ab7816e7d"
+        ],
+        [
+          "b04_conn",
+          "ae355fbe36d1f775"
+        ],
+        [
+          "P1",
+          "2d90fc47f844da08"
+        ]
+      ],
+      "class": "A",
+      "stats": {
+        "devices": 116
+      },
+      "source": "sim",
+      "source_file": ".work_20261128/sim_boards_93\\B04-4_CONV1.txt",
+      "plan_name": null,
+      "dangling": {
+        "kind": "sim",
+        "info": {
+          "nets": 206,
+          "single_all": 30,
+          "single_named": 30,
+          "sample": [
+            [
+              "UNCONNECTED-(U7004-TC-PAD15)",
+              "U7004-15 SN74HC161N-RCO Passive"
+            ],
+            [
+              "UNCONNECTED-(U7004-Q1-PAD13)",
+              "U7004-13 SN74HC161N-QB Passive"
+            ],
+            [
+              "UNCONNECTED-(U7004-Q2-PAD12)",
+              "U7004-12 SN74HC161N-QC Passive"
+            ],
+            [
+              "UNCONNECTED-(U7004-Q3-PAD11)",
+              "U7004-11 SN74HC161N-QD Passive"
+            ],
+            [
+              "UNCONNECTED-(U7007-TC-PAD15)",
+              "U7007-15 SN74HC161N-RCO Passive"
+            ],
+            [
+              "UNCONNECTED-(U7007-Q1-PAD13)",
+              "U7007-13 SN74HC161N-QB Passive"
+            ],
+            [
+              "UNCONNECTED-(U7007-Q2-PAD12)",
+              "U7007-12 SN74HC161N-QC Passive"
+            ],
+            [
+              "UNCONNECTED-(U7007-Q3-PAD11)",
+              "U7007-11 SN74HC161N-QD Passive"
+            ]
+          ]
+        }
+      },
+      "flags": [],
+      "device_types": {},
+      "is_d": false,
+      "single_pin_nets": 30,
+      "net_count": 206,
+      "single_pin_source": ".work_20261128/sim_boards_93\\B04-4_CONV1.txt"
+    },
+    {
+      "name": "B03-1_MEMORY",
+      "schematicUuid": "1ffdcee17597128c",
+      "pcbName": "PCB11",
+      "pcbUuid": "d760df1fa8af5bfc",
+      "pages": 2,
+      "page_detail": [
+        [
+          "B03-1_MEMORY",
+          "12dea7fa11b6a6a7"
+        ],
+        [
+          "P1",
+          "09a0b4a09b45eacb"
+        ]
+      ],
+      "class": "A",
+      "stats": {
+        "devices": 98
+      },
+      "source": "sim",
+      "source_file": ".work_20261128/sim_boards_93\\B03-1_MEMORY.txt",
+      "plan_name": null,
+      "dangling": {
+        "kind": "sim",
+        "info": {
+          "nets": 90,
+          "single_all": 7,
+          "single_named": 7,
+          "sample": [
+            [
+              "UNCONNECTED-(U4001-NC-PAD1)",
+              "U4001-1 AS6C6264-55PCN-NC Passive"
+            ],
+            [
+              "UNCONNECTED-(U4002-NC-PAD1)",
+              "U4002-1 AS6C6264-55PCN-NC Passive"
+            ],
+            [
+              "UNCONNECTED-(U4003-NC-PAD1)",
+              "U4003-1 AS6C6264-55PCN-NC Passive"
+            ],
+            [
+              "UNCONNECTED-(U4004-NC-PAD1)",
+              "U4004-1 AS6C6264-55PCN-NC Passive"
+            ],
+            [
+              "UNCONNECTED-(U4006-NC-PAD1)",
+              "U4006-1 AS6C6264-55PCN-NC Passive"
+            ],
+            [
+              "UNCONNECTED-(U4007-NC-PAD1)",
+              "U4007-1 AS6C6264-55PCN-NC Passive"
+            ],
+            [
+              "UNCONNECTED-(U4028-~{Y7}-PAD7)",
+              "U4020-7 74HC138N-Y7 Passive"
+            ]
+          ]
+        }
+      },
+      "flags": [],
+      "device_types": {},
+      "is_d": false,
+      "single_pin_nets": 7,
+      "net_count": 90,
+      "single_pin_source": ".work_20261128/sim_boards_93\\B03-1_MEMORY.txt"
+    },
+    {
+      "name": "B12-1_HOSTIO",
+      "schematicUuid": "0b957924be4f49ce",
+      "pcbName": "PCB121",
+      "pcbUuid": "82016c92d0eb15b6",
+      "pages": 2,
+      "page_detail": [
+        [
+          "s10_top_io",
+          "04ae50cbc5485b71"
+        ],
+        [
+          "b12_conn",
+          "0d58d6e6fac0686a"
+        ]
+      ],
+      "class": "A",
+      "stats": {
+        "devices": 125
+      },
+      "source": "sim",
+      "source_file": ".work_20261128/sim_boards_93\\B12-1_HOSTIO.txt",
+      "plan_name": null,
+      "dangling": {
+        "kind": "sim",
+        "info": {
+          "nets": 85,
+          "single_all": 7,
+          "single_named": 7,
+          "sample": [
+            [
+              "UNCONNECTED-(U10001-PAD8)",
+              "U10001-8 SN74HC04N-4Y Passive"
+            ],
+            [
+              "UNCONNECTED-(U10001-PAD12)",
+              "U10001-12 SN74HC04N-6Y Passive"
+            ],
+            [
+              "UNCONNECTED-(U10002A-~{Q}-PAD6)",
+              "U10002-6 CD74HC74E-1Q# Passive"
+            ],
+            [
+              "UNCONNECTED-(U10002B-~{Q}-PAD8)",
+              "U10002-8 CD74HC74E-2Q# Passive"
+            ],
+            [
+              "UNCONNECTED-(U10007-Y7-PAD11)",
+              "U10007-11 SN74HCT541N-Y8 Passive"
+            ],
+            [
+              "UNCONNECTED-(U10009-Y7-PAD11)",
+              "U10009-11 SN74HCT541N-Y8 Passive"
+            ],
+            [
+              "UNCONNECTED-(U10009-Y6-PAD12)",
+              "U10009-12 SN74HCT541N-Y7 Passive"
+            ]
+          ]
+        }
+      },
+      "flags": [],
+      "device_types": {},
+      "is_d": false,
+      "single_pin_nets": 7,
+      "net_count": 85,
+      "single_pin_source": ".work_20261128/sim_boards_93\\B12-1_HOSTIO.txt"
+    },
+    {
+      "name": "B09-2_FC2",
+      "schematicUuid": "398b368e266b406b",
+      "pcbName": "PCB44",
+      "pcbUuid": "4712cbb3e3f11a83",
+      "pages": 2,
+      "page_detail": [
+        [
+          "S09_FC2",
+          "1cae993225c5960b"
+        ],
+        [
+          "B09_Conn",
+          "e7555205d7a662bc"
+        ]
+      ],
+      "class": "A",
+      "stats": {
+        "devices": 109
+      },
+      "source": "sim",
+      "source_file": "Simulation/eda_export/boards\\B09-2_FC2.txt",
+      "plan_name": null,
+      "dangling": {
+        "kind": "sim",
+        "info": {
+          "nets": 226,
+          "single_all": 2,
+          "single_named": 2,
+          "sample": [
+            [
+              "UNCONNECTED-(U9283-S4-PAD10)",
+              "U9283-10 CD74HC283E-S3 Output"
+            ],
+            [
+              "UNCONNECTED-(U9283-S3-PAD13)",
+              "U9283-13 CD74HC283E-S2 Output"
+            ]
+          ]
+        }
+      },
+      "flags": [],
+      "device_types": {},
+      "is_d": false,
+      "single_pin_nets": 2,
+      "net_count": 226,
+      "single_pin_source": "Simulation/eda_export/boards\\B09-2_FC2.txt"
+    },
+    {
+      "name": "B12-3_HOSTIO",
+      "schematicUuid": "7cbf4869d23fe36a",
+      "pcbName": "PCB102",
+      "pcbUuid": "19fcdf94ef2e226b",
+      "pages": 2,
+      "page_detail": [
+        [
+          "S10_Top_IO",
+          "fbbd4ac1252d9d62"
+        ],
+        [
+          "B12_Conn",
+          "6f5b4942aed35ae1"
+        ]
+      ],
+      "class": "A",
+      "stats": {
+        "devices": 103
+      },
+      "source": "sim",
+      "source_file": ".work_20261128/sim_boards_93\\B12-3_HOSTIO.txt",
+      "plan_name": null,
+      "dangling": {
+        "kind": "sim",
+        "info": {
+          "nets": 84,
+          "single_all": 0,
+          "single_named": 0,
+          "sample": []
+        }
+      },
+      "flags": [],
+      "device_types": {},
+      "is_d": false,
+      "single_pin_nets": 0,
+      "net_count": 84,
+      "single_pin_source": ".work_20261128/sim_boards_93\\B12-3_HOSTIO.txt"
+    },
+    {
+      "name": "B10-1_ARGMAX",
+      "schematicUuid": "bb113d9ac4a76f71",
+      "pcbName": "PCB96",
+      "pcbUuid": "69883b70d43d1c78",
+      "pages": 2,
+      "page_detail": [
+        [
+          "S06_Argmax",
+          "8b8737eaa3662798"
+        ],
+        [
+          "B10_Conn",
+          "5f67911e01f0d762"
+        ]
+      ],
+      "class": "A",
+      "stats": {
+        "devices": 171
+      },
+      "source": "sim",
+      "source_file": "Simulation/eda_export/boards\\B10-1_ARGMAX.txt",
+      "plan_name": null,
+      "dangling": {
+        "kind": "sim",
+        "info": {
+          "nets": 197,
+          "single_all": 28,
+          "single_named": 28,
+          "sample": [
+            [
+              "UNCONNECTED-(U6001-TC-PAD15)",
+              "U6001-15 SN74HC161N-RCO Passive"
+            ],
+            [
+              "UNCONNECTED-(U6012-Q7-PAD12)",
+              "U6012-12 CD74HCT574EE4-Q7 Passive"
+            ],
+            [
+              "UNCONNECTED-(U6012-Q6-PAD13)",
+              "U6012-13 CD74HCT574EE4-Q6 Passive"
+            ],
+            [
+              "UNCONNECTED-(U6012-Q5-PAD14)",
+              "U6012-14 CD74HCT574EE4-Q5 Passive"
+            ],
+            [
+              "UNCONNECTED-(U6012-Q4-PAD15)",
+              "U6012-15 CD74HCT574EE4-Q4 Passive"
+            ],
+            [
+              "UNCONNECTED-(U6030-Q6-PAD16)",
+              "U6030-16 SN74HCT273N-7Q Passive"
+            ],
+            [
+              "UNCONNECTED-(U6030-Q7-PAD19)",
+              "U6030-19 SN74HCT273N-8Q Passive"
+            ],
+            [
+              "UNCONNECTED-(U6031-Q4-PAD12)",
+              "U6031-12 SN74HCT273N-5Q Passive"
+            ]
+          ]
+        }
+      },
+      "flags": [],
+      "device_types": {},
+      "is_d": false,
+      "single_pin_nets": 28,
+      "net_count": 197,
+      "single_pin_source": "Simulation/eda_export/boards\\B10-1_ARGMAX.txt"
+    },
+    {
+      "name": "B03-2_MEMORY",
+      "schematicUuid": "7a52a4bc6da3733b",
+      "pcbName": "PCB12",
+      "pcbUuid": "7f08bbdec72478d8",
+      "pages": 2,
+      "page_detail": [
+        [
+          "B03-2_MEMORY",
+          "b2154479061aacf1"
+        ],
+        [
+          "P1",
+          "25db92838315de8c"
+        ]
+      ],
+      "class": "A",
+      "stats": {
+        "devices": 92
+      },
+      "source": "sim",
+      "source_file": ".work_20261128/sim_boards_93\\B03-2_MEMORY.txt",
+      "plan_name": null,
+      "dangling": {
+        "kind": "sim",
+        "info": {
+          "nets": 79,
+          "single_all": 0,
+          "single_named": 0,
+          "sample": []
+        }
+      },
+      "flags": [],
+      "device_types": {},
+      "is_d": false,
+      "single_pin_nets": 0,
+      "net_count": 79,
+      "single_pin_source": ".work_20261128/sim_boards_93\\B03-2_MEMORY.txt"
+    },
+    {
+      "name": "B03-4_MEMORY",
+      "schematicUuid": "fc05361b75503421",
+      "pcbName": "PCB14",
+      "pcbUuid": "822ec5745398cfb8",
+      "pages": 2,
+      "page_detail": [
+        [
+          "B03-4_MEMORY",
+          "489ac956ed7057d6"
+        ],
+        [
+          "P1",
+          "0535f09b511aacb8"
+        ]
+      ],
+      "class": "A",
+      "stats": {
+        "devices": 91
+      },
+      "source": "sim",
+      "source_file": ".work_20261128/sim_boards_93\\B03-4_MEMORY.txt",
+      "plan_name": null,
+      "dangling": {
+        "kind": "sim",
+        "info": {
+          "nets": 117,
+          "single_all": 3,
+          "single_named": 3,
+          "sample": [
+            [
+              "UNCONNECTED-(U4033-PAD12)",
+              "U4025-12 SN74HC04N-6Y Passive"
+            ],
+            [
+              "UNCONNECTED-(U4034-PAD8)",
+              "U4026-8 SN74HC08N-3Y Passive"
+            ],
+            [
+              "UNCONNECTED-(U4034-PAD11)",
+              "U4026-11 SN74HC08N-4Y Passive"
+            ]
+          ]
+        }
+      },
+      "flags": [],
+      "device_types": {},
+      "is_d": false,
+      "single_pin_nets": 3,
+      "net_count": 117,
+      "single_pin_source": ".work_20261128/sim_boards_93\\B03-4_MEMORY.txt"
+    },
+    {
+      "name": "B03-3_MEMORY",
+      "schematicUuid": "a036b041c79a3cb9",
+      "pcbName": "PCB13",
+      "pcbUuid": "7ce97899ea288f46",
+      "pages": 2,
+      "page_detail": [
+        [
+          "B03-3_MEMORY",
+          "4208bdbe3437e815"
+        ],
+        [
+          "P1",
+          "f3905698b1bec632"
+        ]
+      ],
+      "class": "A",
+      "stats": {
+        "devices": 92
+      },
+      "source": "sim",
+      "source_file": ".work_20261128/sim_boards_93\\B03-3_MEMORY.txt",
+      "plan_name": null,
+      "dangling": {
+        "kind": "sim",
+        "info": {
+          "nets": 105,
+          "single_all": 1,
+          "single_named": 1,
+          "sample": [
+            [
+              "UNCONNECTED-(U4005-NC-PAD1)",
+              "U4005-1 AS6C6264-55PCN-NC Passive"
+            ]
+          ]
+        }
+      },
+      "flags": [],
+      "device_types": {},
+      "is_d": false,
+      "single_pin_nets": 1,
+      "net_count": 105,
+      "single_pin_source": ".work_20261128/sim_boards_93\\B03-3_MEMORY.txt"
+    },
+    {
+      "name": "B03-6_MEMORY",
+      "schematicUuid": "2ac4e4cc5dadee03",
+      "pcbName": "PCB9",
+      "pcbUuid": "e4b2cb67c3463844",
+      "pages": 2,
+      "page_detail": [
+        [
+          "B03-6_MEMORY",
+          "469ddc4c9188b2f4"
+        ],
+        [
+          "P1",
+          "caa397401d1e3e72"
+        ]
+      ],
+      "class": "A",
+      "stats": {
+        "devices": 90
+      },
+      "source": "sim",
+      "source_file": ".work_20261128/sim_boards_93\\B03-6_MEMORY.txt",
+      "plan_name": null,
+      "dangling": {
+        "kind": "sim",
+        "info": {
+          "nets": 102,
+          "single_all": 0,
+          "single_named": 0,
+          "sample": []
+        }
+      },
+      "flags": [],
+      "device_types": {},
+      "is_d": false,
+      "single_pin_nets": 0,
+      "net_count": 102,
+      "single_pin_source": ".work_20261128/sim_boards_93\\B03-6_MEMORY.txt"
+    },
+    {
+      "name": "B03-5_MEMORY",
+      "schematicUuid": "b9dd55923ec375df",
+      "pcbName": "PCB8",
+      "pcbUuid": "42f9160329b94bb4",
+      "pages": 2,
+      "page_detail": [
+        [
+          "B03-5_MEMORY",
+          "77d035e909bfe79f"
+        ],
+        [
+          "P1",
+          "ea6a01498e018e51"
+        ]
+      ],
+      "class": "A",
+      "stats": {
+        "devices": 91
+      },
+      "source": "sim",
+      "source_file": ".work_20261128/sim_boards_93\\B03-5_MEMORY.txt",
+      "plan_name": null,
+      "dangling": {
+        "kind": "sim",
+        "info": {
+          "nets": 110,
+          "single_all": 6,
+          "single_named": 6,
+          "sample": [
+            [
+              "UNCONNECTED-(U4031-~{Y7}-PAD7)",
+              "U4023-7 74HC138N-Y7 Passive"
+            ],
+            [
+              "UNCONNECTED-(U4031-~{Y6}-PAD9)",
+              "U4023-9 74HC138N-Y6 Passive"
+            ],
+            [
+              "UNCONNECTED-(U4031-~{Y5}-PAD10)",
+              "U4023-10 74HC138N-Y5 Passive"
+            ],
+            [
+              "UNCONNECTED-(U4031-~{Y4}-PAD11)",
+              "U4023-11 74HC138N-Y4 Passive"
+            ],
+            [
+              "UNCONNECTED-(U4038A-~{Q}-PAD6)",
+              "U4030-6 CD74HC74E-1Q# Passive"
+            ],
+            [
+              "UNCONNECTED-(U4038B-~{Q}-PAD8)",
+              "U4030-8 CD74HC74E-2Q# Passive"
+            ]
+          ]
+        }
+      },
+      "flags": [],
+      "device_types": {},
+      "is_d": false,
+      "single_pin_nets": 6,
+      "net_count": 110,
+      "single_pin_source": ".work_20261128/sim_boards_93\\B03-5_MEMORY.txt"
+    },
+    {
+      "name": "B03-8_MEMORY",
+      "schematicUuid": "d0b628537730b786",
+      "pcbName": "PCB16",
+      "pcbUuid": "c03b63553aa7180b",
+      "pages": 2,
+      "page_detail": [
+        [
+          "B03-8_MEMORY",
+          "df0000dbd160c54c"
+        ],
+        [
+          "P1",
+          "3038a660e320fd29"
+        ]
+      ],
+      "class": "A",
+      "stats": {
+        "devices": 87
+      },
+      "source": "sim",
+      "source_file": ".work_20261128/sim_boards_93\\B03-8_MEMORY.txt",
+      "plan_name": null,
+      "dangling": {
+        "kind": "sim",
+        "info": {
+          "nets": 105,
+          "single_all": 0,
+          "single_named": 0,
+          "sample": []
+        }
+      },
+      "flags": [],
+      "device_types": {},
+      "is_d": false,
+      "single_pin_nets": 0,
+      "net_count": 105,
+      "single_pin_source": ".work_20261128/sim_boards_93\\B03-8_MEMORY.txt"
+    },
+    {
+      "name": "B03-7_MEMORY",
+      "schematicUuid": "463bf5581e22277a",
+      "pcbName": "PCB15",
+      "pcbUuid": "046a237b7518687e",
+      "pages": 2,
+      "page_detail": [
+        [
+          "B03-7_MEMORY",
+          "356aa60483f542ea"
+        ],
+        [
+          "P1",
+          "39601763a834e473"
+        ]
+      ],
+      "class": "A",
+      "stats": {
+        "devices": 89
+      },
+      "source": "sim",
+      "source_file": ".work_20261128/sim_boards_93\\B03-7_MEMORY.txt",
+      "plan_name": null,
+      "dangling": {
+        "kind": "sim",
+        "info": {
+          "nets": 104,
+          "single_all": 0,
+          "single_named": 0,
+          "sample": []
+        }
+      },
+      "flags": [],
+      "device_types": {},
+      "is_d": false,
+      "single_pin_nets": 0,
+      "net_count": 104,
+      "single_pin_source": ".work_20261128/sim_boards_93\\B03-7_MEMORY.txt"
+    },
+    {
+      "name": "B04-1_CONV1",
+      "schematicUuid": "34a7576ef14de139",
+      "pcbName": "PCB64",
+      "pcbUuid": "57b3a17d097a9dc8",
+      "pages": 2,
+      "page_detail": [
+        [
+          "S07_Conv1",
+          "bc61960b1ca1663f"
+        ],
+        [
+          "B04_Conn",
+          "578445ee79b4265c"
+        ]
+      ],
+      "class": "A",
+      "stats": {
+        "devices": 116
+      },
+      "source": "sim",
+      "source_file": ".work_20261128/sim_boards_93\\B04-1_CONV1.txt",
+      "plan_name": null,
+      "dangling": {
+        "kind": "sim",
+        "info": {
+          "nets": 230,
+          "single_all": 6,
+          "single_named": 6,
+          "sample": [
+            [
+              "UNCONNECTED-(U7097-S4-PAD10)",
+              "U7097-10 CD74HC283E-S3 Output"
+            ],
+            [
+              "UNCONNECTED-(U7097-S3-PAD13)",
+              "U7097-13 CD74HC283E-S2 Output"
+            ],
+            [
+              "UNCONNECTED-(U7102-ZC-PAD9)",
+              "U7102-9 SN74HC157N-3Y Passive"
+            ],
+            [
+              "UNCONNECTED-(U7102-ZD-PAD12)",
+              "U7102-12 SN74HC157N-4Y Passive"
+            ],
+            [
+              "UNCONNECTED-(U7110-C4-PAD9)",
+              "U7110-9 CD74HC283E-COUT Output"
+            ],
+            [
+              "/B04_S07_CONV1/C1_MEM_STAT_NOE",
+              "J20301-18 X6522WV-2x32H-C60D30-E80-18 Passive"
+            ]
+          ]
+        }
+      },
+      "flags": [],
+      "device_types": {},
+      "is_d": false,
+      "single_pin_nets": 6,
+      "net_count": 230,
+      "single_pin_source": ".work_20261128/sim_boards_93\\B04-1_CONV1.txt"
+    },
+    {
+      "name": "B04-6_CONV1",
+      "schematicUuid": "5ff8afda004ff829",
+      "pcbName": "PCB110",
+      "pcbUuid": "8895b32d49c2124b",
+      "pages": 2,
+      "page_detail": [
+        [
+          "s07_conv1",
+          "fe550102fbf0e747"
+        ],
+        [
+          "b04_conn",
+          "e6d74d8df72e476f"
+        ]
+      ],
+      "class": "A",
+      "stats": {
+        "devices": 104
+      },
+      "source": "sim",
+      "source_file": ".work_20261128/sim_boards_93\\B04-6_CONV1.txt",
+      "plan_name": null,
+      "dangling": {
+        "kind": "sim",
+        "info": {
+          "nets": 183,
+          "single_all": 12,
+          "single_named": 12,
+          "sample": [
+            [
+              "UNCONNECTED-(U7015-TC-PAD15)",
+              "U7015-15 SN74HC161N-RCO Passive"
+            ],
+            [
+              "UNCONNECTED-(U7015-Q2-PAD12)",
+              "U7015-12 SN74HC161N-QC Passive"
+            ],
+            [
+              "UNCONNECTED-(U7015-Q3-PAD11)",
+              "U7015-11 SN74HC161N-QD Passive"
+            ],
+            [
+              "UNCONNECTED-(U7039-S2-PAD1)",
+              "U7039-1 CD74HC283E-S1 Output"
+            ],
+            [
+              "UNCONNECTED-(U7039-C4-PAD9)",
+              "U7039-9 CD74HC283E-COUT Output"
+            ],
+            [
+              "UNCONNECTED-(U7039-S4-PAD10)",
+              "U7039-10 CD74HC283E-S3 Output"
+            ],
+            [
+              "UNCONNECTED-(U7039-S3-PAD13)",
+              "U7039-13 CD74HC283E-S2 Output"
+            ],
+            [
+              "UNCONNECTED-(U7041-C4-PAD9)",
+              "U7041-9 CD74HC283E-COUT Output"
+            ]
+          ]
+        }
+      },
+      "flags": [],
+      "device_types": {},
+      "is_d": false,
+      "single_pin_nets": 12,
+      "net_count": 183,
+      "single_pin_source": ".work_20261128/sim_boards_93\\B04-6_CONV1.txt"
+    },
+    {
+      "name": "B04-3_CONV1",
+      "schematicUuid": "1bd5fba3065c5530",
+      "pcbName": "PCB108",
+      "pcbUuid": "63e51bbf27830514",
+      "pages": 2,
+      "page_detail": [
+        [
+          "s07_conv1",
+          "da29f61ca76c763b"
+        ],
+        [
+          "b04_conn",
+          "b8eb5837abecd9c8"
+        ]
+      ],
+      "class": "A",
+      "stats": {
+        "devices": 111
+      },
+      "source": "sim",
+      "source_file": "Simulation/eda_export/boards\\B04-3_CONV1.txt",
+      "plan_name": null,
+      "dangling": {
+        "kind": "sim",
+        "info": {
+          "nets": 218,
+          "single_all": 0,
+          "single_named": 0,
+          "sample": []
+        }
+      },
+      "flags": [],
+      "device_types": {},
+      "is_d": false,
+      "single_pin_nets": 0,
+      "net_count": 218,
+      "single_pin_source": "Simulation/eda_export/boards\\B04-3_CONV1.txt"
+    },
+    {
+      "name": "B08-2_FC1",
+      "schematicUuid": "29e5fc4b4ffc20cd",
+      "pcbName": "PCB112",
+      "pcbUuid": "74569a84d897032a",
+      "pages": 2,
+      "page_detail": [
+        [
+          "s09_fc1",
+          "6004007354660930"
+        ],
+        [
+          "b08_conn",
+          "8a186187ade4fca5"
+        ]
+      ],
+      "class": "A",
+      "stats": {
+        "devices": 109
+      },
+      "source": "sim",
+      "source_file": "Simulation/eda_export/boards\\B08-2_FC1.txt",
+      "plan_name": null,
+      "dangling": {
+        "kind": "sim",
+        "info": {
+          "nets": 224,
+          "single_all": 0,
+          "single_named": 0,
+          "sample": []
+        }
+      },
+      "flags": [],
+      "device_types": {},
+      "is_d": false,
+      "single_pin_nets": 0,
+      "net_count": 224,
+      "single_pin_source": "Simulation/eda_export/boards\\B08-2_FC1.txt"
+    },
+    {
+      "name": "B08-1_FC1",
+      "schematicUuid": "b95ea78474c95e41",
+      "pcbName": "PCB111",
+      "pcbUuid": "4f81754cd74e0db5",
+      "pages": 2,
+      "page_detail": [
+        [
+          "s17_fc1",
+          "8e75286ffc330a1d"
+        ],
+        [
+          "b08_conn",
+          "8da2ac68146aafc1"
+        ]
+      ],
+      "class": "A",
+      "stats": {
+        "devices": 116
+      },
+      "source": "sim",
+      "source_file": "Simulation/eda_export/boards\\B08-1_FC1.txt",
+      "plan_name": null,
+      "dangling": {
+        "kind": "sim",
+        "info": {
+          "nets": 221,
+          "single_all": 2,
+          "single_named": 2,
+          "sample": [
+            [
+              "FC1_SAT_FLAG",
+              "U16006-8 SN74HC08N-3Y Passive"
+            ],
+            [
+              "UNCONNECTED-(U9096-C4-PAD9)",
+              "U9096-9 CD74HC283E-COUT Output"
+            ]
+          ]
+        }
+      },
+      "flags": [],
+      "device_types": {},
+      "is_d": false,
+      "single_pin_nets": 2,
+      "net_count": 221,
+      "single_pin_source": "Simulation/eda_export/boards\\B08-1_FC1.txt"
+    },
+    {
+      "name": "B08-3_FC1",
+      "schematicUuid": "d457104076c2a327",
+      "pcbName": "PCB113",
+      "pcbUuid": "02934d45a8fe13ce",
+      "pages": 2,
+      "page_detail": [
+        [
+          "s09_fc1",
+          "8993bffe22cc9d73"
+        ],
+        [
+          "b08_conn",
+          "8880621cb699d95b"
+        ]
+      ],
+      "class": "A",
+      "stats": {
+        "devices": 107
+      },
+      "source": "sim",
+      "source_file": "Simulation/eda_export/boards\\B08-3_FC1.txt",
+      "plan_name": null,
+      "dangling": {
+        "kind": "sim",
+        "info": {
+          "nets": 208,
+          "single_all": 0,
+          "single_named": 0,
+          "sample": []
+        }
+      },
+      "flags": [],
+      "device_types": {},
+      "is_d": false,
+      "single_pin_nets": 0,
+      "net_count": 208,
+      "single_pin_source": "Simulation/eda_export/boards\\B08-3_FC1.txt"
+    },
+    {
+      "name": "B08-4_FC1",
+      "schematicUuid": "9d3bf49d94b7d6fa",
+      "pcbName": "PCB114",
+      "pcbUuid": "bee5fd029b4385d7",
+      "pages": 2,
+      "page_detail": [
+        [
+          "s09_fc1",
+          "88d26b2e603c0324"
+        ],
+        [
+          "b08_conn",
+          "77ea6e24e0cd5a8e"
+        ]
+      ],
+      "class": "A",
+      "stats": {
+        "devices": 114
+      },
+      "source": "sim",
+      "source_file": "Simulation/eda_export/boards\\B08-4_FC1.txt",
+      "plan_name": null,
+      "dangling": {
+        "kind": "sim",
+        "info": {
+          "nets": 194,
+          "single_all": 12,
+          "single_named": 12,
+          "sample": [
+            [
+              "UNCONNECTED-(U9008-TC-PAD15)",
+              "U9008-15 SN74HC161N-RCO Passive"
+            ],
+            [
+              "UNCONNECTED-(U9008-Q1-PAD13)",
+              "U9008-13 SN74HC161N-QB Passive"
+            ],
+            [
+              "UNCONNECTED-(U9008-Q2-PAD12)",
+              "U9008-12 SN74HC161N-QC Passive"
+            ],
+            [
+              "UNCONNECTED-(U9008-Q3-PAD11)",
+              "U9008-11 SN74HC161N-QD Passive"
+            ],
+            [
+              "UNCONNECTED-(U9011-ZB-PAD7)",
+              "U9011-7 SN74HC157N-2Y Passive"
+            ],
+            [
+              "UNCONNECTED-(U9011-ZC-PAD9)",
+              "U9011-9 SN74HC157N-3Y Passive"
+            ],
+            [
+              "UNCONNECTED-(U9011-ZD-PAD12)",
+              "U9011-12 SN74HC157N-4Y Passive"
+            ],
+            [
+              "UNCONNECTED-(U9036-ZD-PAD12)",
+              "U9036-12 SN74HC157N-4Y Passive"
+            ]
+          ]
+        }
+      },
+      "flags": [],
+      "device_types": {},
+      "is_d": false,
+      "single_pin_nets": 12,
+      "net_count": 194,
+      "single_pin_source": "Simulation/eda_export/boards\\B08-4_FC1.txt"
+    },
+    {
+      "name": "B09-1_FC2",
+      "schematicUuid": "b1a59b1673ce5830",
+      "pcbName": "PCB116",
+      "pcbUuid": "8a3a76f2e90b7946",
+      "pages": 2,
+      "page_detail": [
+        [
+          "s17_fc2",
+          "624615db1f778147"
+        ],
+        [
+          "b09_conn",
+          "d087ebe52c11873b"
+        ]
+      ],
+      "class": "A",
+      "stats": {
+        "devices": 115
+      },
+      "source": "sim",
+      "source_file": "Simulation/eda_export/boards\\B09-1_FC2.txt",
+      "plan_name": null,
+      "dangling": {
+        "kind": "sim",
+        "info": {
+          "nets": 229,
+          "single_all": 3,
+          "single_named": 3,
+          "sample": [
+            [
+              "UNCONNECTED-(U9288-ZC-PAD9)",
+              "U9288-9 SN74HC157N-3Y Passive"
+            ],
+            [
+              "UNCONNECTED-(U9288-ZD-PAD12)",
+              "U9288-12 SN74HC157N-4Y Passive"
+            ],
+            [
+              "UNCONNECTED-(U9296-C4-PAD9)",
+              "U9296-9 CD74HC283E-COUT Output"
+            ]
+          ]
+        }
+      },
+      "flags": [],
+      "device_types": {},
+      "is_d": false,
+      "single_pin_nets": 3,
+      "net_count": 229,
+      "single_pin_source": "Simulation/eda_export/boards\\B09-1_FC2.txt"
+    },
+    {
+      "name": "B08-6_FC1",
+      "schematicUuid": "b5d766d09910b8e4",
+      "pcbName": "PCB115",
+      "pcbUuid": "6caed05b388ce0db",
+      "pages": 2,
+      "page_detail": [
+        [
+          "s09_fc1",
+          "7faefc69398af5bb"
+        ],
+        [
+          "b08_conn",
+          "66449f924bcf6d6c"
+        ]
+      ],
+      "class": "A",
+      "stats": {
+        "devices": 101
+      },
+      "source": "sim",
+      "source_file": "Simulation/eda_export/boards\\B08-6_FC1.txt",
+      "plan_name": null,
+      "dangling": {
+        "kind": "sim",
+        "info": {
+          "nets": 142,
+          "single_all": 16,
+          "single_named": 16,
+          "sample": [
+            [
+              "UNCONNECTED-(U9002-TC-PAD15)",
+              "U9002-15 SN74HC161N-RCO Passive"
+            ],
+            [
+              "UNCONNECTED-(U9002-Q1-PAD13)",
+              "U9002-13 SN74HC161N-QB Passive"
+            ],
+            [
+              "UNCONNECTED-(U9002-Q2-PAD12)",
+              "U9002-12 SN74HC161N-QC Passive"
+            ],
+            [
+              "UNCONNECTED-(U9002-Q3-PAD11)",
+              "U9002-11 SN74HC161N-QD Passive"
+            ],
+            [
+              "UNCONNECTED-(U9028-ZC-PAD9)",
+              "U9028-9 SN74HC157N-3Y Passive"
+            ],
+            [
+              "UNCONNECTED-(U9028-ZD-PAD12)",
+              "U9028-12 SN74HC157N-4Y Passive"
+            ],
+            [
+              "UNCONNECTED-(U9020-S4-PAD10)",
+              "U9020-10 CD74HC283E-S3 Output"
+            ],
+            [
+              "UNCONNECTED-(U9020-S3-PAD13)",
+              "U9020-13 CD74HC283E-S2 Output"
+            ]
+          ]
+        }
+      },
+      "flags": [],
+      "device_types": {},
+      "is_d": false,
+      "single_pin_nets": 16,
+      "net_count": 142,
+      "single_pin_source": "Simulation/eda_export/boards\\B08-6_FC1.txt"
+    },
+    {
+      "name": "B09-4_FC2",
+      "schematicUuid": "2a0dc23e092d7e2a",
+      "pcbName": "PCB118",
+      "pcbUuid": "357e1e067f4cd1fb",
+      "pages": 2,
+      "page_detail": [
+        [
+          "s09_fc2",
+          "c59704a8071d1cf1"
+        ],
+        [
+          "b09_conn",
+          "357a0b2534604c91"
+        ]
+      ],
+      "class": "A",
+      "stats": {
+        "devices": 112
+      },
+      "source": "sim",
+      "source_file": "Simulation/eda_export/boards\\B09-4_FC2.txt",
+      "plan_name": null,
+      "dangling": {
+        "kind": "sim",
+        "info": {
+          "nets": 203,
+          "single_all": 41,
+          "single_named": 41,
+          "sample": [
+            [
+              "UNCONNECTED-(U9212-TC-PAD15)",
+              "U9212-15 SN74HC161N-RCO Passive"
+            ],
+            [
+              "UNCONNECTED-(U9212-Q2-PAD12)",
+              "U9212-12 SN74HC161N-QC Passive"
+            ],
+            [
+              "UNCONNECTED-(U9212-Q3-PAD11)",
+              "U9212-11 SN74HC161N-QD Passive"
+            ],
+            [
+              "UNCONNECTED-(U9327-TC-PAD15)",
+              "U9327-15 SN74HC161N-RCO Passive"
+            ],
+            [
+              "UNCONNECTED-(U9327-Q2-PAD12)",
+              "U9327-12 SN74HC161N-QC Passive"
+            ],
+            [
+              "UNCONNECTED-(U9327-Q3-PAD11)",
+              "U9327-11 SN74HC161N-QD Passive"
+            ],
+            [
+              "UNCONNECTED-(U9205-ZB-PAD7)",
+              "U9205-7 SN74HC157N-2Y Passive"
+            ],
+            [
+              "UNCONNECTED-(U9205-ZC-PAD9)",
+              "U9205-9 SN74HC157N-3Y Passive"
+            ]
+          ]
+        }
+      },
+      "flags": [],
+      "device_types": {},
+      "is_d": false,
+      "single_pin_nets": 41,
+      "net_count": 203,
+      "single_pin_source": "Simulation/eda_export/boards\\B09-4_FC2.txt"
+    },
+    {
+      "name": "B09-5_FC2",
+      "schematicUuid": "a13bf6485036732e",
+      "pcbName": "PCB119",
+      "pcbUuid": "b94e38305e494377",
+      "pages": 2,
+      "page_detail": [
+        [
+          "s09_fc2",
+          "507c0baf78f9970b"
+        ],
+        [
+          "b09_conn",
+          "1559819e6baa1c1e"
+        ]
+      ],
+      "class": "A",
+      "stats": {
+        "devices": 111
+      },
+      "source": "sim",
+      "source_file": "Simulation/eda_export/boards\\B09-5_FC2.txt",
+      "plan_name": null,
+      "dangling": {
+        "kind": "sim",
+        "info": {
+          "nets": 179,
+          "single_all": 11,
+          "single_named": 11,
+          "sample": [
+            [
+              "UNCONNECTED-(U9202-TC-PAD15)",
+              "U9202-15 SN74HC161N-RCO Passive"
+            ],
+            [
+              "UNCONNECTED-(U9202-Q1-PAD13)",
+              "U9202-13 SN74HC161N-QB Passive"
+            ],
+            [
+              "UNCONNECTED-(U9202-Q2-PAD12)",
+              "U9202-12 SN74HC161N-QC Passive"
+            ],
+            [
+              "UNCONNECTED-(U9202-Q3-PAD11)",
+              "U9202-11 SN74HC161N-QD Passive"
+            ],
+            [
+              "UNCONNECTED-(U9208-TC-PAD15)",
+              "U9208-15 SN74HC161N-RCO Passive"
+            ],
+            [
+              "UNCONNECTED-(U9208-Q1-PAD13)",
+              "U9208-13 SN74HC161N-QB Passive"
+            ],
+            [
+              "UNCONNECTED-(U9208-Q2-PAD12)",
+              "U9208-12 SN74HC161N-QC Passive"
+            ],
+            [
+              "UNCONNECTED-(U9208-Q3-PAD11)",
+              "U9208-11 SN74HC161N-QD Passive"
+            ]
+          ]
+        }
+      },
+      "flags": [],
+      "device_types": {},
+      "is_d": false,
+      "single_pin_nets": 11,
+      "net_count": 179,
+      "single_pin_source": "Simulation/eda_export/boards\\B09-5_FC2.txt"
+    },
+    {
+      "name": "B09-3_FC2",
+      "schematicUuid": "ce3007988f28aa0c",
+      "pcbName": "PCB117",
+      "pcbUuid": "4236c1ccc276d795",
+      "pages": 2,
+      "page_detail": [
+        [
+          "s09_fc2",
+          "48e5a86992d10340"
+        ],
+        [
+          "b09_conn",
+          "7f9f212304c316ae"
+        ]
+      ],
+      "class": "A",
+      "stats": {
+        "devices": 107
+      },
+      "source": "sim",
+      "source_file": "Simulation/eda_export/boards\\B09-3_FC2.txt",
+      "plan_name": null,
+      "dangling": {
+        "kind": "sim",
+        "info": {
+          "nets": 208,
+          "single_all": 0,
+          "single_named": 0,
+          "sample": []
+        }
+      },
+      "flags": [],
+      "device_types": {},
+      "is_d": false,
+      "single_pin_nets": 0,
+      "net_count": 208,
+      "single_pin_source": "Simulation/eda_export/boards\\B09-3_FC2.txt"
+    },
+    {
+      "name": "B09-6_FC2",
+      "schematicUuid": "73f071dc3925fddc",
+      "pcbName": "PCB120",
+      "pcbUuid": "dc4f2f8110611757",
+      "pages": 2,
+      "page_detail": [
+        [
+          "s17_fc2",
+          "4d5cec7942fa2092"
+        ],
+        [
+          "b09_conn",
+          "25eb21175e43d2d8"
+        ]
+      ],
+      "class": "A",
+      "stats": {
+        "devices": 104
+      },
+      "source": "sim",
+      "source_file": "Simulation/eda_export/boards\\B09-6_FC2.txt",
+      "plan_name": null,
+      "dangling": {
+        "kind": "sim",
+        "info": {
+          "nets": 168,
+          "single_all": 12,
+          "single_named": 12,
+          "sample": [
+            [
+              "UNCONNECTED-(U9228-ZC-PAD9)",
+              "U9228-9 SN74HC157N-3Y Passive"
+            ],
+            [
+              "UNCONNECTED-(U9228-ZD-PAD12)",
+              "U9228-12 SN74HC157N-4Y Passive"
+            ],
+            [
+              "UNCONNECTED-(U9220-S4-PAD10)",
+              "U9220-10 CD74HC283E-S3 Output"
+            ],
+            [
+              "UNCONNECTED-(U9220-S3-PAD13)",
+              "U9220-13 CD74HC283E-S2 Output"
+            ],
+            [
+              "UNCONNECTED-(U9224-C4-PAD9)",
+              "U9224-9 CD74HC283E-COUT Output"
+            ],
+            [
+              "UNCONNECTED-(U9224-S4-PAD10)",
+              "U9224-10 CD74HC283E-S3 Output"
+            ],
+            [
+              "UNCONNECTED-(U9224-S3-PAD13)",
+              "U9224-13 CD74HC283E-S2 Output"
+            ],
+            [
+              "UNCONNECTED-(U9232-C4-PAD9)",
+              "U9232-9 CD74HC283E-COUT Output"
+            ]
+          ]
+        }
+      },
+      "flags": [],
+      "device_types": {},
+      "is_d": false,
+      "single_pin_nets": 12,
+      "net_count": 168,
+      "single_pin_source": "Simulation/eda_export/boards\\B09-6_FC2.txt"
+    },
+    {
+      "name": "B12-2_HOSTIO",
+      "schematicUuid": "c9477c1a85314293",
+      "pcbName": "PCB101",
+      "pcbUuid": "0a492c0aa955e7cc",
+      "pages": 2,
+      "page_detail": [
+        [
+          "S10_Top_IO",
+          "cff1e61f3038c846"
+        ],
+        [
+          "B12_Conn",
+          "011c17f7d80a6b44"
+        ]
+      ],
+      "class": "A",
+      "stats": {
+        "devices": 93
+      },
+      "source": "sim",
+      "source_file": ".work_20261128/sim_boards_93\\B12-2_HOSTIO.txt",
+      "plan_name": null,
+      "dangling": {
+        "kind": "sim",
+        "info": {
+          "nets": 77,
+          "single_all": 0,
+          "single_named": 0,
+          "sample": []
+        }
+      },
+      "flags": [],
+      "device_types": {},
+      "is_d": false,
+      "single_pin_nets": 0,
+      "net_count": 77,
+      "single_pin_source": ".work_20261128/sim_boards_93\\B12-2_HOSTIO.txt"
+    },
+    {
+      "name": "B11-2_BUSFAB",
+      "schematicUuid": "6b3cb64d8249c903",
+      "pcbName": "PCB99",
+      "pcbUuid": "2e26629e9e9ccc81",
+      "pages": 2,
+      "page_detail": [
+        [
+          "S11_BusFabric",
+          "1694ae4761c7ccde"
+        ],
+        [
+          "B11_Conn",
+          "253d42f18027002e"
+        ]
+      ],
+      "class": "A",
+      "stats": {
+        "devices": 91
+      },
+      "source": "sim",
+      "source_file": ".work_20261128/sim_boards_93\\B11-2_BUSFAB.txt",
+      "plan_name": null,
+      "dangling": {
+        "kind": "sim",
+        "info": {
+          "nets": 115,
+          "single_all": 5,
+          "single_named": 5,
+          "sample": [
+            [
+              "UNCONNECTED-(U12004-IO-PAD10)",
+              "U12004-10 SN74HC148N-0 Passive"
+            ],
+            [
+              "UNCONNECTED-(U12004-GS-PAD14)",
+              "U12004-14 SN74HC148N-GS Passive"
+            ],
+            [
+              "UNCONNECTED-(U12004-EO-PAD15)",
+              "U12004-15 SN74HC148N-EO Passive"
+            ],
+            [
+              "UNCONNECTED-(U12012-PAD3)",
+              "U12012-3 SN74HC32AN-1Y Passive"
+            ],
+            [
+              "POOL_MEM_NCE_OUT",
+              "U12504-7 SN74HC157N-2Y Passive"
+            ]
+          ]
+        }
+      },
+      "flags": [],
+      "device_types": {},
+      "is_d": false,
+      "single_pin_nets": 5,
+      "net_count": 115,
+      "single_pin_source": ".work_20261128/sim_boards_93\\B11-2_BUSFAB.txt"
+    },
+    {
+      "name": "B10-2_ARGMAX",
+      "schematicUuid": "f89f59bd6f4b560d",
+      "pcbName": "PCB97",
+      "pcbUuid": "fbb1615f3c6c77ed",
+      "pages": 2,
+      "page_detail": [
+        [
+          "S06_Argmax",
+          "142b0ffe26b52a77"
+        ],
+        [
+          "B10_Conn",
+          "991bc27f9b3cd188"
+        ]
+      ],
+      "class": "A",
+      "stats": {
+        "devices": 165
+      },
+      "source": "sim",
+      "source_file": "Simulation/eda_export/boards\\B10-2_ARGMAX.txt",
+      "plan_name": null,
+      "dangling": {
+        "kind": "sim",
+        "info": {
+          "nets": 163,
+          "single_all": 4,
+          "single_named": 4,
+          "sample": [
+            [
+              "UNCONNECTED-(U13205-Y4-PAD11)",
+              "U13205-11 CD74HC238E-Y4 Passive"
+            ],
+            [
+              "UNCONNECTED-(U13205-Y5-PAD10)",
+              "U13205-10 CD74HC238E-Y5 Passive"
+            ],
+            [
+              "UNCONNECTED-(U13205-Y6-PAD9)",
+              "U13205-9 CD74HC238E-Y6 Passive"
+            ],
+            [
+              "UNCONNECTED-(U13205-Y7-PAD7)",
+              "U13205-7 CD74HC238E-Y7 Passive"
+            ]
+          ]
+        }
+      },
+      "flags": [],
+      "device_types": {},
+      "is_d": false,
+      "single_pin_nets": 4,
+      "net_count": 163,
+      "single_pin_source": "Simulation/eda_export/boards\\B10-2_ARGMAX.txt"
+    },
+    {
+      "name": "B11-1_BUSFAB",
+      "schematicUuid": "8bf6516dc52a7c38",
+      "pcbName": "PCB98",
+      "pcbUuid": "5f343c18d39c83a3",
+      "pages": 2,
+      "page_detail": [
+        [
+          "S11_BusFabric",
+          "fc043957ef9ae6cf"
+        ],
+        [
+          "B11_Conn",
+          "83de2b4f6dda817f"
+        ]
+      ],
+      "class": "A",
+      "stats": {
+        "devices": 94
+      },
+      "source": "sim",
+      "source_file": ".work_20261128/sim_boards_93\\B11-1_BUSFAB.txt",
+      "plan_name": null,
+      "dangling": {
+        "kind": "sim",
+        "info": {
+          "nets": 119,
+          "single_all": 23,
+          "single_named": 23,
+          "sample": [
+            [
+              "UNCONNECTED-(U12001-IO-PAD10)",
+              "U12001-10 SN74HC148N-0 Passive"
+            ],
+            [
+              "UNCONNECTED-(U12001-GS-PAD14)",
+              "U12001-14 SN74HC148N-GS Passive"
+            ],
+            [
+              "UNCONNECTED-(U12001-EO-PAD15)",
+              "U12001-15 SN74HC148N-EO Passive"
+            ],
+            [
+              "UNCONNECTED-(U12002-IO-PAD10)",
+              "U12002-10 SN74HC148N-0 Passive"
+            ],
+            [
+              "UNCONNECTED-(U12002-GS-PAD14)",
+              "U12002-14 SN74HC148N-GS Passive"
+            ],
+            [
+              "UNCONNECTED-(U12002-EO-PAD15)",
+              "U12002-15 SN74HC148N-EO Passive"
+            ],
+            [
+              "UNCONNECTED-(U12003-IO-PAD10)",
+              "U12003-10 SN74HC148N-0 Passive"
+            ],
+            [
+              "UNCONNECTED-(U12003-GS-PAD14)",
+              "U12003-14 SN74HC148N-GS Passive"
+            ]
+          ]
+        }
+      },
+      "flags": [],
+      "device_types": {},
+      "is_d": false,
+      "single_pin_nets": 23,
+      "net_count": 119,
+      "single_pin_source": ".work_20261128/sim_boards_93\\B11-1_BUSFAB.txt"
+    },
+    {
+      "name": "B06-6_CONV2",
+      "schematicUuid": "2f5526334ff03863",
+      "pcbName": "PCB89",
+      "pcbUuid": "55d63dec0f1ca079",
+      "pages": 2,
+      "page_detail": [
+        [
+          "S08_Conv2",
+          "ed7b31acc3b1be3e"
+        ],
+        [
+          "B06_Conn",
+          "b21be2103faf0d32"
+        ]
+      ],
+      "class": "A",
+      "stats": {
+        "devices": 96
+      },
+      "source": "sim",
+      "source_file": "Simulation/eda_export/boards\\B06-6_CONV2.txt",
+      "plan_name": null,
+      "dangling": {
+        "kind": "sim",
+        "info": {
+          "nets": 131,
+          "single_all": 11,
+          "single_named": 11,
+          "sample": [
+            [
+              "UNCONNECTED-(U8003-TC-PAD15)",
+              "U8003-15 SN74HC161N-RCO Passive"
+            ],
+            [
+              "UNCONNECTED-(U8005-TC-PAD15)",
+              "U8005-15 SN74HC161N-RCO Passive"
+            ],
+            [
+              "UNCONNECTED-(U8021-C4-PAD9)",
+              "U8021-9 CD74HC283E-COUT Output"
+            ],
+            [
+              "UNCONNECTED-(U8022-C4-PAD9)",
+              "U8022-9 CD74HC283E-COUT Output"
+            ],
+            [
+              "UNCONNECTED-(U8024-C4-PAD9)",
+              "U8024-9 CD74HC283E-COUT Output"
+            ],
+            [
+              "UNCONNECTED-(U8045-S2-PAD1)",
+              "U8045-1 CD74HC283E-S1 Output"
+            ],
+            [
+              "UNCONNECTED-(U8045-C4-PAD9)",
+              "U8045-9 CD74HC283E-COUT Output"
+            ],
+            [
+              "UNCONNECTED-(U8045-S4-PAD10)",
+              "U8045-10 CD74HC283E-S3 Output"
+            ]
+          ]
+        }
+      },
+      "flags": [],
+      "device_types": {},
+      "is_d": false,
+      "single_pin_nets": 11,
+      "net_count": 131,
+      "single_pin_source": "Simulation/eda_export/boards\\B06-6_CONV2.txt"
+    },
+    {
+      "name": "B06-5_CONV2",
+      "schematicUuid": "06586183ff86c3d1",
+      "pcbName": "PCB88",
+      "pcbUuid": "8f37d401e8303546",
+      "pages": 2,
+      "page_detail": [
+        [
+          "S08_Conv2",
+          "4c0ad4409c8f41c0"
+        ],
+        [
+          "B06_Conn",
+          "65ae6bd0ec0dbaed"
+        ]
+      ],
+      "class": "A",
+      "stats": {
+        "devices": 111
+      },
+      "source": "sim",
+      "source_file": "Simulation/eda_export/boards\\B06-5_CONV2.txt",
+      "plan_name": null,
+      "dangling": {
+        "kind": "sim",
+        "info": {
+          "nets": 197,
+          "single_all": 21,
+          "single_named": 21,
+          "sample": [
+            [
+              "UNCONNECTED-(U8001-TC-PAD15)",
+              "U8001-15 SN74HC161N-RCO Passive"
+            ],
+            [
+              "UNCONNECTED-(U8014-TC-PAD15)",
+              "U8014-15 SN74HC161N-RCO Passive"
+            ],
+            [
+              "UNCONNECTED-(U8014-Q3-PAD11)",
+              "U8014-11 SN74HC161N-QD Passive"
+            ],
+            [
+              "UNCONNECTED-(U8026-C4-PAD9)",
+              "U8026-9 CD74HC283E-COUT Output"
+            ],
+            [
+              "UNCONNECTED-(U8026-S4-PAD10)",
+              "U8026-10 CD74HC283E-S3 Output"
+            ],
+            [
+              "UNCONNECTED-(U8026-S3-PAD13)",
+              "U8026-13 CD74HC283E-S2 Output"
+            ],
+            [
+              "UNCONNECTED-(U8029-C4-PAD9)",
+              "U8029-9 CD74HC283E-COUT Output"
+            ],
+            [
+              "UNCONNECTED-(U8029-S4-PAD10)",
+              "U8029-10 CD74HC283E-S3 Output"
+            ]
+          ]
+        }
+      },
+      "flags": [],
+      "device_types": {},
+      "is_d": false,
+      "single_pin_nets": 21,
+      "net_count": 197,
+      "single_pin_source": "Simulation/eda_export/boards\\B06-5_CONV2.txt"
+    },
+    {
+      "name": "B06-7_CONV2",
+      "schematicUuid": "a02684ae47edd27c",
+      "pcbName": "PCB90",
+      "pcbUuid": "a2e6de1206f77143",
+      "pages": 2,
+      "page_detail": [
+        [
+          "S08_Conv2",
+          "0840ad3c31f14e5d"
+        ],
+        [
+          "B06_Conn",
+          "9fad49abb9ef3ca5"
+        ]
+      ],
+      "class": "A",
+      "stats": {
+        "devices": 96
+      },
+      "source": "sim",
+      "source_file": "Simulation/eda_export/boards\\B06-7_CONV2.txt",
+      "plan_name": null,
+      "dangling": {
+        "kind": "sim",
+        "info": {
+          "nets": 144,
+          "single_all": 3,
+          "single_named": 3,
+          "sample": [
+            [
+              "UNCONNECTED-(U8035-C4-PAD9)",
+              "U8035-9 CD74HC283E-COUT Output"
+            ],
+            [
+              "UNCONNECTED-(U8035-S4-PAD10)",
+              "U8035-10 CD74HC283E-S3 Output"
+            ],
+            [
+              "UNCONNECTED-(U8036-C4-PAD9)",
+              "U8036-9 CD74HC283E-COUT Output"
+            ]
+          ]
+        }
+      },
+      "flags": [],
+      "device_types": {},
+      "is_d": false,
+      "single_pin_nets": 3,
+      "net_count": 144,
+      "single_pin_source": "Simulation/eda_export/boards\\B06-7_CONV2.txt"
+    },
+    {
+      "name": "B06-3_CONV2",
+      "schematicUuid": "4ea885c626a9506f",
+      "pcbName": "PCB87",
+      "pcbUuid": "3faffcdc699b4571",
+      "pages": 2,
+      "page_detail": [
+        [
+          "S08_Conv2",
+          "340e25c3a6160f8c"
+        ],
+        [
+          "B06_Conn",
+          "d0a480cb90577ceb"
+        ]
+      ],
+      "class": "A",
+      "stats": {
+        "devices": 114
+      },
+      "source": "sim",
+      "source_file": "Simulation/eda_export/boards\\B06-3_CONV2.txt",
+      "plan_name": null,
+      "dangling": {
+        "kind": "sim",
+        "info": {
+          "nets": 220,
+          "single_all": 3,
+          "single_named": 3,
+          "sample": [
+            [
+              "UNCONNECTED-(U8103-ZC-PAD9)",
+              "U8103-9 SN74HC157N-3Y Passive"
+            ],
+            [
+              "UNCONNECTED-(U8103-ZD-PAD12)",
+              "U8103-12 SN74HC157N-4Y Passive"
+            ],
+            [
+              "UNCONNECTED-(U8111-C4-PAD9)",
+              "U8111-9 CD74HC283E-COUT Output"
+            ]
+          ]
+        }
+      },
+      "flags": [],
+      "device_types": {},
+      "is_d": false,
+      "single_pin_nets": 3,
+      "net_count": 220,
+      "single_pin_source": "Simulation/eda_export/boards\\B06-3_CONV2.txt"
+    },
+    {
+      "name": "B06-2_CONV2",
+      "schematicUuid": "ec068c9b7309feb8",
+      "pcbName": "PCB86",
+      "pcbUuid": "b4821cc3c9ac1c41",
+      "pages": 2,
+      "page_detail": [
+        [
+          "S08_Conv2",
+          "230499a296f80f1f"
+        ],
+        [
+          "B06_Conn",
+          "902773184de0d26f"
+        ]
+      ],
+      "class": "A",
+      "stats": {
+        "devices": 108
+      },
+      "source": "sim",
+      "source_file": "Simulation/eda_export/boards\\B06-2_CONV2.txt",
+      "plan_name": null,
+      "dangling": {
+        "kind": "sim",
+        "info": {
+          "nets": 213,
+          "single_all": 0,
+          "single_named": 0,
+          "sample": []
+        }
+      },
+      "flags": [],
+      "device_types": {},
+      "is_d": false,
+      "single_pin_nets": 0,
+      "net_count": 213,
+      "single_pin_source": "Simulation/eda_export/boards\\B06-2_CONV2.txt"
+    },
+    {
+      "name": "B06-1_CONV2",
+      "schematicUuid": "ddc651cb794c1eb9",
+      "pcbName": "PCB83",
+      "pcbUuid": "1065a48992fe514e",
+      "pages": 2,
+      "page_detail": [
+        [
+          "S08_Conv2",
+          "a4bb00619fed40e7"
+        ],
+        [
+          "B06_Conn",
+          "871ecb6cd52c94c9"
+        ]
+      ],
+      "class": "A",
+      "stats": {
+        "devices": 109
+      },
+      "source": "sim",
+      "source_file": "Simulation/eda_export/boards\\B06-1_CONV2.txt",
+      "plan_name": null,
+      "dangling": {
+        "kind": "sim",
+        "info": {
+          "nets": 226,
+          "single_all": 5,
+          "single_named": 5,
+          "sample": [
+            [
+              "UNCONNECTED-(U8098-S4-PAD10)",
+              "U8098-10 CD74HC283E-S3 Output"
+            ],
+            [
+              "UNCONNECTED-(U8098-S3-PAD13)",
+              "U8098-13 CD74HC283E-S2 Output"
+            ],
+            [
+              "UNCONNECTED-(U8144A-~{Q}-PAD6)",
+              "U8144-6 CD74HC74E-1Q# Passive"
+            ],
+            [
+              "UNCONNECTED-(U8144B-~{Q}-PAD8)",
+              "U8144-8 CD74HC74E-2Q# Passive"
+            ],
+            [
+              "UNCONNECTED-(U8144B-Q-PAD9)",
+              "U8144-9 CD74HC74E-2Q Passive"
+            ]
+          ]
+        }
+      },
+      "flags": [],
+      "device_types": {},
+      "is_d": false,
+      "single_pin_nets": 5,
+      "net_count": 226,
+      "single_pin_source": "Simulation/eda_export/boards\\B06-1_CONV2.txt"
+    },
+    {
+      "name": "B08-5_FC1",
+      "schematicUuid": "a4445f52eabb2be0",
+      "pcbName": "PCB38",
+      "pcbUuid": "ddfb9317af5b3188",
+      "pages": 2,
+      "page_detail": [
+        [
+          "B08-5_FC1",
+          "1429415475a03b53"
+        ],
+        [
+          "P2",
+          "3528e37b2b5f2a1d"
+        ]
+      ],
+      "class": "A",
+      "stats": {
+        "devices": 109
+      },
+      "source": "sim",
+      "source_file": "Simulation/eda_export/boards\\B08-5_FC1.txt",
+      "plan_name": null,
+      "dangling": {
+        "kind": "sim",
+        "info": {
+          "nets": 213,
+          "single_all": 40,
+          "single_named": 40,
+          "sample": [
+            [
+              "UNCONNECTED-(U9005-ZB-PAD7)",
+              "U9005-7 SN74HC157N-2Y Passive"
+            ],
+            [
+              "UNCONNECTED-(U9005-ZC-PAD9)",
+              "U9005-9 SN74HC157N-3Y Passive"
+            ],
+            [
+              "UNCONNECTED-(U9005-ZD-PAD12)",
+              "U9005-12 SN74HC157N-4Y Passive"
+            ],
+            [
+              "UNCONNECTED-(U9088-ZC-PAD9)",
+              "U9088-9 SN74HC157N-3Y Passive"
+            ],
+            [
+              "UNCONNECTED-(U9088-ZD-PAD12)",
+              "U9088-12 SN74HC157N-4Y Passive"
+            ],
+            [
+              "UNCONNECTED-(U9012-TC-PAD15)",
+              "U9012-15 SN74HC161N-RCO Passive"
+            ],
+            [
+              "UNCONNECTED-(U9012-Q2-PAD12)",
+              "U9012-12 SN74HC161N-QC Passive"
+            ],
+            [
+              "UNCONNECTED-(U9012-Q3-PAD11)",
+              "U9012-11 SN74HC161N-QD Passive"
+            ]
+          ]
+        }
+      },
+      "flags": [],
+      "device_types": {},
+      "is_d": false,
+      "single_pin_nets": 40,
+      "net_count": 213,
+      "single_pin_source": "Simulation/eda_export/boards\\B08-5_FC1.txt"
+    },
+    {
+      "name": "B07-1_POOL2",
+      "schematicUuid": "a3de4e73ece6baa7",
+      "pcbName": "PCB32",
+      "pcbUuid": "d16eb9f60c215e55",
+      "pages": 2,
+      "page_detail": [
+        [
+          "B07-1_POOL2",
+          "cb134c4613fe4485"
+        ],
+        [
+          "P2",
+          "a45dd77059657e56"
+        ]
+      ],
+      "class": "A",
+      "stats": {
+        "devices": 158
+      },
+      "source": "sim",
+      "source_file": "Simulation/eda_export/boards\\B07-1_POOL2.txt",
+      "plan_name": null,
+      "dangling": {
+        "kind": "sim",
+        "info": {
+          "nets": 193,
+          "single_all": 18,
+          "single_named": 18,
+          "sample": [
+            [
+              "UNCONNECTED-(U5101-TC-PAD15)",
+              "U5101-15 SN74HC161N-RCO Passive"
+            ],
+            [
+              "UNCONNECTED-(U5102-TC-PAD15)",
+              "U5102-15 SN74HC161N-RCO Passive"
+            ],
+            [
+              "UNCONNECTED-(U5103-TC-PAD15)",
+              "U5103-15 SN74HC161N-RCO Passive"
+            ],
+            [
+              "UNCONNECTED-(U5104-TC-PAD15)",
+              "U5104-15 SN74HC161N-RCO Passive"
+            ],
+            [
+              "UNCONNECTED-(U5104-Q2-PAD12)",
+              "U5104-12 SN74HC161N-QC Passive"
+            ],
+            [
+              "UNCONNECTED-(U5104-Q3-PAD11)",
+              "U5104-11 SN74HC161N-QD Passive"
+            ],
+            [
+              "UNCONNECTED-(U5145-PAD12)",
+              "U5145-12 SN74HC04N-6Y Passive"
+            ],
+            [
+              "UNCONNECTED-(U5130A-~{Q}-PAD6)",
+              "U5130-6 CD74HC74E-1Q# Passive"
+            ]
+          ]
+        }
+      },
+      "flags": [],
+      "device_types": {},
+      "is_d": false,
+      "single_pin_nets": 18,
+      "net_count": 193,
+      "single_pin_source": "Simulation/eda_export/boards\\B07-1_POOL2.txt"
+    },
+    {
+      "name": "B06-4_CONV2",
+      "schematicUuid": "1e08d0da4efc5115",
+      "pcbName": "PCB28",
+      "pcbUuid": "8b2be0a7c5d0d05d",
+      "pages": 2,
+      "page_detail": [
+        [
+          "B06-4_CONV2",
+          "8a27bad2999322ec"
+        ],
+        [
+          "P1",
+          "1ea7c454e01eba91"
+        ]
+      ],
+      "class": "A",
+      "stats": {
+        "devices": 108
+      },
+      "source": "sim",
+      "source_file": "Simulation/eda_export/boards\\B06-4_CONV2.txt",
+      "plan_name": null,
+      "dangling": {
+        "kind": "sim",
+        "info": {
+          "nets": 194,
+          "single_all": 35,
+          "single_named": 35,
+          "sample": [
+            [
+              "UNCONNECTED-(U8007-TC-PAD15)",
+              "U8007-15 SN74HC161N-RCO Passive"
+            ],
+            [
+              "UNCONNECTED-(U8007-Q3-PAD11)",
+              "U8007-11 SN74HC161N-QD Passive"
+            ],
+            [
+              "UNCONNECTED-(U8009-TC-PAD15)",
+              "U8009-15 SN74HC161N-RCO Passive"
+            ],
+            [
+              "UNCONNECTED-(U8009-Q2-PAD12)",
+              "U8009-12 SN74HC161N-QC Passive"
+            ],
+            [
+              "UNCONNECTED-(U8009-Q3-PAD11)",
+              "U8009-11 SN74HC161N-QD Passive"
+            ],
+            [
+              "UNCONNECTED-(U8011-TC-PAD15)",
+              "U8011-15 SN74HC161N-RCO Passive"
+            ],
+            [
+              "UNCONNECTED-(U8011-Q2-PAD12)",
+              "U8011-12 SN74HC161N-QC Passive"
+            ],
+            [
+              "UNCONNECTED-(U8011-Q3-PAD11)",
+              "U8011-11 SN74HC161N-QD Passive"
+            ]
+          ]
+        }
+      },
+      "flags": [],
+      "device_types": {},
+      "is_d": false,
+      "single_pin_nets": 35,
+      "net_count": 194,
+      "single_pin_source": "Simulation/eda_export/boards\\B06-4_CONV2.txt"
+    },
+    {
+      "name": "B05-2_POOL1",
+      "schematicUuid": "cb73c2e43b1a4d8c",
+      "pcbName": "PCB82",
+      "pcbUuid": "36b476940e3fda9d",
+      "pages": 2,
+      "page_detail": [
+        [
+          "S05_Pool1",
+          "e9da3ff040e0c755"
+        ],
+        [
+          "B05_Conn",
+          "5c2ddd1fbf3fb739"
+        ]
+      ],
+      "class": "A",
+      "stats": {
+        "devices": 142
+      },
+      "source": "sim",
+      "source_file": ".work_20261128/sim_boards_93\\B05-2_POOL1.txt",
+      "plan_name": null,
+      "dangling": {
+        "kind": "sim",
+        "info": {
+          "nets": 127,
+          "single_all": 12,
+          "single_named": 12,
+          "sample": [
+            [
+              "UNCONNECTED-(U5017-Q5-PAD15)",
+              "U5017-15 SN74HCT273N-6Q Passive"
+            ],
+            [
+              "UNCONNECTED-(U5017-Q6-PAD16)",
+              "U5017-16 SN74HCT273N-7Q Passive"
+            ],
+            [
+              "UNCONNECTED-(U5017-Q7-PAD19)",
+              "U5017-19 SN74HCT273N-8Q Passive"
+            ],
+            [
+              "UNCONNECTED-(U5021-S2-PAD1)",
+              "U5021-1 CD74HC283E-S1 Output"
+            ],
+            [
+              "UNCONNECTED-(U5021-C4-PAD9)",
+              "U5021-9 CD74HC283E-COUT Output"
+            ],
+            [
+              "UNCONNECTED-(U5021-S4-PAD10)",
+              "U5021-10 CD74HC283E-S3 Output"
+            ],
+            [
+              "UNCONNECTED-(U5021-S3-PAD13)",
+              "U5021-13 CD74HC283E-S2 Output"
+            ],
+            [
+              "UNCONNECTED-(U5025-S2-PAD1)",
+              "U5025-1 CD74HC283E-S1 Output"
+            ]
+          ]
+        }
+      },
+      "flags": [],
+      "device_types": {},
+      "is_d": false,
+      "single_pin_nets": 12,
+      "net_count": 127,
+      "single_pin_source": ".work_20261128/sim_boards_93\\B05-2_POOL1.txt"
+    },
+    {
+      "name": "B07-2_POOL2",
+      "schematicUuid": "dcc7c5c958883de9",
+      "pcbName": "PCB33",
+      "pcbUuid": "000c8f570cc54920",
+      "pages": 2,
+      "page_detail": [
+        [
+          "B07-2_POOL2",
+          "be374d4f2f37c88d"
+        ],
+        [
+          "P2",
+          "35b95c40ab5a0ab5"
+        ]
+      ],
+      "class": "A",
+      "stats": {
+        "devices": 142
+      },
+      "source": "sim",
+      "source_file": ".work_20261128/sim_boards_93\\B07-2_POOL2.txt",
+      "plan_name": null,
+      "dangling": {
+        "kind": "sim",
+        "info": {
+          "nets": 127,
+          "single_all": 12,
+          "single_named": 12,
+          "sample": [
+            [
+              "UNCONNECTED-(U5117-Q5-PAD15)",
+              "U5117-15 SN74HCT273N-6Q Passive"
+            ],
+            [
+              "UNCONNECTED-(U5117-Q6-PAD16)",
+              "U5117-16 SN74HCT273N-7Q Passive"
+            ],
+            [
+              "UNCONNECTED-(U5117-Q7-PAD19)",
+              "U5117-19 SN74HCT273N-8Q Passive"
+            ],
+            [
+              "UNCONNECTED-(U5121-S2-PAD1)",
+              "U5121-1 CD74HC283E-S1 Output"
+            ],
+            [
+              "UNCONNECTED-(U5121-C4-PAD9)",
+              "U5121-9 CD74HC283E-COUT Output"
+            ],
+            [
+              "UNCONNECTED-(U5121-S4-PAD10)",
+              "U5121-10 CD74HC283E-S3 Output"
+            ],
+            [
+              "UNCONNECTED-(U5121-S3-PAD13)",
+              "U5121-13 CD74HC283E-S2 Output"
+            ],
+            [
+              "UNCONNECTED-(U5125-S2-PAD1)",
+              "U5125-1 CD74HC283E-S1 Output"
+            ]
+          ]
+        }
+      },
+      "flags": [],
+      "device_types": {},
+      "is_d": false,
+      "single_pin_nets": 12,
+      "net_count": 127,
+      "single_pin_source": ".work_20261128/sim_boards_93\\B07-2_POOL2.txt"
+    },
+    {
+      "name": "B05-1_POOL1",
+      "schematicUuid": "bb9e08e47bc73984",
+      "pcbName": "PCB23",
+      "pcbUuid": "dac4249e06312b35",
+      "pages": 2,
+      "page_detail": [
+        [
+          "B05-1_POOL1",
+          "b7c77d8fdd50eb1a"
+        ],
+        [
+          "P2",
+          "332839d22474512e"
+        ]
+      ],
+      "class": "A",
+      "stats": {
+        "devices": 158
+      },
+      "source": "sim",
+      "source_file": ".work_20261128/sim_boards_93\\B05-1_POOL1.txt",
+      "plan_name": null,
+      "dangling": {
+        "kind": "sim",
+        "info": {
+          "nets": 193,
+          "single_all": 18,
+          "single_named": 18,
+          "sample": [
+            [
+              "UNCONNECTED-(U5001-TC-PAD15)",
+              "U5001-15 SN74HC161N-RCO Passive"
+            ],
+            [
+              "UNCONNECTED-(U5002-TC-PAD15)",
+              "U5002-15 SN74HC161N-RCO Passive"
+            ],
+            [
+              "UNCONNECTED-(U5003-TC-PAD15)",
+              "U5003-15 SN74HC161N-RCO Passive"
+            ],
+            [
+              "UNCONNECTED-(U5004-TC-PAD15)",
+              "U5004-15 SN74HC161N-RCO Passive"
+            ],
+            [
+              "UNCONNECTED-(U5004-Q2-PAD12)",
+              "U5004-12 SN74HC161N-QC Passive"
+            ],
+            [
+              "UNCONNECTED-(U5004-Q3-PAD11)",
+              "U5004-11 SN74HC161N-QD Passive"
+            ],
+            [
+              "UNCONNECTED-(U5045-PAD12)",
+              "U5045-12 SN74HC04N-6Y Passive"
+            ],
+            [
+              "UNCONNECTED-(U5030A-~{Q}-PAD6)",
+              "U5030-6 CD74HC74E-1Q# Passive"
+            ]
+          ]
+        }
+      },
+      "flags": [],
+      "device_types": {},
+      "is_d": false,
+      "single_pin_nets": 18,
+      "net_count": 193,
+      "single_pin_source": ".work_20261128/sim_boards_93\\B05-1_POOL1.txt"
+    },
+    {
+      "name": "B04-5_CONV1",
+      "schematicUuid": "e9cce79ec96f7a63",
+      "pcbName": "PCB21",
+      "pcbUuid": "4f27caeb9456f979",
+      "pages": 2,
+      "page_detail": [
+        [
+          "B04-5_CONV1",
+          "8694c482af0fef78"
+        ],
+        [
+          "P1",
+          "da259cc692966c34"
+        ]
+      ],
+      "class": "A",
+      "stats": {
+        "devices": 106
+      },
+      "source": "sim",
+      "source_file": ".work_20261128/sim_boards_93\\B04-5_CONV1.txt",
+      "plan_name": null,
+      "dangling": {
+        "kind": "sim",
+        "info": {
+          "nets": 194,
+          "single_all": 43,
+          "single_named": 43,
+          "sample": [
+            [
+              "UNCONNECTED-(U7001-TC-PAD15)",
+              "U7001-15 SN74HC161N-RCO Passive"
+            ],
+            [
+              "UNCONNECTED-(U7001-Q3-PAD11)",
+              "U7001-11 SN74HC161N-QD Passive"
+            ],
+            [
+              "UNCONNECTED-(U7017-TC-PAD15)",
+              "U7017-15 SN74HC161N-RCO Passive"
+            ],
+            [
+              "/B04_S07_CONV1/C1_IC0",
+              "U7017-14 SN74HC161N-QA Passive"
+            ],
+            [
+              "UNCONNECTED-(U7017-Q1-PAD13)",
+              "U7017-13 SN74HC161N-QB Passive"
+            ],
+            [
+              "UNCONNECTED-(U7017-Q2-PAD12)",
+              "U7017-12 SN74HC161N-QC Passive"
+            ],
+            [
+              "UNCONNECTED-(U7017-Q3-PAD11)",
+              "U7017-11 SN74HC161N-QD Passive"
+            ],
+            [
+              "UNCONNECTED-(U7140-TC-PAD15)",
+              "U7140-15 SN74HC161N-RCO Passive"
+            ]
+          ]
+        }
+      },
+      "flags": [],
+      "device_types": {},
+      "is_d": false,
+      "single_pin_nets": 43,
+      "net_count": 194,
+      "single_pin_source": ".work_20261128/sim_boards_93\\B04-5_CONV1.txt"
+    }
+  ]
+}

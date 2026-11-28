@@ -1,0 +1,30 @@
+⚠ connector looks DEGRADED under load (recent EFFECT failure rate 56%, 2 consecutive failures) — insert a light read + short pause before retrying; consider `easyeda doc reload` if this persists
+{
+  "id": "req_5266",
+  "type": "response",
+  "version": "v1",
+  "windowId": "306a891f-ce1e-4861-b027-7d5d8330d522",
+  "createdAt": "2026-11-28T03:35:27.2508207Z",
+  "ok": false,
+  "result": {
+    "degraded": {
+      "consecutiveFailures": 2,
+      "degraded": true,
+      "fakeFailures": 0,
+      "fakeSuccesses": 0,
+      "recentFailureRate": 0.5556,
+      "recentSamples": 9,
+      "verifiedSamples": 0
+    }
+  },
+  "warnings": [
+    "connector looks DEGRADED under load (recent EFFECT failure rate 56%, 2 consecutive failures) — insert a light read + short pause before retrying; consider `easyeda doc reload` if this persists"
+  ],
+  "error": {
+    "code": "EDA_CALL_FAILED",
+    "message": "Failed to export netlist.",
+    "detail": "Netlist export requires an identifiable active schematic tab."
+  },
+  "seq": 9,
+  "seqAbandoned": 0
+}

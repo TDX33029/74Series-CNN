@@ -1,0 +1,171 @@
+checkpoint 20261127T183057531710500-79e8 (delta, 1746 bytes stored)
+{
+  "ok": false,
+  "partial": true,
+  "succeeded": [
+    "U7086:7",
+    "U7086:9"
+  ],
+  "failed": [
+    "U7086:6"
+  ],
+  "connections": [
+    {
+      "pin": "U7086:6",
+      "net": "/B04_S07_CONV1/C1_P2_4",
+      "kind": "net_label",
+      "pinX": 740,
+      "pinY": 3660,
+      "selected": {
+        "direction": "left",
+        "offset": 110,
+        "endPoint": {
+          "x": 630,
+          "y": 3660
+        },
+        "score": 1000000091,
+        "reasons": [
+          {
+            "cost": 1000000000,
+            "desc": "stub touches an existing (foreign-net) wire (hard reject)"
+          },
+          {
+            "cost": 100,
+            "desc": "stub runs close to a pin fanout channel"
+          },
+          {
+            "cost": 11,
+            "desc": "offset cost"
+          },
+          {
+            "cost": -20,
+            "desc": "matches pin outward side"
+          }
+        ]
+      },
+      "rejected": [
+        {
+          "direction": "right",
+          "offset": 110,
+          "score": 3000000611,
+          "reason": "stub crosses a non-target pin (hard reject)"
+        },
+        {
+          "direction": "down",
+          "offset": 110,
+          "score": 3000001001,
+          "reason": "stub crosses a non-target pin (hard reject)"
+        },
+        {
+          "direction": "up",
+          "offset": 110,
+          "score": 3000001111,
+          "reason": "stub crosses a non-target pin (hard reject)"
+        }
+      ],
+      "error": "no safe candidate: every direction/offset is unsafe (stub touches an existing (foreign-net) wire (hard reject)) — resolve the layout (move the part, clear the wire, or free the title-block corner) and retry",
+      "state": "new"
+    },
+    {
+      "pin": "U7086:7",
+      "net": "/B04_S07_CONV1/C1_S12_C0",
+      "kind": "net_label",
+      "pinX": 740,
+      "pinY": 3610,
+      "selected": {
+        "direction": "left",
+        "offset": 120,
+        "endPoint": {
+          "x": 620,
+          "y": 3610
+        },
+        "score": -8,
+        "reasons": [
+          {
+            "cost": 12,
+            "desc": "offset cost"
+          },
+          {
+            "cost": -20,
+            "desc": "matches pin outward side"
+          }
+        ]
+      },
+      "rejected": [
+        {
+          "direction": "right",
+          "offset": 120,
+          "score": 1000000512,
+          "reason": "引出方向不沿引脚朝外方向（hard reject）"
+        },
+        {
+          "direction": "down",
+          "offset": 120,
+          "score": 3000000002,
+          "reason": "stub crosses a non-target pin (hard reject)"
+        },
+        {
+          "direction": "up",
+          "offset": 120,
+          "score": 3000001012,
+          "reason": "stub crosses a non-target pin (hard reject)"
+        }
+      ],
+      "wirePrimitiveId": "33136e16b04e4b7b",
+      "flagPrimitiveId": "9da62e940f9bdd93",
+      "state": "new"
+    },
+    {
+      "pin": "U7086:9",
+      "net": "/B04_S07_CONV1/C1_S12_C1",
+      "kind": "net_label",
+      "pinX": 840,
+      "pinY": 3630,
+      "selected": {
+        "direction": "right",
+        "offset": 120,
+        "endPoint": {
+          "x": 960,
+          "y": 3630
+        },
+        "score": -8,
+        "reasons": [
+          {
+            "cost": 12,
+            "desc": "offset cost"
+          },
+          {
+            "cost": -20,
+            "desc": "matches pin outward side"
+          }
+        ]
+      },
+      "rejected": [
+        {
+          "direction": "left",
+          "offset": 120,
+          "score": 2000011612,
+          "reason": "stub crosses a non-target pin (hard reject)"
+        },
+        {
+          "direction": "down",
+          "offset": 120,
+          "score": 3000000002,
+          "reason": "stub crosses a non-target pin (hard reject)"
+        },
+        {
+          "direction": "up",
+          "offset": 120,
+          "score": 3000000012,
+          "reason": "stub crosses a non-target pin (hard reject)"
+        }
+      ],
+      "wirePrimitiveId": "2a2f833465de747d",
+      "flagPrimitiveId": "6018034eb8232c00",
+      "state": "new"
+    }
+  ],
+  "titleBlockProvisional": true,
+  "note": "no sheet bbox exposed — title-block keep-out is provisional and was NOT geometrically enforced"
+}
+autoconnect: 1 connection(s) failed

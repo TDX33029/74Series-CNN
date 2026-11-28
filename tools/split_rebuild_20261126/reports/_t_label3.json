@@ -1,0 +1,63 @@
+checkpoint 20261127T175017897031500-4748 (delta, 2274 bytes stored)
+⚠ 30 pre-existing geometry finding(s) retained as diagnostics; this validates this write's changes, not the whole page.
+{
+  "ok": true,
+  "succeeded": [
+    "J_B042B:11"
+  ],
+  "connections": [
+    {
+      "pin": "J_B042B:11",
+      "net": "/B04_S07_CONV1/C1_A0_0",
+      "kind": "net_label",
+      "pinX": 930,
+      "pinY": 195,
+      "selected": {
+        "direction": "right",
+        "offset": 110,
+        "endPoint": {
+          "x": 1040,
+          "y": 195
+        },
+        "score": 91,
+        "reasons": [
+          {
+            "cost": 100,
+            "desc": "stub runs close to a pin fanout channel"
+          },
+          {
+            "cost": 11,
+            "desc": "offset cost"
+          },
+          {
+            "cost": -20,
+            "desc": "matches pin outward side"
+          }
+        ]
+      },
+      "rejected": [
+        {
+          "direction": "down",
+          "offset": 110,
+          "score": 2000001101,
+          "reason": "stub crosses a non-target pin (hard reject)"
+        },
+        {
+          "direction": "up",
+          "offset": 110,
+          "score": 2000001111,
+          "reason": "stub crosses a non-target pin (hard reject)"
+        },
+        {
+          "direction": "left",
+          "offset": 110,
+          "score": 2000011611,
+          "reason": "stub crosses a non-target pin (hard reject)"
+        }
+      ],
+      "wirePrimitiveId": "3f0322625f55ef12",
+      "flagPrimitiveId": "8e36d190221126ae",
+      "state": "new"
+    }
+  ]
+}

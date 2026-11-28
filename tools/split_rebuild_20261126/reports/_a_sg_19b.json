@@ -1,0 +1,900 @@
+checkpoint 20261127T182851734408400-08e8 (delta, 1524 bytes stored)
+{
+  "ok": true,
+  "succeeded": [
+    "U7080:12",
+    "U7080:13",
+    "U7080:15",
+    "U7080:16",
+    "U7080:17",
+    "U7080:18",
+    "U7080:19",
+    "U7080:2",
+    "U7080:21",
+    "U7080:23",
+    "U7080:24",
+    "U7080:25",
+    "U7080:26",
+    "U7080:27",
+    "U7080:3"
+  ],
+  "connections": [
+    {
+      "pin": "U7080:12",
+      "net": "/B04_S07_CONV1/C1_P2_9",
+      "kind": "net_label",
+      "pinX": 100,
+      "pinY": 3605,
+      "selected": {
+        "direction": "left",
+        "offset": 110,
+        "endPoint": {
+          "x": -10,
+          "y": 3605
+        },
+        "score": 91,
+        "reasons": [
+          {
+            "cost": 100,
+            "desc": "stub runs close to a pin fanout channel"
+          },
+          {
+            "cost": 11,
+            "desc": "offset cost"
+          },
+          {
+            "cost": -20,
+            "desc": "matches pin outward side"
+          }
+        ]
+      },
+      "rejected": [
+        {
+          "direction": "right",
+          "offset": 110,
+          "score": 2000001611,
+          "reason": "stub crosses a non-target pin (hard reject)"
+        },
+        {
+          "direction": "down",
+          "offset": 110,
+          "score": 3000001101,
+          "reason": "stub crosses a non-target pin (hard reject)"
+        },
+        {
+          "direction": "up",
+          "offset": 110,
+          "score": 3000011111,
+          "reason": "stub crosses a non-target pin (hard reject)"
+        }
+      ],
+      "wirePrimitiveId": "835a803a67a25c78",
+      "flagPrimitiveId": "c30f061fd56918f3",
+      "state": "new"
+    },
+    {
+      "pin": "U7080:13",
+      "net": "/B04_S07_CONV1/C1_P2_10",
+      "kind": "net_label",
+      "pinX": 100,
+      "pinY": 3595,
+      "selected": {
+        "direction": "left",
+        "offset": 115,
+        "endPoint": {
+          "x": -15,
+          "y": 3595
+        },
+        "score": 2091.5,
+        "reasons": [
+          {
+            "cost": 1000,
+            "desc": "label collides with an existing flag/port/label"
+          },
+          {
+            "cost": 1000,
+            "desc": "stub runs through an existing flag/port/label"
+          },
+          {
+            "cost": 100,
+            "desc": "stub runs close to a pin fanout channel"
+          },
+          {
+            "cost": 11.5,
+            "desc": "offset cost"
+          },
+          {
+            "cost": -20,
+            "desc": "matches pin outward side"
+          }
+        ]
+      },
+      "rejected": [
+        {
+          "direction": "right",
+          "offset": 115,
+          "score": 2000001611.5,
+          "reason": "stub crosses a non-target pin (hard reject)"
+        },
+        {
+          "direction": "down",
+          "offset": 115,
+          "score": 3000000101.5,
+          "reason": "stub crosses a non-target pin (hard reject)"
+        },
+        {
+          "direction": "up",
+          "offset": 115,
+          "score": 3000012111.5,
+          "reason": "stub crosses a non-target pin (hard reject)"
+        }
+      ],
+      "wirePrimitiveId": "9b5fbcf242ccea24",
+      "flagPrimitiveId": "4d8e3931544f8af1",
+      "warning": "落点带痕(score=2092):label collides with an existing flag/port/label; stub runs through an existing flag/port/label —— 建议挪件腾位后重连",
+      "state": "new"
+    },
+    {
+      "pin": "U7080:15",
+      "net": "/B04_S07_CONV1/C1_P2_11",
+      "kind": "net_label",
+      "pinX": 200,
+      "pinY": 3585,
+      "selected": {
+        "direction": "right",
+        "offset": 115,
+        "endPoint": {
+          "x": 315,
+          "y": 3585
+        },
+        "score": 2091.5,
+        "reasons": [
+          {
+            "cost": 1000,
+            "desc": "label collides with an existing flag/port/label"
+          },
+          {
+            "cost": 1000,
+            "desc": "label lies on an existing wire"
+          },
+          {
+            "cost": 100,
+            "desc": "stub runs close to a pin fanout channel"
+          },
+          {
+            "cost": 11.5,
+            "desc": "offset cost"
+          },
+          {
+            "cost": -20,
+            "desc": "matches pin outward side"
+          }
+        ]
+      },
+      "rejected": [
+        {
+          "direction": "down",
+          "offset": 115,
+          "score": 1000000101.5,
+          "reason": "引出方向不沿引脚朝外方向（hard reject）"
+        },
+        {
+          "direction": "up",
+          "offset": 115,
+          "score": 3000001111.5,
+          "reason": "stub crosses a non-target pin (hard reject)"
+        },
+        {
+          "direction": "left",
+          "offset": 115,
+          "score": 3000010611.5,
+          "reason": "stub crosses a non-target pin (hard reject)"
+        }
+      ],
+      "wirePrimitiveId": "ef9693a3918ae452",
+      "flagPrimitiveId": "8a6a213189947a79",
+      "warning": "落点带痕(score=2092):label collides with an existing flag/port/label; label lies on an existing wire —— 建议挪件腾位后重连",
+      "state": "new"
+    },
+    {
+      "pin": "U7080:16",
+      "net": "/B04_S07_CONV1/C1_P2_12",
+      "kind": "net_label",
+      "pinX": 200,
+      "pinY": 3595,
+      "selected": {
+        "direction": "right",
+        "offset": 115,
+        "endPoint": {
+          "x": 315,
+          "y": 3595
+        },
+        "score": 1091.5,
+        "reasons": [
+          {
+            "cost": 1000,
+            "desc": "label collides with an existing flag/port/label"
+          },
+          {
+            "cost": 100,
+            "desc": "stub runs close to a pin fanout channel"
+          },
+          {
+            "cost": 11.5,
+            "desc": "offset cost"
+          },
+          {
+            "cost": -20,
+            "desc": "matches pin outward side"
+          }
+        ]
+      },
+      "rejected": [
+        {
+          "direction": "down",
+          "offset": 115,
+          "score": 3000000101.5,
+          "reason": "stub crosses a non-target pin (hard reject)"
+        },
+        {
+          "direction": "up",
+          "offset": 115,
+          "score": 3000003111.5,
+          "reason": "stub crosses a non-target pin (hard reject)"
+        },
+        {
+          "direction": "left",
+          "offset": 115,
+          "score": 3000010611.5,
+          "reason": "stub crosses a non-target pin (hard reject)"
+        }
+      ],
+      "wirePrimitiveId": "fbc9cd89e6d73b85",
+      "flagPrimitiveId": "f3ee88a9c2550cf3",
+      "warning": "落点带痕(score=1092):label collides with an existing flag/port/label —— 建议挪件腾位后重连",
+      "state": "new"
+    },
+    {
+      "pin": "U7080:17",
+      "net": "/B04_S07_CONV1/C1_P2_13",
+      "kind": "net_label",
+      "pinX": 200,
+      "pinY": 3605,
+      "selected": {
+        "direction": "right",
+        "offset": 115,
+        "endPoint": {
+          "x": 315,
+          "y": 3605
+        },
+        "score": 2091.5,
+        "reasons": [
+          {
+            "cost": 1000,
+            "desc": "label collides with an existing flag/port/label"
+          },
+          {
+            "cost": 1000,
+            "desc": "label lies on an existing wire"
+          },
+          {
+            "cost": 100,
+            "desc": "stub runs close to a pin fanout channel"
+          },
+          {
+            "cost": 11.5,
+            "desc": "offset cost"
+          },
+          {
+            "cost": -20,
+            "desc": "matches pin outward side"
+          }
+        ]
+      },
+      "rejected": [
+        {
+          "direction": "down",
+          "offset": 115,
+          "score": 3000000101.5,
+          "reason": "stub crosses a non-target pin (hard reject)"
+        },
+        {
+          "direction": "up",
+          "offset": 115,
+          "score": 3000002111.5,
+          "reason": "stub crosses a non-target pin (hard reject)"
+        },
+        {
+          "direction": "left",
+          "offset": 115,
+          "score": 3000010611.5,
+          "reason": "stub crosses a non-target pin (hard reject)"
+        }
+      ],
+      "wirePrimitiveId": "93237bed4f6362ff",
+      "flagPrimitiveId": "ffcea5567c5b2060",
+      "warning": "落点带痕(score=2092):label collides with an existing flag/port/label; label lies on an existing wire —— 建议挪件腾位后重连",
+      "state": "new"
+    },
+    {
+      "pin": "U7080:18",
+      "net": "/B04_S07_CONV1/C1_P2_14",
+      "kind": "net_label",
+      "pinX": 200,
+      "pinY": 3615,
+      "selected": {
+        "direction": "right",
+        "offset": 115,
+        "endPoint": {
+          "x": 315,
+          "y": 3615
+        },
+        "score": 1091.5,
+        "reasons": [
+          {
+            "cost": 1000,
+            "desc": "label collides with an existing flag/port/label"
+          },
+          {
+            "cost": 100,
+            "desc": "stub runs close to a pin fanout channel"
+          },
+          {
+            "cost": 11.5,
+            "desc": "offset cost"
+          },
+          {
+            "cost": -20,
+            "desc": "matches pin outward side"
+          }
+        ]
+      },
+      "rejected": [
+        {
+          "direction": "down",
+          "offset": 115,
+          "score": 3000000101.5,
+          "reason": "stub crosses a non-target pin (hard reject)"
+        },
+        {
+          "direction": "up",
+          "offset": 115,
+          "score": 3000001111.5,
+          "reason": "stub crosses a non-target pin (hard reject)"
+        },
+        {
+          "direction": "left",
+          "offset": 115,
+          "score": 3000010611.5,
+          "reason": "stub crosses a non-target pin (hard reject)"
+        }
+      ],
+      "wirePrimitiveId": "160ea60f250c1466",
+      "flagPrimitiveId": "280b092a74139496",
+      "warning": "落点带痕(score=1092):label collides with an existing flag/port/label —— 建议挪件腾位后重连",
+      "state": "new"
+    },
+    {
+      "pin": "U7080:19",
+      "net": "/B04_S07_CONV1/C1_P2_15",
+      "kind": "net_label",
+      "pinX": 200,
+      "pinY": 3625,
+      "selected": {
+        "direction": "right",
+        "offset": 115,
+        "endPoint": {
+          "x": 315,
+          "y": 3625
+        },
+        "score": 2091.5,
+        "reasons": [
+          {
+            "cost": 1000,
+            "desc": "stub runs through an existing flag/port/label"
+          },
+          {
+            "cost": 1000,
+            "desc": "stub or label blocks another pin's exit"
+          },
+          {
+            "cost": 100,
+            "desc": "stub runs close to a pin fanout channel"
+          },
+          {
+            "cost": 11.5,
+            "desc": "offset cost"
+          },
+          {
+            "cost": -20,
+            "desc": "matches pin outward side"
+          }
+        ]
+      },
+      "rejected": [
+        {
+          "direction": "down",
+          "offset": 115,
+          "score": 3000000101.5,
+          "reason": "stub crosses a non-target pin (hard reject)"
+        },
+        {
+          "direction": "up",
+          "offset": 115,
+          "score": 3000001111.5,
+          "reason": "stub crosses a non-target pin (hard reject)"
+        },
+        {
+          "direction": "left",
+          "offset": 115,
+          "score": 3000010611.5,
+          "reason": "stub crosses a non-target pin (hard reject)"
+        }
+      ],
+      "wirePrimitiveId": "7fc55a5aa13f2041",
+      "flagPrimitiveId": "89acc42a1330bedf",
+      "warning": "落点带痕(score=2092):stub runs through an existing flag/port/label; stub or label blocks another pin's exit —— 建议挪件腾位后重连",
+      "state": "new"
+    },
+    {
+      "pin": "U7080:2",
+      "net": "/B04_S07_CONV1/C1_A1_4",
+      "kind": "net_label",
+      "pinX": 100,
+      "pinY": 3705,
+      "selected": {
+        "direction": "left",
+        "offset": 110,
+        "endPoint": {
+          "x": -10,
+          "y": 3705
+        },
+        "score": 91,
+        "reasons": [
+          {
+            "cost": 100,
+            "desc": "stub runs close to a pin fanout channel"
+          },
+          {
+            "cost": 11,
+            "desc": "offset cost"
+          },
+          {
+            "cost": -20,
+            "desc": "matches pin outward side"
+          }
+        ]
+      },
+      "rejected": [
+        {
+          "direction": "right",
+          "offset": 110,
+          "score": 2000002611,
+          "reason": "stub crosses a non-target pin (hard reject)"
+        },
+        {
+          "direction": "up",
+          "offset": 110,
+          "score": 3000000111,
+          "reason": "stub crosses a non-target pin (hard reject)"
+        },
+        {
+          "direction": "down",
+          "offset": 110,
+          "score": 3000011101,
+          "reason": "stub crosses a non-target pin (hard reject)"
+        }
+      ],
+      "wirePrimitiveId": "965a90a2cb146b02",
+      "flagPrimitiveId": "bc7b0647d9447b3e",
+      "state": "new"
+    },
+    {
+      "pin": "U7080:21",
+      "net": "/B04_S07_CONV1/C1_A1_2",
+      "kind": "net_label",
+      "pinX": 200,
+      "pinY": 3645,
+      "selected": {
+        "direction": "right",
+        "offset": 110,
+        "endPoint": {
+          "x": 310,
+          "y": 3645
+        },
+        "score": 2091,
+        "reasons": [
+          {
+            "cost": 1000,
+            "desc": "stub runs through an existing flag/port/label"
+          },
+          {
+            "cost": 1000,
+            "desc": "stub or label blocks another pin's exit"
+          },
+          {
+            "cost": 100,
+            "desc": "stub runs close to a pin fanout channel"
+          },
+          {
+            "cost": 11,
+            "desc": "offset cost"
+          },
+          {
+            "cost": -20,
+            "desc": "matches pin outward side"
+          }
+        ]
+      },
+      "rejected": [
+        {
+          "direction": "left",
+          "offset": 110,
+          "score": 2000011611,
+          "reason": "stub crosses a non-target pin (hard reject)"
+        },
+        {
+          "direction": "down",
+          "offset": 110,
+          "score": 3000000101,
+          "reason": "stub crosses a non-target pin (hard reject)"
+        },
+        {
+          "direction": "up",
+          "offset": 110,
+          "score": 3000001111,
+          "reason": "stub crosses a non-target pin (hard reject)"
+        }
+      ],
+      "wirePrimitiveId": "e57e059754d29a50",
+      "flagPrimitiveId": "0917ffb37545bb4b",
+      "warning": "落点带痕(score=2091):stub runs through an existing flag/port/label; stub or label blocks another pin's exit —— 建议挪件腾位后重连",
+      "state": "new"
+    },
+    {
+      "pin": "U7080:23",
+      "net": "/B04_S07_CONV1/C1_A1_3",
+      "kind": "net_label",
+      "pinX": 200,
+      "pinY": 3665,
+      "selected": {
+        "direction": "right",
+        "offset": 110,
+        "endPoint": {
+          "x": 310,
+          "y": 3665
+        },
+        "score": 1091,
+        "reasons": [
+          {
+            "cost": 1000,
+            "desc": "stub runs through an existing flag/port/label"
+          },
+          {
+            "cost": 100,
+            "desc": "stub runs close to a pin fanout channel"
+          },
+          {
+            "cost": 11,
+            "desc": "offset cost"
+          },
+          {
+            "cost": -20,
+            "desc": "matches pin outward side"
+          }
+        ]
+      },
+      "rejected": [
+        {
+          "direction": "left",
+          "offset": 110,
+          "score": 2000011611,
+          "reason": "stub crosses a non-target pin (hard reject)"
+        },
+        {
+          "direction": "down",
+          "offset": 110,
+          "score": 3000000101,
+          "reason": "stub crosses a non-target pin (hard reject)"
+        },
+        {
+          "direction": "up",
+          "offset": 110,
+          "score": 3000001111,
+          "reason": "stub crosses a non-target pin (hard reject)"
+        }
+      ],
+      "wirePrimitiveId": "cfa9dedfc02d4ce2",
+      "flagPrimitiveId": "c5f74b69908f4180",
+      "warning": "落点带痕(score=1091):stub runs through an existing flag/port/label —— 建议挪件腾位后重连",
+      "state": "new"
+    },
+    {
+      "pin": "U7080:24",
+      "net": "/B04_S07_CONV1/C1_A1_1",
+      "kind": "net_label",
+      "pinX": 200,
+      "pinY": 3675,
+      "selected": {
+        "direction": "right",
+        "offset": 110,
+        "endPoint": {
+          "x": 310,
+          "y": 3675
+        },
+        "score": 1091,
+        "reasons": [
+          {
+            "cost": 1000,
+            "desc": "stub or label blocks another pin's exit"
+          },
+          {
+            "cost": 100,
+            "desc": "stub runs close to a pin fanout channel"
+          },
+          {
+            "cost": 11,
+            "desc": "offset cost"
+          },
+          {
+            "cost": -20,
+            "desc": "matches pin outward side"
+          }
+        ]
+      },
+      "rejected": [
+        {
+          "direction": "left",
+          "offset": 110,
+          "score": 2000011611,
+          "reason": "stub crosses a non-target pin (hard reject)"
+        },
+        {
+          "direction": "down",
+          "offset": 110,
+          "score": 3000000101,
+          "reason": "stub crosses a non-target pin (hard reject)"
+        },
+        {
+          "direction": "up",
+          "offset": 110,
+          "score": 3000001111,
+          "reason": "stub crosses a non-target pin (hard reject)"
+        }
+      ],
+      "wirePrimitiveId": "eff9fa5fe0f487cf",
+      "flagPrimitiveId": "ce406b8249705677",
+      "warning": "落点带痕(score=1091):stub or label blocks another pin's exit —— 建议挪件腾位后重连",
+      "state": "new"
+    },
+    {
+      "pin": "U7080:25",
+      "net": "/B04_S07_CONV1/C1_A1_0",
+      "kind": "net_label",
+      "pinX": 200,
+      "pinY": 3685,
+      "selected": {
+        "direction": "right",
+        "offset": 110,
+        "endPoint": {
+          "x": 310,
+          "y": 3685
+        },
+        "score": 1091,
+        "reasons": [
+          {
+            "cost": 1000,
+            "desc": "stub or label blocks another pin's exit"
+          },
+          {
+            "cost": 100,
+            "desc": "stub runs close to a pin fanout channel"
+          },
+          {
+            "cost": 11,
+            "desc": "offset cost"
+          },
+          {
+            "cost": -20,
+            "desc": "matches pin outward side"
+          }
+        ]
+      },
+      "rejected": [
+        {
+          "direction": "left",
+          "offset": 110,
+          "score": 2000011611,
+          "reason": "stub crosses a non-target pin (hard reject)"
+        },
+        {
+          "direction": "down",
+          "offset": 110,
+          "score": 3000000101,
+          "reason": "stub crosses a non-target pin (hard reject)"
+        },
+        {
+          "direction": "up",
+          "offset": 110,
+          "score": 3000001111,
+          "reason": "stub crosses a non-target pin (hard reject)"
+        }
+      ],
+      "wirePrimitiveId": "4223bcd060638b4b",
+      "flagPrimitiveId": "d73d80867e57946f",
+      "warning": "落点带痕(score=1091):stub or label blocks another pin's exit —— 建议挪件腾位后重连",
+      "state": "new"
+    },
+    {
+      "pin": "U7080:26",
+      "net": "/B04_S07_CONV1/C1_A1_5",
+      "kind": "net_label",
+      "pinX": 200,
+      "pinY": 3695,
+      "selected": {
+        "direction": "right",
+        "offset": 110,
+        "endPoint": {
+          "x": 310,
+          "y": 3695
+        },
+        "score": 1091,
+        "reasons": [
+          {
+            "cost": 1000,
+            "desc": "stub or label blocks another pin's exit"
+          },
+          {
+            "cost": 100,
+            "desc": "stub runs close to a pin fanout channel"
+          },
+          {
+            "cost": 11,
+            "desc": "offset cost"
+          },
+          {
+            "cost": -20,
+            "desc": "matches pin outward side"
+          }
+        ]
+      },
+      "rejected": [
+        {
+          "direction": "left",
+          "offset": 110,
+          "score": 2000011611,
+          "reason": "stub crosses a non-target pin (hard reject)"
+        },
+        {
+          "direction": "down",
+          "offset": 110,
+          "score": 3000000101,
+          "reason": "stub crosses a non-target pin (hard reject)"
+        },
+        {
+          "direction": "up",
+          "offset": 110,
+          "score": 3000001111,
+          "reason": "stub crosses a non-target pin (hard reject)"
+        }
+      ],
+      "wirePrimitiveId": "12704a0e2041c186",
+      "flagPrimitiveId": "4ae1acb9706b58dd",
+      "warning": "落点带痕(score=1091):stub or label blocks another pin's exit —— 建议挪件腾位后重连",
+      "state": "new"
+    },
+    {
+      "pin": "U7080:27",
+      "net": "/B04_S07_CONV1/C1_A1_6",
+      "kind": "net_label",
+      "pinX": 200,
+      "pinY": 3705,
+      "selected": {
+        "direction": "right",
+        "offset": 110,
+        "endPoint": {
+          "x": 310,
+          "y": 3705
+        },
+        "score": 1091,
+        "reasons": [
+          {
+            "cost": 1000,
+            "desc": "stub or label blocks another pin's exit"
+          },
+          {
+            "cost": 100,
+            "desc": "stub runs close to a pin fanout channel"
+          },
+          {
+            "cost": 11,
+            "desc": "offset cost"
+          },
+          {
+            "cost": -20,
+            "desc": "matches pin outward side"
+          }
+        ]
+      },
+      "rejected": [
+        {
+          "direction": "down",
+          "offset": 110,
+          "score": 3000000101,
+          "reason": "stub crosses a non-target pin (hard reject)"
+        },
+        {
+          "direction": "up",
+          "offset": 110,
+          "score": 3000000111,
+          "reason": "stub crosses a non-target pin (hard reject)"
+        },
+        {
+          "direction": "left",
+          "offset": 110,
+          "score": 3000010611,
+          "reason": "stub crosses a non-target pin (hard reject)"
+        }
+      ],
+      "wirePrimitiveId": "3abdfe432228f486",
+      "flagPrimitiveId": "ba07ea94ce6460ec",
+      "warning": "落点带痕(score=1091):stub or label blocks another pin's exit —— 建议挪件腾位后重连",
+      "state": "new"
+    },
+    {
+      "pin": "U7080:3",
+      "net": "/B04_S07_CONV1/C1_B1_7",
+      "kind": "net_label",
+      "pinX": 100,
+      "pinY": 3695,
+      "selected": {
+        "direction": "left",
+        "offset": 110,
+        "endPoint": {
+          "x": -10,
+          "y": 3695
+        },
+        "score": 91,
+        "reasons": [
+          {
+            "cost": 100,
+            "desc": "stub runs close to a pin fanout channel"
+          },
+          {
+            "cost": 11,
+            "desc": "offset cost"
+          },
+          {
+            "cost": -20,
+            "desc": "matches pin outward side"
+          }
+        ]
+      },
+      "rejected": [
+        {
+          "direction": "up",
+          "offset": 110,
+          "score": 3000000111,
+          "reason": "stub crosses a non-target pin (hard reject)"
+        },
+        {
+          "direction": "right",
+          "offset": 110,
+          "score": 3000000611,
+          "reason": "stub crosses a non-target pin (hard reject)"
+        },
+        {
+          "direction": "down",
+          "offset": 110,
+          "score": 3000011101,
+          "reason": "stub crosses a non-target pin (hard reject)"
+        }
+      ],
+      "wirePrimitiveId": "1284c087a6d41a4b",
+      "flagPrimitiveId": "b66c281856e21f9e",
+      "state": "new"
+    }
+  ],
+  "titleBlockProvisional": true,
+  "note": "no sheet bbox exposed — title-block keep-out is provisional and was NOT geometrically enforced"
+}

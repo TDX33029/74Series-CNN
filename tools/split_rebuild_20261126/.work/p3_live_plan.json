@@ -1,0 +1,262 @@
+{
+  "schemaVersion": 1,
+  "connectivity": {
+    "schemaVersion": "1.4",
+    "projectId": "86c1d8c59be2462ebb49fab075a5c297",
+    "documentId": "f30d90f622138ab0",
+    "components": [
+      {
+        "id": "cmp-RP1",
+        "uniqueId": "gge396",
+        "ref": "RP1",
+        "device": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "deviceUuid": "65abbad5fa864933b552e0f016ece0db",
+          "name": "0402WGF1001TCE"
+        },
+        "footprint": "8c53bb5ffb5f0322",
+        "footprintRef": {
+          "libraryUuid": "0819f05c4eef4c71ace90d822a990e87",
+          "name": "R0402",
+          "uuid": "8c53bb5ffb5f0322"
+        },
+        "pins": [
+          {
+            "number": "1",
+            "name": "1",
+            "x": 100,
+            "y": 755
+          },
+          {
+            "number": "2",
+            "name": "2",
+            "x": 140,
+            "y": 755
+          }
+        ],
+        "placement": {
+          "x": 120,
+          "y": 755,
+          "bbox": {
+            "minX": 110,
+            "minY": 745,
+            "maxX": 130,
+            "maxY": 765
+          }
+        },
+        "pageId": "f30d90f622138ab0"
+      }
+    ],
+    "nets": [
+      {
+        "id": "net-24304eaabc9f91e57f67dcd57c78ffde465646ff896acb56e140f1803d4f7650",
+        "name": "+5V",
+        "scope": "local"
+      },
+      {
+        "id": "net-0a528859dcb60191c0a644e9f994ded8b44a5ff5bce81357b1cc8bbeea0f5da7",
+        "name": "LEDPWR_A",
+        "scope": "local"
+      }
+    ],
+    "connections": [
+      {
+        "componentId": "cmp-RP1",
+        "pinNumber": "1",
+        "netId": "net-24304eaabc9f91e57f67dcd57c78ffde465646ff896acb56e140f1803d4f7650",
+        "kind": "netlist"
+      },
+      {
+        "componentId": "cmp-RP1",
+        "pinNumber": "2",
+        "netId": "net-0a528859dcb60191c0a644e9f994ded8b44a5ff5bce81357b1cc8bbeea0f5da7",
+        "kind": "netlist"
+      }
+    ],
+    "modules": [
+      {
+        "id": "module-B08-5_FC1-2-p3",
+        "name": "B08-5_FC1-2-p3",
+        "coreComponents": [
+          "cmp-RP1"
+        ],
+        "internalNets": [
+          "net-0a528859dcb60191c0a644e9f994ded8b44a5ff5bce81357b1cc8bbeea0f5da7",
+          "net-24304eaabc9f91e57f67dcd57c78ffde465646ff896acb56e140f1803d4f7650"
+        ]
+      }
+    ]
+  },
+  "connectionMode": "net-labels",
+  "sheet": {
+    "minX": 0,
+    "minY": 0,
+    "maxX": 1170,
+    "maxY": 825
+  },
+  "placementBoundarySource": "sheet-bbox-fallback",
+  "usableBounds": {
+    "minX": 10,
+    "minY": 10,
+    "maxX": 1160,
+    "maxY": 815
+  },
+  "keepouts": [
+    {
+      "minX": 468,
+      "minY": 0,
+      "maxX": 1170,
+      "maxY": 198
+    }
+  ],
+  "layout": {
+    "schemaVersion": 1,
+    "documentId": "f30d90f622138ab0",
+    "placements": [
+      {
+        "primitiveId": "",
+        "designator": "RP1",
+        "x": 120,
+        "y": 755,
+        "rotation": 0,
+        "mirror": false,
+        "bbox": {
+          "minX": 110,
+          "minY": 745,
+          "maxX": 130,
+          "maxY": 765
+        },
+        "pins": [
+          {
+            "number": "1",
+            "name": "1",
+            "net": "+5V",
+            "x": 100,
+            "y": 755
+          },
+          {
+            "number": "2",
+            "name": "2",
+            "net": "LEDPWR_A",
+            "x": 140,
+            "y": 755
+          }
+        ]
+      }
+    ],
+    "wires": null,
+    "flags": [
+      {
+        "net": "+5V",
+        "kind": "net_port_bi",
+        "pinX": 100,
+        "pinY": 755,
+        "direction": "left",
+        "offset": 10
+      },
+      {
+        "net": "LEDPWR_A",
+        "kind": "net_port_bi",
+        "pinX": 140,
+        "pinY": 755,
+        "direction": "right",
+        "offset": 10
+      }
+    ],
+    "expectedPinNets": {
+      "RP1.1": "+5V",
+      "RP1.2": "LEDPWR_A"
+    },
+    "frames": [
+      {
+        "id": "module-B08-5_FC1-2-p3",
+        "title": "B08-5_FC1-2 第4页",
+        "rect": {
+          "minX": 10,
+          "minY": 715,
+          "maxX": 260,
+          "maxY": 815
+        },
+        "titleX": 20,
+        "titleY": 805,
+        "fontSize": 20,
+        "color": "#AA00AA",
+        "lineType": 1,
+        "titleLayout": {
+          "width": 215,
+          "height": 20,
+          "clearance": 5,
+          "obstacles": [
+            {
+              "minX": 110,
+              "minY": 725,
+              "maxX": 130,
+              "maxY": 780
+            },
+            {
+              "minX": 130,
+              "minY": 725,
+              "maxX": 166,
+              "maxY": 780
+            },
+            {
+              "minX": 99.5,
+              "minY": 754.5,
+              "maxX": 110.5,
+              "maxY": 755.5
+            },
+            {
+              "minX": 129.5,
+              "minY": 754.5,
+              "maxX": 140.5,
+              "maxY": 755.5
+            },
+            {
+              "minX": 49.5,
+              "minY": 749.5,
+              "maxX": 80.5,
+              "maxY": 760.5
+            },
+            {
+              "minX": 23.5,
+              "minY": 749.5,
+              "maxX": 49.5,
+              "maxY": 760.5
+            },
+            {
+              "minX": 89.5,
+              "minY": 754.5,
+              "maxX": 100.5,
+              "maxY": 755.5
+            },
+            {
+              "minX": 159.5,
+              "minY": 749.5,
+              "maxX": 190.5,
+              "maxY": 760.5
+            },
+            {
+              "minX": 190.5,
+              "minY": 749.5,
+              "maxX": 246.5,
+              "maxY": 760.5
+            },
+            {
+              "minX": 139.5,
+              "minY": 754.5,
+              "maxX": 150.5,
+              "maxY": 755.5
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "rows": 1,
+  "rowHeight": 100,
+  "rowHeights": [
+    100
+  ],
+  "pageMargin": 10,
+  "moduleGap": 10
+}

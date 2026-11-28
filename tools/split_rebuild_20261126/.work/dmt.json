@@ -1,0 +1,121 @@
+[
+  {
+    "ns": "eda.dmt_Schematic",
+    "method": "copySchematic",
+    "sig": "copySchematic(schematicUuid: string, boardName?: string): Promise\u003cstring | undefined\u003e;",
+    "summary": "复制原理图",
+    "stability": "beta"
+  },
+  {
+    "ns": "eda.dmt_Schematic",
+    "method": "copySchematicPage",
+    "sig": "copySchematicPage(schematicPageUuid: string, schematicUuid?: string): Promise\u003cstring | undefined\u003e;",
+    "summary": "复制原理图图页",
+    "stability": "beta"
+  },
+  {
+    "ns": "eda.dmt_Schematic",
+    "method": "createSchematic",
+    "sig": "createSchematic(boardName?: string): Promise\u003cstring | undefined\u003e;",
+    "summary": "创建原理图",
+    "stability": "beta"
+  },
+  {
+    "ns": "eda.dmt_Schematic",
+    "method": "createSchematicPage",
+    "sig": "createSchematicPage(schematicUuid: string): Promise\u003cstring | undefined\u003e;",
+    "summary": "创建原理图图页",
+    "stability": "beta"
+  },
+  {
+    "ns": "eda.dmt_Schematic",
+    "method": "deleteSchematic",
+    "sig": "deleteSchematic(schematicUuid: string): Promise\u003cboolean\u003e;",
+    "summary": "删除原理图",
+    "stability": "beta"
+  },
+  {
+    "ns": "eda.dmt_Schematic",
+    "method": "deleteSchematicPage",
+    "sig": "deleteSchematicPage(schematicPageUuid: string): Promise\u003cboolean\u003e;",
+    "summary": "删除原理图图页",
+    "stability": "beta"
+  },
+  {
+    "ns": "eda.dmt_Schematic",
+    "method": "getAllSchematicPagesInfo",
+    "sig": "getAllSchematicPagesInfo(): Promise\u003cArray\u003cIDMT_SchematicPageItem\u003e\u003e;",
+    "summary": "获取工程内所有原理图图页的详细属性",
+    "stability": "beta"
+  },
+  {
+    "ns": "eda.dmt_Schematic",
+    "method": "getAllSchematicsInfo",
+    "sig": "getAllSchematicsInfo(): Promise\u003cArray\u003cIDMT_SchematicItem\u003e\u003e;",
+    "summary": "获取工程内所有原理图的详细属性",
+    "stability": "beta"
+  },
+  {
+    "ns": "eda.dmt_Schematic",
+    "method": "getCurrentSchematicAllSchematicPagesInfo",
+    "sig": "getCurrentSchematicAllSchematicPagesInfo(): Promise\u003cArray\u003cIDMT_SchematicPageItem\u003e\u003e;",
+    "summary": "获取当前原理图内所有原理图图页的详细属性",
+    "stability": "beta"
+  },
+  {
+    "ns": "eda.dmt_Schematic",
+    "method": "getCurrentSchematicInfo",
+    "sig": "getCurrentSchematicInfo(): Promise\u003cIDMT_SchematicItem | undefined\u003e;",
+    "summary": "获取当前原理图的详细属性",
+    "stability": "beta"
+  },
+  {
+    "ns": "eda.dmt_Schematic",
+    "method": "getCurrentSchematicPageInfo",
+    "sig": "getCurrentSchematicPageInfo(): Promise\u003cIDMT_SchematicPageItem | undefined\u003e;",
+    "summary": "获取当前原理图图页的详细属性",
+    "stability": "beta"
+  },
+  {
+    "ns": "eda.dmt_Schematic",
+    "method": "getSchematicInfo",
+    "sig": "getSchematicInfo(schematicUuid: string): Promise\u003cIDMT_SchematicItem | undefined\u003e;",
+    "summary": "获取原理图的详细属性",
+    "stability": "beta"
+  },
+  {
+    "ns": "eda.dmt_Schematic",
+    "method": "getSchematicPageInfo",
+    "sig": "getSchematicPageInfo(schematicPageUuid: string): Promise\u003cIDMT_SchematicPageItem | undefined\u003e;",
+    "summary": "获取原理图图页的详细属性",
+    "stability": "beta"
+  },
+  {
+    "ns": "eda.dmt_Schematic",
+    "method": "modifySchematicName",
+    "sig": "modifySchematicName(schematicUuid: string, schematicName: string): Promise\u003cboolean\u003e;",
+    "summary": "修改原理图名称",
+    "stability": "beta"
+  },
+  {
+    "ns": "eda.dmt_Schematic",
+    "method": "modifySchematicPageName",
+    "sig": "modifySchematicPageName(schematicPageUuid: string, schematicPageName: string): Promise\u003cboolean\u003e;",
+    "summary": "修改原理图图页名称",
+    "stability": "beta"
+  },
+  {
+    "ns": "eda.dmt_Schematic",
+    "method": "modifySchematicPageTitleBlock",
+    "sig": "modifySchematicPageTitleBlock(showTitleBlock?: boolean, titleBlockData?: {",
+    "summary": "修改原理图图页明细表",
+    "stability": "beta"
+  },
+  {
+    "ns": "eda.dmt_Schematic",
+    "method": "reorderSchematicPages",
+    "sig": "reorderSchematicPages(schematicUuid: string, schematicPageItemsArray: Array\u003cIDMT_SchematicPageItem\u003e): Promise\u003cboolean\u003e;",
+    "summary": "重新排序原理图图页",
+    "stability": "beta"
+  }
+]
