@@ -1,0 +1,20 @@
+【B05 板3 / 板4 派发要点（与板2 完全一致，仅改板号）】
+
+组: B05A_POOL1
+板: 3  或  4
+pcbUuid 从 .work/auth/split_projects.json 的 B05A_POOL1.boards 里取：
+  板3 -> B05A-3_POOL1 的 "p"
+  板4 -> B05A-4_POOL1 的 "p"
+坐标文件: .work/auth/B05A_POOL1_pcb_b3.json / _b4.json
+目标:
+  - 板框已画（pcb dump partial 消失）+ copperLayers==6
+  - 器件集合 == B05A_POOL1_build.json boards[2]/boards[3] front+back + J1~J4
+  - 每件 bbox 中心偏差 <= 2 mil（--include-bbox）
+  - J1-J2<=1、J3-J4<=1、y_top+y_bot≈3228.346
+  - DRC Clearance == 0
+  - save saved:true
+工具: python -I reconcile/pcb_land2.py --group B05 --board <N>
+交付: LAND_B05_b<N>_*.log / DRC_B05_b<N>.txt / DUMP_B05_b<N>.txt / VERIFY_B05_b<N>.md
+
+注意：板4 是 31 颗 LED 的双列板（第 2 列 LED 在 x=185），
+      其驱动件在右侧走廊是结构性必然（K36），不是缺陷，不要试图"修"。

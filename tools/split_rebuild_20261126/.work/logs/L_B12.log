@@ -1,0 +1,12 @@
+组 B12A_HOSTIO  建单 B12A_HOSTIO_build.json  角色表 B12A_HOSTIO_ledroles.json
+板面 3937x3228  EDGE=40  器件区 x[40,3591] y[444,2782] = 3551x2338
+连接器 J1/J2=(1968,2993) J3/J4=(1968,235)  LED 列 x[3607,3897] y0=120 pitch=122
+
+Traceback (most recent call last):
+  File "D:\Document\tempPrj\74Series-CNN\tools\split_rebuild_20261126\reconcile\pcb_layout3.py", line 651, in <module>
+    sys.exit(main())
+  File "D:\Document\tempPrj\74Series-CNN\tools\split_rebuild_20261126\reconcile\pcb_layout3.py", line 546, in main
+    d = dims(x["fp"], geom)
+  File "D:\Document\tempPrj\74Series-CNN\tools\split_rebuild_20261126\reconcile\pcb_layout3.py", line 152, in dims
+    raise KeyError("geom_real.json 缺封装 %s，且无同族可外推" % fp)
+KeyError: 'geom_real.json 缺封装 KEY-TH_2P-L6.0-W6.0-P5.00，且无同族可外推'
