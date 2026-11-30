@@ -1,0 +1,1 @@
+const r=await eda.dmt_Schematic.modifySchematicName("fcf98e535b186252","B13A-1_LUT_SCH");return JSON.stringify({r});

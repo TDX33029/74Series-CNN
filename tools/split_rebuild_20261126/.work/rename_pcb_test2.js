@@ -1,0 +1,5 @@
+const id='0913299119161902'; const nn='B05A-3_POOL1';
+const r=await eda.dmt_Pcb.modifyPcbName(id,nn);
+await new Promise(x=>setTimeout(x,1000));
+const info=await eda.dmt_Pcb.getPcbInfo(id);
+return JSON.stringify({r, name:info&&info.name});

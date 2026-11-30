@@ -1,0 +1,18 @@
+
+=== B05A-1_POOL1 ===
+Traceback (most recent call last):
+  File "D:\Document\tempPrj\74Series-CNN\tools\split_rebuild_20261126\reconcile\check_seam_B05_1_2.py", line 29, in <module>
+    for c in comps(doc):
+             ~~~~~^^^^^
+  File "D:\Document\tempPrj\74Series-CNN\tools\split_rebuild_20261126\reconcile\check_seam_B05_1_2.py", line 20, in comps
+    return json.loads(s)["result"]["components"]
+           ~~~~~~~~~~^^^
+  File "C:\Users\Lenovo\AppData\Local\Doubao\User Data\sandbox_runtime\bases\fa694f517e5995233c80a9a8db5212c2\python\Lib\json\__init__.py", line 352, in loads
+    return _default_decoder.decode(s)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^
+  File "C:\Users\Lenovo\AppData\Local\Doubao\User Data\sandbox_runtime\bases\fa694f517e5995233c80a9a8db5212c2\python\Lib\json\decoder.py", line 345, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Lenovo\AppData\Local\Doubao\User Data\sandbox_runtime\bases\fa694f517e5995233c80a9a8db5212c2\python\Lib\json\decoder.py", line 363, in raw_decode
+    raise JSONDecodeError("Expecting value", s, err.value) from None
+json.decoder.JSONDecodeError: Expecting value: line 1 column 1 (char 0)

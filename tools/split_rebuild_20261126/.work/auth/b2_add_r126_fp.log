@@ -1,0 +1,33 @@
+{
+⚠ connector looks DEGRADED under load (recent EFFECT failure rate 25%, 1 consecutive failures) — this write may have LANDED despite the failure (假失败定律): verify with a light read before resending, and do NOT blind-retry. Worst road(s): pcb.add_component
+  "id": "req_3965",
+  "type": "response",
+  "version": "v1",
+  "windowId": "ea422262-8f76-48a1-ab49-313b64782a89",
+  "createdAt": "2026-11-29T17:39:36.082275Z",
+  "ok": false,
+  "result": {
+    "degraded": {
+      "consecutiveFailures": 1,
+      "degraded": true,
+      "degradedActions": [
+        "pcb.add_component"
+      ],
+      "fakeFailures": 0,
+      "fakeSuccesses": 0,
+      "recentFailureRate": 0.25,
+      "recentSamples": 20,
+      "verifiedSamples": 0
+    }
+  },
+  "warnings": [
+    "connector looks DEGRADED under load (recent EFFECT failure rate 25%, 1 consecutive failures) — this write may have LANDED despite the failure (假失败定律): verify with a light read before resending, and do NOT blind-retry. Worst road(s): pcb.add_component"
+  ],
+  "error": {
+    "code": "EDA_CALL_FAILED",
+    "message": "Failed to place the component footprint on the PCB.",
+    "detail": "[object Object]"
+  },
+  "seq": 20,
+  "seqAbandoned": 0
+}
