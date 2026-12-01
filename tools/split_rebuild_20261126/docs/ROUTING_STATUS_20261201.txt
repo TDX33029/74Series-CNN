@@ -1,0 +1,41 @@
+74Series-CNN 布线状态 2026-12-01
+
+一、联合仿真
+当前真实网表（B05A-4 补 172 引脚、B04R-11 C1 绑带修复后）16 向量全部 PASS：
+0-15 全部 logits_match=yes，TB RESULT: PASS，Errors: 0。
+结论：仿真无问题，可以进入布线。
+
+二、B04R-1（B04R_CONV1-1-PCB，doc e24a9142b0f38e03）
+1. 首次计划 b1_final_plan.json：131 网 / 3169 段 / 6 via / failed=0。
+2. plan-apply 三遍后实际保存 2953 条铜线 + 6 via，但工具自报 reconciled:false；
+   23 条 length mismatch 中 8 条差距 1k mil 以上。
+3. 真实 DRC：Clearance Error = 115，Connection Error = 244，不能验收。
+4. 已用官方桥逐条删除这 2953 条铜和 6 via，save 成功；
+   当前板面 tracks=0、vias=0，真实 DRC：Clearance=0 / Connection=518（空白基线）。
+5. 重新生成计划的修正：
+   - 所有焊盘（含无网络焊盘 U68 的 9 个、J1 的 24 个）都作为障碍；
+   - 板边禁布从 10 mil 加到 15 mil；
+   - 焊盘膨胀 9→11 mil，轨道间距 12→14 mil；
+   - 新增 SMD 网 via 方案：SMD 焊盘底部短桩 → via → 内层主干；
+   - 离线间隙检查按 RECT / OVAL / ELLIPSE 真实形状、真实层号（不是层索引）复算。
+6. 当前最好的完整计划 b1_grid_plan_v7.json：
+   135 网 / 3385 段 / 24 via，离线焊盘间隙 0、板边间隙 0。
+   仍缺 6 个网：C1_BM16、C1_PSUM_C3、C1_S34_C2、C1_SUM27、C1_ACC29、C1_ACC30。
+7. 已用官方桥直接写入 v7（3385 段 / 16 via，save 后 3327 段 / 16 via），
+   真实 DRC 结果：Clearance Error = 169，Connection Error = 211。
+   细分主要是 TearDrop to Track / Track to Via / SMD Pad to Track / Hole to Track，
+   说明 EDA 在铜与焊盘/过孔处自动生成的泪滴，以及规划未建模的孔-线、泪滴-线间距，
+   仍会触发真实 DRC；离线检查器只覆盖焊盘/板边，不能代替原生 DRC。
+   该批铜已再次清空，B1 保持 0 铜、Clearance=0 / Connection=518 的空白基线。
+8. 全板 141 网贪心重布尝试（b1_full_route.log）：121 网成功、20 网 no path，
+   离线间隙 0，但同样未通过真实 DRC 验证；不写入 EDA。
+
+三、结论
+仿真已通过；B04R-1 布线尚未通过真实 DRC，当前板子保持空白基线，未把不合格铜留在板上。
+B04R-2..11 以及 B05-B10 尚未开始正式布线。
+
+四、日志
+tools/split_rebuild_20261126/.work/auth/b1_plan_apply2.log
+tools/split_rebuild_20261126/.work/auth/b1_grid_route_v7.log
+tools/split_rebuild_20261126/.work/auth/b1_full_route.log
+tools/split_rebuild_20261126/.work/auth/b1_plan_clearance_check.json

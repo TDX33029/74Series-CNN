@@ -1,0 +1,24 @@
+seed 38 nets 38
+层分配 Counter({2: 48, 15: 14, 18: 12, 16: 11, 1: 10, 17: 8}) load {1: 9974, 2: 21854, 15: 9900, 16: 9998, 17: 9804, 18: 10096}
+[10/103] AUTO_3N9541 LBottom lines=8 elapsed=1.1s
+[20/103] AUTO_3N9545 LBottom lines=7 elapsed=1.9s
+[30/103] AUTO_3N9763 LBottom lines=7 elapsed=3.0s
+[40/103] AUTO_3N9586 LBottom lines=7 elapsed=3.7s
+[50/103] /B04_S13_REQUANT_C1/C1_RQ_HIGH_L2_1 LInner1 lines=8 elapsed=4.2s
+[60/103] /B04_S13_REQUANT_C1/C1_RQ_HIGH_L0_6 LInner1 lines=18 elapsed=18.0s
+[70/103] /B04_S07_CONV1/C1_SUM21 LInner1 lines=12 elapsed=53.1s
+[77/103] FAIL /B04_S07_CONV1/C1_BM16 LInner3 U74.4->U75.6 no path on L2
+[80/103] FAIL /B04_S07_CONV1/C1_SUM27 LTop U81.10->U83.8 no path on L2
+[82/103] FAIL C1_ACC29 LInner1 U82.3->U83.15 no path on L2
+[86/103] FAIL C1_ACC30 LTop U82.14->U83.16 no path on L2
+[90/103] /B04_S07_CONV1/C1_BM12 LInner2 lines=74 elapsed=129.4s
+[94/103] FAIL /B04_S07_CONV1/C1_PSUM_C3 LInner4 U36.9->U37.7 no path on L2
+[100/103] /B04_S07_CONV1/C1_PSUM15 LInner4 lines=44 elapsed=165.0s
+[103/103] FAIL /B04_S07_CONV1/C1_S34_C2 LInner4 U1.7->J1.32 no path on L2
+DONE plan=97 failed=6 elapsed=177.6s
+FAIL {'net': '/B04_S07_CONV1/C1_BM16', 'layer': 'Inner3', 'error': 'U74.4->U75.6 no path on L2'}
+FAIL {'net': '/B04_S07_CONV1/C1_SUM27', 'layer': 'Top', 'error': 'U81.10->U83.8 no path on L2'}
+FAIL {'net': 'C1_ACC29', 'layer': 'Inner1', 'error': 'U82.3->U83.15 no path on L2'}
+FAIL {'net': 'C1_ACC30', 'layer': 'Top', 'error': 'U82.14->U83.16 no path on L2'}
+FAIL {'net': '/B04_S07_CONV1/C1_PSUM_C3', 'layer': 'Inner4', 'error': 'U36.9->U37.7 no path on L2'}
+FAIL {'net': '/B04_S07_CONV1/C1_S34_C2', 'layer': 'Inner4', 'error': 'U1.7->J1.32 no path on L2'}

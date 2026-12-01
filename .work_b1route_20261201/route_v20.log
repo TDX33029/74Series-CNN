@@ -1,0 +1,25 @@
+[grid] 985x808x6 = 4.78M cells | pads=476 nets=150 | build 0.0s
+[order] 142 nets to route
+   VLED->J1.10 ok segs=13 vias=0
+   VLED->J1.9 ok segs=13 vias=0
+  [10/142] ok AUTO_2N2693_F4AD71 segs=7 vias=2 0.6s | tot 10s
+  [20/142] ok AUTO_2N2690_AF480D segs=15 vias=0 0.2s | tot 14s
+  [30/142] ok AUTO_3N9742 segs=11 vias=0 0.2s | tot 17s
+  [40/142] ok AUTO_3N9551 segs=5 vias=1 0.7s | tot 23s
+  [50/142] ok C1_SAT_FLAG segs=16 vias=1 5.1s | tot 35s
+  [60/142] ok C1_ACC17 segs=50 vias=2 0.4s | tot 45s
+  [70/142] ok /B04_S07_CONV1/C1_S34_15 segs=8 vias=0 0.0s | tot 53s
+  [80/142] ok /B04_S07_CONV1/C1_ACCSUM_C6 segs=9 vias=0 0.2s | tot 55s
+  [90/142] ok C1_REQ_START segs=16 vias=1 0.2s | tot 58s
+  [100/142] ok /B04_S07_CONV1/C1_SUM22 segs=31 vias=1 2.2s | tot 63s
+  [110/142] ok /B04_S07_CONV1/C1_ACCSUM_C5 segs=16 vias=1 1.8s | tot 74s
+  [120/142] ok /B04_S13_REQUANT_C1/C1_RQ_HIGH_L1_2 segs=31 vias=0 1.2s | tot 88s
+  [130/142] ok /B04_S07_CONV1/C1_S12_13 segs=66 vias=2 5.0s | tot 120s
+  [140/142] ok /B04_S07_CONV1/C1_P4_15 segs=68 vias=0 2.5s | tot 164s
+  [141/142] FAIL /B04_S07_CONV1/C1_PSUM_C2  (edge U36.7->J1.26)  10.3s
+  [142/142] FAIL /B04_S07_CONV1/C1_S34_C2  (edge U1.7->J1.32)  10.3s
+
+[done] ok=140 fail=2 185s
+   FAILED: /B04_S07_CONV1/C1_PSUM_C2 | edge U36.7->J1.26
+   FAILED: /B04_S07_CONV1/C1_S34_C2 | edge U1.7->J1.32
+[plan] .work_b1route_20261201/b1_plan_v20.json nets=142 lines=3579 vias=128

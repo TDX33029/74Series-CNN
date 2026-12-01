@@ -1,0 +1,319 @@
+=== step 1: rip-up ===
+
+=== rip-up ===
+rc=0  0.7s
+{
+  "id": "req_16275",
+  "type": "response",
+  "version": "v1",
+  "windowId": "4287c563-a69b-4160-ae03-fbef7f914ef2",
+  "createdAt": "2026-12-01T11:27:40.1246531Z",
+  "ok": true,
+  "result": {
+    "arcs": {
+      "ok": true,
+      "requested": 0
+    },
+    "lines": {
+      "ok": true,
+      "requested": 743
+    },
+    "nets": "all",
+    "skippedLocked": {
+      "arcs": 0,
+      "lines": 0,
+      "vias": 0
+    },
+    "skippedLockedTotal": 0,
+    "vias": {
+      "ok": true,
+      "requested": 0
+    }
+  },
+  "context": {
+    "projectUuid": "f915e75a7ef6476a9362d994bfcd2727",
+    "projectName": "74CNN-BRD-1129",
+    "documentUuid": "e24a9142b0f38e03",
+    "documentType": "pcb",
+    "tabId": "e24a9142b0f38e03@f915e75a7ef6476a9362d994bfcd2727",
+    "pageVisibility": "visible"
+  },
+  "mutationContext": {
+    "projectUuid": "f915e75a7ef6476a9362d994bfcd2727",
+    "projectName": "74CNN-BRD-1129",
+    "documentUuid": "e24a9142b0f38e03",
+    "documentType": "pcb",
+    "tabId": "e24a9142b0f38e03@f915e75a7ef6476a9362d994bfcd2727",
+    "pageVisibility": "visible"
+  },
+  "mutationContextAvailable": true,
+  "seq": 869,
+  "seqAbandoned": 0
+}
+
+
+=== step 2: save ===
+
+=== save ===
+rc=0  1.0s
+{
+  "id": "req_16277",
+  "type": "response",
+  "version": "v1",
+  "windowId": "4287c563-a69b-4160-ae03-fbef7f914ef2",
+  "createdAt": "2026-12-01T11:27:41.1039218Z",
+  "ok": true,
+  "result": {
+    "saved": true
+  },
+  "context": {
+    "projectUuid": "f915e75a7ef6476a9362d994bfcd2727",
+    "projectName": "74CNN-BRD-1129",
+    "documentUuid": "e24a9142b0f38e03",
+    "documentType": "pcb",
+    "tabId": "e24a9142b0f38e03@f915e75a7ef6476a9362d994bfcd2727",
+    "pageVisibility": "visible"
+  },
+  "mutationContext": {
+    "projectUuid": "f915e75a7ef6476a9362d994bfcd2727",
+    "projectName": "74CNN-BRD-1129",
+    "documentUuid": "e24a9142b0f38e03",
+    "documentType": "pcb",
+    "tabId": "e24a9142b0f38e03@f915e75a7ef6476a9362d994bfcd2727",
+    "pageVisibility": "visible"
+  },
+  "mutationContextAvailable": true,
+  "seq": 870,
+  "seqAbandoned": 0
+}
+
+
+=== step 3: reopen ===
+
+=== project open ===
+rc=0  0.8s
+{
+  "id": "req_16279",
+  "ok": true,
+  "result": {
+    "friendlyName": "74CNN-BRD-1129",
+    "opened": true,
+    "uuid": "f915e75a7ef6476a9362d994bfcd2727",
+    "verified": true
+  },
+  "type": "response",
+  "version": "v1"
+}
+
+
+=== doc open ===
+rc=0  3.8s
+✓ opened pcb "B04R_CONV1-1-PCB" (e24a9142b0f38e03)
+⚠ staleRisk: PCB was mutated by pcb.route.rip_up since the last reload — pcb.components.list (and DRC) may read stale engine state; authoritative workflows should save, run `easyeda doc reload`, then read back; if refresh fails, treat the data as unavailable
+
+
+=== track-list count ===
+rc=0  0.3s
+{
+  "id": "req_16287",
+  "type": "response",
+  "version": "v1",
+  "windowId": "4287c563-a69b-4160-ae03-fbef7f914ef2",
+  "createdAt": "2026-12-01T11:27:45.9645442Z",
+  "ok": true,
+  "result": {
+    "arcCount": 0,
+    "arcs": [],
+    "arcsAvailable": true,
+    "count": 0,
+    "lines": []
+  },
+  "context": {
+    "projectUuid": "f915e75a7ef6476a9362d994bfcd2727",
+    "projectName": "74CNN-BRD-1129",
+    "documentUuid": "e24a9142b0f38e03",
+    "documentType": "pcb",
+    "tabId": "e24a9142b0f38e03@f915e75a7ef6476a9362d994bfcd2727",
+    "pageVisibility": "visible"
+  },
+  "mutationContext": {
+    "projectUuid": "f915e75a7ef6476a9362d994bfcd2727",
+    "projectName": "74CNN-BRD-1129",
+    "documentUuid": "e24a9142b0f38e03",
+    "documentType": "pcb",
+    "tabId": "e24a9142b0f38e03@f915e75a7ef6476a9362d994bfcd2727",
+    "pageVisibility": "visible"
+  },
+  "mutationContextAvailable": true,
+  "staleRisk": "PCB was mutated by pcb.route.rip_up since the last reload — pcb.line.list (and DRC) may read stale engine state; authoritative workflows should save, run `easyeda doc reload`, then read back; if refresh fails, treat the data as unavailable",
+  "seq": 877,
+  "seqAbandoned": 0
+}
+⚠ staleRisk: PCB was mutated by pcb.route.rip_up since the last reload — pcb.line.list (and DRC) may read stale engine state; authoritative workflows should save, run `easyeda doc reload`, then read back; if refresh fails, treat the data as unavailable
+
+tracks after reopen: 0
+
+=== step 4: plan-apply ===
+
+=== plan-apply ===
+rc=1  906.6s
+y read stale engine state; authoritative workflows should save, run `easyeda doc reload`, then read back; if refresh fails, treat the data as unavailable
+⚠ staleRisk: PCB was mutated by pcb.via.create since the last reload — pcb.via.list (and DRC) may read stale engine state; authoritative workflows should save, run `easyeda doc reload`, then read back; if refresh fails, treat the data as unavailable
+⚠ staleRisk: PCB was mutated by pcb.route.delete since the last reload — pcb.line.list (and DRC) may read stale engine state; authoritative workflows should save, run `easyeda doc reload`, then read back; if refresh fails, treat the data as unavailable
+⚠ staleRisk: PCB was mutated by pcb.route.delete since the last reload — pcb.via.list (and DRC) may read stale engine state; authoritative workflows should save, run `easyeda doc reload`, then read back; if refresh fails, treat the data as unavailable
+⚠ staleRisk: PCB was mutated by pcb.line.create since the last reload — pcb.line.list (and DRC) may read stale engine state; authoritative workflows should save, run `easyeda doc reload`, then read back; if refresh fails, treat the data as unavailable
+⚠ staleRisk: PCB was mutated by pcb.line.create since the last reload — pcb.via.list (and DRC) may read stale engine state; authoritative workflows should save, run `easyeda doc reload`, then read back; if refresh fails, treat the data as unavailable
+board does not match the plan after 3 pass(es): 2 mismatch(es), first: net +VLED length
+
+
+=== step 5: save ===
+
+=== save ===
+rc=0  0.6s
+{
+  "id": "req_20446",
+  "type": "response",
+  "version": "v1",
+  "windowId": "4287c563-a69b-4160-ae03-fbef7f914ef2",
+  "createdAt": "2026-12-01T11:42:53.1365173Z",
+  "ok": true,
+  "result": {
+    "saved": true
+  },
+  "context": {
+    "projectUuid": "f915e75a7ef6476a9362d994bfcd2727",
+    "projectName": "74CNN-BRD-1129",
+    "documentUuid": "e24a9142b0f38e03",
+    "documentType": "pcb",
+    "tabId": "e24a9142b0f38e03@f915e75a7ef6476a9362d994bfcd2727",
+    "pageVisibility": "visible"
+  },
+  "mutationContext": {
+    "projectUuid": "f915e75a7ef6476a9362d994bfcd2727",
+    "projectName": "74CNN-BRD-1129",
+    "documentUuid": "e24a9142b0f38e03",
+    "documentType": "pcb",
+    "tabId": "e24a9142b0f38e03@f915e75a7ef6476a9362d994bfcd2727",
+    "pageVisibility": "visible"
+  },
+  "mutationContextAvailable": true,
+  "seq": 5034,
+  "seqAbandoned": 0
+}
+
+
+=== step 6: reopen ===
+
+=== project open ===
+rc=0  0.7s
+{
+  "id": "req_20448",
+  "ok": true,
+  "result": {
+    "friendlyName": "74CNN-BRD-1129",
+    "opened": true,
+    "uuid": "f915e75a7ef6476a9362d994bfcd2727",
+    "verified": true
+  },
+  "type": "response",
+  "version": "v1"
+}
+
+
+=== doc open ===
+rc=0  3.2s
+✓ opened pcb "B04R_CONV1-1-PCB" (e24a9142b0f38e03)
+⚠ staleRisk: PCB was mutated by pcb.line.create since the last reload — pcb.components.list (and DRC) may read stale engine state; authoritative workflows should save, run `easyeda doc reload`, then read back; if refresh fails, treat the data as unavailable
+
+
+=== step 7: verify ===
+
+=== track-list count ===
+rc=0  0.3s
+",
+        "primitiveId": "db505c8d5715c283",
+        "startX": 1976,
+        "startY": 876
+      },
+      {
+        "endX": 1976,
+        "endY": 644,
+        "layer": 2,
+        "lineWidth": 6,
+        "locked": false,
+        "net": "C1_ACC19",
+        "primitiveId": "cea07c54eb294a5f",
+        "startX": 1976,
+        "startY": 724
+      }
+    ]
+  },
+  "context": {
+    "projectUuid": "f915e75a7ef6476a9362d994bfcd2727",
+    "projectName": "74CNN-BRD-1129",
+    "documentUuid": "e24a9142b0f38e03",
+    "documentType": "pcb",
+    "tabId": "e24a9142b0f38e03@f915e75a7ef6476a9362d994bfcd2727",
+    "pageVisibility": "visible"
+  },
+  "mutationContext": {
+    "projectUuid": "f915e75a7ef6476a9362d994bfcd2727",
+    "projectName": "74CNN-BRD-1129",
+    "documentUuid": "e24a9142b0f38e03",
+    "documentType": "pcb",
+    "tabId": "e24a9142b0f38e03@f915e75a7ef6476a9362d994bfcd2727",
+    "pageVisibility": "visible"
+  },
+  "mutationContextAvailable": true,
+  "staleRisk": "PCB was mutated by pcb.line.create since the last reload — pcb.line.list (and DRC) may read stale engine state; authoritative workflows should save, run `easyeda doc reload`, then read back; if refresh fails, treat the data as unavailable",
+  "seq": 5041,
+  "seqAbandoned": 0
+}
+⚠ staleRisk: PCB was mutated by pcb.line.create since the last reload — pcb.line.list (and DRC) may read stale engine state; authoritative workflows should save, run `easyeda doc reload`, then read back; if refresh fails, treat the data as unavailable
+
+tracks: 3726
+
+=== via-list count ===
+rc=0  0.2s
+er": 12,
+        "locked": false,
+        "net": "C1_SAT_FLAG",
+        "primitiveId": "3fe8e072168ae067",
+        "x": 3292,
+        "y": 868
+      },
+      {
+        "diameter": 24,
+        "holeDiameter": 12,
+        "locked": false,
+        "net": "CLK",
+        "primitiveId": "647ce62d738fe74a",
+        "x": 1340,
+        "y": 2032
+      }
+    ]
+  },
+  "context": {
+    "projectUuid": "f915e75a7ef6476a9362d994bfcd2727",
+    "projectName": "74CNN-BRD-1129",
+    "documentUuid": "e24a9142b0f38e03",
+    "documentType": "pcb",
+    "tabId": "e24a9142b0f38e03@f915e75a7ef6476a9362d994bfcd2727",
+    "pageVisibility": "visible"
+  },
+  "mutationContext": {
+    "projectUuid": "f915e75a7ef6476a9362d994bfcd2727",
+    "projectName": "74CNN-BRD-1129",
+    "documentUuid": "e24a9142b0f38e03",
+    "documentType": "pcb",
+    "tabId": "e24a9142b0f38e03@f915e75a7ef6476a9362d994bfcd2727",
+    "pageVisibility": "visible"
+  },
+  "mutationContextAvailable": true,
+  "staleRisk": "PCB was mutated by pcb.line.create since the last reload — pcb.via.list (and DRC) may read stale engine state; authoritative workflows should save, run `easyeda doc reload`, then read back; if refresh fails, treat the data as unavailable",
+  "seq": 5042,
+  "seqAbandoned": 0
+}
+⚠ staleRisk: PCB was mutated by pcb.line.create since the last reload — pcb.via.list (and DRC) may read stale engine state; authoritative workflows should save, run `easyeda doc reload`, then read back; if refresh fails, treat the data as unavailable
+
+vias: 133

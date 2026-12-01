@@ -1,0 +1,239 @@
+=== step 1: rip-up ===
+
+=== rip-up ===
+rc=0  0.8s
+{
+  "id": "req_20478",
+  "type": "response",
+  "version": "v1",
+  "windowId": "4287c563-a69b-4160-ae03-fbef7f914ef2",
+  "createdAt": "2026-12-01T14:25:40.2356354Z",
+  "ok": true,
+  "result": {
+    "arcs": {
+      "ok": true,
+      "requested": 0
+    },
+    "lines": {
+      "ok": true,
+      "requested": 0
+    },
+    "nets": "all",
+    "skippedLocked": {
+      "arcs": 0,
+      "lines": 0,
+      "vias": 0
+    },
+    "skippedLockedTotal": 0,
+    "vias": {
+      "ok": true,
+      "requested": 0
+    }
+  },
+  "context": {
+    "projectUuid": "f915e75a7ef6476a9362d994bfcd2727",
+    "projectName": "74CNN-BRD-1129",
+    "documentUuid": "e24a9142b0f38e03",
+    "documentType": "pcb",
+    "tabId": "e24a9142b0f38e03@f915e75a7ef6476a9362d994bfcd2727",
+    "pageVisibility": "visible"
+  },
+  "mutationContext": {
+    "projectUuid": "f915e75a7ef6476a9362d994bfcd2727",
+    "projectName": "74CNN-BRD-1129",
+    "documentUuid": "e24a9142b0f38e03",
+    "documentType": "pcb",
+    "tabId": "e24a9142b0f38e03@f915e75a7ef6476a9362d994bfcd2727",
+    "pageVisibility": "visible"
+  },
+  "mutationContextAvailable": true,
+  "seq": 5059,
+  "seqAbandoned": 0
+}
+
+
+=== step 2: save ===
+
+=== save ===
+rc=0  1.3s
+{
+  "id": "req_20480",
+  "type": "response",
+  "version": "v1",
+  "windowId": "4287c563-a69b-4160-ae03-fbef7f914ef2",
+  "createdAt": "2026-12-01T14:25:41.5511414Z",
+  "ok": true,
+  "result": {
+    "saved": true
+  },
+  "context": {
+    "projectUuid": "f915e75a7ef6476a9362d994bfcd2727",
+    "projectName": "74CNN-BRD-1129",
+    "documentUuid": "e24a9142b0f38e03",
+    "documentType": "pcb",
+    "tabId": "e24a9142b0f38e03@f915e75a7ef6476a9362d994bfcd2727",
+    "pageVisibility": "visible"
+  },
+  "mutationContext": {
+    "projectUuid": "f915e75a7ef6476a9362d994bfcd2727",
+    "projectName": "74CNN-BRD-1129",
+    "documentUuid": "e24a9142b0f38e03",
+    "documentType": "pcb",
+    "tabId": "e24a9142b0f38e03@f915e75a7ef6476a9362d994bfcd2727",
+    "pageVisibility": "visible"
+  },
+  "mutationContextAvailable": true,
+  "seq": 5060,
+  "seqAbandoned": 0
+}
+
+
+=== step 3: reopen ===
+
+=== project open ===
+rc=0  1.1s
+{
+  "id": "req_20482",
+  "ok": true,
+  "result": {
+    "friendlyName": "74CNN-BRD-1129",
+    "opened": true,
+    "uuid": "f915e75a7ef6476a9362d994bfcd2727",
+    "verified": true
+  },
+  "type": "response",
+  "version": "v1"
+}
+
+
+=== doc open ===
+rc=0  5.1s
+✓ opened pcb "B04R_CONV1-1-PCB" (e24a9142b0f38e03)
+⚠ staleRisk: PCB was mutated by pcb.route.rip_up since the last reload — pcb.components.list (and DRC) may read stale engine state; authoritative workflows should save, run `easyeda doc reload`, then read back; if refresh fails, treat the data as unavailable
+
+
+=== track-list count ===
+rc=0  0.4s
+{
+  "id": "req_20490",
+  "type": "response",
+  "version": "v1",
+  "windowId": "4287c563-a69b-4160-ae03-fbef7f914ef2",
+  "createdAt": "2026-12-01T14:25:48.1237695Z",
+  "ok": true,
+  "result": {
+    "arcCount": 0,
+    "arcs": [],
+    "arcsAvailable": true,
+    "count": 0,
+    "lines": []
+  },
+  "context": {
+    "projectUuid": "f915e75a7ef6476a9362d994bfcd2727",
+    "projectName": "74CNN-BRD-1129",
+    "documentUuid": "e24a9142b0f38e03",
+    "documentType": "pcb",
+    "tabId": "e24a9142b0f38e03@f915e75a7ef6476a9362d994bfcd2727",
+    "pageVisibility": "visible"
+  },
+  "mutationContext": {
+    "projectUuid": "f915e75a7ef6476a9362d994bfcd2727",
+    "projectName": "74CNN-BRD-1129",
+    "documentUuid": "e24a9142b0f38e03",
+    "documentType": "pcb",
+    "tabId": "e24a9142b0f38e03@f915e75a7ef6476a9362d994bfcd2727",
+    "pageVisibility": "visible"
+  },
+  "mutationContextAvailable": true,
+  "staleRisk": "PCB was mutated by pcb.route.rip_up since the last reload — pcb.line.list (and DRC) may read stale engine state; authoritative workflows should save, run `easyeda doc reload`, then read back; if refresh fails, treat the data as unavailable",
+  "seq": 5067,
+  "seqAbandoned": 0
+}
+⚠ staleRisk: PCB was mutated by pcb.route.rip_up since the last reload — pcb.line.list (and DRC) may read stale engine state; authoritative workflows should save, run `easyeda doc reload`, then read back; if refresh fails, treat the data as unavailable
+
+tracks after reopen: 0
+
+=== step 4: plan-apply ===
+
+=== plan-apply ===
+rc=1  2547.9s
+ails, treat the data as unavailable
+⚠ staleRisk: PCB was mutated by pcb.via.create since the last reload — pcb.via.list (and DRC) may read stale engine state; authoritative workflows should save, run `easyeda doc reload`, then read back; if refresh fails, treat the data as unavailable
+⚠ staleRisk: PCB was mutated by pcb.route.delete since the last reload — pcb.line.list (and DRC) may read stale engine state; authoritative workflows should save, run `easyeda doc reload`, then read back; if refresh fails, treat the data as unavailable
+⚠ staleRisk: PCB was mutated by pcb.route.delete since the last reload — pcb.via.list (and DRC) may read stale engine state; authoritative workflows should save, run `easyeda doc reload`, then read back; if refresh fails, treat the data as unavailable
+⚠ staleRisk: PCB was mutated by pcb.line.create since the last reload — pcb.line.list (and DRC) may read stale engine state; authoritative workflows should save, run `easyeda doc reload`, then read back; if refresh fails, treat the data as unavailable
+⚠ staleRisk: PCB was mutated by pcb.line.create since the last reload — pcb.via.list (and DRC) may read stale engine state; authoritative workflows should save, run `easyeda doc reload`, then read back; if refresh fails, treat the data as unavailable
+⚠ pcb.line.create got no answer within 18000ms; write state is UNKNOWN (it may still land) — read back before any retry
+pcb.line.create: DISPATCH_FAILED: connector did not respond context deadline exceeded
+
+
+=== step 5: save ===
+
+=== save ===
+rc=1  18.1s
+{
+  "id": "req_24728",
+  "type": "response",
+  "version": "v1",
+  "createdAt": "2026-12-01T15:08:34.085515Z",
+  "ok": false,
+  "error": {
+    "code": "CONNECTOR_HEALTH_UNVERIFIED",
+    "message": "queued read unanswered after pcb.line.create (req_24723) — this action was NOT sent; do NOT re-issue the write. Bypass health is unverified; bring EasyEDA to the FOREGROUND and check document.current before continuing",
+    "detail": "The queued project.current probe has been unanswered for 18.1s, but no recent successful BYPASS document.current response is available. This does not distinguish a blocked FIFO from an unresponsive editor. If the bypass read remains unresponsive, restart EasyEDA, then read back earlier writes before retrying. Automatic queue waiting is not justified."
+  }
+}
+⚠ connector looks DEGRADED under load (recent EFFECT failure rate 15%, 3 consecutive failures) — insert a light read + short pause before retrying; consider `easyeda doc reload` if this persists
+⚠ no checkpoint before pcb.save: active document unreadable: document.current failed: connector did not respond — context deadline exceeded (the write continues; this step cannot be rolled back)
+
+
+=== step 6: reopen ===
+
+=== project open ===
+rc=1  18.1s
+⚠ connector looks DEGRADED under load (recent EFFECT failure rate 20%, 4 consecutive failures) — insert a light read + short pause before retrying; consider `easyeda doc reload` if this persists
+⚠ no checkpoint before project.open: active document unreadable: document.current failed: connector did not respond — context deadline exceeded (the write continues; this step cannot be rolled back)
+project.open failed: queued read unanswered after pcb.line.create (req_24723) — this action was NOT sent; do NOT re-issue the write. Bypass health is unverified; bring EasyEDA to the FOREGROUND and check document.current before continuing — The queued project.current probe has been unanswered for 36.1s, but no recent successful BYPASS document.current response is available. This does not distinguish a blocked FIFO from an unresponsive editor. If the bypass read remains unresponsive, restart EasyEDA, then read back earlier writes before retrying. Automatic queue waiting is not justified.
+
+
+=== doc open ===
+rc=1  18.1s
+⚠ connector looks DEGRADED under load (recent EFFECT failure rate 25%, 5 consecutive failures) — insert a light read + short pause before retrying; consider `easyeda doc reload` if this persists
+document.current failed: connector did not respond — context deadline exceeded
+
+
+=== step 7: verify ===
+
+=== track-list count ===
+rc=1  0.1s
+{
+  "id": "req_24737",
+  "type": "response",
+  "version": "v1",
+  "createdAt": "2026-12-01T15:09:10.2641674Z",
+  "ok": false,
+  "error": {
+    "code": "CONNECTOR_HEALTH_UNVERIFIED",
+    "message": "queued read unanswered after pcb.line.create (req_24723) — this action was NOT sent; do NOT re-issue the write. Bypass health is unverified; bring EasyEDA to the FOREGROUND and check document.current before continuing",
+    "detail": "The queued project.current probe has been unanswered for 54.2s, but no recent successful BYPASS document.current response is available. This does not distinguish a blocked FIFO from an unresponsive editor. If the bypass read remains unresponsive, restart EasyEDA, then read back earlier writes before retrying. Automatic queue waiting is not justified."
+  }
+}
+
+tracks: None
+
+=== via-list count ===
+rc=1  0.1s
+{
+  "id": "req_24738",
+  "type": "response",
+  "version": "v1",
+  "createdAt": "2026-12-01T15:09:10.3194954Z",
+  "ok": false,
+  "error": {
+    "code": "CONNECTOR_HEALTH_UNVERIFIED",
+    "message": "queued read unanswered after pcb.line.create (req_24723) — this action was NOT sent; do NOT re-issue the write. Bypass health is unverified; bring EasyEDA to the FOREGROUND and check document.current before continuing",
+    "detail": "The queued project.current probe has been unanswered for 54.3s, but no recent successful BYPASS document.current response is available. This does not distinguish a blocked FIFO from an unresponsive editor. If the bypass read remains unresponsive, restart EasyEDA, then read back earlier writes before retrying. Automatic queue waiting is not justified."
+  }
+}
+
+vias: None

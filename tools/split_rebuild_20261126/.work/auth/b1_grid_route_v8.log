@@ -1,0 +1,34 @@
+seed 43 nets 43
+层分配 Counter({2: 48, 15: 12, 1: 10, 16: 10, 18: 10, 17: 8}) load {1: 8862, 2: 21854, 15: 8641, 16: 8758, 17: 8711, 18: 8669}
+[10/98] AUTO_3N9541 LBottom lines=8 elapsed=1.1s
+[20/98] AUTO_3N9545 LBottom lines=7 elapsed=1.9s
+[30/98] AUTO_3N9763 LBottom lines=7 elapsed=2.9s
+[40/98] AUTO_3N9586 LBottom lines=7 elapsed=3.6s
+[50/98] /B04_S13_REQUANT_C1/C1_RQ_HIGH_L2_1 LInner4 lines=8 elapsed=4.1s
+[57/98] FAIL /B04_S07_CONV1/C1_SUM28 LInner3 U82.4->U83.13 no path on L2
+[60/98] /B04_S13_REQUANT_C1/C1_RQ_HIGH_L0_6 LInner1 lines=18 elapsed=21.1s
+[62/98] FAIL /B04_S07_CONV1/C1_SUM29 LInner2 U82.1->U83.14 no path on L2
+[70/98] /B04_S07_CONV1/C1_SUM21 LInner1 lines=12 elapsed=54.9s
+[75/98] FAIL /B04_S07_CONV1/C1_SUM19 LTop U75.10->U77.8 no path on L2
+[76/98] FAIL /B04_S07_CONV1/C1_SUM18 LTop U75.13->U77.7 no path on L2
+[80/98] /B04_S07_CONV1/C1_SUM22 LInner1 lines=31 elapsed=77.2s
+[82/98] FAIL /B04_S13_REQUANT_C1/C1_RQ_HIGH_L2_0 LTop U66.11->U67.4 no path on L2
+[83/98] FAIL C1_ACC30 LInner1 U82.14->U83.16 no path on L2
+[86/98] FAIL /B04_S07_CONV1/C1_SUM23 LInner3 U76.10->U77.18 no path on L2
+[88/98] FAIL /B04_S07_CONV1/C1_ACCSUM_C5 LInner4 U76.9->U81.7 no path on L2
+[89/98] FAIL /B04_S07_CONV1/C1_PSUM17 LInner4 U37.1->U74.6 no path on L2
+[90/98] /B04_S07_CONV1/C1_BM15 LInner3 lines=70 elapsed=106.8s
+[95/98] FAIL /B04_S07_CONV1/C1_S12_14 LInner4 U36.14->J1.29 no path on L2
+[97/98] FAIL /B04_S07_CONV1/C1_P3_12 LInner2 U1.5->J1.18 no path on L2
+DONE plan=87 failed=11 elapsed=131.1s
+FAIL {'net': '/B04_S07_CONV1/C1_SUM28', 'layer': 'Inner3', 'error': 'U82.4->U83.13 no path on L2'}
+FAIL {'net': '/B04_S07_CONV1/C1_SUM29', 'layer': 'Inner2', 'error': 'U82.1->U83.14 no path on L2'}
+FAIL {'net': '/B04_S07_CONV1/C1_SUM19', 'layer': 'Top', 'error': 'U75.10->U77.8 no path on L2'}
+FAIL {'net': '/B04_S07_CONV1/C1_SUM18', 'layer': 'Top', 'error': 'U75.13->U77.7 no path on L2'}
+FAIL {'net': '/B04_S13_REQUANT_C1/C1_RQ_HIGH_L2_0', 'layer': 'Top', 'error': 'U66.11->U67.4 no path on L2'}
+FAIL {'net': 'C1_ACC30', 'layer': 'Inner1', 'error': 'U82.14->U83.16 no path on L2'}
+FAIL {'net': '/B04_S07_CONV1/C1_SUM23', 'layer': 'Inner3', 'error': 'U76.10->U77.18 no path on L2'}
+FAIL {'net': '/B04_S07_CONV1/C1_ACCSUM_C5', 'layer': 'Inner4', 'error': 'U76.9->U81.7 no path on L2'}
+FAIL {'net': '/B04_S07_CONV1/C1_PSUM17', 'layer': 'Inner4', 'error': 'U37.1->U74.6 no path on L2'}
+FAIL {'net': '/B04_S07_CONV1/C1_S12_14', 'layer': 'Inner4', 'error': 'U36.14->J1.29 no path on L2'}
+FAIL {'net': '/B04_S07_CONV1/C1_P3_12', 'layer': 'Inner2', 'error': 'U1.5->J1.18 no path on L2'}

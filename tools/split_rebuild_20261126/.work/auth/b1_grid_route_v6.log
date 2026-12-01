@@ -1,0 +1,28 @@
+seed 31 nets 31
+层分配 Counter({2: 48, 15: 15, 16: 13, 18: 12, 17: 11, 1: 11}) load {1: 10738, 2: 21854, 15: 10665, 16: 10542, 17: 10697, 18: 10625}
+[10/110] AUTO_3N9541 LBottom lines=8 elapsed=1.0s
+[20/110] AUTO_3N9545 LBottom lines=7 elapsed=1.8s
+[30/110] AUTO_3N9763 LBottom lines=7 elapsed=2.9s
+[40/110] AUTO_3N9586 LBottom lines=7 elapsed=3.6s
+[50/110] /B04_S13_REQUANT_C1/C1_RQ_HIGH_L2_1 LInner4 lines=8 elapsed=4.1s
+[60/110] /B04_S13_REQUANT_C1/C1_RQ_HIGH_L0_6 LInner1 lines=8 elapsed=15.2s
+[70/110] /B04_S07_CONV1/C1_SUM21 LInner1 lines=12 elapsed=44.0s
+[80/110] /B04_S07_CONV1/C1_SUM27 LBottom lines=38 elapsed=84.8s
+[84/110] FAIL /B04_S07_CONV1/C1_SUM26 LInner1 U81.13->U83.7 no path on L2
+[90/110] /B04_S07_CONV1/C1_SUM23 LBottom lines=42 elapsed=115.4s
+[95/110] FAIL /B04_S07_CONV1/C1_ACCSUM_C3 LInner1 U75.7->J1.11 no path on L2
+[96/110] FAIL C1_ACC28 LInner4 U82.5->U83.12 no path on L2
+[100/110] /B04_S07_CONV1/C1_BM14 LInner3 lines=48 elapsed=138.0s
+[102/110] FAIL /B04_S07_CONV1/C1_P4_13 LInner3 U1.2->J1.23 no path on L2
+[103/110] FAIL /B04_S07_CONV1/C1_P3_13 LInner2 U1.3->J1.19 no path on L2
+[104/110] FAIL /B04_S07_CONV1/C1_P4_14 LInner3 U1.15->J1.24 no path on L2
+[107/110] FAIL /B04_S07_CONV1/C1_P3_14 LInner2 U1.14->J1.20 no path on L2
+[110/110] /B04_S07_CONV1/C1_S34_C2 LBottom lines=68 elapsed=157.0s
+DONE plan=103 failed=7 elapsed=157.0s
+FAIL {'net': '/B04_S07_CONV1/C1_SUM26', 'layer': 'Inner1', 'error': 'U81.13->U83.7 no path on L2'}
+FAIL {'net': '/B04_S07_CONV1/C1_ACCSUM_C3', 'layer': 'Inner1', 'error': 'U75.7->J1.11 no path on L2'}
+FAIL {'net': 'C1_ACC28', 'layer': 'Inner4', 'error': 'U82.5->U83.12 no path on L2'}
+FAIL {'net': '/B04_S07_CONV1/C1_P4_13', 'layer': 'Inner3', 'error': 'U1.2->J1.23 no path on L2'}
+FAIL {'net': '/B04_S07_CONV1/C1_P3_13', 'layer': 'Inner2', 'error': 'U1.3->J1.19 no path on L2'}
+FAIL {'net': '/B04_S07_CONV1/C1_P4_14', 'layer': 'Inner3', 'error': 'U1.15->J1.24 no path on L2'}
+FAIL {'net': '/B04_S07_CONV1/C1_P3_14', 'layer': 'Inner2', 'error': 'U1.14->J1.20 no path on L2'}

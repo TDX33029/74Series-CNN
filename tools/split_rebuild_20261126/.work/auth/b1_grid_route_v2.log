@@ -1,0 +1,46 @@
+层分配 Counter({2: 64, 15: 17, 17: 16, 16: 16, 18: 15, 1: 13}) load {1: 13566, 2: 77765, 15: 13552, 16: 13545, 17: 13672, 18: 13643}
+[10/141] AUTO_3N9541 LBottom lines=8 elapsed=0.7s
+[20/141] AUTO_3N9545 LBottom lines=5 elapsed=1.5s
+[30/141] AUTO_3N9763 LBottom lines=5 elapsed=2.5s
+[40/141] AUTO_3N9586 LBottom lines=7 elapsed=3.3s
+[49/141] FAIL C1_SAT_FLAG LBottom U67.8->R131.2 no path on L2
+[50/141] FAIL /B04_S13_REQUANT_C1/C1_RQ_HIGH_L0_2 LBottom R123.2->U66.1 no path on L2
+[51/141] FAIL /B04_S13_REQUANT_C1/C1_RQ_HIGH LBottom R117.2->U68.1 no path on L2
+[52/141] FAIL /B04_S13_REQUANT_C1/C1_RQ_HIGH_L0_1 LBottom R121.2->U80.13 no path on L2
+[53/141] FAIL /B04_S13_REQUANT_C1/C1_RQ_HIGH_L0_0 LBottom R119.2->U80.12 no path on L2
+[54/141] FAIL /B04_S13_REQUANT_C1/C1_RQ_HIGH_L0_3 LBottom R125.2->U66.2 no path on L2
+[55/141] FAIL C1_ACC21 LBottom R109.2->U76.3 no path on L2
+[56/141] FAIL C1_ACC20 LBottom R107.2->U76.5 no path on L2
+[57/141] FAIL C1_ACC22 LBottom R111.2->U76.14 no path on L2
+[58/141] FAIL C1_ACC23 LBottom R113.2->U76.12 no path on L2
+[59/141] FAIL /B04_S13_REQUANT_C1/C1_RQ_NEG_N LBottom U68.2->R145.2 no path on L2
+[60/141] FAIL C1_ACC17 LBottom R101.2->U77.5 no path on L2
+[61/141] FAIL C1_ACC19 LBottom R105.2->U77.9 no path on L2
+[62/141] FAIL C1_ACC18 LBottom R103.2->U77.6 no path on L2
+[63/141] FAIL C1_ACC24 LBottom R115.2->U83.2 no path on L2
+[64/141] FAIL C1_ACC31 LBottom U66.10->R143.2 no path on L2
+[70/141] /B04_S07_CONV1/C1_S34_14 LInner2 lines=10 elapsed=21.4s
+[80/141] /B04_S07_CONV1/C1_SUM30 LInner3 lines=8 elapsed=24.0s
+[90/141] /B04_S07_CONV1/C1_SUM24 LInner1 lines=18 elapsed=29.3s
+[100/141] /B04_S07_CONV1/C1_SUM26 LTop lines=30 elapsed=36.7s
+[110/141] /B04_S07_CONV1/C1_BM15 LInner2 lines=18 elapsed=51.1s
+[120/141] /B04_S07_CONV1/C1_P4_14 LInner3 lines=80 elapsed=69.8s
+[130/141] C1_ACC26 LBottom lines=54 elapsed=110.4s
+[140/141] /B04_S07_CONV1/C1_P3_15 LTop lines=90 elapsed=147.2s
+DONE plan=125 failed=16 elapsed=154.0s
+FAIL {'net': 'C1_SAT_FLAG', 'layer': 'Bottom', 'error': 'U67.8->R131.2 no path on L2'}
+FAIL {'net': '/B04_S13_REQUANT_C1/C1_RQ_HIGH_L0_2', 'layer': 'Bottom', 'error': 'R123.2->U66.1 no path on L2'}
+FAIL {'net': '/B04_S13_REQUANT_C1/C1_RQ_HIGH', 'layer': 'Bottom', 'error': 'R117.2->U68.1 no path on L2'}
+FAIL {'net': '/B04_S13_REQUANT_C1/C1_RQ_HIGH_L0_1', 'layer': 'Bottom', 'error': 'R121.2->U80.13 no path on L2'}
+FAIL {'net': '/B04_S13_REQUANT_C1/C1_RQ_HIGH_L0_0', 'layer': 'Bottom', 'error': 'R119.2->U80.12 no path on L2'}
+FAIL {'net': '/B04_S13_REQUANT_C1/C1_RQ_HIGH_L0_3', 'layer': 'Bottom', 'error': 'R125.2->U66.2 no path on L2'}
+FAIL {'net': 'C1_ACC21', 'layer': 'Bottom', 'error': 'R109.2->U76.3 no path on L2'}
+FAIL {'net': 'C1_ACC20', 'layer': 'Bottom', 'error': 'R107.2->U76.5 no path on L2'}
+FAIL {'net': 'C1_ACC22', 'layer': 'Bottom', 'error': 'R111.2->U76.14 no path on L2'}
+FAIL {'net': 'C1_ACC23', 'layer': 'Bottom', 'error': 'R113.2->U76.12 no path on L2'}
+FAIL {'net': '/B04_S13_REQUANT_C1/C1_RQ_NEG_N', 'layer': 'Bottom', 'error': 'U68.2->R145.2 no path on L2'}
+FAIL {'net': 'C1_ACC17', 'layer': 'Bottom', 'error': 'R101.2->U77.5 no path on L2'}
+FAIL {'net': 'C1_ACC19', 'layer': 'Bottom', 'error': 'R105.2->U77.9 no path on L2'}
+FAIL {'net': 'C1_ACC18', 'layer': 'Bottom', 'error': 'R103.2->U77.6 no path on L2'}
+FAIL {'net': 'C1_ACC24', 'layer': 'Bottom', 'error': 'R115.2->U83.2 no path on L2'}
+FAIL {'net': 'C1_ACC31', 'layer': 'Bottom', 'error': 'U66.10->R143.2 no path on L2'}

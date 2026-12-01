@@ -1,0 +1,27 @@
+seed 16 nets 16
+层分配 Counter({2: 48, 15: 17, 17: 16, 16: 16, 18: 15, 1: 13}) load {1: 13566, 2: 21854, 15: 13552, 16: 13545, 17: 13672, 18: 13643}
+[10/125] AUTO_3N9541 LBottom lines=8 elapsed=0.9s
+[20/125] AUTO_3N9545 LBottom lines=7 elapsed=1.6s
+[30/125] AUTO_3N9763 LBottom lines=7 elapsed=2.7s
+[40/125] AUTO_3N9586 LBottom lines=7 elapsed=3.4s
+[50/125] /B04_S13_REQUANT_C1/C1_RQ_HIGH_L2_1 LInner1 lines=8 elapsed=3.9s
+[60/125] /B04_S13_REQUANT_C1/C1_RQ_HIGH_L0_6 LInner1 lines=8 elapsed=7.8s
+[70/125] /B04_S07_CONV1/C1_SUM21 LInner1 lines=12 elapsed=20.6s
+[80/125] /B04_S07_CONV1/C1_SUM27 LInner3 lines=28 elapsed=31.1s
+[90/125] /B04_S07_CONV1/C1_SUM23 LInner1 lines=28 elapsed=47.5s
+[100/125] /B04_S07_CONV1/C1_BM14 LInner2 lines=84 elapsed=66.0s
+[110/125] /B04_S07_CONV1/C1_P3_14 LBottom lines=12 elapsed=100.6s
+[113/125] FAIL /B04_S07_CONV1/C1_S12_12 LInner3 U36.5->J1.27 no path on L2
+[116/125] FAIL /B04_S07_CONV1/C1_S12_15 LInner4 U36.12->J1.30 no path on L2
+[120/125] /B04_S07_CONV1/C1_ACC_LD LInner1 lines=48 elapsed=135.2s
+[121/125] FAIL /B04_S07_CONV1/C1_PSUM_C2 LInner3 U36.7->J1.26 no path on L2
+[123/125] FAIL /B04_S07_CONV1/C1_P4_15 LInner3 U1.11->U2.2 no path on L2
+[124/125] FAIL /B04_S07_CONV1/C1_P3_15 LInner2 U1.12->U2.1 no path on L2
+[125/125] FAIL /B04_S07_CONV1/C1_BM17 LTop U76.11->U76.6 no path on L2
+DONE plan=119 failed=6 elapsed=144.6s
+FAIL {'net': '/B04_S07_CONV1/C1_S12_12', 'layer': 'Inner3', 'error': 'U36.5->J1.27 no path on L2'}
+FAIL {'net': '/B04_S07_CONV1/C1_S12_15', 'layer': 'Inner4', 'error': 'U36.12->J1.30 no path on L2'}
+FAIL {'net': '/B04_S07_CONV1/C1_PSUM_C2', 'layer': 'Inner3', 'error': 'U36.7->J1.26 no path on L2'}
+FAIL {'net': '/B04_S07_CONV1/C1_P4_15', 'layer': 'Inner3', 'error': 'U1.11->U2.2 no path on L2'}
+FAIL {'net': '/B04_S07_CONV1/C1_P3_15', 'layer': 'Inner2', 'error': 'U1.12->U2.1 no path on L2'}
+FAIL {'net': '/B04_S07_CONV1/C1_BM17', 'layer': 'Top', 'error': 'U76.11->U76.6 no path on L2'}

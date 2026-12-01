@@ -1,0 +1,32 @@
+seed 22 nets 22
+层分配 Counter({2: 48, 15: 16, 16: 15, 1: 14, 17: 13, 18: 13}) load {1: 12749, 2: 21854, 15: 12636, 16: 12608, 17: 12533, 18: 12545}
+[10/119] AUTO_3N9541 LBottom lines=8 elapsed=1.0s
+[20/119] AUTO_3N9545 LBottom lines=7 elapsed=1.8s
+[30/119] AUTO_3N9763 LBottom lines=7 elapsed=2.8s
+[40/119] AUTO_3N9586 LBottom lines=7 elapsed=3.5s
+[50/119] /B04_S13_REQUANT_C1/C1_RQ_HIGH_L2_1 LInner3 lines=8 elapsed=4.1s
+[60/119] /B04_S13_REQUANT_C1/C1_RQ_HIGH_L0_6 LInner4 lines=8 elapsed=11.6s
+[70/119] /B04_S07_CONV1/C1_SUM21 LInner1 lines=12 elapsed=29.8s
+[80/119] /B04_S07_CONV1/C1_SUM27 LInner3 lines=36 elapsed=54.3s
+[90/119] /B04_S07_CONV1/C1_SUM23 LBottom lines=40 elapsed=85.1s
+[100/119] /B04_S07_CONV1/C1_BM14 LTop lines=22 elapsed=118.6s
+[105/119] FAIL C1_ACC25 LInner4 U80.1->U83.5 no path on L2
+[107/119] FAIL /B04_S07_CONV1/C1_S34_16 LInner3 U37.6->U37.2 no path on L2
+[109/119] FAIL /B04_S07_CONV1/C1_S12_13 LInner3 U36.3->J1.28 no path on L2
+[110/119] /B04_S07_CONV1/C1_P3_14 LBottom lines=54 elapsed=160.3s
+[111/119] FAIL C1_ACC16 LTop U75.5->J1.35 no path on L2
+[112/119] FAIL CLK LTop U83.11->J1.39 no path on L2
+[113/119] FAIL C1_ACC26 LInner1 U81.14->U83.6 no path on L2
+[115/119] FAIL /B04_S07_CONV1/C1_P4_12 LInner2 U1.6->J1.22 no path on L2
+[116/119] FAIL C1_ACC27 LTop U80.4->U83.9 no path on L2
+[117/119] FAIL /B04_S13_REQUANT_C1/C1_RQ_SAT_POS LInner4 U67.9->J1.34 no path on L2
+DONE plan=110 failed=9 elapsed=193.4s
+FAIL {'net': 'C1_ACC25', 'layer': 'Inner4', 'error': 'U80.1->U83.5 no path on L2'}
+FAIL {'net': '/B04_S07_CONV1/C1_S34_16', 'layer': 'Inner3', 'error': 'U37.6->U37.2 no path on L2'}
+FAIL {'net': '/B04_S07_CONV1/C1_S12_13', 'layer': 'Inner3', 'error': 'U36.3->J1.28 no path on L2'}
+FAIL {'net': 'C1_ACC16', 'layer': 'Top', 'error': 'U75.5->J1.35 no path on L2'}
+FAIL {'net': 'CLK', 'layer': 'Top', 'error': 'U83.11->J1.39 no path on L2'}
+FAIL {'net': 'C1_ACC26', 'layer': 'Inner1', 'error': 'U81.14->U83.6 no path on L2'}
+FAIL {'net': '/B04_S07_CONV1/C1_P4_12', 'layer': 'Inner2', 'error': 'U1.6->J1.22 no path on L2'}
+FAIL {'net': 'C1_ACC27', 'layer': 'Top', 'error': 'U80.4->U83.9 no path on L2'}
+FAIL {'net': '/B04_S13_REQUANT_C1/C1_RQ_SAT_POS', 'layer': 'Inner4', 'error': 'U67.9->J1.34 no path on L2'}
