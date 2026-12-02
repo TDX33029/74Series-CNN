@@ -1,0 +1,1 @@
+Get-CimInstance Win32_Process -Filter "Name='python.exe'" | Where-Object { $_.CommandLine -like '*router_v10.py*' } | ForEach-Object { Write-Output ("kill " + $_.ProcessId); Stop-Process -Id $_.ProcessId -Force }

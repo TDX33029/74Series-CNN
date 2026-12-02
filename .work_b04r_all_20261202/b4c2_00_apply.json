@@ -1,0 +1,54 @@
+{
+  "ok": false,
+  "dryRun": false,
+  "reconciled": false,
+  "replaceNets": [
+    "/B04_S07_CONV1/C1_A1_0",
+    "/B04_S07_CONV1/C1_A1_1",
+    "/B04_S07_CONV1/C1_A1_2",
+    "/B04_S07_CONV1/C1_A1_3",
+    "/B04_S07_CONV1/C1_A1_D0",
+    "/B04_S07_CONV1/C1_A1_D1",
+    "/B04_S07_CONV1/C1_A1_D2",
+    "/B04_S07_CONV1/C1_A1_D3",
+    "/B04_S07_CONV1/C1_A2_0",
+    "/B04_S07_CONV1/C1_A2_1",
+    "/B04_S07_CONV1/C1_A2_2",
+    "/B04_S07_CONV1/C1_A2_3",
+    "/B04_S07_CONV1/C1_A2_D0",
+    "/B04_S07_CONV1/C1_A2_D1",
+    "/B04_S07_CONV1/C1_A2_D2",
+    "/B04_S07_CONV1/C1_A2_D3",
+    "AUTO_2N2675",
+    "AUTO_2N2678",
+    "AUTO_2N2679_97A1BB",
+    "AUTO_2N2682",
+    "AUTO_2N2685",
+    "AUTO_2N2686_E71A0E",
+    "AUTO_2N2689",
+    "AUTO_2N2692",
+    "AUTO_2N2693_36A152"
+  ],
+  "passes": 2,
+  "linesDeleted": 20,
+  "viasDeleted": 0,
+  "linesCreated": 18,
+  "viasCreated": 0,
+  "leftoverSweeps": 0,
+  "otherNetsIntact": true,
+  "mismatches": [
+    {
+      "net": "/B04_S07_CONV1/C1_A2_D0",
+      "layer": 2,
+      "kind": "length",
+      "expectedMil": 8179.5,
+      "actualMil": 5789.5
+    }
+  ]
+}
+
+⚠ staleRisk: PCB was mutated by pcb.line.create since the last reload — pcb.line.list (and DRC) may read stale engine state; authoritative workflows should save, run `easyeda doc reload`, then read back; if refresh fails, treat the data as unavailable
+⚠ staleRisk: PCB was mutated by pcb.line.create since the last reload — pcb.via.list (and DRC) may read stale engine state; authoritative workflows should save, run `easyeda doc reload`, then read back; if refresh fails, treat the data as unavailable
+⚠ staleRisk: PCB was mutated by pcb.route.delete since the last reload — pcb.line.list (and DRC) may read stale engine state; authoritative workflows should save, run `easyeda doc reload`, then read back; if refresh fails, treat the data as unavailable
+⚠ staleRisk: PCB was mutated by pcb.route.delete since the last reload — pcb.via.list (and DRC) may read stale engine state; authoritative workflows should save, run `easyeda doc reload`, then read back; if refresh fails, treat the data as unavailable
+board does not match the plan after 2 pass(es): 1 mismatch(es), first: net /B04_S07_CONV1/C1_A2_D0 length

@@ -1,0 +1,1 @@
+Get-CimInstance Win32_Process -Filter "Name='python.exe'" | Where-Object { $_.CommandLine -like '*plan_b2_v13.json*' -or $_.CommandLine -like '*plan_b4_v13.json*' -or $_.CommandLine -like '*plan_b5_v13.json*' } | ForEach-Object { Write-Output ("kill " + $_.ProcessId); Stop-Process -Id $_.ProcessId -Force }
