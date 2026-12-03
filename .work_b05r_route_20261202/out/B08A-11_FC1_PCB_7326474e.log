@@ -1,0 +1,32 @@
+[r1] rc=0 2623s failed: ['SPARE_21', 'SPARE_23', '/B08_S17_FC1/FC_RQ_BUSY1']
+[r1] verify errors=0 failed=3 
+[r2] reroute 3 nets rc=0 1811s failed: []
+[r2] verify errors=0 failed=0
+{"errors": 0, "failed": 0, "nets": 77, "segs": 558, "vias": 161}
+
+--- campaign launch 13:44:11 budget=3000
+    | [w] ASTAR_W=1.35
+    | [order] nets=77 edges=137
+    |   pass0 expand cap 250000 (mid 1000000 >600mil, full 8000000 >1800mil)
+    |   pass0 20/137 pending=117 498s
+    |   pass0 40/137 pending=99 1472s
+    |   pass0 60/137 pending=79 1668s
+    |   pass0 80/137 pending=60 1795s
+    |   pass0 100/137 pending=40 1802s
+    |   pass0 120/137 pending=20 1804s
+    |   [iter 0] cap 1000000 pending 3
+    | [iter 0] pending=3 retried_fixed=0 1843s
+    |   [rip-max] limited to 6: ['/B08_S09_FC1/FC_NEURON1', '/B08_S09_FC1/FC_NEURON2', '/B08_S09_FC1/FC_NEURON3', '/B08_S09_FC1/FC_NEURON4', 'SPARE_20', 'SPARE_22']
+    |   [SPARE_23] ripping ['/B08_S09_FC1/FC_NEURON1', '/B08_S09_FC1/FC_NEURON2', '/B08_S09_FC1/FC_NEURON3', '/B08_S09_FC1/FC_NEURON4', 'SPARE_20', 'SPARE_22']
+    |   [iter 1] cap 3000000 pending 6
+    | [iter 1] pending=3 retried_fixed=3 2138s
+    |   [rip-max] limited to 6: ['/B08_S09_FC1/FC_NEURON0', '/B08_S09_FC1/FC_NEURON1', '/B08_S09_FC1/FC_NEURON2', '/B08_S09_FC1/FC_NEURON4', 'SPARE_19', 'SPARE_20']
+    |   [SPARE_22] ripping ['/B08_S09_FC1/FC_NEURON0', '/B08_S09_FC1/FC_NEURON1', '/B08_S09_FC1/FC_NEURON2', '/B08_S09_FC1/FC_NEURON4', 'SPARE_19', 'SPARE_20']
+    |   [iter 2] cap 8000000 pending 2
+    | [iter 2] pending=1 retried_fixed=1 2386s
+    |   [/B08_S17_FC1/FC_RQ_BUSY1] ripping ['/B08_S09_FC1/FC_NEURON31_LO_N', '/B08_S09_FC1/FC_NEURON_PE_N', 'SPARE_20', 'SPARE_24', 'SPARE_26', 'SPARE_27']
+    | {"routed": 77, "failed": 0, "lines": 560, "vias": 159, "elapsed": 2532.4}
+    | failed: []
+[r1] rc=0 2533s failed: []
+[r1] verify errors=0 failed=0 
+{"errors": 0, "failed": 0, "nets": 77, "segs": 557, "vias": 159}

@@ -1,0 +1,25 @@
+[w] ASTAR_W=2.0
+[order] nets=155 edges=214
+  pass0 expand cap 250000 (mid 1000000 >600mil, full 4000000 >1800mil)
+  pass0 20/214 pending=196 371s
+  pass0 40/214 pending=183 1526s
+  pass0 60/214 pending=173 2465s
+  pass0 80/214 pending=153 2573s
+  pass0 100/214 pending=134 2618s
+  pass0 120/214 pending=117 2640s
+  pass0 140/214 pending=98 2642s
+  pass0 160/214 pending=78 2646s
+  pass0 180/214 pending=58 2784s
+  pass0 200/214 pending=38 2840s
+  [iter 0] cap 1500000 pending 24
+[iter 0] pending=24 retried_fixed=0 3275s
+  [SPARE_58] ripping ['FC1_REQ_START', 'SPARE_55', 'SPARE_57']
+  [iter 1] cap 4000000 pending 24
+[iter 1] pending=23 retried_fixed=1 4421s
+  [SPARE_58] ripping ['FC1_REQ_START', 'SPARE_55', 'SPARE_57']
+  [iter 2] cap 8000000 pending 23
+[iter 2] pending=23 retried_fixed=0 5592s
+  [SPARE_58] ripping ['FC1_REQ_START', 'SPARE_55', 'SPARE_57']
+  time budget hit
+{"routed": 132, "failed": 23, "lines": 1233, "vias": 258, "elapsed": 5667.5}
+failed: ['SPARE_48', 'SPARE_50', 'FC1_ACC21', 'SPARE_58', 'SPARE_54', 'SPARE_56', 'SPARE_52', '/B08_S09_FC1/FC_PSUM3', '/B08_S09_FC1/FC_PSUM2', 'CLK', 'SPARE_30', 'SPARE_32', 'SPARE_40', 'SPARE_44', 'SPARE_46', 'SPARE_26', 'SPARE_27', 'SPARE_41', 'SPARE_33', 'SPARE_31', '/B08_S09_FC1/FC_NOT_INDEX_LAST', 'FC1_MEM_REQ', '/B08_S09_FC1/FC_NEURON_PE_N']

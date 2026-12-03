@@ -1,0 +1,75 @@
+74CNN-BRD 当前网表与联合仿真状态（2026-12-01 08:25 更新）
+
+结论：当前真实网表已修复并完成 16/16 向量联合仿真，全部 PASS，0 Errors。
+B04-B10 布线可以开始。B06 组另有“B06-5 源板 111 器件未拆入 B06A 十板”的上游缺板问题，B06 布线仍被该问题阻塞，其余组按 B04→B05→B07→B08→B09→B10 顺序推进。
+
+一、当前模型（唯一有效版本）
+文件：Simulation3/current_full_compat_patch1.json
+文件：Simulation3/current_full_compat_patch2.json
+两文件逐引脚比较 diff=0，证明两条修复路径结果一致。
+规模：73 boards / 5260 comps / 7376 nets / 36445 pins。
+来源：Simulation3/merged_joint_current.json（已用 B05A-4 修复后网表重新合并）+ B04R-11 C1 绑带修复网表。
+
+本轮被替换的旧结论（已失效）：
+- “联合仿真 DUT 加载失败、39 Error、不能放行布线”是修复前状态，已作废。
+- Simulation3/merged_joint_73.json、merged_b04_b10.json、eda_export/merged_system.json 均为修复前旧模型，禁止再用。
+- B05A-4 修复前的 B05A-4_POOL1.PATCHED.net 禁止再用。
+
+二、两处上游修复（均已在 EDA 保存并重导网表）
+1. B05A-4_POOL1：10 个输出级 IC 原先在页面上只有符号、没有网络标签，DUT 中是空实例。
+   已补 172 个 IC 引脚网络标签并重导 B05A_POOL1_netlist_b4.net；U5011 恢复 20 个引脚。
+   合并模型因此从 73/5260/7352/36273 变为 73/5260/7376/36445（+172 pins、+24 nets）。
+2. B04R-11：U144（SN74HC688N）P0..P5、P1 共 7 个绑带原为 GND，导致 C1 的 SP_LAST 在 SP=0 就拉高。
+   已改为 Power/+5V，重导 B04R_CONV1-11.net；逐脚确认 U144 pins 2/4/6/8/11/13=+5V，pins 15/17=GND，U161 pin 4=+5V。
+
+三、16 向量联合仿真结果
+测试台：Simulation3/sim_current/rtl_eda/tb_numeric_current.v，模块 tb_numeric，库 work7。
+测试台内部 nvec 上限 8，16 向量分三段运行。
+向量 0-7：sim_16vec_patch2.log
+  0 PASS argmax=0
+  1 PASS argmax=1
+  2 PASS argmax=2
+  3 PASS argmax=3
+  4 PASS argmax=4
+  5 PASS argmax=5
+  6 PASS argmax=6
+  7 PASS argmax=7
+  TB RESULT: PASS，Errors: 0
+向量 8-11：sim_16vec_patch2_v8.log
+  8 PASS argmax=0
+  9 PASS argmax=8
+  10 PASS argmax=8
+  11 PASS argmax=8
+向量 12-15：sim_16vec_patch2_v12.log
+  12 PASS argmax=9
+  13 PASS argmax=8
+  14 PASS argmax=9
+  15 PASS argmax=8
+  TB RESULT: PASS，Errors: 0
+每个向量均满足：10 个 logit 全匹配、argmax 正确、P1OUT 非零且无 x/z、TESTBENCH 判 PASS。
+
+四、布线状态
+- B04R_B1：旧 677 条铜已清，清后 DRC Clearance=0 / Connection=518；tracks=0 / vias=0 已由主控现场复核。
+- B04R_B1 计划：b1_final_plan.json，131 网 / 3169 段 / 6 via / failed=0；dry-run 3169 lines + 6 vias，otherNetsIntact=true。
+- 2026-12-01 08:01 已后台启动 plan-apply（3 passes），日志 b1_plan_apply2.log；尚未完成。
+- B04R_B2 计划已离线生成但未定稿：151 器件、150 网，初版 54 个 LED 本地网失败；加入 160 个两脚本地种子后失败降到 23 个（均为含 SMD 焊盘的长网，需要“内层走线 + SMD 焊盘旁 1 via”策略），暂不能应用到 EDA。
+- B04-B10 其余板尚未开始生成正式布线计划。
+
+五、未决/风险
+1. B06A 组只有 10 板，源板 B06-5_CONV2 的 111 器件（28 个 IC，含 U8001 SN74HC161N、U8002 SN74HC688N、18×CD74HC283E）完全未拆入；**B06 缺板问题详见 `B06_MISSING_BOARD_ISSUE_20261203.md`；是否补两块 64p 卡、背板能否 19→21 槽均未定，不要当成已批准方案**。B06 布线被阻塞。
+2. 51 个 parttype 错件：B05A-1 U5035 已在 EDA 替换，但 build 的 lib_uuid 仍为 04；B05A-2 八个 08/02 器件页面符号仍为 04。其 pin number 网表对应预期功能，仿真不受影响，但 BOM/符号未修。
+3. B11A-1 U12001/U12002/U12003、B11A-2 U12004、B12A-2 U10003 等 9 个非 04 错件未处理；B11/B12 总线多驱动核对仍待办。
+4. 52 块板真实 DRC 尚未逐板跑完。
+
+六、证据
+Simulation3/current_full_compat_patch1.json
+Simulation3/current_full_compat_patch2.json
+Simulation3/merged_joint_current.json
+Simulation3/sim_current/rtl_eda/sim_16vec_patch2.log
+Simulation3/sim_current/rtl_eda/sim_16vec_patch2_v8.log
+Simulation3/sim_current/rtl_eda/sim_16vec_patch2_v12.log
+Simulation3/B05/B05A-4_POOL1.net
+Simulation3/B04/B04R_CONV1-11.net
+tools/split_rebuild_20261126/.work/auth/b1_final_plan.json
+tools/split_rebuild_20261126/.work/auth/b1_plan_dryrun2.json
+tools/split_rebuild_20261126/.work/auth/b1_plan_apply2.log

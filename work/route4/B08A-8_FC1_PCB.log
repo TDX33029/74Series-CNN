@@ -1,0 +1,40 @@
+[w] ASTAR_W=2.0
+[order] nets=175 edges=249
+  pass0 expand cap 250000 (mid 1000000 >600mil, full 4000000 >1800mil)
+  pass0 20/249 pending=229 254s
+  pass0 40/249 pending=209 489s
+  pass0 60/249 pending=200 1596s
+  pass0 80/249 pending=181 1957s
+  pass0 100/249 pending=162 2108s
+  pass0 120/249 pending=143 2198s
+  pass0 140/249 pending=133 2272s
+  pass0 160/249 pending=115 2284s
+  pass0 180/249 pending=106 2479s
+  pass0 200/249 pending=91 2676s
+  pass0 220/249 pending=75 2774s
+  pass0 240/249 pending=58 2821s
+  [iter 0] cap 1500000 pending 49
+[iter 0] pending=24 retried_fixed=25 3461s
+  [rip-max] limited to 8: ['AUTO_2N2382', 'AUTO_2N2466', 'FC1_MEM_WE', 'MEM_NCE', 'SPARE_36', 'SPARE_48', 'SPARE_49', 'SPARE_52']
+  [SPARE_51] ripping ['AUTO_2N2382', 'AUTO_2N2466', 'FC1_MEM_WE', 'MEM_NCE', 'SPARE_36', 'SPARE_48', 'SPARE_49', 'SPARE_52']
+  [iter 1] cap 4000000 pending 25
+[iter 1] pending=21 retried_fixed=4 4273s
+  [rip-max] limited to 8: ['AUTO_2N2382', 'FC1_ACC18', 'FC1_ACC21', 'FC1_DONE', 'RESET_N', 'SPARE_36', 'SPARE_47', 'SPARE_51']
+  [SPARE_49] ripping ['AUTO_2N2382', 'FC1_ACC18', 'FC1_ACC21', 'FC1_DONE', 'RESET_N', 'SPARE_36', 'SPARE_47', 'SPARE_51']
+  [iter 2] cap 8000000 pending 21
+[iter 2] pending=21 retried_fixed=0 4520s
+  [rip-max] limited to 8: ['AUTO_2N2424', 'FC1_ACC21', 'MEM_NCE', 'RESET_N', 'SPARE_47', 'SPARE_48', 'SPARE_49', 'SPARE_52']
+  [SPARE_51] ripping ['AUTO_2N2424', 'FC1_ACC21', 'MEM_NCE', 'RESET_N', 'SPARE_47', 'SPARE_48', 'SPARE_49', 'SPARE_52']
+  [iter 3] cap 8000000 pending 19
+[iter 3] pending=17 retried_fixed=2 4733s
+  [rip-max] limited to 8: ['/B08_S09_FC1/FC_BYTE1', '/B08_S09_FC1/FC_INDEX_LAST', '/B08_S09_FC1/FC_INDEX_PE_N', '/B08_S09_FC1/FC_MAC_EN', 'FC1_REQ_DONE', 'SPARE_17', 'SPARE_19', 'SPARE_23']
+  [/B08_S09_FC1/FC_BYTE_LAST] ripping ['/B08_S09_FC1/FC_BYTE1', '/B08_S09_FC1/FC_INDEX_LAST', '/B08_S09_FC1/FC_INDEX_PE_N', '/B08_S09_FC1/FC_MAC_EN', 'FC1_REQ_DONE', 'SPARE_17', 'SPARE_19', 'SPARE_23']
+  [iter 4] cap 8000000 pending 18
+[iter 4] pending=15 retried_fixed=3 4998s
+  [SPARE_58] ripping ['AUTO_2N2401_0C1206', 'AUTO_2N2422_51A52D', 'SPARE_38', 'SPARE_52', 'SPARE_55', 'SPARE_56', 'SPARE_57']
+  [iter 5] cap 8000000 pending 14
+[iter 5] pending=12 retried_fixed=2 5116s
+  [rip-max] limited to 8: ['AUTO_2N2424', 'FC1_ACC21', 'MEM_NCE', 'SPARE_36', 'SPARE_44', 'SPARE_47', 'SPARE_49', 'SPARE_51']
+  [SPARE_50] ripping ['AUTO_2N2424', 'FC1_ACC21', 'MEM_NCE', 'SPARE_36', 'SPARE_44', 'SPARE_47', 'SPARE_49', 'SPARE_51']
+{"routed": 162, "failed": 13, "lines": 2560, "vias": 495, "elapsed": 5209.5}
+failed: ['/B08_S09_FC1/FC_NEURON_LAST', '/B08_S09_FC1/FC_INDEX_LAST', '/B08_S09_FC1/FC_BYTE1', 'SPARE_44', 'SPARE_46', 'SPARE_42', 'SPARE_51', 'SPARE_41', 'SPARE_45', 'SPARE_43', 'SPARE_37', 'SPARE_39', '/B08_S09_FC1/FC_WAIT_A_N']

@@ -1,0 +1,29 @@
+[w] ASTAR_W=2.0
+[order] nets=188 edges=251
+  pass0 expand cap 250000 (mid 1000000 >600mil, full 4000000 >1800mil)
+  pass0 20/251 pending=231 255s
+  pass0 40/251 pending=217 902s
+  pass0 60/251 pending=202 1429s
+  pass0 80/251 pending=186 1859s
+  pass0 100/251 pending=166 1979s
+  pass0 120/251 pending=146 2026s
+  pass0 140/251 pending=131 2056s
+  pass0 160/251 pending=123 2082s
+  pass0 180/251 pending=106 2093s
+  pass0 200/251 pending=93 2150s
+  pass0 220/251 pending=73 2276s
+  pass0 240/251 pending=53 2298s
+  [iter 0] cap 1500000 pending 42
+[iter 0] pending=30 retried_fixed=12 2912s
+  [SPARE_51] ripping ['AUTO_2N2455_9C047E', 'CLK', 'FC1_MEM_NCE_IN', 'SPARE_28', 'SPARE_40', 'SPARE_41', 'SPARE_52', 'SPARE_53']
+  [iter 1] cap 4000000 pending 30
+[iter 1] pending=29 retried_fixed=1 4205s
+  [rip-max] limited to 8: ['/B08_S09_FC1/FC_PSUM2', '/B08_S09_FC1/FC_WA_C1', 'SPARE_39', 'SPARE_40', 'SPARE_41', 'SPARE_43', 'SPARE_51', 'SPARE_52']
+  [SPARE_50] ripping ['/B08_S09_FC1/FC_PSUM2', '/B08_S09_FC1/FC_WA_C1', 'SPARE_39', 'SPARE_40', 'SPARE_41', 'SPARE_43', 'SPARE_51', 'SPARE_52']
+  [iter 2] cap 8000000 pending 29
+[iter 2] pending=29 retried_fixed=0 5779s
+  [rip-max] limited to 8: ['/B08_S09_FC1/FC_WA_C1', 'CLK', 'FC1_MEM_NCE_IN', 'SPARE_41', 'SPARE_43', 'SPARE_50', 'SPARE_52', 'SPARE_53']
+  [SPARE_51] ripping ['/B08_S09_FC1/FC_WA_C1', 'CLK', 'FC1_MEM_NCE_IN', 'SPARE_41', 'SPARE_43', 'SPARE_50', 'SPARE_52', 'SPARE_53']
+  time budget hit
+{"routed": 167, "failed": 21, "lines": 1684, "vias": 336, "elapsed": 5975.9}
+failed: ['SPARE_30', 'SPARE_32', 'SPARE_36', 'SPARE_38', 'SPARE_48', 'SPARE_50', 'SPARE_44', 'SPARE_46', 'SPARE_42', 'SPARE_60', 'SPARE_52', 'SPARE_20', 'SPARE_24', 'SPARE_22', 'SPARE_28', 'SPARE_53', 'SPARE_45', 'SPARE_43', 'SPARE_49', 'SPARE_47', 'SPARE_33']

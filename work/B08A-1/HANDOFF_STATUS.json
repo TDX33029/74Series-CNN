@@ -1,0 +1,18 @@
+{
+ "board": "B08A-1",
+ "status": "APPLIED_CLEARANCE_ZERO",
+ "affected_targets": 99,
+ "affected_routed": 83,
+ "affected_missing": [
+  "CLK",
+  "/B08_S09_FC1/FC_BM9",
+  "/B08_S09_FC1/FC_P4_9",
+  "+13 more (see only_missing.json)"
+ ],
+ "note": "R306 nudged +4 mil (GND vs +5V pad 4.16<5.98)",
+ "tracks": 760,
+ "vias": 116,
+ "drc_at_apply": {
+  "note": "1 clearance error (GND R306 vs +5V U9056 pad 4.16<5.98) fixed by nudge +4mil; re-run DRC showed 0 clearance"
+ }
+}

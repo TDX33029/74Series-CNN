@@ -1,0 +1,26 @@
+Exception in thread Thread-1 (_readerthread):
+Traceback (most recent call last):
+  File "C:\Users\Lenovo\AppData\Local\Programs\Python\Python310\lib\threading.py", line 1016, in _bootstrap_inner
+    self.run()
+  File "C:\Users\Lenovo\AppData\Local\Programs\Python\Python310\lib\threading.py", line 953, in run
+    self._target(*self._args, **self._kwargs)
+  File "C:\Users\Lenovo\AppData\Local\Programs\Python\Python310\lib\subprocess.py", line 1499, in _readerthread
+    buffer.append(fh.read())
+  File "C:\Users\Lenovo\AppData\Local\Programs\Python\Python310\lib\codecs.py", line 322, in decode
+    (result, consumed) = self._buffer_decode(data, self.errors, final)
+UnicodeDecodeError: 'utf-8' codec can't decode byte 0xcf in position 4: invalid continuation byte
+[edalock] removed stale lock pid=32392
+  retry 1 project.open failed: a write/document transition is being verified on this window — wait for its readback; do 
+  retry 2 project.open failed: a write/document transition is being verified on this window — wait for its readback; do 
+  retry 3 project.open failed: a write/document transition is being verified on this window — wait for its readback; do 
+  retry 1 document.current failed: a write/document transition is being verified on this window — wait for its readback;
+  retry 2 document.current failed: a write/document transition is being verified on this window — wait for its readback;
+  retry 3 document.current failed: a write/document transition is being verified on this window — wait for its readback;
+  doc open rc 1
+  retry 1 fetch PCB components: --doc guard: document.current failed: a write/document transition is being verified on t
+  retry 2 fetch PCB components: --doc guard: document.current failed: a write/document transition is being verified on t
+  retry 3 fetch PCB components: --doc guard: document.current failed: a write/document transition is being verified on t
+  dump rc 1
+
+fetch PCB components: --doc guard: document.current failed: a write/document transition is being verified on this window — wait for its readback; do not interleave another write or document switch
+

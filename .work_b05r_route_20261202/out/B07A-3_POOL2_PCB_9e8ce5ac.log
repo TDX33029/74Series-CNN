@@ -1,0 +1,62 @@
+[r1] rc=0 1837s failed: ['SPARE_40', 'SPARE_48', 'SPARE_50', 'SPARE_44', 'SPARE_46', 'SPARE_42', 'SPARE_58', 'SPARE_60', 'SPARE_54', 'SPARE_56', 'SPARE_52', 'POOL2_IN_ADDR9', '/B07_S05_POOL2/CLR_N', '/B07_S05_POOL2/WBC1', 'CLK', '/B07_S05_POOL2/ADC1', 'POOL2_IN_ADDR11', 'POOL2_IN_ADDR8', 'SPARE_51', 'SPARE_55', 'SPARE_53', 'SPARE_59', 'SPARE_57', 'SPARE_41', 'SPARE_45', 'SPARE_43', 'SPARE_49', 'SPARE_47', 'SPARE_39', 'SPARE_30', 'SPARE_32', 'SPARE_36', 'SPARE_34', 'SPARE_38', 'SPARE_20', 'SPARE_24', 'SPARE_22', 'SPARE_28', 'SPARE_26', 'SPARE_18', 'SPARE_17', 'SPARE_25', 'SPARE_27', 'SPARE_21', 'SPARE_23', 'SPARE_19', 'SPARE_37', 'SPARE_33', 'SPARE_35', 'SPARE_31', 'SPARE_29', 'POOL2_IN_ADDR10', 'POOL2_IN_ADDR12', 'AUTO_2N1051', 'AUTO_2N1052', 'AUTO_2N1049', '/B07_S05_POOL2/ADC2', '/B07_S05_POOL2/WBN12', '/B07_S05_POOL2/WB12', '/B07_S05_POOL2/WB11', '/B07_S05_POOL2/WBN11', '/B07_S05_POOL2/WBN10', '/B07_S05_POOL2/WBN9', '/B07_S05_POOL2/WBN8', '/B07_S05_POOL2/WB10', '/B07_S05_POOL2/WB9', '/B07_S05_POOL2/WB8', '/B07_S05_POOL2/WBC2']
+[r1] verify errors=0 failed=68 
+
+--- campaign launch 12:57:20 budget=3000
+    | [w] ASTAR_W=1.35
+    | [order] nets=95 edges=150
+    |   pass0 expand cap 250000 (mid 1000000 >600mil, full 8000000 >1800mil)
+    |   pass0 20/150 pending=130 283s
+    |   pass0 40/150 pending=114 891s
+    |   pass0 60/150 pending=97 1338s
+    |   pass0 80/150 pending=77 1453s
+    |   pass0 100/150 pending=59 1472s
+    |   pass0 120/150 pending=40 1477s
+    |   pass0 140/150 pending=23 1517s
+    |   [iter 0] cap 1000000 pending 16
+    | [iter 0] pending=14 retried_fixed=2 1691s
+    |   [SPARE_58] ripping ['SPARE_55', 'SPARE_56', 'SPARE_57']
+    |   [iter 1] cap 3000000 pending 13
+    | [iter 1] pending=9 retried_fixed=4 2031s
+    |   [SPARE_46] ripping ['SPARE_38', 'SPARE_40', 'SPARE_43', 'SPARE_45']
+    |   [iter 2] cap 8000000 pending 9
+    | [iter 2] pending=8 retried_fixed=1 2611s
+    |   [SPARE_44] ripping ['SPARE_40', 'SPARE_41', 'SPARE_42', 'SPARE_43']
+    |   [iter 3] cap 8000000 pending 9
+    | [iter 3] pending=9 retried_fixed=0 3539s
+    |   [SPARE_42] ripping ['POOL2_OUT_DATA7', 'SPARE_35', 'SPARE_41', 'SPARE_44']
+    |   time budget hit
+    | {"routed": 86, "failed": 9, "lines": 647, "vias": 176, "elapsed": 3697.3}
+    | failed: ['SPARE_40', 'SPARE_39', 'SPARE_24', 'SPARE_22', 'SPARE_25', 'SPARE_27', 'SPARE_23', 'SPARE_37', 'SPARE_35']
+[r1] rc=0 3698s failed: ['SPARE_40', 'SPARE_39', 'SPARE_24', 'SPARE_22', 'SPARE_25', 'SPARE_27', 'SPARE_23', 'SPARE_37', 'SPARE_35']
+[r1] verify errors=0 failed=9 
+    | [w] ASTAR_W=1.35
+    | [order] nets=95 edges=150
+    | [only] 9 nets restricted
+    | [seed] failed nets=9 pending edges=11
+    |   [iter 0] cap 1000000 pending 11
+    | [iter 0] pending=9 retried_fixed=2 151s
+    |   [SPARE_40] ripping ['SPARE_39']
+    |   [iter 1] cap 3000000 pending 9
+    | [iter 1] pending=9 retried_fixed=0 668s
+    |   [SPARE_40] ripping ['SPARE_39']
+    |   time budget hit
+    | {"routed": 86, "failed": 9, "lines": 635, "vias": 176, "elapsed": 774.6}
+    | failed: ['SPARE_40', 'SPARE_39', 'SPARE_24', 'SPARE_22', 'SPARE_25', 'SPARE_27', 'SPARE_23', 'SPARE_37', 'SPARE_35']
+[r2] reroute 9 nets rc=0 775s failed: ['SPARE_40', 'SPARE_39', 'SPARE_24', 'SPARE_22', 'SPARE_25', 'SPARE_27', 'SPARE_23', 'SPARE_37', 'SPARE_35']
+[r2] verify errors=0 failed=9
+    | [w] ASTAR_W=1.35
+    | [order] nets=95 edges=150
+    | [only] 9 nets restricted
+    | [seed] failed nets=9 pending edges=11
+    |   [iter 0] cap 1000000 pending 11
+    | [iter 0] pending=9 retried_fixed=2 150s
+    |   [SPARE_40] ripping ['SPARE_39']
+    |   [iter 1] cap 3000000 pending 9
+    | [iter 1] pending=9 retried_fixed=0 671s
+    |   [SPARE_40] ripping ['SPARE_39']
+    |   time budget hit
+    | {"routed": 86, "failed": 9, "lines": 635, "vias": 176, "elapsed": 773.2}
+    | failed: ['SPARE_40', 'SPARE_39', 'SPARE_24', 'SPARE_22', 'SPARE_25', 'SPARE_27', 'SPARE_23', 'SPARE_37', 'SPARE_35']
+[r3] reroute 9 nets rc=0 774s failed: ['SPARE_40', 'SPARE_39', 'SPARE_24', 'SPARE_22', 'SPARE_25', 'SPARE_27', 'SPARE_23', 'SPARE_37', 'SPARE_35']
+[r3] verify errors=0 failed=9
+{"errors": 0, "failed": 9, "nets": 86, "segs": 635, "vias": 176}

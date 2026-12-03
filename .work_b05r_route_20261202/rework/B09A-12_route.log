@@ -1,0 +1,21 @@
+=== route B09A-12_FC2_PCB
+  | [w] ASTAR_W=2.0
+  | [order] nets=148 edges=179
+  | [only] 3 nets restricted
+  | [seed] failed nets=0 pending edges=6
+  |   [iter 0] cap 1500000 pending 6
+  | [iter 0] pending=3 retried_fixed=3 76s
+  |   [RESET_N] no rip-able blockers -> stuck
+  |   [iter 1] cap 4000000 pending 3
+  | [iter 1] pending=2 retried_fixed=1 215s
+  |   [FC2_ACC9] no rip-able blockers -> stuck
+  |   [iter 2] cap 8000000 pending 2
+  | [iter 2] pending=1 retried_fixed=1 396s
+  | {"routed": 144, "failed": 4, "lines": 1130, "vias": 208, "elapsed": 396.4}
+  | failed: ['/B09_S09_FC2/FC_NW11', '/B09_S09_FC2/FC_WA_C2', '/B09_S09_FC2/FC_INDEX399_HI_N', 'RESET_N']
+  router rc=0 397s
+.work_b05r_route_20261202\out\B09A-12_FC2_PCB\c_plan_raw.json -> .work_b05r_route_20261202\out\B09A-12_FC2_PCB\c_plan_norm.json: segments 1130 -> 1126
+  verify errors=0 failed=4
+  delta nets=2 lines=30 vias=8 still_failed=1
+   failed: ['RESET_N']
+  target-net clearance errors=0

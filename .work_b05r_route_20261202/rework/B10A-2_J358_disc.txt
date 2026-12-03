@@ -1,0 +1,49 @@
+{
+  "id": "req_65822",
+  "type": "response",
+  "version": "v1",
+  "windowId": "c7a724a1-1d08-43d4-97c2-80bf3e17731d",
+  "createdAt": "2026-12-02T20:26:34.5528494Z",
+  "ok": false,
+  "result": {
+    "degraded": {
+      "consecutiveFailures": 1,
+      "degraded": true,
+      "degradedActions": [
+        "schematic.pin.disconnect"
+      ],
+      "fakeFailures": 0,
+      "fakeSuccesses": 0,
+      "recentFailureRate": 0.15,
+      "recentSamples": 20,
+      "verifiedSamples": 0
+    },
+    "writeStall": {
+      "action": "schematic.pin.disconnect",
+      "budgetMs": 18000,
+      "writeState": "unknown",
+      "consecutiveWriteTimeouts": 2,
+      "readsAnsweredSince": 3,
+      "suspected": "host-write-path-stalled",
+      "recovery": [
+        "do not resend this write: the EasyEDA call cannot be cancelled and may still land late",
+        "read back the target (e.g. `easyeda sch list` on the page) and re-issue only what is proven missing; playbooks: reconcile, then `easyeda apply --resume`",
+        "stop the batch: writes keep timing out while reads answer, so the EasyEDA host write path is stalled (seen after hundreds of writes in one host session); restarting the daemon or reconnecting the connector does not clear it",
+        "try `easyeda sch save` (or `easyeda pcb save`), restart EasyEDA Pro, confirm `easyeda health`, read back the page, then resume"
+      ]
+    }
+  },
+  "warnings": [
+    "connector looks DEGRADED under load (recent EFFECT failure rate 15%, 1 consecutive failures) — this write may have LANDED despite the failure (假失败定律): verify with a light read before resending, and do NOT blind-retry. Worst road(s): schematic.pin.disconnect",
+    "2 consecutive writes timed out while 3 read(s) answered: the EasyEDA host write path looks STALLED. Stop writing, save if possible, restart EasyEDA Pro, read back, then resume — schematic.pin.disconnect got no answer within 18000ms; write state is UNKNOWN (it may still land) — read back before any retry"
+  ],
+  "error": {
+    "code": "DISPATCH_FAILED",
+    "message": "connector did not respond",
+    "detail": "context deadline exceeded"
+  }
+}
+
+checkpoint 20261202T202616536522500-3d30 (same, 0 bytes stored)
+⚠ connector looks DEGRADED under load (recent EFFECT failure rate 15%, 1 consecutive failures) — this write may have LANDED despite the failure (假失败定律): verify with a light read before resending, and do NOT blind-retry. Worst road(s): schematic.pin.disconnect
+⚠ 2 consecutive writes timed out while 3 read(s) answered: the EasyEDA host write path looks STALLED. Stop writing, save if possible, restart EasyEDA Pro, read back, then resume — schematic.pin.disconnect got no answer within 18000ms; write state is UNKNOWN (it may still land) — read back before any retry

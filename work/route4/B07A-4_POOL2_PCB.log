@@ -1,0 +1,35 @@
+[w] ASTAR_W=2.0
+[order] nets=178 edges=223
+  pass0 expand cap 250000 (mid 1000000 >600mil, full 4000000 >1800mil)
+  pass0 20/223 pending=203 98s
+  pass0 40/223 pending=184 270s
+  pass0 60/223 pending=164 386s
+  pass0 80/223 pending=144 614s
+  pass0 100/223 pending=124 662s
+  pass0 120/223 pending=106 677s
+  pass0 140/223 pending=96 712s
+  pass0 160/223 pending=79 768s
+  pass0 180/223 pending=59 807s
+  pass0 200/223 pending=39 821s
+  pass0 220/223 pending=19 826s
+  [iter 0] cap 1500000 pending 16
+[iter 0] pending=14 retried_fixed=2 1126s
+  [rip-max] limited to 8: ['AUTO_2N725', 'AUTO_2N733', 'AUTO_2N997', 'AUTO_2N998', 'P2_DONE', 'POOL2_MEM_REQ', 'SPARE_47', 'SPARE_49']
+  [AUTO_2N995] ripping ['AUTO_2N725', 'AUTO_2N733', 'AUTO_2N997', 'AUTO_2N998', 'P2_DONE', 'POOL2_MEM_REQ', 'SPARE_47', 'SPARE_49']
+  [iter 1] cap 4000000 pending 15
+[iter 1] pending=14 retried_fixed=1 1953s
+  [AUTO_2N998] ripping ['AUTO_2N725', 'AUTO_2N728', 'AUTO_2N731', 'AUTO_2N755', 'AUTO_2N997', 'IN_DATA20', 'P2_DONE']
+  [iter 2] cap 8000000 pending 13
+[iter 2] pending=13 retried_fixed=0 2691s
+  [AUTO_2N992] ripping ['AUTO_2N1183', 'AUTO_2N1186', 'AUTO_2N941', 'AUTO_2N944', 'AUTO_2N989', 'AUTO_2N991', 'CLK', 'POOL2_OUT_DATA0']
+  [iter 3] cap 8000000 pending 13
+[iter 3] pending=12 retried_fixed=1 3466s
+  [AUTO_2N941] ripping ['AUTO_2N1179', 'AUTO_2N1183', 'AUTO_2N1185', 'AUTO_2N1186', 'AUTO_2N944', 'CLK', 'POOL2_IN_ADDR10', 'POOL2_OUT_DATA0']
+  [iter 4] cap 8000000 pending 12
+[iter 4] pending=12 retried_fixed=0 4327s
+  [AUTO_2N944] ripping ['AUTO_2N1185', 'AUTO_2N1186', 'AUTO_2N805', 'AUTO_2N941', 'AUTO_2N943', 'AUTO_2N991', 'AUTO_2N992']
+  [iter 5] cap 8000000 pending 12
+[iter 5] pending=12 retried_fixed=0 5093s
+  [AUTO_2N941] ripping ['AUTO_2N1183', 'AUTO_2N1185', 'AUTO_2N1186', 'AUTO_2N944', 'AUTO_2N992', 'POOL2_OUT_DATA0']
+{"routed": 166, "failed": 12, "lines": 1281, "vias": 237, "elapsed": 5280.6}
+failed: ['AUTO_2N836', 'AUTO_2N806', 'AUTO_2N872', 'AUTO_2N920', 'AUTO_2N890', 'AUTO_2N944', 'AUTO_2N803', 'AUTO_2N869', 'AUTO_2N917', 'AUTO_2N923', 'AUTO_2N929', 'AUTO_2N1037']

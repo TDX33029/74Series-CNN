@@ -1,0 +1,47 @@
+{
+ "board": "B09A-12",
+ "plan_nets": [
+  "FC2_BUSY_N",
+  "FC2_ACC9",
+  "RESET_N"
+ ],
+ "plan_lines": 63,
+ "plan_vias": 10,
+ "before": [
+  1099,
+  200,
+  {
+   "FC2_BUSY_N": 0,
+   "FC2_ACC9": 0,
+   "RESET_N": 0
+  }
+ ],
+ "apply": {
+  "ok": true,
+  "linesCreated": 63,
+  "viasCreated": 10,
+  "failed": null
+ },
+ "after": [
+  1163,
+  210,
+  {
+   "FC2_BUSY_N": 31,
+   "FC2_ACC9": 28,
+   "RESET_N": 15
+  }
+ ],
+ "drc": {
+  "Connection Error": 180,
+  "No Connection": 180
+ },
+ "drc_nets": {
+  "/B09_S09_FC2/FC_NW11": 2,
+  "/B09_S09_FC2/FC_WA_C2": 2,
+  "+VLED": 24,
+  "/B09_S09_FC2/FC_INDEX399_HI_N": 3,
+  "GND": 114,
+  "+5V": 35
+ },
+ "ok": false
+}

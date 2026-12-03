@@ -1,0 +1,28 @@
+[w] ASTAR_W=2.0
+[order] nets=149 edges=202
+  pass0 expand cap 250000 (mid 1000000 >600mil, full 4000000 >1800mil)
+  pass0 20/202 pending=185 555s
+  pass0 40/202 pending=166 1086s
+  pass0 60/202 pending=151 2046s
+  pass0 80/202 pending=138 2656s
+  pass0 100/202 pending=118 2728s
+  pass0 120/202 pending=99 2743s
+  pass0 140/202 pending=79 2772s
+  pass0 160/202 pending=59 2826s
+  pass0 180/202 pending=41 2874s
+  pass0 200/202 pending=21 2882s
+  [iter 0] cap 1500000 pending 19
+[iter 0] pending=17 retried_fixed=2 3248s
+  [SPARE_54] ripping ['FC2_ACC9', 'RESET_N', 'SPARE_35', 'SPARE_36', 'SPARE_52', 'SPARE_53']
+  [iter 1] cap 4000000 pending 20
+[iter 1] pending=16 retried_fixed=4 4304s
+  [SPARE_53] ripping ['FC2_ACC9', 'RESET_N', 'SPARE_35', 'SPARE_52', 'SPARE_54']
+  [iter 2] cap 8000000 pending 15
+[iter 2] pending=13 retried_fixed=2 5103s
+  [SPARE_49] ripping ['/B09_S17_FC2/FC_RQ_Q8_2', '/B09_S17_FC2/FC_RQ_Q8_4', '/B09_S17_FC2/FC_RQ_Q8_6', 'FC2_ACC22', 'FC2_BUSY_N', 'SPARE_34', 'SPARE_37']
+  [iter 3] cap 8000000 pending 14
+[iter 3] pending=14 retried_fixed=0 6187s
+  [SPARE_48] ripping ['/B09_S09_FC2/FC_NW7', '/B09_S09_FC2/FC_WA_C1', '/B09_S17_FC2/FC_RQ_Q8_0', '/B09_S17_FC2/FC_RQ_Q8_1', 'FC2_ACC15', 'FC2_ACC22', 'SPARE_38']
+  time budget hit
+{"routed": 136, "failed": 13, "lines": 1356, "vias": 304, "elapsed": 6412.5}
+failed: ['FC2_ACC10', 'SPARE_34', 'SPARE_40', 'SPARE_44', 'SPARE_46', 'SPARE_42', 'FC2_ACC31', 'SPARE_41', 'SPARE_45', 'SPARE_43', 'SPARE_47', 'SPARE_37', 'SPARE_39']

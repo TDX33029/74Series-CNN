@@ -1,0 +1,27 @@
+[w] ASTAR_W=2.0
+[first] 43 nets get top priority
+[order] nets=163 edges=227
+  pass0 expand cap 250000 (mid 1000000 >600mil, full 8000000 >1800mil)
+  pass0 20/227 pending=213 64s
+  pass0 40/227 pending=194 304s
+  pass0 60/227 pending=186 1264s
+  pass0 80/227 pending=178 2259s
+  pass0 100/227 pending=158 2263s
+  pass0 120/227 pending=141 2275s
+  pass0 140/227 pending=128 2404s
+  pass0 160/227 pending=115 2434s
+  pass0 180/227 pending=106 3039s
+  pass0 200/227 pending=91 3157s
+  pass0 220/227 pending=72 3206s
+  [iter 0] cap 1500000 pending 65
+[iter 0] pending=41 retried_fixed=24 3900s
+  [POOL1_IN_ADDR7] ripping ['/B05_S05_POOL1/ADC1', '/B05_S05_POOL1/V1', 'AUTO_2N1043', 'AUTO_2N851', 'AUTO_2N853', 'AUTO_2N854']
+  [iter 1] cap 4000000 pending 41
+[iter 1] pending=38 retried_fixed=3 5397s
+  [POOL1_IN_ADDR6] ripping ['/B05_S05_POOL1/WB5', '/B05_S05_POOL1/WB6', 'AUTO_2N839', 'AUTO_2N845', 'AUTO_2N847', 'AUTO_2N848']
+  [iter 2] cap 8000000 pending 38
+[iter 2] pending=31 retried_fixed=7 8305s
+  [POOL1_IN_ADDR3] ripping ['/B05_S05_POOL1/KC4', '/B05_S05_POOL1/V1', 'AUTO_2N821', 'AUTO_2N827', 'AUTO_2N829', 'AUTO_2N830']
+  time budget hit
+{"routed": 133, "failed": 30, "lines": 829, "vias": 100, "elapsed": 8444.1}
+failed: ['MEM_ACK', 'POOL1_BUSY', 'P1_DONE', 'POOL1_MEM_REQ', 'POOL1_OUT_ADDR1', 'POOL1_IN_ADDR8', 'POOL1_IN_ADDR11', 'POOL1_OUT_DATA1', '/B05_S05_POOL1/S_WT', '/B05_S05_POOL1/ADC1', 'POOL1_OUT_ADDR10', 'POOL1_OUT_ADDR5', 'POOL1_OUT_ADDR3', 'POOL1_OUT_DATA6', 'POOL1_OUT_DATA2', 'POOL1_BUSY_N', 'POOL1_IN_ADDR9', 'POOL1_IN_ADDR4', 'POOL1_MEM_WE', 'POOL1_MEM_NCE_OUT', 'MEM_DONE', 'P1_START', 'RESET_N', 'POOL1_IN_ADDR1', 'POOL1_IN_ADDR2', 'POOL1_IN_ADDR3', 'AUTO_2N827', 'POOL1_IN_ADDR6', 'POOL1_IN_ADDR5', 'POOL1_IN_ADDR0']

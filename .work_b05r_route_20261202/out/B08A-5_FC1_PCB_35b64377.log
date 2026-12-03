@@ -1,0 +1,56 @@
+
+--- campaign launch 13:47:11 budget=3000
+    | [w] ASTAR_W=1.35
+    | [order] nets=163 edges=238
+    |   pass0 expand cap 250000 (mid 1000000 >600mil, full 8000000 >1800mil)
+    |   pass0 20/238 pending=218 720s
+    |   pass0 40/238 pending=198 1317s
+    |   pass0 60/238 pending=185 2060s
+    |   pass0 80/238 pending=168 2172s
+    |   pass0 100/238 pending=154 2254s
+    |   pass0 120/238 pending=142 2283s
+    |   pass0 140/238 pending=127 2303s
+    |   pass0 160/238 pending=108 2475s
+    |   pass0 180/238 pending=95 2604s
+    |   pass0 200/238 pending=79 2704s
+    |   pass0 220/238 pending=60 2748s
+    |   [iter 0] cap 1000000 pending 44
+    | [iter 0] pending=34 retried_fixed=10 3105s
+    |   [rip-max] limited to 6: ['/B08_S09_FC1/FC_BM5', '/B08_S09_FC1/FC_BM7', '/B08_S09_FC1/FC_BM8', 'DATA0', 'FC1_ACC15', 'FC1_ACC17']
+    |   [FC1_ACC25] ripping ['/B08_S09_FC1/FC_BM5', '/B08_S09_FC1/FC_BM7', '/B08_S09_FC1/FC_BM8', 'DATA0', 'FC1_ACC15', 'FC1_ACC17']
+    |   time budget hit
+    | {"routed": 130, "failed": 33, "lines": 1184, "vias": 243, "elapsed": 3219.8}
+    | failed: ['/B08_S09_FC1/FC_BM7', '/B08_S09_FC1/FC_BM5', '/B08_S09_FC1/FC_PSUM1', '/B08_S09_FC1/FC_PSUM13', '/B08_S09_FC1/FC_BM8', '/B08_S09_FC1/FC_S12_16', '/B08_S09_FC1/FC_SHIFT_EN', '/B08_S09_FC1/FC_PSUM3', '/B08_S09_FC1/FC_PSUM15', '/B08_S09_FC1/FC_SUM11', '/B08_S17_FC1/FC_RQ_B23_3', '/B08_S09_FC1/FC_ACCSUM_C2', '/B08_S09_FC1/FC_BM14', '/B08_S09_FC1/FC_BM17', 'FC1_ACC13', 'FC1_ACC17', 'FC1_ACC15', '/B08_S17_FC1/FC_RQ_SAT2', '/B08_S17_FC1/FC_RQ_SAT0', 'FC1_ACC20', 'FC1_ACC14', 'FC1_ACC16', 'FC1_ACC12', 'FC1_ACC24', 'FC1_ACC25', 'FC1_ACC26', 'FC1_ACC27', '/B08_S17_FC1/FC_RQ_HIGH_L0_0', '/B08_S17_FC1/FC_RQ_HIGH_L0_1', '/B08_S17_FC1/FC_RQ_HIGH_L0_4', '/B08_S17_FC1/FC_RQ_HIGH_L0_5', '/B08_S17_FC1/FC_RQ_HIGH_L1_0', '/B08_S17_FC1/FC_RQ_HIGH_L0_6']
+[r1] rc=0 3220s failed: ['/B08_S09_FC1/FC_BM7', '/B08_S09_FC1/FC_BM5', '/B08_S09_FC1/FC_PSUM1', '/B08_S09_FC1/FC_PSUM13', '/B08_S09_FC1/FC_BM8', '/B08_S09_FC1/FC_S12_16', '/B08_S09_FC1/FC_SHIFT_EN', '/B08_S09_FC1/FC_PSUM3', '/B08_S09_FC1/FC_PSUM15', '/B08_S09_FC1/FC_SUM11', '/B08_S17_FC1/FC_RQ_B23_3', '/B08_S09_FC1/FC_ACCSUM_C2', '/B08_S09_FC1/FC_BM14', '/B08_S09_FC1/FC_BM17', 'FC1_ACC13', 'FC1_ACC17', 'FC1_ACC15', '/B08_S17_FC1/FC_RQ_SAT2', '/B08_S17_FC1/FC_RQ_SAT0', 'FC1_ACC20', 'FC1_ACC14', 'FC1_ACC16', 'FC1_ACC12', 'FC1_ACC24', 'FC1_ACC25', 'FC1_ACC26', 'FC1_ACC27', '/B08_S17_FC1/FC_RQ_HIGH_L0_0', '/B08_S17_FC1/FC_RQ_HIGH_L0_1', '/B08_S17_FC1/FC_RQ_HIGH_L0_4', '/B08_S17_FC1/FC_RQ_HIGH_L0_5', '/B08_S17_FC1/FC_RQ_HIGH_L1_0', '/B08_S17_FC1/FC_RQ_HIGH_L0_6']
+[r1] verify errors=0 failed=33 
+    | [w] ASTAR_W=1.35
+    | [order] nets=163 edges=238
+    | [only] 33 nets restricted
+    | [seed] failed nets=33 pending edges=65
+    |   [iter 0] cap 1000000 pending 65
+    | [iter 0] pending=37 retried_fixed=28 524s
+    |   [FC1_ACC25] ripping ['/B08_S09_FC1/FC_SUM11', 'FC1_ACC12', 'FC1_ACC14', 'FC1_ACC15']
+    |   [iter 1] cap 3000000 pending 37
+    | [iter 1] pending=30 retried_fixed=7 1614s
+    |   [FC1_ACC24] ripping ['/B08_S09_FC1/FC_BM17', '/B08_S09_FC1/FC_SUM11', 'FC1_ACC14', 'FC1_ACC26']
+    |   time budget hit
+    | {"routed": 136, "failed": 27, "lines": 1317, "vias": 270, "elapsed": 1751.6}
+    | failed: ['/B08_S09_FC1/FC_BM7', '/B08_S09_FC1/FC_PSUM1', '/B08_S09_FC1/FC_PSUM13', '/B08_S09_FC1/FC_BM8', '/B08_S09_FC1/FC_S12_16', '/B08_S09_FC1/FC_SHIFT_EN', '/B08_S09_FC1/FC_PSUM3', '/B08_S09_FC1/FC_PSUM15', '/B08_S17_FC1/FC_RQ_B23_3', '/B08_S09_FC1/FC_BM14', '/B08_S09_FC1/FC_BM17', 'FC1_ACC13', 'FC1_ACC17', 'FC1_ACC15', '/B08_S17_FC1/FC_RQ_SAT2', '/B08_S17_FC1/FC_RQ_SAT0', 'FC1_ACC20', 'FC1_ACC14', 'FC1_ACC16', 'FC1_ACC12', 'FC1_ACC25', 'FC1_ACC26', 'FC1_ACC27', '/B08_S17_FC1/FC_RQ_HIGH_L0_1', '/B08_S17_FC1/FC_RQ_HIGH_L0_4', '/B08_S17_FC1/FC_RQ_HIGH_L0_5', '/B08_S17_FC1/FC_RQ_HIGH_L1_0']
+[r2] reroute 33 nets rc=0 1752s failed: ['/B08_S09_FC1/FC_BM7', '/B08_S09_FC1/FC_PSUM1', '/B08_S09_FC1/FC_PSUM13', '/B08_S09_FC1/FC_BM8', '/B08_S09_FC1/FC_S12_16', '/B08_S09_FC1/FC_SHIFT_EN', '/B08_S09_FC1/FC_PSUM3', '/B08_S09_FC1/FC_PSUM15', '/B08_S17_FC1/FC_RQ_B23_3', '/B08_S09_FC1/FC_BM14', '/B08_S09_FC1/FC_BM17', 'FC1_ACC13', 'FC1_ACC17', 'FC1_ACC15', '/B08_S17_FC1/FC_RQ_SAT2', '/B08_S17_FC1/FC_RQ_SAT0', 'FC1_ACC20', 'FC1_ACC14', 'FC1_ACC16', 'FC1_ACC12', 'FC1_ACC25', 'FC1_ACC26', 'FC1_ACC27', '/B08_S17_FC1/FC_RQ_HIGH_L0_1', '/B08_S17_FC1/FC_RQ_HIGH_L0_4', '/B08_S17_FC1/FC_RQ_HIGH_L0_5', '/B08_S17_FC1/FC_RQ_HIGH_L1_0']
+[r2] verify errors=0 failed=27
+    | [w] ASTAR_W=1.35
+    | [order] nets=163 edges=238
+    | [only] 27 nets restricted
+    | [seed] failed nets=27 pending edges=56
+    |   [iter 0] cap 1000000 pending 56
+    | [iter 0] pending=31 retried_fixed=25 387s
+    |   [FC1_ACC26] ripping ['FC1_ACC25']
+    |   [iter 1] cap 3000000 pending 31
+    | [iter 1] pending=31 retried_fixed=0 1112s
+    |   [FC1_ACC26] ripping ['FC1_ACC25']
+    |   time budget hit
+    | {"routed": 136, "failed": 27, "lines": 1316, "vias": 270, "elapsed": 1257.3}
+    | failed: ['/B08_S09_FC1/FC_BM7', '/B08_S09_FC1/FC_PSUM1', '/B08_S09_FC1/FC_PSUM13', '/B08_S09_FC1/FC_BM8', '/B08_S09_FC1/FC_S12_16', '/B08_S09_FC1/FC_SHIFT_EN', '/B08_S09_FC1/FC_PSUM3', '/B08_S09_FC1/FC_PSUM15', '/B08_S17_FC1/FC_RQ_B23_3', '/B08_S09_FC1/FC_BM14', '/B08_S09_FC1/FC_BM17', 'FC1_ACC13', 'FC1_ACC17', 'FC1_ACC15', '/B08_S17_FC1/FC_RQ_SAT2', '/B08_S17_FC1/FC_RQ_SAT0', 'FC1_ACC20', 'FC1_ACC14', 'FC1_ACC16', 'FC1_ACC12', 'FC1_ACC25', 'FC1_ACC26', 'FC1_ACC27', '/B08_S17_FC1/FC_RQ_HIGH_L0_1', '/B08_S17_FC1/FC_RQ_HIGH_L0_4', '/B08_S17_FC1/FC_RQ_HIGH_L0_5', '/B08_S17_FC1/FC_RQ_HIGH_L1_0']
+[r3] reroute 27 nets rc=0 1258s failed: ['/B08_S09_FC1/FC_BM7', '/B08_S09_FC1/FC_PSUM1', '/B08_S09_FC1/FC_PSUM13', '/B08_S09_FC1/FC_BM8', '/B08_S09_FC1/FC_S12_16', '/B08_S09_FC1/FC_SHIFT_EN', '/B08_S09_FC1/FC_PSUM3', '/B08_S09_FC1/FC_PSUM15', '/B08_S17_FC1/FC_RQ_B23_3', '/B08_S09_FC1/FC_BM14', '/B08_S09_FC1/FC_BM17', 'FC1_ACC13', 'FC1_ACC17', 'FC1_ACC15', '/B08_S17_FC1/FC_RQ_SAT2', '/B08_S17_FC1/FC_RQ_SAT0', 'FC1_ACC20', 'FC1_ACC14', 'FC1_ACC16', 'FC1_ACC12', 'FC1_ACC25', 'FC1_ACC26', 'FC1_ACC27', '/B08_S17_FC1/FC_RQ_HIGH_L0_1', '/B08_S17_FC1/FC_RQ_HIGH_L0_4', '/B08_S17_FC1/FC_RQ_HIGH_L0_5', '/B08_S17_FC1/FC_RQ_HIGH_L1_0']
+[r3] verify errors=0 failed=27
+{"errors": 0, "failed": 27, "nets": 136, "segs": 1316, "vias": 270}

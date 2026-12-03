@@ -1,0 +1,35 @@
+[w] ASTAR_W=2.0
+[order] nets=163 edges=238
+  pass0 expand cap 250000 (mid 1000000 >600mil, full 8000000 >1800mil)
+  pass0 20/238 pending=219 488s
+  pass0 40/238 pending=200 613s
+  pass0 60/238 pending=180 691s
+  pass0 80/238 pending=164 757s
+  pass0 100/238 pending=150 786s
+  pass0 120/238 pending=133 798s
+  pass0 140/238 pending=114 802s
+  pass0 160/238 pending=94 884s
+  pass0 180/238 pending=76 988s
+  pass0 200/238 pending=59 1070s
+  pass0 220/238 pending=40 1103s
+  [iter 0] cap 1500000 pending 23
+[iter 0] pending=23 retried_fixed=0 1333s
+  [SPARE_58] ripping ['SPARE_55', 'SPARE_56', 'SPARE_57']
+  [iter 1] cap 4000000 pending 22
+[iter 1] pending=14 retried_fixed=8 1756s
+  [rip-max] limited to 8: ['/B08_S09_FC1/FC_BM12', '/B08_S09_FC1/FC_BM8', '/B08_S09_FC1/FC_BM9', '/B08_S09_FC1/FC_SUM11', '/B08_S09_FC1/FC_SUM9', '/B08_S17_FC1/FC_RQ_B23_2', 'FC1_ACC13', 'FC1_REQ_QSTB']
+  [FC1_BYTE0] ripping ['/B08_S09_FC1/FC_BM12', '/B08_S09_FC1/FC_BM8', '/B08_S09_FC1/FC_BM9', '/B08_S09_FC1/FC_SUM11', '/B08_S09_FC1/FC_SUM9', '/B08_S17_FC1/FC_RQ_B23_2', 'FC1_ACC13', 'FC1_REQ_QSTB']
+  [iter 2] cap 8000000 pending 14
+[iter 2] pending=14 retried_fixed=0 1928s
+  [rip-max] limited to 8: ['/B08_S09_FC1/FC_PSUM15', '/B08_S09_FC1/FC_PSUM2', '/B08_S09_FC1/FC_PSUM3', '/B08_S17_FC1/FC_RQ_HIGH_L0_1', 'DATA5', 'DATA6', 'FC1_ACC23', 'FC1_ACC9']
+  [FC1_ACC20] ripping ['/B08_S09_FC1/FC_PSUM15', '/B08_S09_FC1/FC_PSUM2', '/B08_S09_FC1/FC_PSUM3', '/B08_S17_FC1/FC_RQ_HIGH_L0_1', 'DATA5', 'DATA6', 'FC1_ACC23', 'FC1_ACC9']
+  [iter 3] cap 8000000 pending 13
+[iter 3] pending=11 retried_fixed=2 2149s
+  [FC1_ACC19] ripping ['/B08_S09_FC1/FC_PSUM14', '/B08_S09_FC1/FC_PSUM2', 'FC1_ACC14', 'FC1_ACC15', 'FC1_ACC21', 'FC1_ACC24']
+  [iter 4] cap 8000000 pending 12
+[iter 4] pending=12 retried_fixed=0 2402s
+  [rip-max] limited to 8: ['/B08_S09_FC1/FC_BM13', '/B08_S09_FC1/FC_PSUM13', '/B08_S09_FC1/FC_PSUM15', '/B08_S09_FC1/FC_SUM15', 'FC1_ACC19', 'FC1_ACC24', 'FC1_ACC25', 'FC1_BYTE0']
+  [FC1_ACC18] ripping ['/B08_S09_FC1/FC_BM13', '/B08_S09_FC1/FC_PSUM13', '/B08_S09_FC1/FC_PSUM15', '/B08_S09_FC1/FC_SUM15', 'FC1_ACC19', 'FC1_ACC24', 'FC1_ACC25', 'FC1_BYTE0']
+  time budget hit
+{"routed": 151, "failed": 12, "lines": 1670, "vias": 321, "elapsed": 2461.9}
+failed: ['/B08_S09_FC1/FC_PSUM2', '/B08_S09_FC1/FC_S34_16', '/B08_S17_FC1/FC_RQ_B23_3', '/B08_S09_FC1/FC_ACCSUM_C2', '/B08_S09_FC1/FC_BM14', '/B08_S09_FC1/FC_BM17', '/B08_S09_FC1/FC_SUM10', 'FC1_ACC17', 'FC1_ACC15', '/B08_S17_FC1/FC_RQ_SAT0', 'FC1_ACC18', 'FC1_ACC14']

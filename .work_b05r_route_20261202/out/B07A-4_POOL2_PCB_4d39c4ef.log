@@ -1,0 +1,76 @@
+[r1] rc=0 1252s failed: ['POOL2_OUT_ADDR10', 'POOL2_OUT_ADDR3', 'POOL2_OUT_DATA2', 'POOL2_OUT_ADDR5', 'RESET_N', 'POOL2_OUT_DATA6', 'SPARE_48', 'SPARE_50', 'SPARE_44', 'SPARE_46', 'SPARE_42', 'SPARE_58', 'SPARE_60', 'SPARE_54', 'SPARE_56', 'SPARE_52', 'P2_DONE', 'POOL2_IN_ADDR4', 'POOL2_MEM_WE', '/B07_S05_POOL2/NEXT_DONE', '/B07_S05_POOL2/CLR_N', 'DATA4', '/B07_S05_POOL2/UPDATE', 'CLK', '/B07_S05_POOL2/GT', 'POOL2_MEM_REQ', 'POOL2_IN_ADDR10', 'POOL2_IN_ADDR12', 'LEDPWR_A', 'SPARE_51', 'SPARE_55', 'SPARE_53', 'SPARE_59', 'SPARE_57', 'SPARE_41', 'SPARE_45', 'SPARE_43', 'SPARE_49', 'SPARE_47', 'POOL2_OUT_DATA4', 'POOL2_OUT_DATA7', 'POOL2_OUT_ADDR4', 'POOL2_OUT_DATA1', 'POOL2_OUT_ADDR2', 'POOL2_OUT_ADDR1', 'AUTO_2N991', 'AUTO_2N992', 'AUTO_2N1179', 'AUTO_2N1191', 'AUTO_4N130', 'AUTO_2N733', 'AUTO_2N745', 'AUTO_2N757', 'AUTO_2N763', 'AUTO_2N769', 'AUTO_2N997', 'AUTO_2N998', 'AUTO_2N835', 'AUTO_2N836', 'AUTO_2N805', 'AUTO_2N806', 'AUTO_2N817', 'AUTO_2N818', 'AUTO_2N1039', 'AUTO_2N1040', 'AUTO_2N1021', 'AUTO_2N1022', 'AUTO_2N871', 'AUTO_2N872', 'AUTO_2N919', 'AUTO_2N920', 'AUTO_2N925', 'AUTO_2N926', 'AUTO_2N931', 'AUTO_2N932', 'AUTO_2N937', 'AUTO_2N938', 'AUTO_2N889', 'AUTO_2N890', 'AUTO_2N943', 'AUTO_2N961', 'AUTO_2N962', 'AUTO_2N973', 'AUTO_2N775', 'AUTO_2N776', 'AUTO_2N725', 'AUTO_2N731', 'AUTO_2N737', 'AUTO_2N743', 'AUTO_2N749', 'AUTO_2N755', 'AUTO_2N761', 'AUTO_2N767', 'AUTO_2N773', 'AUTO_2N803', 'AUTO_2N815', 'AUTO_2N833', 'AUTO_2N869', 'AUTO_2N887', 'AUTO_2N917', 'AUTO_2N923', 'AUTO_2N929', 'AUTO_2N935', 'AUTO_2N941', 'AUTO_2N959', 'AUTO_2N971', 'AUTO_2N1171', 'AUTO_2N1177', 'AUTO_2N1183', 'AUTO_2N1189', 'AUTO_4N128', 'AUTO_2N989', 'AUTO_2N995', 'AUTO_2N1019', 'AUTO_2N1037', 'IN_DATA20', 'IN_DATA21', 'IN_DATA22', 'IN_DATA23', 'IN_DATA24', 'IN_DATA25', 'IN_DATA26', 'IN_DATA27', 'POOL2_OUT_ADDR0', 'POOL2_OUT_ADDR11', 'POOL2_OUT_ADDR6', 'POOL2_OUT_ADDR7', 'POOL2_OUT_ADDR8', 'POOL2_OUT_ADDR9', 'POOL2_OUT_DATA0', 'POOL2_OUT_DATA3', 'POOL2_OUT_DATA5', 'DATA0', 'DATA1', 'DATA2', 'DATA3', 'DATA5', '/B07_S05_POOL2/MAX7', '/B07_S05_POOL2/MAXD7', '/B07_S05_POOL2/MAXD6', '/B07_S05_POOL2/MAX6', '/B07_S05_POOL2/MAX5', '/B07_S05_POOL2/MAXD5', '/B07_S05_POOL2/MAXD4', '/B07_S05_POOL2/MAX4', '/B07_S05_POOL2/MAX3', '/B07_S05_POOL2/MAXD3', '/B07_S05_POOL2/MAXD2', '/B07_S05_POOL2/MAXD1', '/B07_S05_POOL2/MAXD0', '/B07_S05_POOL2/MAX2', '/B07_S05_POOL2/MAX1', '/B07_S05_POOL2/MAX0', '/B07_S05_POOL2/CMP_GT0', '/B07_S05_POOL2/CMP_EQ0', '/B07_S05_POOL2/CMP_LT0', '/B07_S05_POOL2/OAC0', '/B07_S05_POOL2/OAC1']
+[r1] verify errors=0 failed=158 
+
+--- campaign launch 12:57:20 budget=3000
+    | [w] ASTAR_W=1.35
+    | [order] nets=178 edges=223
+    |   pass0 expand cap 250000 (mid 1000000 >600mil, full 8000000 >1800mil)
+    |   pass0 20/223 pending=203 351s
+    |   pass0 40/223 pending=183 515s
+    |   pass0 60/223 pending=163 862s
+    |   pass0 80/223 pending=143 1071s
+    |   pass0 100/223 pending=123 1126s
+    |   pass0 120/223 pending=106 1136s
+    |   pass0 140/223 pending=97 1153s
+    |   pass0 160/223 pending=86 1181s
+    |   pass0 180/223 pending=68 1254s
+    |   pass0 200/223 pending=51 1288s
+    |   pass0 220/223 pending=32 1302s
+    |   [iter 0] cap 1000000 pending 29
+    | [iter 0] pending=24 retried_fixed=5 1482s
+    |   [rip-max] limited to 6: ['/B07_S05_POOL2/MAX7', 'IN_DATA24', 'POOL2_IN_ADDR10', 'POOL2_OUT_ADDR4', 'SPARE_43', 'SPARE_44']
+    |   [/B07_S05_POOL2/MAX4] ripping ['/B07_S05_POOL2/MAX7', 'IN_DATA24', 'POOL2_IN_ADDR10', 'POOL2_OUT_ADDR4', 'SPARE_43', 'SPARE_44']
+    |   [iter 1] cap 3000000 pending 27
+    | [iter 1] pending=21 retried_fixed=6 2003s
+    |   [rip-max] limited to 6: ['AUTO_2N752', 'DATA3', 'DATA5', 'SPARE_53', 'SPARE_57', 'SPARE_58']
+    |   [AUTO_4N128] ripping ['AUTO_2N752', 'DATA3', 'DATA5', 'SPARE_53', 'SPARE_57', 'SPARE_58']
+    |   [iter 2] cap 8000000 pending 20
+    | [iter 2] pending=20 retried_fixed=0 2565s
+    |   [rip-max] limited to 6: ['AUTO_2N725', 'AUTO_2N728', 'AUTO_2N995', 'AUTO_2N997', 'P2_DONE', 'SPARE_60']
+    |   [AUTO_2N998] ripping ['AUTO_2N725', 'AUTO_2N728', 'AUTO_2N995', 'AUTO_2N997', 'P2_DONE', 'SPARE_60']
+    |   [iter 3] cap 8000000 pending 19
+    | [iter 3] pending=19 retried_fixed=0 3275s
+    |   [rip-max] limited to 6: ['AUTO_2N1183', 'AUTO_2N1186', 'AUTO_2N937', 'AUTO_2N941', 'AUTO_2N991', 'POOL2_OUT_DATA0']
+    |   [AUTO_2N992] ripping ['AUTO_2N1183', 'AUTO_2N1186', 'AUTO_2N937', 'AUTO_2N941', 'AUTO_2N991', 'POOL2_OUT_DATA0']
+    |   time budget hit
+    | {"routed": 160, "failed": 18, "lines": 1383, "vias": 258, "elapsed": 3315.0}
+    | failed: ['AUTO_2N835', 'AUTO_2N806', 'AUTO_2N1039', 'AUTO_2N920', 'AUTO_2N938', 'AUTO_2N731', 'AUTO_2N737', 'AUTO_2N749', 'AUTO_2N755', 'AUTO_2N767', 'AUTO_2N869', 'AUTO_2N887', 'AUTO_2N929', 'AUTO_2N1171', 'AUTO_2N1189', 'AUTO_2N989', 'AUTO_2N1019', 'AUTO_2N1037']
+[r1] rc=0 3315s failed: ['AUTO_2N835', 'AUTO_2N806', 'AUTO_2N1039', 'AUTO_2N920', 'AUTO_2N938', 'AUTO_2N731', 'AUTO_2N737', 'AUTO_2N749', 'AUTO_2N755', 'AUTO_2N767', 'AUTO_2N869', 'AUTO_2N887', 'AUTO_2N929', 'AUTO_2N1171', 'AUTO_2N1189', 'AUTO_2N989', 'AUTO_2N1019', 'AUTO_2N1037']
+[r1] verify errors=0 failed=18 
+    | [w] ASTAR_W=1.35
+    | [order] nets=178 edges=223
+    | [only] 18 nets restricted
+    | [seed] failed nets=18 pending edges=18
+    |   [iter 0] cap 1000000 pending 18
+    | [iter 0] pending=17 retried_fixed=1 135s
+    |   [AUTO_2N989] no rip-able blockers -> stuck
+    |   [iter 1] cap 3000000 pending 17
+    | [iter 1] pending=17 retried_fixed=0 569s
+    |   [AUTO_2N989] no rip-able blockers -> stuck
+    |   [iter 2] cap 8000000 pending 17
+    | [iter 2] pending=17 retried_fixed=0 1080s
+    |   [AUTO_2N989] no rip-able blockers -> stuck
+    |   time budget hit
+    | {"routed": 161, "failed": 17, "lines": 1386, "vias": 259, "elapsed": 1080.4}
+    | failed: ['AUTO_2N835', 'AUTO_2N806', 'AUTO_2N1039', 'AUTO_2N920', 'AUTO_2N731', 'AUTO_2N737', 'AUTO_2N749', 'AUTO_2N755', 'AUTO_2N767', 'AUTO_2N869', 'AUTO_2N887', 'AUTO_2N929', 'AUTO_2N1171', 'AUTO_2N1189', 'AUTO_2N989', 'AUTO_2N1019', 'AUTO_2N1037']
+[r2] reroute 18 nets rc=0 1081s failed: ['AUTO_2N835', 'AUTO_2N806', 'AUTO_2N1039', 'AUTO_2N920', 'AUTO_2N731', 'AUTO_2N737', 'AUTO_2N749', 'AUTO_2N755', 'AUTO_2N767', 'AUTO_2N869', 'AUTO_2N887', 'AUTO_2N929', 'AUTO_2N1171', 'AUTO_2N1189', 'AUTO_2N989', 'AUTO_2N1019', 'AUTO_2N1037']
+[r2] verify errors=0 failed=17
+    | [w] ASTAR_W=1.35
+    | [order] nets=178 edges=223
+    | [only] 17 nets restricted
+    | [seed] failed nets=17 pending edges=17
+    |   [iter 0] cap 1000000 pending 17
+    | [iter 0] pending=17 retried_fixed=0 134s
+    |   [AUTO_2N989] no rip-able blockers -> stuck
+    |   [iter 1] cap 3000000 pending 17
+    | [iter 1] pending=17 retried_fixed=0 565s
+    |   [AUTO_2N989] no rip-able blockers -> stuck
+    |   [iter 2] cap 8000000 pending 17
+    | [iter 2] pending=17 retried_fixed=0 1038s
+    |   [AUTO_2N989] no rip-able blockers -> stuck
+    |   time budget hit
+    | {"routed": 161, "failed": 17, "lines": 1386, "vias": 259, "elapsed": 1038.4}
+    | failed: ['AUTO_2N835', 'AUTO_2N806', 'AUTO_2N1039', 'AUTO_2N920', 'AUTO_2N731', 'AUTO_2N737', 'AUTO_2N749', 'AUTO_2N755', 'AUTO_2N767', 'AUTO_2N869', 'AUTO_2N887', 'AUTO_2N929', 'AUTO_2N1171', 'AUTO_2N1189', 'AUTO_2N989', 'AUTO_2N1019', 'AUTO_2N1037']
+[r3] reroute 17 nets rc=0 1039s failed: ['AUTO_2N835', 'AUTO_2N806', 'AUTO_2N1039', 'AUTO_2N920', 'AUTO_2N731', 'AUTO_2N737', 'AUTO_2N749', 'AUTO_2N755', 'AUTO_2N767', 'AUTO_2N869', 'AUTO_2N887', 'AUTO_2N929', 'AUTO_2N1171', 'AUTO_2N1189', 'AUTO_2N989', 'AUTO_2N1019', 'AUTO_2N1037']
+[r3] verify errors=0 failed=17
+{"errors": 0, "failed": 17, "nets": 161, "segs": 1386, "vias": 259}

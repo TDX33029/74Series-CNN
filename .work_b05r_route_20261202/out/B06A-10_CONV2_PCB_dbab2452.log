@@ -1,0 +1,56 @@
+[r1] rc=0 2828s failed: ['AUTO_5N8084', 'AUTO_5N8074', 'AUTO_5N8080', 'AUTO_5N8116', 'AUTO_5N8122_A2D652', 'AUTO_5N8128']
+[r1] verify errors=2 failed=6 
+[r2] reroute 6 nets rc=0 800s failed: ['AUTO_5N8084', 'AUTO_5N8074', 'AUTO_5N8080', 'AUTO_5N8116', 'AUTO_5N8122_A2D652']
+[r2] verify errors=2 failed=5
+[r3] reroute 5 nets rc=0 752s failed: ['AUTO_5N8074', 'AUTO_5N8080', 'AUTO_5N8116', 'AUTO_5N8122_A2D652', 'AUTO_5N8128']
+[r3] verify errors=2 failed=5
+
+--- launch 16:59:38 budget=1200
+
+--- launch 18:11:33 budget=1200
+[r1] rc=0 941s failed: ['CLK', '/B06_S08_CONV2/C2_OY_LAST_LO_N', '/B06_S08_CONV2/C2_KX1', '/B06_S08_CONV2/C2_CNT_RESET_N', '/B06_S08_CONV2/C2_OY_EN', '/B06_S08_CONV2/C2_MEM_STAT_NOE', 'C2_ACC19', 'AUTO_5N8116', 'AUTO_5N8128', 'C2_MEM_NCE_W', '/B06_S08_CONV2/C2_SY12_7', '/B06_S08_CONV2/C2_SY12_4']
+[r1] verify errors=1 failed=12 
+[r2] reroute 12 nets rc=0 329s failed: ['CLK', '/B06_S08_CONV2/C2_OY_LAST_LO_N', '/B06_S08_CONV2/C2_KX1', '/B06_S08_CONV2/C2_CNT_RESET_N', '/B06_S08_CONV2/C2_OY_EN', '/B06_S08_CONV2/C2_MEM_STAT_NOE', 'C2_ACC19', 'AUTO_5N8116', 'AUTO_5N8128', 'C2_MEM_NCE_W', '/B06_S08_CONV2/C2_SY12_7', '/B06_S08_CONV2/C2_SY12_4']
+[r2] verify errors=1 failed=12
+[r3] reroute 12 nets rc=0 330s failed: ['CLK', '/B06_S08_CONV2/C2_OY_LAST_LO_N', '/B06_S08_CONV2/C2_KX1', '/B06_S08_CONV2/C2_CNT_RESET_N', '/B06_S08_CONV2/C2_OY_EN', '/B06_S08_CONV2/C2_MEM_STAT_NOE', 'C2_ACC19', 'AUTO_5N8116', 'AUTO_5N8128', 'C2_MEM_NCE_W', '/B06_S08_CONV2/C2_SY12_7', '/B06_S08_CONV2/C2_SY12_4']
+[r3] verify errors=1 failed=12
+[r4] reroute 12 nets rc=0 422s failed: ['CLK', '/B06_S08_CONV2/C2_OY_LAST_LO_N', '/B06_S08_CONV2/C2_KX1', '/B06_S08_CONV2/C2_CNT_RESET_N', '/B06_S08_CONV2/C2_OY_EN', '/B06_S08_CONV2/C2_MEM_STAT_NOE', 'C2_ACC19', 'AUTO_5N8116', 'AUTO_5N8128', 'C2_MEM_NCE_W', '/B06_S08_CONV2/C2_SY12_7', '/B06_S08_CONV2/C2_SY12_4']
+[r4] verify errors=1 failed=12
+{"errors": 1, "failed": 12, "nets": 122, "segs": 575, "vias": 96}
+
+--- launch 23:57:51 budget=1800
+    | [w] ASTAR_W=2.0
+    | [order] nets=134 edges=162
+    |   pass0 expand cap 250000
+    |   pass0 20/162 pending=142 2s
+    |   pass0 40/162 pending=122 6s
+
+--- launch 23:58:14 budget=1800
+    | [w] ASTAR_W=2.0
+    | [order] nets=134 edges=162
+    |   pass0 expand cap 250000
+    |   pass0 20/162 pending=142 2s
+    |   pass0 40/162 pending=122 5s
+    |   pass0 60/162 pending=104 26s
+    |   pass0 80/162 pending=88 49s
+    |   pass0 100/162 pending=74 78s
+    |   pass0 120/162 pending=56 90s
+    |   pass0 140/162 pending=40 113s
+    |   pass0 160/162 pending=20 118s
+    |   [iter 0] cap 1000000 pending 18
+    | [iter 0] pending=4 retried_fixed=14 245s
+    |   [SPARE_59] ripping ['SPARE_57', 'SPARE_58']
+    |   [iter 1] cap 3000000 pending 4
+    | [iter 1] pending=2 retried_fixed=2 336s
+    |   [C2_MEM_NCE_Q] ripping ['AUTO_5N8119_C59BEC', 'AUTO_5N8120', 'AUTO_5N8122_A2D652', 'C2_MEM_NCE_B']
+    |   [iter 2] cap 8000000 pending 2
+    | [iter 2] pending=2 retried_fixed=0 498s
+    |   [AUTO_5N8122_A2D652] ripping ['/B06_S08_CONV2/C2_OY_PE_N', 'AUTO_5N8113', 'AUTO_5N8119_C59BEC', 'AUTO_5N8120', 'AUTO_5N8128', 'C2_MEM_NCE_Q']
+    |   [iter 3] cap 8000000 pending 1
+    | [iter 3] pending=1 retried_fixed=0 586s
+    |   [/B06_S08_CONV2/C2_CNT_RESET_N] ripping ['/B06_S08_CONV2/C2_IC1', 'AUTO_5N8131_0EA4A1', 'AUTO_5N8132', 'AUTO_5N8134']
+    | {"routed": 134, "failed": 0, "lines": 800, "vias": 136, "elapsed": 591.2}
+    | failed: []
+[r1] rc=0 592s failed: []
+[r1] verify errors=3 failed=0 
+{"errors": 3, "failed": 0, "nets": 134, "segs": 795, "vias": 136}

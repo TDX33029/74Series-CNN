@@ -1,0 +1,34 @@
+[w] ASTAR_W=2.0
+[order] nets=175 edges=249
+  pass0 expand cap 250000 (mid 1000000 >600mil, full 8000000 >1800mil)
+  pass0 20/249 pending=229 149s
+  pass0 40/249 pending=209 285s
+  pass0 60/249 pending=196 948s
+  pass0 80/249 pending=177 1101s
+  pass0 100/249 pending=159 1168s
+  pass0 120/249 pending=142 1201s
+  pass0 140/249 pending=128 1225s
+  pass0 160/249 pending=109 1228s
+  pass0 180/249 pending=93 1297s
+  pass0 200/249 pending=78 1372s
+  pass0 220/249 pending=62 1420s
+  pass0 240/249 pending=46 1452s
+  [iter 0] cap 1000000 pending 38
+[iter 0] pending=31 retried_fixed=7 1591s
+  [rip-max] limited to 8: ['/B08_S09_FC1/FC_LAST_POINT', 'FC1_ACC21', 'FC1_MEM_WE', 'MEM_NCE', 'SPARE_36', 'SPARE_40', 'SPARE_50', 'SPARE_52']
+  [SPARE_51] ripping ['/B08_S09_FC1/FC_LAST_POINT', 'FC1_ACC21', 'FC1_MEM_WE', 'MEM_NCE', 'SPARE_36', 'SPARE_40', 'SPARE_50', 'SPARE_52']
+  [iter 1] cap 3000000 pending 34
+[iter 1] pending=25 retried_fixed=9 2008s
+  [SPARE_51] ripping ['FC1_ACC21', 'FC1_DONE', 'FC1_MEM_WE', 'MEM_NCE', 'SPARE_36', 'SPARE_38', 'SPARE_50', 'SPARE_52']
+  [iter 2] cap 8000000 pending 25
+[iter 2] pending=24 retried_fixed=1 2176s
+  [SPARE_51] ripping ['FC1_ACC21', 'FC1_DONE', 'FC1_MEM_WE', 'MEM_NCE', 'SPARE_36', 'SPARE_50', 'SPARE_52']
+  [iter 3] cap 8000000 pending 24
+[iter 3] pending=24 retried_fixed=0 2321s
+  [SPARE_51] ripping ['FC1_ACC21', 'FC1_DONE', 'FC1_MEM_WE', 'MEM_NCE', 'SPARE_36', 'SPARE_50', 'SPARE_52']
+  [iter 4] cap 8000000 pending 24
+[iter 4] pending=24 retried_fixed=0 2467s
+  [SPARE_51] ripping ['FC1_ACC21', 'FC1_DONE', 'FC1_MEM_WE', 'MEM_NCE', 'SPARE_36', 'SPARE_50', 'SPARE_52']
+  time budget hit
+{"routed": 156, "failed": 19, "lines": 2042, "vias": 390, "elapsed": 2540.8}
+failed: ['/B08_S09_FC1/FC_NEURON_LAST', '/B08_S09_FC1/FC_INDEX_LAST', '/B08_S09_FC1/FC_BYTE_LAST', 'FC1_BUSY_N', 'SPARE_38', 'SPARE_48', 'SPARE_46', 'SPARE_42', 'SPARE_51', 'SPARE_59', 'SPARE_45', 'SPARE_49', 'SPARE_47', '/B08_S09_FC1/FC_DONE_I', '/B08_S09_FC1/FC_LAST_NEURON', '/B08_S09_FC1/FC_NSTART_ANY', '/B08_S09_FC1/FC_WAIT_A_N', '/B08_S09_FC1/FC_ST4', '/B08_S09_FC1/FC_NOT_FC_SEL']

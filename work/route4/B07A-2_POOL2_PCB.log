@@ -1,0 +1,29 @@
+[w] ASTAR_W=2.0
+[order] nets=175 edges=269
+  pass0 expand cap 250000 (mid 1000000 >600mil, full 4000000 >1800mil)
+  pass0 20/269 pending=254 692s
+  pass0 40/269 pending=237 1363s
+  pass0 60/269 pending=226 2108s
+  pass0 80/269 pending=210 2427s
+  pass0 100/269 pending=190 2519s
+  pass0 120/269 pending=171 2529s
+  pass0 140/269 pending=161 2553s
+  pass0 160/269 pending=141 2561s
+  pass0 180/269 pending=124 2937s
+  pass0 200/269 pending=110 3090s
+  pass0 220/269 pending=91 3218s
+  pass0 240/269 pending=75 3311s
+  pass0 260/269 pending=59 3326s
+  [iter 0] cap 1500000 pending 50
+[iter 0] pending=42 retried_fixed=8 3934s
+  [rip-max] limited to 8: ['/B07_S05_POOL2/RD_HOLD', 'POOL2_MEM_NCE_OUT', 'POOL2_MEM_REQ', 'POOL2_OUT_ADDR5', 'SPARE_31', 'SPARE_32', 'SPARE_33', 'SPARE_47']
+  [SPARE_48] ripping ['/B07_S05_POOL2/RD_HOLD', 'POOL2_MEM_NCE_OUT', 'POOL2_MEM_REQ', 'POOL2_OUT_ADDR5', 'SPARE_31', 'SPARE_32', 'SPARE_33', 'SPARE_47']
+  [iter 1] cap 4000000 pending 42
+[iter 1] pending=33 retried_fixed=9 5000s
+  [SPARE_46] ripping ['POOL2_IN_ADDR9', 'POOL2_MEM_NCE_IN', 'POOL2_MEM_REQ', 'SPARE_33', 'SPARE_48']
+  [iter 2] cap 8000000 pending 31
+[iter 2] pending=31 retried_fixed=0 5449s
+  [SPARE_45] ripping ['/B07_S05_POOL2/NV0', 'POOL2_MEM_NCE_IN', 'POOL2_MEM_REQ', 'SPARE_46']
+  time budget hit
+{"routed": 151, "failed": 24, "lines": 2146, "vias": 351, "elapsed": 5521.3}
+failed: ['POOL2_OUT_DATA4', 'POOL2_OUT_DATA7', 'POOL2_OUT_ADDR5', 'POOL2_OUT_DATA6', 'POOL2_OUT_DATA2', 'SPARE_36', 'SPARE_40', 'SPARE_38', 'SPARE_44', 'SPARE_42', 'SPARE_24', 'SPARE_28', 'RESET_N', 'SPARE_41', 'SPARE_45', 'SPARE_43', 'SPARE_47', 'SPARE_37', 'SPARE_39', 'SPARE_35', '/B07_S05_POOL2/OX_LOAD', '/B07_S05_POOL2/S_NEXT', '/B07_S05_POOL2/NEXT_VALUE', '/B07_S05_POOL2/NMEM_ACK']

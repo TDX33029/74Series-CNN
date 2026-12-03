@@ -1,0 +1,30 @@
+[w] ASTAR_W=2.0
+[order] nets=95 edges=150
+  pass0 expand cap 250000 (mid 1000000 >600mil, full 4000000 >1800mil)
+  pass0 20/150 pending=130 114s
+  pass0 40/150 pending=111 641s
+  pass0 60/150 pending=97 1361s
+  pass0 80/150 pending=77 1385s
+  pass0 100/150 pending=61 1410s
+  pass0 120/150 pending=43 1415s
+  pass0 140/150 pending=24 1438s
+  [iter 0] cap 1500000 pending 14
+[iter 0] pending=14 retried_fixed=0 1723s
+  [SPARE_46] ripping ['POOL2_OUT_DATA7', 'RESET_N', 'SPARE_37', 'SPARE_43', 'SPARE_44', 'SPARE_45']
+  [iter 1] cap 4000000 pending 12
+[iter 1] pending=7 retried_fixed=5 2325s
+  [SPARE_45] ripping ['POOL2_OUT_DATA7', 'SPARE_43', 'SPARE_44', 'SPARE_46']
+  [iter 2] cap 8000000 pending 5
+[iter 2] pending=5 retried_fixed=0 2683s
+  [SPARE_58] ripping ['SPARE_55', 'SPARE_56', 'SPARE_57']
+  [iter 3] cap 8000000 pending 4
+[iter 3] pending=4 retried_fixed=0 2915s
+  [SPARE_44] ripping ['POOL2_OUT_DATA7', 'SPARE_42', 'SPARE_43']
+  [iter 4] cap 8000000 pending 3
+[iter 4] pending=3 retried_fixed=0 3116s
+  [SPARE_40] ripping ['POOL2_OUT_DATA4', 'POOL2_OUT_DATA7', 'SPARE_38', 'SPARE_39', 'SPARE_41']
+  [iter 5] cap 8000000 pending 3
+[iter 5] pending=3 retried_fixed=0 3390s
+  [SPARE_41] ripping ['POOL2_OUT_DATA4', 'POOL2_OUT_DATA7', 'RESET_N', 'SPARE_36', 'SPARE_40', 'SPARE_42']
+{"routed": 93, "failed": 2, "lines": 824, "vias": 189, "elapsed": 3466.4}
+failed: ['POOL2_IN_ADDR11', 'SPARE_24']

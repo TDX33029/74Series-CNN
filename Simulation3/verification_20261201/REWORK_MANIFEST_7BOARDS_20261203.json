@@ -1,0 +1,2269 @@
+{
+  "meta": {
+    "name": "REWORK_MANIFEST_7BOARDS_20261203",
+    "generated_at": "2026-12-03T04:35+08:00",
+    "source_of_truth": "AGENTS.md + DISPATCH_REWORK_FINAL_20261203.md + live EDA preflight",
+    "note": "Current EDA state as of 04:35; virtual-target verification completed 05:05; re-read live before executing. Do not re-run completed steps.",
+    "board_frame_mil": [
+      3937.008,
+      3228.3465
+    ],
+    "layers": {
+      "L1": 1,
+      "L2": 2,
+      "L15": 15,
+      "L16": 16,
+      "L17": 17,
+      "L18": 18
+    },
+    "connector_constants": {
+      "TOP_L1_Y": 2993.0,
+      "TOP_L2_Y": 3052.762,
+      "BOT_L1_Y": 175.5845,
+      "BOT_L2_Y": 235.3464534,
+      "layer_bbox_delta": 59.7619534
+    },
+    "updated_at": "2026-12-03T05:10+08:00",
+    "virtual_verify": {
+      "path": "Simulation3/verification_20261201/REWORK_VIRTUAL_VERIFY_VERDICT_20261203.md",
+      "status": "PASS_virtual_target",
+      "main_seams": "40/40",
+      "alt_seams": "33/40",
+      "alt_invalid_with_real_nets": 0,
+      "vectors": "16/16 PASS",
+      "boundary": "DUT skips 35 connectors; 16 vectors prove logic netlist only, not connector seam continuity",
+      "baseline": "REWORK_BASELINE_20261203.json is pre-move, not current EDA"
+    }
+  },
+  "boards": [
+    {
+      "board": "B05A-1",
+      "group": "B05A_POOL1",
+      "project_uuid": "2a6c04d9a5634c1a9af943051daac1b3",
+      "schematic_uuid": "892e01174d36fd7a",
+      "pcb_uuid": "65990a1f5e3909e3",
+      "page_uuid": "7b9bcb4e2a7bb4b7",
+      "action": "rip_route",
+      "connector_moves": [
+        {
+          "designator": "J3",
+          "layer": 1,
+          "bbox_center": [
+            1968.0,
+            175.5845
+          ],
+          "status": "done_verified"
+        },
+        {
+          "designator": "J4",
+          "layer": 2,
+          "bbox_center": [
+            1968.0,
+            235.3464534
+          ],
+          "status": "done_verified"
+        }
+      ],
+      "connector_move_summary": "D:\\Document\\tempPrj\\74Series-CNN\\.work_b05r_route_20261202\\out\\B05A-1_POOL1_PCB\\rework_move_summary.json",
+      "affected_pins": [
+        {
+          "designator": "J3",
+          "pin": 30,
+          "net": "/B05_S05_POOL1/V0"
+        },
+        {
+          "designator": "J3",
+          "pin": 32,
+          "net": "/B05_S05_POOL1/WBC1"
+        },
+        {
+          "designator": "J3",
+          "pin": 36,
+          "net": "MEM_ACK"
+        },
+        {
+          "designator": "J3",
+          "pin": 34,
+          "net": "DATA4"
+        },
+        {
+          "designator": "J3",
+          "pin": 40,
+          "net": "POOL1_BUSY"
+        },
+        {
+          "designator": "J3",
+          "pin": 38,
+          "net": "P1_DONE"
+        },
+        {
+          "designator": "J3",
+          "pin": 48,
+          "net": "POOL1_MEM_REQ"
+        },
+        {
+          "designator": "J3",
+          "pin": 50,
+          "net": "POOL1_OUT_ADDR1"
+        },
+        {
+          "designator": "J3",
+          "pin": 44,
+          "net": "POOL1_IN_ADDR8"
+        },
+        {
+          "designator": "J3",
+          "pin": 46,
+          "net": "POOL1_MEM_NCE_IN"
+        },
+        {
+          "designator": "J3",
+          "pin": 42,
+          "net": "POOL1_IN_ADDR11"
+        },
+        {
+          "designator": "J3",
+          "pin": 58,
+          "net": "POOL1_OUT_DATA4"
+        },
+        {
+          "designator": "J3",
+          "pin": 60,
+          "net": "POOL1_OUT_DATA7"
+        },
+        {
+          "designator": "J3",
+          "pin": 54,
+          "net": "POOL1_OUT_ADDR4"
+        },
+        {
+          "designator": "J3",
+          "pin": 56,
+          "net": "POOL1_OUT_DATA1"
+        },
+        {
+          "designator": "J3",
+          "pin": 52,
+          "net": "POOL1_OUT_ADDR2"
+        },
+        {
+          "designator": "J3",
+          "pin": 20,
+          "net": "/B05_S05_POOL1/NPOOL_SEL"
+        },
+        {
+          "designator": "J3",
+          "pin": 24,
+          "net": "/B05_S05_POOL1/OY_EN"
+        },
+        {
+          "designator": "J3",
+          "pin": 22,
+          "net": "/B05_S05_POOL1/OX_EQ_N"
+        },
+        {
+          "designator": "J3",
+          "pin": 28,
+          "net": "/B05_S05_POOL1/S_WT"
+        },
+        {
+          "designator": "J3",
+          "pin": 26,
+          "net": "/B05_S05_POOL1/OY_PE_N"
+        },
+        {
+          "designator": "J3",
+          "pin": 14,
+          "net": "/B05_S05_POOL1/C_EQ_N"
+        },
+        {
+          "designator": "J3",
+          "pin": 12,
+          "net": "/B05_S05_POOL1/CLR_N"
+        },
+        {
+          "designator": "J3",
+          "pin": 18,
+          "net": "/B05_S05_POOL1/KC4"
+        },
+        {
+          "designator": "J3",
+          "pin": 16,
+          "net": "/B05_S05_POOL1/IN_RD"
+        },
+        {
+          "designator": "J3",
+          "pin": 15,
+          "net": "/B05_S05_POOL1/GT"
+        },
+        {
+          "designator": "J3",
+          "pin": 17,
+          "net": "/B05_S05_POOL1/KC1"
+        },
+        {
+          "designator": "J3",
+          "pin": 11,
+          "net": "/B05_S05_POOL1/ADC1"
+        },
+        {
+          "designator": "J3",
+          "pin": 13,
+          "net": "/B05_S05_POOL1/C_EN"
+        },
+        {
+          "designator": "J3",
+          "pin": 25,
+          "net": "/B05_S05_POOL1/OY_EQ_N"
+        },
+        {
+          "designator": "J3",
+          "pin": 27,
+          "net": "/B05_S05_POOL1/ROW_STEP"
+        },
+        {
+          "designator": "J3",
+          "pin": 21,
+          "net": "/B05_S05_POOL1/OX_EN"
+        },
+        {
+          "designator": "J3",
+          "pin": 23,
+          "net": "/B05_S05_POOL1/OX_PE_N"
+        },
+        {
+          "designator": "J3",
+          "pin": 19,
+          "net": "/B05_S05_POOL1/NEXT_DONE"
+        },
+        {
+          "designator": "J3",
+          "pin": 51,
+          "net": "POOL1_OUT_ADDR10"
+        },
+        {
+          "designator": "J3",
+          "pin": 55,
+          "net": "POOL1_OUT_ADDR5"
+        },
+        {
+          "designator": "J3",
+          "pin": 53,
+          "net": "POOL1_OUT_ADDR3"
+        },
+        {
+          "designator": "J3",
+          "pin": 59,
+          "net": "POOL1_OUT_DATA6"
+        },
+        {
+          "designator": "J3",
+          "pin": 57,
+          "net": "POOL1_OUT_DATA2"
+        },
+        {
+          "designator": "J3",
+          "pin": 41,
+          "net": "POOL1_BUSY_N"
+        },
+        {
+          "designator": "J3",
+          "pin": 45,
+          "net": "POOL1_IN_ADDR9"
+        },
+        {
+          "designator": "J3",
+          "pin": 43,
+          "net": "POOL1_IN_ADDR4"
+        },
+        {
+          "designator": "J3",
+          "pin": 49,
+          "net": "POOL1_MEM_WE"
+        },
+        {
+          "designator": "J3",
+          "pin": 47,
+          "net": "POOL1_MEM_NCE_OUT"
+        },
+        {
+          "designator": "J3",
+          "pin": 37,
+          "net": "MEM_DONE"
+        },
+        {
+          "designator": "J3",
+          "pin": 39,
+          "net": "P1_START"
+        },
+        {
+          "designator": "J3",
+          "pin": 33,
+          "net": "CLK"
+        },
+        {
+          "designator": "J3",
+          "pin": 35,
+          "net": "LEDPWR_A"
+        },
+        {
+          "designator": "J3",
+          "pin": 31,
+          "net": "/B05_S05_POOL1/V1"
+        },
+        {
+          "designator": "J3",
+          "pin": 29,
+          "net": "/B05_S05_POOL1/UPDATE"
+        },
+        {
+          "designator": "J4",
+          "pin": 11,
+          "net": "RESET_N"
+        }
+      ],
+      "affected_nets": [
+        "/B05_S05_POOL1/ADC1",
+        "/B05_S05_POOL1/CLR_N",
+        "/B05_S05_POOL1/C_EN",
+        "/B05_S05_POOL1/C_EQ_N",
+        "/B05_S05_POOL1/GT",
+        "/B05_S05_POOL1/IN_RD",
+        "/B05_S05_POOL1/KC1",
+        "/B05_S05_POOL1/KC4",
+        "/B05_S05_POOL1/NEXT_DONE",
+        "/B05_S05_POOL1/NPOOL_SEL",
+        "/B05_S05_POOL1/OX_EN",
+        "/B05_S05_POOL1/OX_EQ_N",
+        "/B05_S05_POOL1/OX_PE_N",
+        "/B05_S05_POOL1/OY_EN",
+        "/B05_S05_POOL1/OY_EQ_N",
+        "/B05_S05_POOL1/OY_PE_N",
+        "/B05_S05_POOL1/ROW_STEP",
+        "/B05_S05_POOL1/S_WT",
+        "/B05_S05_POOL1/UPDATE",
+        "/B05_S05_POOL1/V0",
+        "/B05_S05_POOL1/V1",
+        "/B05_S05_POOL1/WBC1",
+        "CLK",
+        "DATA4",
+        "LEDPWR_A",
+        "MEM_ACK",
+        "MEM_DONE",
+        "P1_DONE",
+        "P1_START",
+        "POOL1_BUSY",
+        "POOL1_BUSY_N",
+        "POOL1_IN_ADDR11",
+        "POOL1_IN_ADDR4",
+        "POOL1_IN_ADDR8",
+        "POOL1_IN_ADDR9",
+        "POOL1_MEM_NCE_IN",
+        "POOL1_MEM_NCE_OUT",
+        "POOL1_MEM_REQ",
+        "POOL1_MEM_WE",
+        "POOL1_OUT_ADDR1",
+        "POOL1_OUT_ADDR10",
+        "POOL1_OUT_ADDR2",
+        "POOL1_OUT_ADDR3",
+        "POOL1_OUT_ADDR4",
+        "POOL1_OUT_ADDR5",
+        "POOL1_OUT_DATA1",
+        "POOL1_OUT_DATA2",
+        "POOL1_OUT_DATA4",
+        "POOL1_OUT_DATA6",
+        "POOL1_OUT_DATA7",
+        "RESET_N"
+      ],
+      "route_count": 51,
+      "expected_netlist_diff": {
+        "added_pin_memberships": 0,
+        "removed_pin_memberships": 0,
+        "unchanged_membership": true
+      },
+      "schematic_pin_changes": [],
+      "pcb_pin_changes": [],
+      "current_state": "connector move executed and 60/60 verified; PCB copper not yet ripped/rerouted"
+    },
+    {
+      "board": "B07A-1",
+      "group": "B07A_POOL2",
+      "project_uuid": "78a055e2e4a14292a593ca57aec5a066",
+      "schematic_uuid": "959250d96d4151c1",
+      "pcb_uuid": "90c8649c9e720602",
+      "page_uuid": "02d7b74eff625f3f",
+      "action": "rip_route",
+      "connector_moves": [
+        {
+          "designator": "J3",
+          "layer": 1,
+          "bbox_center": [
+            1968.0,
+            175.5845
+          ],
+          "status": "done_verified"
+        },
+        {
+          "designator": "J4",
+          "layer": 2,
+          "bbox_center": [
+            1968.0,
+            235.3464534
+          ],
+          "status": "done_verified"
+        }
+      ],
+      "connector_move_summary": "D:\\Document\\tempPrj\\74Series-CNN\\.work_b05r_route_20261202\\out\\B07A-1_POOL2_PCB\\rework_move_summary.json",
+      "affected_pins": [
+        {
+          "designator": "J3",
+          "pin": 30,
+          "net": "/B07_S05_POOL2/V0"
+        },
+        {
+          "designator": "J3",
+          "pin": 32,
+          "net": "/B07_S05_POOL2/WBC1"
+        },
+        {
+          "designator": "J3",
+          "pin": 36,
+          "net": "MEM_ACK"
+        },
+        {
+          "designator": "J3",
+          "pin": 34,
+          "net": "DATA4"
+        },
+        {
+          "designator": "J3",
+          "pin": 40,
+          "net": "POOL2_BUSY"
+        },
+        {
+          "designator": "J3",
+          "pin": 38,
+          "net": "P2_DONE"
+        },
+        {
+          "designator": "J3",
+          "pin": 48,
+          "net": "POOL2_MEM_REQ"
+        },
+        {
+          "designator": "J3",
+          "pin": 50,
+          "net": "POOL2_OUT_ADDR1"
+        },
+        {
+          "designator": "J3",
+          "pin": 44,
+          "net": "POOL2_IN_ADDR8"
+        },
+        {
+          "designator": "J3",
+          "pin": 46,
+          "net": "POOL2_MEM_NCE_IN"
+        },
+        {
+          "designator": "J3",
+          "pin": 42,
+          "net": "POOL2_IN_ADDR11"
+        },
+        {
+          "designator": "J3",
+          "pin": 58,
+          "net": "POOL2_OUT_DATA4"
+        },
+        {
+          "designator": "J3",
+          "pin": 60,
+          "net": "POOL2_OUT_DATA7"
+        },
+        {
+          "designator": "J3",
+          "pin": 54,
+          "net": "POOL2_OUT_ADDR4"
+        },
+        {
+          "designator": "J3",
+          "pin": 56,
+          "net": "POOL2_OUT_DATA1"
+        },
+        {
+          "designator": "J3",
+          "pin": 52,
+          "net": "POOL2_OUT_ADDR2"
+        },
+        {
+          "designator": "J3",
+          "pin": 20,
+          "net": "/B07_S05_POOL2/NPOOL_SEL"
+        },
+        {
+          "designator": "J3",
+          "pin": 24,
+          "net": "/B07_S05_POOL2/OY_EN"
+        },
+        {
+          "designator": "J3",
+          "pin": 22,
+          "net": "/B07_S05_POOL2/OX_EQ_N"
+        },
+        {
+          "designator": "J3",
+          "pin": 28,
+          "net": "/B07_S05_POOL2/S_WT"
+        },
+        {
+          "designator": "J3",
+          "pin": 26,
+          "net": "/B07_S05_POOL2/OY_PE_N"
+        },
+        {
+          "designator": "J3",
+          "pin": 14,
+          "net": "/B07_S05_POOL2/C_EQ_N"
+        },
+        {
+          "designator": "J3",
+          "pin": 12,
+          "net": "/B07_S05_POOL2/CLR_N"
+        },
+        {
+          "designator": "J3",
+          "pin": 18,
+          "net": "/B07_S05_POOL2/KC4"
+        },
+        {
+          "designator": "J3",
+          "pin": 16,
+          "net": "/B07_S05_POOL2/IN_RD"
+        },
+        {
+          "designator": "J3",
+          "pin": 15,
+          "net": "/B07_S05_POOL2/GT"
+        },
+        {
+          "designator": "J3",
+          "pin": 17,
+          "net": "/B07_S05_POOL2/KC1"
+        },
+        {
+          "designator": "J3",
+          "pin": 11,
+          "net": "/B07_S05_POOL2/ADC1"
+        },
+        {
+          "designator": "J3",
+          "pin": 13,
+          "net": "/B07_S05_POOL2/C_EN"
+        },
+        {
+          "designator": "J3",
+          "pin": 25,
+          "net": "/B07_S05_POOL2/OY_EQ_N"
+        },
+        {
+          "designator": "J3",
+          "pin": 27,
+          "net": "/B07_S05_POOL2/ROW_STEP"
+        },
+        {
+          "designator": "J3",
+          "pin": 21,
+          "net": "/B07_S05_POOL2/OX_EN"
+        },
+        {
+          "designator": "J3",
+          "pin": 23,
+          "net": "/B07_S05_POOL2/OX_PE_N"
+        },
+        {
+          "designator": "J3",
+          "pin": 19,
+          "net": "/B07_S05_POOL2/NEXT_DONE"
+        },
+        {
+          "designator": "J3",
+          "pin": 51,
+          "net": "POOL2_OUT_ADDR10"
+        },
+        {
+          "designator": "J3",
+          "pin": 55,
+          "net": "POOL2_OUT_ADDR5"
+        },
+        {
+          "designator": "J3",
+          "pin": 53,
+          "net": "POOL2_OUT_ADDR3"
+        },
+        {
+          "designator": "J3",
+          "pin": 59,
+          "net": "POOL2_OUT_DATA6"
+        },
+        {
+          "designator": "J3",
+          "pin": 57,
+          "net": "POOL2_OUT_DATA2"
+        },
+        {
+          "designator": "J3",
+          "pin": 41,
+          "net": "POOL2_BUSY_N"
+        },
+        {
+          "designator": "J3",
+          "pin": 45,
+          "net": "POOL2_IN_ADDR9"
+        },
+        {
+          "designator": "J3",
+          "pin": 43,
+          "net": "POOL2_IN_ADDR4"
+        },
+        {
+          "designator": "J3",
+          "pin": 49,
+          "net": "POOL2_MEM_WE"
+        },
+        {
+          "designator": "J3",
+          "pin": 47,
+          "net": "POOL2_MEM_NCE_OUT"
+        },
+        {
+          "designator": "J3",
+          "pin": 37,
+          "net": "MEM_DONE"
+        },
+        {
+          "designator": "J3",
+          "pin": 39,
+          "net": "P2_START"
+        },
+        {
+          "designator": "J3",
+          "pin": 33,
+          "net": "CLK"
+        },
+        {
+          "designator": "J3",
+          "pin": 35,
+          "net": "LEDPWR_A"
+        },
+        {
+          "designator": "J3",
+          "pin": 31,
+          "net": "/B07_S05_POOL2/V1"
+        },
+        {
+          "designator": "J3",
+          "pin": 29,
+          "net": "/B07_S05_POOL2/UPDATE"
+        },
+        {
+          "designator": "J4",
+          "pin": 11,
+          "net": "RESET_N"
+        }
+      ],
+      "affected_nets": [
+        "/B07_S05_POOL2/ADC1",
+        "/B07_S05_POOL2/CLR_N",
+        "/B07_S05_POOL2/C_EN",
+        "/B07_S05_POOL2/C_EQ_N",
+        "/B07_S05_POOL2/GT",
+        "/B07_S05_POOL2/IN_RD",
+        "/B07_S05_POOL2/KC1",
+        "/B07_S05_POOL2/KC4",
+        "/B07_S05_POOL2/NEXT_DONE",
+        "/B07_S05_POOL2/NPOOL_SEL",
+        "/B07_S05_POOL2/OX_EN",
+        "/B07_S05_POOL2/OX_EQ_N",
+        "/B07_S05_POOL2/OX_PE_N",
+        "/B07_S05_POOL2/OY_EN",
+        "/B07_S05_POOL2/OY_EQ_N",
+        "/B07_S05_POOL2/OY_PE_N",
+        "/B07_S05_POOL2/ROW_STEP",
+        "/B07_S05_POOL2/S_WT",
+        "/B07_S05_POOL2/UPDATE",
+        "/B07_S05_POOL2/V0",
+        "/B07_S05_POOL2/V1",
+        "/B07_S05_POOL2/WBC1",
+        "CLK",
+        "DATA4",
+        "LEDPWR_A",
+        "MEM_ACK",
+        "MEM_DONE",
+        "P2_DONE",
+        "P2_START",
+        "POOL2_BUSY",
+        "POOL2_BUSY_N",
+        "POOL2_IN_ADDR11",
+        "POOL2_IN_ADDR4",
+        "POOL2_IN_ADDR8",
+        "POOL2_IN_ADDR9",
+        "POOL2_MEM_NCE_IN",
+        "POOL2_MEM_NCE_OUT",
+        "POOL2_MEM_REQ",
+        "POOL2_MEM_WE",
+        "POOL2_OUT_ADDR1",
+        "POOL2_OUT_ADDR10",
+        "POOL2_OUT_ADDR2",
+        "POOL2_OUT_ADDR3",
+        "POOL2_OUT_ADDR4",
+        "POOL2_OUT_ADDR5",
+        "POOL2_OUT_DATA1",
+        "POOL2_OUT_DATA2",
+        "POOL2_OUT_DATA4",
+        "POOL2_OUT_DATA6",
+        "POOL2_OUT_DATA7",
+        "RESET_N"
+      ],
+      "route_count": 51,
+      "expected_netlist_diff": {
+        "added_pin_memberships": 0,
+        "removed_pin_memberships": 0,
+        "unchanged_membership": true
+      },
+      "schematic_pin_changes": [],
+      "pcb_pin_changes": [],
+      "current_state": "connector move executed and 60/60 verified; PCB copper not yet ripped/rerouted"
+    },
+    {
+      "board": "B08A-1",
+      "group": "B08A_FC1",
+      "project_uuid": "197637d5cdfa4d5cbfd230d61ead03b7",
+      "schematic_uuid": "7970e75274086e63",
+      "pcb_uuid": "17506e5b22207bef",
+      "page_uuid": "81a8e2d07e3c3a5a",
+      "action": "rip_route",
+      "connector_moves": [
+        {
+          "designator": "J3",
+          "layer": 1,
+          "bbox_center": [
+            1968.0,
+            175.5845
+          ],
+          "status": "done_verified"
+        },
+        {
+          "designator": "J4",
+          "layer": 2,
+          "bbox_center": [
+            1968.0,
+            235.3464534
+          ],
+          "status": "done_verified"
+        }
+      ],
+      "connector_move_summary": "D:\\Document\\tempPrj\\74Series-CNN\\.work_b05r_route_20261202\\out\\B08A-1_FC1_PCB\\rework_move_summary.json",
+      "affected_pins": [
+        {
+          "designator": "J3",
+          "pin": 30,
+          "net": "/B08_S09_FC1/FC_B1_2"
+        },
+        {
+          "designator": "J3",
+          "pin": 32,
+          "net": "/B08_S09_FC1/FC_B1_4"
+        },
+        {
+          "designator": "J3",
+          "pin": 36,
+          "net": "/B08_S09_FC1/FC_B2_0"
+        },
+        {
+          "designator": "J3",
+          "pin": 34,
+          "net": "/B08_S09_FC1/FC_B1_6"
+        },
+        {
+          "designator": "J3",
+          "pin": 40,
+          "net": "/B08_S09_FC1/FC_B2_4"
+        },
+        {
+          "designator": "J3",
+          "pin": 38,
+          "net": "/B08_S09_FC1/FC_B2_2"
+        },
+        {
+          "designator": "J3",
+          "pin": 48,
+          "net": "/B08_S09_FC1/FC_BM6"
+        },
+        {
+          "designator": "J3",
+          "pin": 50,
+          "net": "/B08_S09_FC1/FC_BM8"
+        },
+        {
+          "designator": "J3",
+          "pin": 44,
+          "net": "/B08_S09_FC1/FC_BM10"
+        },
+        {
+          "designator": "J3",
+          "pin": 46,
+          "net": "/B08_S09_FC1/FC_BM4"
+        },
+        {
+          "designator": "J3",
+          "pin": 42,
+          "net": "/B08_S09_FC1/FC_B2_6"
+        },
+        {
+          "designator": "J3",
+          "pin": 58,
+          "net": "/B08_S09_FC1/FC_P3_13"
+        },
+        {
+          "designator": "J3",
+          "pin": 60,
+          "net": "/B08_S09_FC1/FC_P3_15"
+        },
+        {
+          "designator": "J3",
+          "pin": 54,
+          "net": "/B08_S09_FC1/FC_P3_1"
+        },
+        {
+          "designator": "J3",
+          "pin": 56,
+          "net": "/B08_S09_FC1/FC_P3_11"
+        },
+        {
+          "designator": "J3",
+          "pin": 52,
+          "net": "/B08_S09_FC1/FC_MEM_STAT_BUSY"
+        },
+        {
+          "designator": "J3",
+          "pin": 20,
+          "net": "/B08_S09_FC1/FC_A2_1"
+        },
+        {
+          "designator": "J3",
+          "pin": 24,
+          "net": "/B08_S09_FC1/FC_A2_5"
+        },
+        {
+          "designator": "J3",
+          "pin": 22,
+          "net": "/B08_S09_FC1/FC_A2_3"
+        },
+        {
+          "designator": "J3",
+          "pin": 28,
+          "net": "/B08_S09_FC1/FC_B1_0"
+        },
+        {
+          "designator": "J3",
+          "pin": 26,
+          "net": "/B08_S09_FC1/FC_A2_7"
+        },
+        {
+          "designator": "J3",
+          "pin": 14,
+          "net": "/B08_S09_FC1/FC_A1_3"
+        },
+        {
+          "designator": "J3",
+          "pin": 12,
+          "net": "/B08_S09_FC1/FC_A1_1"
+        },
+        {
+          "designator": "J3",
+          "pin": 18,
+          "net": "/B08_S09_FC1/FC_A1_7"
+        },
+        {
+          "designator": "J3",
+          "pin": 16,
+          "net": "/B08_S09_FC1/FC_A1_5"
+        },
+        {
+          "designator": "J3",
+          "pin": 15,
+          "net": "/B08_S09_FC1/FC_A1_4"
+        },
+        {
+          "designator": "J3",
+          "pin": 17,
+          "net": "/B08_S09_FC1/FC_A1_6"
+        },
+        {
+          "designator": "J3",
+          "pin": 11,
+          "net": "/B08_S09_FC1/FC_A1_0"
+        },
+        {
+          "designator": "J3",
+          "pin": 13,
+          "net": "/B08_S09_FC1/FC_A1_2"
+        },
+        {
+          "designator": "J3",
+          "pin": 25,
+          "net": "/B08_S09_FC1/FC_A2_6"
+        },
+        {
+          "designator": "J3",
+          "pin": 27,
+          "net": "/B08_S09_FC1/FC_ACC_LD"
+        },
+        {
+          "designator": "J3",
+          "pin": 21,
+          "net": "/B08_S09_FC1/FC_A2_2"
+        },
+        {
+          "designator": "J3",
+          "pin": 23,
+          "net": "/B08_S09_FC1/FC_A2_4"
+        },
+        {
+          "designator": "J3",
+          "pin": 19,
+          "net": "/B08_S09_FC1/FC_A2_0"
+        },
+        {
+          "designator": "J3",
+          "pin": 51,
+          "net": "/B08_S09_FC1/FC_BM9"
+        },
+        {
+          "designator": "J3",
+          "pin": 55,
+          "net": "/B08_S09_FC1/FC_P3_10"
+        },
+        {
+          "designator": "J3",
+          "pin": 53,
+          "net": "/B08_S09_FC1/FC_P3_0"
+        },
+        {
+          "designator": "J3",
+          "pin": 59,
+          "net": "/B08_S09_FC1/FC_P3_14"
+        },
+        {
+          "designator": "J3",
+          "pin": 57,
+          "net": "/B08_S09_FC1/FC_P3_12"
+        },
+        {
+          "designator": "J3",
+          "pin": 41,
+          "net": "/B08_S09_FC1/FC_B2_5"
+        },
+        {
+          "designator": "J3",
+          "pin": 45,
+          "net": "/B08_S09_FC1/FC_BM11"
+        },
+        {
+          "designator": "J3",
+          "pin": 43,
+          "net": "/B08_S09_FC1/FC_B2_7"
+        },
+        {
+          "designator": "J3",
+          "pin": 49,
+          "net": "/B08_S09_FC1/FC_BM7"
+        },
+        {
+          "designator": "J3",
+          "pin": 47,
+          "net": "/B08_S09_FC1/FC_BM5"
+        },
+        {
+          "designator": "J3",
+          "pin": 37,
+          "net": "/B08_S09_FC1/FC_B2_1"
+        },
+        {
+          "designator": "J3",
+          "pin": 39,
+          "net": "/B08_S09_FC1/FC_B2_3"
+        },
+        {
+          "designator": "J3",
+          "pin": 33,
+          "net": "/B08_S09_FC1/FC_B1_5"
+        },
+        {
+          "designator": "J3",
+          "pin": 35,
+          "net": "/B08_S09_FC1/FC_B1_7"
+        },
+        {
+          "designator": "J3",
+          "pin": 31,
+          "net": "/B08_S09_FC1/FC_B1_3"
+        },
+        {
+          "designator": "J3",
+          "pin": 29,
+          "net": "/B08_S09_FC1/FC_B1_1"
+        },
+        {
+          "designator": "J4",
+          "pin": 30,
+          "net": "/B08_S09_FC1/FC_P4_5"
+        },
+        {
+          "designator": "J4",
+          "pin": 32,
+          "net": "/B08_S09_FC1/FC_P4_7"
+        },
+        {
+          "designator": "J4",
+          "pin": 36,
+          "net": "/B08_S09_FC1/FC_PSUM13"
+        },
+        {
+          "designator": "J4",
+          "pin": 34,
+          "net": "/B08_S09_FC1/FC_P4_9"
+        },
+        {
+          "designator": "J4",
+          "pin": 40,
+          "net": "/B08_S09_FC1/FC_PSUM_C3"
+        },
+        {
+          "designator": "J4",
+          "pin": 38,
+          "net": "/B08_S09_FC1/FC_PSUM15"
+        },
+        {
+          "designator": "J4",
+          "pin": 48,
+          "net": "/B08_S09_FC1/FC_S12_5"
+        },
+        {
+          "designator": "J4",
+          "pin": 50,
+          "net": "/B08_S09_FC1/FC_S12_7"
+        },
+        {
+          "designator": "J4",
+          "pin": 44,
+          "net": "/B08_S09_FC1/FC_S12_13"
+        },
+        {
+          "designator": "J4",
+          "pin": 46,
+          "net": "/B08_S09_FC1/FC_S12_15"
+        },
+        {
+          "designator": "J4",
+          "pin": 42,
+          "net": "/B08_S09_FC1/FC_S12_11"
+        },
+        {
+          "designator": "J4",
+          "pin": 58,
+          "net": "/B08_S09_FC1/FC_SHIFT_EN"
+        },
+        {
+          "designator": "J4",
+          "pin": 54,
+          "net": "/B08_S09_FC1/FC_S34_1"
+        },
+        {
+          "designator": "J4",
+          "pin": 56,
+          "net": "/B08_S09_FC1/FC_S34_2"
+        },
+        {
+          "designator": "J4",
+          "pin": 52,
+          "net": "/B08_S09_FC1/FC_S12_9"
+        },
+        {
+          "designator": "J4",
+          "pin": 20,
+          "net": "/B08_S09_FC1/FC_P4_1"
+        },
+        {
+          "designator": "J4",
+          "pin": 24,
+          "net": "/B08_S09_FC1/FC_P4_13"
+        },
+        {
+          "designator": "J4",
+          "pin": 22,
+          "net": "/B08_S09_FC1/FC_P4_11"
+        },
+        {
+          "designator": "J4",
+          "pin": 28,
+          "net": "/B08_S09_FC1/FC_P4_3"
+        },
+        {
+          "designator": "J4",
+          "pin": 26,
+          "net": "/B08_S09_FC1/FC_P4_15"
+        },
+        {
+          "designator": "J4",
+          "pin": 14,
+          "net": "/B08_S09_FC1/FC_P3_5"
+        },
+        {
+          "designator": "J4",
+          "pin": 12,
+          "net": "/B08_S09_FC1/FC_P3_3"
+        },
+        {
+          "designator": "J4",
+          "pin": 18,
+          "net": "/B08_S09_FC1/FC_P3_9"
+        },
+        {
+          "designator": "J4",
+          "pin": 16,
+          "net": "/B08_S09_FC1/FC_P3_7"
+        },
+        {
+          "designator": "J4",
+          "pin": 15,
+          "net": "/B08_S09_FC1/FC_P3_6"
+        },
+        {
+          "designator": "J4",
+          "pin": 17,
+          "net": "/B08_S09_FC1/FC_P3_8"
+        },
+        {
+          "designator": "J4",
+          "pin": 11,
+          "net": "/B08_S09_FC1/FC_P3_2"
+        },
+        {
+          "designator": "J4",
+          "pin": 13,
+          "net": "/B08_S09_FC1/FC_P3_4"
+        },
+        {
+          "designator": "J4",
+          "pin": 25,
+          "net": "/B08_S09_FC1/FC_P4_14"
+        },
+        {
+          "designator": "J4",
+          "pin": 27,
+          "net": "/B08_S09_FC1/FC_P4_2"
+        },
+        {
+          "designator": "J4",
+          "pin": 21,
+          "net": "/B08_S09_FC1/FC_P4_10"
+        },
+        {
+          "designator": "J4",
+          "pin": 23,
+          "net": "/B08_S09_FC1/FC_P4_12"
+        },
+        {
+          "designator": "J4",
+          "pin": 19,
+          "net": "/B08_S09_FC1/FC_P4_0"
+        },
+        {
+          "designator": "J4",
+          "pin": 51,
+          "net": "/B08_S09_FC1/FC_S12_8"
+        },
+        {
+          "designator": "J4",
+          "pin": 55,
+          "net": "/B08_S09_FC1/FC_S34_16"
+        },
+        {
+          "designator": "J4",
+          "pin": 53,
+          "net": "/B08_S09_FC1/FC_S34_0"
+        },
+        {
+          "designator": "J4",
+          "pin": 59,
+          "net": "CLK"
+        },
+        {
+          "designator": "J4",
+          "pin": 57,
+          "net": "/B08_S09_FC1/FC_S34_3"
+        },
+        {
+          "designator": "J4",
+          "pin": 41,
+          "net": "/B08_S09_FC1/FC_S12_10"
+        },
+        {
+          "designator": "J4",
+          "pin": 45,
+          "net": "/B08_S09_FC1/FC_S12_14"
+        },
+        {
+          "designator": "J4",
+          "pin": 43,
+          "net": "/B08_S09_FC1/FC_S12_12"
+        },
+        {
+          "designator": "J4",
+          "pin": 49,
+          "net": "/B08_S09_FC1/FC_S12_6"
+        },
+        {
+          "designator": "J4",
+          "pin": 47,
+          "net": "/B08_S09_FC1/FC_S12_4"
+        },
+        {
+          "designator": "J4",
+          "pin": 37,
+          "net": "/B08_S09_FC1/FC_PSUM14"
+        },
+        {
+          "designator": "J4",
+          "pin": 39,
+          "net": "/B08_S09_FC1/FC_PSUM_C0"
+        },
+        {
+          "designator": "J4",
+          "pin": 33,
+          "net": "/B08_S09_FC1/FC_P4_8"
+        },
+        {
+          "designator": "J4",
+          "pin": 35,
+          "net": "/B08_S09_FC1/FC_PSUM12"
+        },
+        {
+          "designator": "J4",
+          "pin": 31,
+          "net": "/B08_S09_FC1/FC_P4_6"
+        },
+        {
+          "designator": "J4",
+          "pin": 29,
+          "net": "/B08_S09_FC1/FC_P4_4"
+        }
+      ],
+      "affected_nets": [
+        "/B08_S09_FC1/FC_A1_0",
+        "/B08_S09_FC1/FC_A1_1",
+        "/B08_S09_FC1/FC_A1_2",
+        "/B08_S09_FC1/FC_A1_3",
+        "/B08_S09_FC1/FC_A1_4",
+        "/B08_S09_FC1/FC_A1_5",
+        "/B08_S09_FC1/FC_A1_6",
+        "/B08_S09_FC1/FC_A1_7",
+        "/B08_S09_FC1/FC_A2_0",
+        "/B08_S09_FC1/FC_A2_1",
+        "/B08_S09_FC1/FC_A2_2",
+        "/B08_S09_FC1/FC_A2_3",
+        "/B08_S09_FC1/FC_A2_4",
+        "/B08_S09_FC1/FC_A2_5",
+        "/B08_S09_FC1/FC_A2_6",
+        "/B08_S09_FC1/FC_A2_7",
+        "/B08_S09_FC1/FC_ACC_LD",
+        "/B08_S09_FC1/FC_B1_0",
+        "/B08_S09_FC1/FC_B1_1",
+        "/B08_S09_FC1/FC_B1_2",
+        "/B08_S09_FC1/FC_B1_3",
+        "/B08_S09_FC1/FC_B1_4",
+        "/B08_S09_FC1/FC_B1_5",
+        "/B08_S09_FC1/FC_B1_6",
+        "/B08_S09_FC1/FC_B1_7",
+        "/B08_S09_FC1/FC_B2_0",
+        "/B08_S09_FC1/FC_B2_1",
+        "/B08_S09_FC1/FC_B2_2",
+        "/B08_S09_FC1/FC_B2_3",
+        "/B08_S09_FC1/FC_B2_4",
+        "/B08_S09_FC1/FC_B2_5",
+        "/B08_S09_FC1/FC_B2_6",
+        "/B08_S09_FC1/FC_B2_7",
+        "/B08_S09_FC1/FC_BM10",
+        "/B08_S09_FC1/FC_BM11",
+        "/B08_S09_FC1/FC_BM4",
+        "/B08_S09_FC1/FC_BM5",
+        "/B08_S09_FC1/FC_BM6",
+        "/B08_S09_FC1/FC_BM7",
+        "/B08_S09_FC1/FC_BM8",
+        "/B08_S09_FC1/FC_BM9",
+        "/B08_S09_FC1/FC_MEM_STAT_BUSY",
+        "/B08_S09_FC1/FC_P3_0",
+        "/B08_S09_FC1/FC_P3_1",
+        "/B08_S09_FC1/FC_P3_10",
+        "/B08_S09_FC1/FC_P3_11",
+        "/B08_S09_FC1/FC_P3_12",
+        "/B08_S09_FC1/FC_P3_13",
+        "/B08_S09_FC1/FC_P3_14",
+        "/B08_S09_FC1/FC_P3_15",
+        "/B08_S09_FC1/FC_P3_2",
+        "/B08_S09_FC1/FC_P3_3",
+        "/B08_S09_FC1/FC_P3_4",
+        "/B08_S09_FC1/FC_P3_5",
+        "/B08_S09_FC1/FC_P3_6",
+        "/B08_S09_FC1/FC_P3_7",
+        "/B08_S09_FC1/FC_P3_8",
+        "/B08_S09_FC1/FC_P3_9",
+        "/B08_S09_FC1/FC_P4_0",
+        "/B08_S09_FC1/FC_P4_1",
+        "/B08_S09_FC1/FC_P4_10",
+        "/B08_S09_FC1/FC_P4_11",
+        "/B08_S09_FC1/FC_P4_12",
+        "/B08_S09_FC1/FC_P4_13",
+        "/B08_S09_FC1/FC_P4_14",
+        "/B08_S09_FC1/FC_P4_15",
+        "/B08_S09_FC1/FC_P4_2",
+        "/B08_S09_FC1/FC_P4_3",
+        "/B08_S09_FC1/FC_P4_4",
+        "/B08_S09_FC1/FC_P4_5",
+        "/B08_S09_FC1/FC_P4_6",
+        "/B08_S09_FC1/FC_P4_7",
+        "/B08_S09_FC1/FC_P4_8",
+        "/B08_S09_FC1/FC_P4_9",
+        "/B08_S09_FC1/FC_PSUM12",
+        "/B08_S09_FC1/FC_PSUM13",
+        "/B08_S09_FC1/FC_PSUM14",
+        "/B08_S09_FC1/FC_PSUM15",
+        "/B08_S09_FC1/FC_PSUM_C0",
+        "/B08_S09_FC1/FC_PSUM_C3",
+        "/B08_S09_FC1/FC_S12_10",
+        "/B08_S09_FC1/FC_S12_11",
+        "/B08_S09_FC1/FC_S12_12",
+        "/B08_S09_FC1/FC_S12_13",
+        "/B08_S09_FC1/FC_S12_14",
+        "/B08_S09_FC1/FC_S12_15",
+        "/B08_S09_FC1/FC_S12_4",
+        "/B08_S09_FC1/FC_S12_5",
+        "/B08_S09_FC1/FC_S12_6",
+        "/B08_S09_FC1/FC_S12_7",
+        "/B08_S09_FC1/FC_S12_8",
+        "/B08_S09_FC1/FC_S12_9",
+        "/B08_S09_FC1/FC_S34_0",
+        "/B08_S09_FC1/FC_S34_1",
+        "/B08_S09_FC1/FC_S34_16",
+        "/B08_S09_FC1/FC_S34_2",
+        "/B08_S09_FC1/FC_S34_3",
+        "/B08_S09_FC1/FC_SHIFT_EN",
+        "CLK"
+      ],
+      "route_count": 99,
+      "expected_netlist_diff": {
+        "added_pin_memberships": 0,
+        "removed_pin_memberships": 0,
+        "unchanged_membership": true
+      },
+      "schematic_pin_changes": [],
+      "pcb_pin_changes": [],
+      "current_state": "connector move executed and 60/60 verified; PCB copper not yet ripped/rerouted"
+    },
+    {
+      "board": "B09A-12",
+      "group": "B09A_FC2",
+      "project_uuid": "dd45b3642e5d47e3ac763f4cfff3b711",
+      "schematic_uuid": "c88a98dad436b881",
+      "pcb_uuid": "b23c9915a72b7728",
+      "page_uuid": "1c09479fa479dec6",
+      "action": "rip_route",
+      "connector_moves": [
+        {
+          "designator": "J1",
+          "layer": 1,
+          "bbox_center": [
+            1968.0,
+            2993.0
+          ],
+          "status": "unchanged"
+        },
+        {
+          "designator": "J2",
+          "layer": 2,
+          "bbox_center": [
+            1968.0,
+            3052.762
+          ],
+          "status": "done_verified"
+        }
+      ],
+      "connector_move_summary": "D:\\Document\\tempPrj\\74Series-CNN\\.work_b05r_route_20261202\\out\\B09A-12_FC2_PCB\\rework_move_summary.json",
+      "affected_pins": [
+        {
+          "designator": "J2",
+          "pin": 12,
+          "net": "FC2_BUSY_N"
+        },
+        {
+          "designator": "J2",
+          "pin": 11,
+          "net": "FC2_ACC9"
+        },
+        {
+          "designator": "J2",
+          "pin": 13,
+          "net": "RESET_N"
+        }
+      ],
+      "affected_nets": [
+        "FC2_ACC9",
+        "FC2_BUSY_N",
+        "RESET_N"
+      ],
+      "route_count": 3,
+      "expected_netlist_diff": {
+        "added_pin_memberships": 0,
+        "removed_pin_memberships": 0,
+        "unchanged_membership": true
+      },
+      "schematic_pin_changes": [],
+      "pcb_pin_changes": [],
+      "current_state": "J2 move executed and 60/60 verified; phase C ripped 3 nets at 04:36; phase C applied 3 nets/43 lines/11 vias at 04:55 then re-ripped the same 43/11; current target nets 0 copper, other copper 1099 lines/200 vias; apply-time DRC Clearance=7; must reroute with --no-rip and require DRC=0"
+    },
+    {
+      "board": "B10A-1",
+      "group": "B10A_ARGMAX",
+      "project_uuid": "5e8116b7091c4a7cbbeb685238d0ff3b",
+      "schematic_uuid": "7c068d0d033531d0",
+      "pcb_uuid": "1311d710476d2ca7",
+      "page_uuid": "2647f1c25ba73b41",
+      "action": "rip_route",
+      "connector_moves": [
+        {
+          "designator": "J3",
+          "layer": 1,
+          "bbox_center": [
+            1968.0,
+            175.5845
+          ],
+          "status": "done_verified"
+        },
+        {
+          "designator": "J4",
+          "layer": 2,
+          "bbox_center": [
+            1968.0,
+            235.3464534
+          ],
+          "status": "done_verified"
+        }
+      ],
+      "connector_move_summary": "D:\\Document\\tempPrj\\74Series-CNN\\.work_b05r_route_20261202\\out\\B10A-1_ARGMAX_PCB\\rework_move_summary.json",
+      "affected_pins": [
+        {
+          "designator": "J3",
+          "pin": 30,
+          "net": "ARGMAX_DONE"
+        },
+        {
+          "designator": "J3",
+          "pin": 32,
+          "net": "CLK"
+        },
+        {
+          "designator": "J3",
+          "pin": 36,
+          "net": "DATA3"
+        },
+        {
+          "designator": "J3",
+          "pin": 34,
+          "net": "DATA1"
+        },
+        {
+          "designator": "J3",
+          "pin": 40,
+          "net": "DATA7"
+        },
+        {
+          "designator": "J3",
+          "pin": 38,
+          "net": "DATA5"
+        },
+        {
+          "designator": "J3",
+          "pin": 48,
+          "net": "SCORE_ADDR1"
+        },
+        {
+          "designator": "J3",
+          "pin": 50,
+          "net": "SCORE_ADDR3"
+        },
+        {
+          "designator": "J3",
+          "pin": 44,
+          "net": "RESET_N"
+        },
+        {
+          "designator": "J3",
+          "pin": 46,
+          "net": "RESULT_IN1"
+        },
+        {
+          "designator": "J3",
+          "pin": 42,
+          "net": "MEM_ACK"
+        },
+        {
+          "designator": "J3",
+          "pin": 58,
+          "net": "SCORE_DATA6"
+        },
+        {
+          "designator": "J3",
+          "pin": 60,
+          "net": "SCORE_RD"
+        },
+        {
+          "designator": "J3",
+          "pin": 54,
+          "net": "SCORE_DATA2"
+        },
+        {
+          "designator": "J3",
+          "pin": 56,
+          "net": "SCORE_DATA29"
+        },
+        {
+          "designator": "J3",
+          "pin": 52,
+          "net": "SCORE_ADDR5"
+        },
+        {
+          "designator": "J3",
+          "pin": 20,
+          "net": "/B10_S06_ARGMAX/GT3"
+        },
+        {
+          "designator": "J3",
+          "pin": 24,
+          "net": "/B10_S06_ARGMAX/MAX31"
+        },
+        {
+          "designator": "J3",
+          "pin": 22,
+          "net": "/B10_S06_ARGMAX/LT3"
+        },
+        {
+          "designator": "J3",
+          "pin": 28,
+          "net": "/B10_S12B_SCORELATCH/SCORE_L1"
+        },
+        {
+          "designator": "J3",
+          "pin": 26,
+          "net": "/B10_S06_ARGMAX/SCORE31"
+        },
+        {
+          "designator": "J3",
+          "pin": 14,
+          "net": "/B10_S06_ARGMAX/CLASS2"
+        },
+        {
+          "designator": "J3",
+          "pin": 12,
+          "net": "/B10_S06_ARGMAX/CLASS0"
+        },
+        {
+          "designator": "J3",
+          "pin": 18,
+          "net": "/B10_S06_ARGMAX/GT"
+        },
+        {
+          "designator": "J3",
+          "pin": 16,
+          "net": "/B10_S06_ARGMAX/EQ1"
+        },
+        {
+          "designator": "J3",
+          "pin": 15,
+          "net": "/B10_S06_ARGMAX/CLASS3"
+        },
+        {
+          "designator": "J3",
+          "pin": 17,
+          "net": "/B10_S06_ARGMAX/EQ3"
+        },
+        {
+          "designator": "J3",
+          "pin": 11,
+          "net": "/B10_S06_ARGMAX/BYTE0"
+        },
+        {
+          "designator": "J3",
+          "pin": 13,
+          "net": "/B10_S06_ARGMAX/CLASS1"
+        },
+        {
+          "designator": "J3",
+          "pin": 25,
+          "net": "/B10_S06_ARGMAX/S31_INV"
+        },
+        {
+          "designator": "J3",
+          "pin": 27,
+          "net": "/B10_S06_ARGMAX/UPDATE"
+        },
+        {
+          "designator": "J3",
+          "pin": 21,
+          "net": "/B10_S06_ARGMAX/LT1"
+        },
+        {
+          "designator": "J3",
+          "pin": 23,
+          "net": "/B10_S06_ARGMAX/M31_INV"
+        },
+        {
+          "designator": "J3",
+          "pin": 19,
+          "net": "/B10_S06_ARGMAX/GT1"
+        },
+        {
+          "designator": "J3",
+          "pin": 51,
+          "net": "SCORE_ADDR4"
+        },
+        {
+          "designator": "J3",
+          "pin": 55,
+          "net": "SCORE_DATA25"
+        },
+        {
+          "designator": "J3",
+          "pin": 53,
+          "net": "SCORE_DATA16"
+        },
+        {
+          "designator": "J3",
+          "pin": 59,
+          "net": "SCORE_DATA8"
+        },
+        {
+          "designator": "J3",
+          "pin": 57,
+          "net": "SCORE_DATA5"
+        },
+        {
+          "designator": "J3",
+          "pin": 41,
+          "net": "LEDPWR_A"
+        },
+        {
+          "designator": "J3",
+          "pin": 45,
+          "net": "RESULT_IN0"
+        },
+        {
+          "designator": "J3",
+          "pin": 43,
+          "net": "MEM_DONE"
+        },
+        {
+          "designator": "J3",
+          "pin": 49,
+          "net": "SCORE_ADDR2"
+        },
+        {
+          "designator": "J3",
+          "pin": 47,
+          "net": "SCORE_ADDR0"
+        },
+        {
+          "designator": "J3",
+          "pin": 37,
+          "net": "DATA4"
+        },
+        {
+          "designator": "J3",
+          "pin": 39,
+          "net": "DATA6"
+        },
+        {
+          "designator": "J3",
+          "pin": 33,
+          "net": "DATA0"
+        },
+        {
+          "designator": "J3",
+          "pin": 35,
+          "net": "DATA2"
+        },
+        {
+          "designator": "J3",
+          "pin": 31,
+          "net": "ARGMAX_START"
+        },
+        {
+          "designator": "J3",
+          "pin": 29,
+          "net": "ARGMAX_BUSY_N"
+        },
+        {
+          "designator": "J4",
+          "pin": 50,
+          "net": "RESULT_IN2"
+        },
+        {
+          "designator": "J4",
+          "pin": 51,
+          "net": "RESULT_IN3"
+        }
+      ],
+      "affected_nets": [
+        "/B10_S06_ARGMAX/BYTE0",
+        "/B10_S06_ARGMAX/CLASS0",
+        "/B10_S06_ARGMAX/CLASS1",
+        "/B10_S06_ARGMAX/CLASS2",
+        "/B10_S06_ARGMAX/CLASS3",
+        "/B10_S06_ARGMAX/EQ1",
+        "/B10_S06_ARGMAX/EQ3",
+        "/B10_S06_ARGMAX/GT",
+        "/B10_S06_ARGMAX/GT1",
+        "/B10_S06_ARGMAX/GT3",
+        "/B10_S06_ARGMAX/LT1",
+        "/B10_S06_ARGMAX/LT3",
+        "/B10_S06_ARGMAX/M31_INV",
+        "/B10_S06_ARGMAX/MAX31",
+        "/B10_S06_ARGMAX/S31_INV",
+        "/B10_S06_ARGMAX/SCORE31",
+        "/B10_S06_ARGMAX/UPDATE",
+        "/B10_S12B_SCORELATCH/SCORE_L1",
+        "ARGMAX_BUSY_N",
+        "ARGMAX_DONE",
+        "ARGMAX_START",
+        "CLK",
+        "DATA0",
+        "DATA1",
+        "DATA2",
+        "DATA3",
+        "DATA4",
+        "DATA5",
+        "DATA6",
+        "DATA7",
+        "LEDPWR_A",
+        "MEM_ACK",
+        "MEM_DONE",
+        "RESET_N",
+        "RESULT_IN0",
+        "RESULT_IN1",
+        "RESULT_IN2",
+        "RESULT_IN3",
+        "SCORE_ADDR0",
+        "SCORE_ADDR1",
+        "SCORE_ADDR2",
+        "SCORE_ADDR3",
+        "SCORE_ADDR4",
+        "SCORE_ADDR5",
+        "SCORE_DATA16",
+        "SCORE_DATA2",
+        "SCORE_DATA25",
+        "SCORE_DATA29",
+        "SCORE_DATA5",
+        "SCORE_DATA6",
+        "SCORE_DATA8",
+        "SCORE_RD"
+      ],
+      "route_count": 52,
+      "expected_netlist_diff": {
+        "added_pin_memberships": 2,
+        "removed_pin_memberships": 2,
+        "changed_pins": [
+          "J4.50",
+          "J4.51"
+        ]
+      },
+      "schematic_pin_changes": [
+        {
+          "pin": "J4.50",
+          "from": "SPARE_50",
+          "to": "RESULT_IN2"
+        },
+        {
+          "pin": "J4.51",
+          "from": "SPARE_51",
+          "to": "RESULT_IN3"
+        }
+      ],
+      "pcb_pin_changes": [
+        {
+          "pin": "J4.50",
+          "target": "RESULT_IN2"
+        },
+        {
+          "pin": "J4.51",
+          "target": "RESULT_IN3"
+        }
+      ],
+      "current_state": "connector move, schematic labels and PCB import already executed; PCB copper not yet ripped/rerouted"
+    },
+    {
+      "board": "B10A-2",
+      "group": "B10A_ARGMAX",
+      "project_uuid": "5e8116b7091c4a7cbbeb685238d0ff3b",
+      "schematic_uuid": "7b7c0c93fa220072",
+      "pcb_uuid": "2857cc1aac535d86",
+      "page_uuid": "8e5ec9589ffea2cf",
+      "action": "route_only",
+      "connector_moves": [
+        {
+          "designator": "J1",
+          "layer": 1,
+          "bbox_center": [
+            1968.0,
+            2993.0
+          ],
+          "status": "unchanged"
+        },
+        {
+          "designator": "J2",
+          "layer": 2,
+          "bbox_center": [
+            1968.0,
+            3052.762
+          ],
+          "status": "unchanged"
+        },
+        {
+          "designator": "J3",
+          "layer": 1,
+          "bbox_center": [
+            1968.0,
+            175.5845
+          ],
+          "status": "unchanged"
+        },
+        {
+          "designator": "J4",
+          "layer": 2,
+          "bbox_center": [
+            1968.0,
+            235.3464534
+          ],
+          "status": "unchanged"
+        }
+      ],
+      "connector_move_summary": null,
+      "affected_pins": [
+        {
+          "designator": "J3",
+          "pin": 50,
+          "net": "RESET_N"
+        },
+        {
+          "designator": "J3",
+          "pin": 51,
+          "net": "ARGMAX_DONE"
+        },
+        {
+          "designator": "J3",
+          "pin": 52,
+          "net": "ARGMAX_BUSY_N"
+        },
+        {
+          "designator": "J3",
+          "pin": 53,
+          "net": "SCORE_RD"
+        },
+        {
+          "designator": "J3",
+          "pin": 54,
+          "net": "SCORE_ADDR3"
+        },
+        {
+          "designator": "J3",
+          "pin": 55,
+          "net": "SCORE_ADDR4"
+        },
+        {
+          "designator": "J3",
+          "pin": 56,
+          "net": "SCORE_ADDR5"
+        },
+        {
+          "designator": "J3",
+          "pin": 57,
+          "net": "RESULT_IN2"
+        },
+        {
+          "designator": "J3",
+          "pin": 58,
+          "net": "RESULT_IN3"
+        },
+        {
+          "designator": "J2",
+          "pin": 50,
+          "net": "RESULT_IN2"
+        },
+        {
+          "designator": "J2",
+          "pin": 51,
+          "net": "RESULT_IN3"
+        }
+      ],
+      "affected_nets": [
+        "ARGMAX_BUSY_N",
+        "ARGMAX_DONE",
+        "RESET_N",
+        "RESULT_IN2",
+        "RESULT_IN3",
+        "SCORE_ADDR3",
+        "SCORE_ADDR4",
+        "SCORE_ADDR5",
+        "SCORE_RD"
+      ],
+      "route_count": 9,
+      "expected_netlist_diff": {
+        "added_pin_memberships": 11,
+        "removed_pin_memberships": 11,
+        "changed_pins": [
+          "J3.50",
+          "J3.51",
+          "J3.52",
+          "J3.53",
+          "J3.54",
+          "J3.55",
+          "J3.56",
+          "J3.57",
+          "J3.58",
+          "J2.50",
+          "J2.51"
+        ]
+      },
+      "schematic_pin_changes": [
+        {
+          "pin": "J3.50",
+          "from": "SPARE_50",
+          "to": "RESET_N"
+        },
+        {
+          "pin": "J3.51",
+          "from": "SPARE_51",
+          "to": "ARGMAX_DONE"
+        },
+        {
+          "pin": "J3.52",
+          "from": "SPARE_52",
+          "to": "ARGMAX_BUSY_N"
+        },
+        {
+          "pin": "J3.53",
+          "from": "SPARE_53",
+          "to": "SCORE_RD"
+        },
+        {
+          "pin": "J3.54",
+          "from": "SPARE_54",
+          "to": "SCORE_ADDR3"
+        },
+        {
+          "pin": "J3.55",
+          "from": "SPARE_55",
+          "to": "SCORE_ADDR4"
+        },
+        {
+          "pin": "J3.56",
+          "from": "SPARE_56",
+          "to": "SCORE_ADDR5"
+        },
+        {
+          "pin": "J3.57",
+          "from": "SPARE_57",
+          "to": "RESULT_IN2"
+        },
+        {
+          "pin": "J3.58",
+          "from": "SPARE_58",
+          "to": "RESULT_IN3"
+        },
+        {
+          "pin": "J2.50",
+          "from": "SPARE_50",
+          "to": "RESULT_IN2"
+        },
+        {
+          "pin": "J2.51",
+          "from": "SPARE_51",
+          "to": "RESULT_IN3"
+        }
+      ],
+      "pcb_pin_changes": [
+        {
+          "pin": "J3.50",
+          "target": "RESET_N"
+        },
+        {
+          "pin": "J3.51",
+          "target": "ARGMAX_DONE"
+        },
+        {
+          "pin": "J3.52",
+          "target": "ARGMAX_BUSY_N"
+        },
+        {
+          "pin": "J3.53",
+          "target": "SCORE_RD"
+        },
+        {
+          "pin": "J3.54",
+          "target": "SCORE_ADDR3"
+        },
+        {
+          "pin": "J3.55",
+          "target": "SCORE_ADDR4"
+        },
+        {
+          "pin": "J3.56",
+          "target": "SCORE_ADDR5"
+        },
+        {
+          "pin": "J3.57",
+          "target": "RESULT_IN2"
+        },
+        {
+          "pin": "J3.58",
+          "target": "RESULT_IN3"
+        },
+        {
+          "pin": "J2.50",
+          "target": "RESULT_IN2"
+        },
+        {
+          "pin": "J2.51",
+          "target": "RESULT_IN3"
+        }
+      ],
+      "current_state": "schematic labels and PCB import already executed; only 9 new nets need routing"
+    },
+    {
+      "board": "B10A-3",
+      "group": "B10A_ARGMAX",
+      "project_uuid": "5e8116b7091c4a7cbbeb685238d0ff3b",
+      "schematic_uuid": "43b9f431f7492fa1",
+      "pcb_uuid": "b3e6eeccfc3d7564",
+      "page_uuid": "e3323ddb111fed80",
+      "action": "route_only",
+      "connector_moves": [
+        {
+          "designator": "J1",
+          "layer": 1,
+          "bbox_center": [
+            1968.0,
+            2993.0
+          ],
+          "status": "unchanged"
+        },
+        {
+          "designator": "J2",
+          "layer": 2,
+          "bbox_center": [
+            1968.0,
+            3052.762
+          ],
+          "status": "unchanged"
+        },
+        {
+          "designator": "J3",
+          "layer": 1,
+          "bbox_center": [
+            1968.0,
+            175.5845
+          ],
+          "status": "unchanged"
+        },
+        {
+          "designator": "J4",
+          "layer": 2,
+          "bbox_center": [
+            1968.0,
+            235.3464534
+          ],
+          "status": "unchanged"
+        }
+      ],
+      "connector_move_summary": null,
+      "affected_pins": [
+        {
+          "designator": "J1",
+          "pin": 50,
+          "net": "RESET_N",
+          "peer": "J20901.39"
+        },
+        {
+          "designator": "J1",
+          "pin": 51,
+          "net": "ARGMAX_DONE",
+          "peer": "J20901.26"
+        },
+        {
+          "designator": "J1",
+          "pin": 52,
+          "net": "ARGMAX_BUSY_N",
+          "peer": "J20901.25"
+        },
+        {
+          "designator": "J1",
+          "pin": 53,
+          "net": "SCORE_RD",
+          "peer": "J20901.57"
+        },
+        {
+          "designator": "J1",
+          "pin": 54,
+          "net": "SCORE_ADDR3",
+          "peer": "J20901.47"
+        },
+        {
+          "designator": "J1",
+          "pin": 55,
+          "net": "SCORE_ADDR4",
+          "peer": "J20901.48"
+        },
+        {
+          "designator": "J1",
+          "pin": 56,
+          "net": "SCORE_ADDR5",
+          "peer": "J20901.49"
+        },
+        {
+          "designator": "J1",
+          "pin": 57,
+          "net": "RESULT_IN2",
+          "peer": "J20901.42"
+        },
+        {
+          "designator": "J1",
+          "pin": 58,
+          "net": "RESULT_IN3",
+          "peer": "J20901.43"
+        }
+      ],
+      "affected_nets": [
+        "ARGMAX_BUSY_N",
+        "ARGMAX_DONE",
+        "RESET_N",
+        "RESULT_IN2",
+        "RESULT_IN3",
+        "SCORE_ADDR3",
+        "SCORE_ADDR4",
+        "SCORE_ADDR5",
+        "SCORE_RD"
+      ],
+      "route_count": 9,
+      "expected_netlist_diff": {
+        "added_pin_memberships": 9,
+        "removed_pin_memberships": 9,
+        "changed_pins": [
+          "J1.50",
+          "J1.51",
+          "J1.52",
+          "J1.53",
+          "J1.54",
+          "J1.55",
+          "J1.56",
+          "J1.57",
+          "J1.58"
+        ]
+      },
+      "schematic_pin_changes": [
+        {
+          "pin": "J1.50",
+          "from": "SPARE_50",
+          "to": "RESET_N"
+        },
+        {
+          "pin": "J1.51",
+          "from": "SPARE_51",
+          "to": "ARGMAX_DONE"
+        },
+        {
+          "pin": "J1.52",
+          "from": "SPARE_52",
+          "to": "ARGMAX_BUSY_N"
+        },
+        {
+          "pin": "J1.53",
+          "from": "SPARE_53",
+          "to": "SCORE_RD"
+        },
+        {
+          "pin": "J1.54",
+          "from": "SPARE_54",
+          "to": "SCORE_ADDR3"
+        },
+        {
+          "pin": "J1.55",
+          "from": "SPARE_55",
+          "to": "SCORE_ADDR4"
+        },
+        {
+          "pin": "J1.56",
+          "from": "SPARE_56",
+          "to": "SCORE_ADDR5"
+        },
+        {
+          "pin": "J1.57",
+          "from": "SPARE_57",
+          "to": "RESULT_IN2"
+        },
+        {
+          "pin": "J1.58",
+          "from": "SPARE_58",
+          "to": "RESULT_IN3"
+        }
+      ],
+      "pcb_pin_changes": [
+        {
+          "pin": "J1.50",
+          "target": "RESET_N"
+        },
+        {
+          "pin": "J1.51",
+          "target": "ARGMAX_DONE"
+        },
+        {
+          "pin": "J1.52",
+          "target": "ARGMAX_BUSY_N"
+        },
+        {
+          "pin": "J1.53",
+          "target": "SCORE_RD"
+        },
+        {
+          "pin": "J1.54",
+          "target": "SCORE_ADDR3"
+        },
+        {
+          "pin": "J1.55",
+          "target": "SCORE_ADDR4"
+        },
+        {
+          "pin": "J1.56",
+          "target": "SCORE_ADDR5"
+        },
+        {
+          "pin": "J1.57",
+          "target": "RESULT_IN2"
+        },
+        {
+          "pin": "J1.58",
+          "target": "RESULT_IN3"
+        }
+      ],
+      "current_state": "schematic labels and PCB import already executed; only 9 new nets need routing"
+    }
+  ]
+}

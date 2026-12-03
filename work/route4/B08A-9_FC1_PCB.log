@@ -1,0 +1,34 @@
+[w] ASTAR_W=2.0
+[order] nets=152 edges=211
+  pass0 expand cap 250000 (mid 1000000 >600mil, full 4000000 >1800mil)
+  pass0 20/211 pending=191 315s
+  pass0 40/211 pending=171 1012s
+  pass0 60/211 pending=155 1984s
+  pass0 80/211 pending=141 2394s
+  pass0 100/211 pending=129 2468s
+  pass0 120/211 pending=114 2502s
+  pass0 140/211 pending=95 2513s
+  pass0 160/211 pending=75 2574s
+  pass0 180/211 pending=55 2592s
+  pass0 200/211 pending=35 2602s
+  [iter 0] cap 1500000 pending 24
+[iter 0] pending=24 retried_fixed=0 2717s
+  [rip-max] limited to 8: ['DATA1', 'SPARE_31', 'SPARE_35', 'SPARE_37', 'SPARE_42', 'SPARE_46', 'SPARE_48', 'SPARE_49']
+  [SPARE_51] ripping ['DATA1', 'SPARE_31', 'SPARE_35', 'SPARE_37', 'SPARE_42', 'SPARE_46', 'SPARE_48', 'SPARE_49']
+  [iter 1] cap 4000000 pending 25
+[iter 1] pending=17 retried_fixed=8 3253s
+  [SPARE_51] ripping ['SPARE_50', 'SPARE_52']
+  [iter 2] cap 8000000 pending 16
+[iter 2] pending=16 retried_fixed=0 3491s
+  [SPARE_47] ripping ['/B08_S09_FC1/FC_NEURON31_LO_N', '/B08_S09_FC1/FC_PSUM1', 'RESET_N', 'SPARE_22', 'SPARE_24', 'SPARE_25', 'SPARE_34', 'SPARE_50']
+  [iter 3] cap 8000000 pending 15
+[iter 3] pending=14 retried_fixed=1 3892s
+  [SPARE_45] ripping ['/B08_S09_FC1/FC_NEURON31_LO_N', '/B08_S09_FC1/FC_NEURON_EN', '/B08_S09_FC1/FC_NW6', '/B08_S09_FC1/FC_NW7', 'LEDPWR_A', 'RESET_N', 'SPARE_24', 'SPARE_44']
+  [iter 4] cap 8000000 pending 13
+[iter 4] pending=13 retried_fixed=0 4187s
+  [SPARE_41] ripping ['/B08_S09_FC1/FC_NEURON31_LO_N', '/B08_S09_FC1/FC_NEURON9_LO_N', '/B08_S09_FC1/FC_NEURON_PE_N', 'FC1_ACC19', 'FC1_BUSY_N', 'SPARE_22', 'SPARE_27', 'SPARE_35']
+  [iter 5] cap 8000000 pending 14
+[iter 5] pending=14 retried_fixed=0 4588s
+  [SPARE_39] ripping ['/B08_S09_FC1/FC_NEURON31_LO_N', '/B08_S09_FC1/FC_NEURON9_LO_N', 'FC1_ACC17', 'FC1_ACC19', 'SPARE_37', 'SPARE_38']
+{"routed": 139, "failed": 13, "lines": 1622, "vias": 337, "elapsed": 4693.2}
+failed: ['/B08_S09_FC1/FC_NEURON_PE_N', '/B08_S09_FC1/FC_MAC_EN', 'CLK', 'SPARE_36', 'SPARE_35', '/B08_S09_FC1/FC_MX1_1', '/B08_S09_FC1/FC_MX1_3', '/B08_S09_FC1/FC_MX1_7', '/B08_S09_FC1/FC_MX1_5', '/B08_S09_FC1/FC_N400_C0', '/B08_S09_FC1/FC_NW5', '/B08_S09_FC1/FC_MX1_4', '/B08_S09_FC1/FC_MX1_0']

@@ -1,0 +1,88 @@
+[r1] rc=0 3126s failed: ['SPARE_50', 'SPARE_46', 'SPARE_52', 'AUTO_2N2390_2AD6C1', 'AUTO_2N2378_8539CD', 'AUTO_2N2384']
+[r1] verify errors=1 failed=6 
+[r2] reroute 6 nets rc=0 3227s failed: ['SPARE_50', 'SPARE_46', 'SPARE_52', 'AUTO_2N2390_2AD6C1', 'AUTO_2N2378_8539CD', 'AUTO_2N2384']
+[r2] verify errors=1 failed=6
+
+--- campaign launch 13:18:42 budget=3000
+    | [w] ASTAR_W=1.35
+    | [order] nets=152 edges=183
+    |   pass0 expand cap 250000 (mid 1000000 >600mil, full 8000000 >1800mil)
+    |   pass0 20/183 pending=164 411s
+    |   pass0 40/183 pending=146 698s
+    |   pass0 60/183 pending=126 870s
+    |   pass0 80/183 pending=109 887s
+    |   pass0 100/183 pending=89 891s
+    |   pass0 120/183 pending=79 918s
+    |   pass0 140/183 pending=59 1050s
+    |   pass0 160/183 pending=39 1107s
+    |   pass0 180/183 pending=19 1116s
+    |   [iter 0] cap 1000000 pending 16
+    | [iter 0] pending=9 retried_fixed=7 1248s
+    |   [rip-max] limited to 6: ['AUTO_2N2483_4880E6', 'SPARE_41', 'SPARE_42', 'SPARE_45', 'SPARE_51', 'SPARE_54']
+    |   [SPARE_52] ripping ['AUTO_2N2483_4880E6', 'SPARE_41', 'SPARE_42', 'SPARE_45', 'SPARE_51', 'SPARE_54']
+    |   [iter 1] cap 3000000 pending 12
+    | [iter 1] pending=4 retried_fixed=8 1637s
+    |   [SPARE_50] ripping ['AUTO_2N2447', 'SPARE_47', 'SPARE_52']
+    |   [iter 2] cap 8000000 pending 3
+    | [iter 2] pending=2 retried_fixed=1 1880s
+    |   [SPARE_46] ripping ['SPARE_44', 'SPARE_48']
+    |   [iter 3] cap 8000000 pending 2
+    | [iter 3] pending=2 retried_fixed=0 2098s
+    |   [SPARE_46] ripping ['SPARE_44', 'SPARE_48']
+    |   [iter 4] cap 8000000 pending 2
+    | [iter 4] pending=2 retried_fixed=0 2315s
+    |   [SPARE_46] ripping ['SPARE_44', 'SPARE_48']
+    |   [iter 5] cap 8000000 pending 2
+    | [iter 5] pending=2 retried_fixed=0 2533s
+    |   [SPARE_46] ripping ['SPARE_44', 'SPARE_48']
+    |   [iter 6] cap 8000000 pending 2
+    | [iter 6] pending=2 retried_fixed=0 2750s
+    |   [SPARE_46] ripping ['SPARE_44', 'SPARE_48']
+    |   [iter 7] cap 8000000 pending 2
+    | [iter 7] pending=2 retried_fixed=0 2968s
+    |   [SPARE_46] ripping ['SPARE_44', 'SPARE_48']
+    | {"routed": 150, "failed": 2, "lines": 1138, "vias": 203, "elapsed": 3062.3}
+    | failed: ['SPARE_46', 'AUTO_2N2429_7BFE68']
+[r1] rc=0 3063s failed: ['SPARE_46', 'AUTO_2N2429_7BFE68']
+[r1] verify errors=1 failed=2 
+    | [w] ASTAR_W=1.35
+    | [order] nets=152 edges=183
+    | [only] 3 nets restricted
+    | [seed] failed nets=3 pending edges=3
+    |   [iter 0] cap 1000000 pending 3
+    | [iter 0] pending=3 retried_fixed=0 47s
+    |   [SPARE_46] no rip-able blockers -> stuck
+    |   [iter 1] cap 3000000 pending 3
+    | [iter 1] pending=2 retried_fixed=1 166s
+    |   [SPARE_46] no rip-able blockers -> stuck
+    |   [iter 2] cap 8000000 pending 2
+    | [iter 2] pending=2 retried_fixed=0 283s
+    |   [SPARE_46] no rip-able blockers -> stuck
+    |   [iter 3] cap 8000000 pending 2
+    | [iter 3] pending=2 retried_fixed=0 400s
+    |   [SPARE_46] no rip-able blockers -> stuck
+    | {"routed": 150, "failed": 2, "lines": 1138, "vias": 205, "elapsed": 399.8}
+    | failed: ['SPARE_46', 'AUTO_2N2429_7BFE68']
+[r2] reroute 3 nets rc=0 400s failed: ['SPARE_46', 'AUTO_2N2429_7BFE68']
+[r2] verify errors=0 failed=2
+    | [w] ASTAR_W=1.35
+    | [order] nets=152 edges=183
+    | [only] 2 nets restricted
+    | [seed] failed nets=2 pending edges=2
+    |   [iter 0] cap 1000000 pending 2
+    | [iter 0] pending=2 retried_fixed=0 32s
+    |   [SPARE_46] no rip-able blockers -> stuck
+    |   [iter 1] cap 3000000 pending 2
+    | [iter 1] pending=2 retried_fixed=0 130s
+    |   [SPARE_46] no rip-able blockers -> stuck
+    |   [iter 2] cap 8000000 pending 2
+    | [iter 2] pending=2 retried_fixed=0 247s
+    |   [SPARE_46] no rip-able blockers -> stuck
+    |   [iter 3] cap 8000000 pending 2
+    | [iter 3] pending=2 retried_fixed=0 366s
+    |   [SPARE_46] no rip-able blockers -> stuck
+    | {"routed": 150, "failed": 2, "lines": 1138, "vias": 205, "elapsed": 366.4}
+    | failed: ['SPARE_46', 'AUTO_2N2429_7BFE68']
+[r3] reroute 2 nets rc=0 367s failed: ['SPARE_46', 'AUTO_2N2429_7BFE68']
+[r3] verify errors=0 failed=2
+{"errors": 0, "failed": 2, "nets": 150, "segs": 1138, "vias": 205}

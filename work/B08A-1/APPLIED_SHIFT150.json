@@ -1,0 +1,46 @@
+{
+ "board": "B08A-1",
+ "date": "2026-12-03",
+ "change": "front IC block +150 mil (16 ICs), 30p headers untouched",
+ "move": {
+  "ids": 16,
+  "worst_deviation_mil": 0.0,
+  "front_overlap": 0
+ },
+ "headers": {
+  "J3_y_delta": 0.0,
+  "J4_y_delta": 0.0,
+  "J3_J4_pads_coincident": "60/60",
+  "worst_pad_dev_mil": 0.0
+ },
+ "plan": {
+  "nets": 93,
+  "lines": 910,
+  "vias": 153,
+  "verify_errors": 0
+ },
+ "eda": {
+  "tracks": 910,
+  "vias": 153,
+  "drc": {
+   "No Connection": 694
+  },
+  "clearance": 0,
+  "plan_nets_with_connection_error": 0
+ },
+ "unrouted_targets": [
+  "/B08_S09_FC1/FC_P3_5",
+  "/B08_S09_FC1/FC_A1_4",
+  "/B08_S09_FC1/FC_P4_9",
+  "CLK",
+  "/B08_S09_FC1/FC_A1_6",
+  "/B08_S09_FC1/FC_BM9"
+ ],
+ "note": "694 No Connection = 109 still-unrouted signal nets + power nets; none belong to the 93 applied nets.",
+ "artifacts": {
+  "move_log": "work/B08A-1/move.log",
+  "drc": "work/B08A-1/move/mb_drc.json",
+  "plan": "work/B08A-1/plan_apply.json",
+  "verify": "work/B08A-1/verify_shift.json"
+ }
+}

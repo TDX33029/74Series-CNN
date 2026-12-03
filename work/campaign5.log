@@ -1,0 +1,17 @@
+[14:37] start B08A-3_FC1_PCB_25cf853c
+[14:37] start B09A-9_FC2_PCB_443ebd12
+[14:37] start B09A-10_FC2_PCB_ac893362
+[14:37] start B09A-5_FC2_PCB_9d902d2b
+[14:37] status: running=4 alive_locks=12 pending=9
+Exception in thread Thread-585 (_readerthread):
+Traceback (most recent call last):
+  File "C:\Users\Lenovo\AppData\Local\Programs\Python\Python310\lib\threading.py", line 1016, in _bootstrap_inner
+    self.run()
+  File "C:\Users\Lenovo\AppData\Local\Programs\Python\Python310\lib\threading.py", line 953, in run
+    self._target(*self._args, **self._kwargs)
+  File "C:\Users\Lenovo\AppData\Local\Programs\Python\Python310\lib\subprocess.py", line 1499, in _readerthread
+    buffer.append(fh.read())
+  File "C:\Users\Lenovo\AppData\Local\Programs\Python\Python310\lib\codecs.py", line 322, in decode
+    (result, consumed) = self._buffer_decode(data, self.errors, final)
+UnicodeDecodeError: 'utf-8' codec can't decode byte 0xd0 in position 0: invalid continuation byte
+[14:42] status: running=4 alive_locks=12 pending=9

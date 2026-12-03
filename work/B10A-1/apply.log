@@ -1,0 +1,15 @@
+=== apply delta B10A-1 B10A-1_ARGMAX_PCB nets=37 lines=352 vias=62
+  doc open rc=0
+  before: 0 tracks / 0 vias; targets={'CLK': 0, 'DATA3': 0, 'DATA7': 0, 'DATA5': 0, 'SCORE_ADDR1': 0, 'SCORE_ADDR3': 0, 'RESULT_IN1': 0, 'SCORE_DATA6': 0, 'SCORE_DATA2': 0, 'SCORE_DATA29': 0, 'SCORE_ADDR5': 0, '/B10_S06_ARGMAX/GT3': 0, '/B10_S06_ARGMAX/LT3': 0, '/B10_S12B_SCORELATCH/SCORE_L1': 0, '/B10_S06_ARGMAX/CLASS2': 0, '/B10_S06_ARGMAX/CLASS0': 0, '/B10_S06_ARGMAX/EQ1': 0, '/B10_S06_ARGMAX/CLASS3': 0, '/B10_S06_ARGMAX/EQ3': 0, '/B10_S06_ARGMAX/CLASS1': 0, '/B10_S06_ARGMAX/UPDATE': 0, '/B10_S06_ARGMAX/LT1': 0, '/B10_S06_ARGMAX/GT1': 0, 'SCORE_ADDR4': 0, 'SCORE_DATA25': 0, 'SCORE_DATA16': 0, 'SCORE_DATA8': 0, 'SCORE_DATA5': 0, 'LEDPWR_A': 0, 'RESULT_IN0': 0, 'DATA4': 0, 'DATA2': 0, 'ARGMAX_BUSY_N': 0, 'RESULT_IN2': 0, 'RESULT_IN3': 0, 'DATA6': 0, 'DATA1': 0}
+  chunk 0 (15 nets) rc=0 ok=True lines=127 vias=23
+  chunk 1 (15 nets) rc=0 ok=True lines=117 vias=20
+  chunk 2 (7 nets) rc=0 ok=True lines=108 vias=19
+  failed chunks: 0 nets
+  save+reload rc=0
+  after:  353 tracks / 62 vias; targets={'CLK': 27, 'DATA3': 9, 'DATA7': 9, 'DATA5': 7, 'SCORE_ADDR1': 9, 'SCORE_ADDR3': 8, 'RESULT_IN1': 12, 'SCORE_DATA6': 7, 'SCORE_DATA2': 11, 'SCORE_DATA29': 10, 'SCORE_ADDR5': 8, '/B10_S06_ARGMAX/GT3': 9, '/B10_S06_ARGMAX/LT3': 10, '/B10_S12B_SCORELATCH/SCORE_L1': 7, '/B10_S06_ARGMAX/CLASS2': 7, '/B10_S06_ARGMAX/CLASS0': 6, '/B10_S06_ARGMAX/EQ1': 9, '/B10_S06_ARGMAX/CLASS3': 9, '/B10_S06_ARGMAX/EQ3': 7, '/B10_S06_ARGMAX/CLASS1': 5, '/B10_S06_ARGMAX/UPDATE': 13, '/B10_S06_ARGMAX/LT1': 7, '/B10_S06_ARGMAX/GT1': 5, 'SCORE_ADDR4': 7, 'SCORE_DATA25': 11, 'SCORE_DATA16': 9, 'SCORE_DATA8': 15, 'SCORE_DATA5': 8, 'LEDPWR_A': 16, 'RESULT_IN0': 11, 'DATA4': 15, 'DATA2': 11, 'ARGMAX_BUSY_N': 14, 'RESULT_IN2': 19, 'RESULT_IN3': 20, 'DATA6': 23, 'DATA1': 25} (want +352/+62)
+  copper delta check OK
+   retry(1) window=4b14cd8d-358c-48bf-ab87-d3954262b9fd: pcb drc: native verdict failed; inspect the returned violations
+   retry(2) window=4b14cd8d-358c-48bf-ab87-d3954262b9fd: pcb drc: native verdict failed; inspect the returned violations
+   retry(3) window=4b14cd8d-358c-48bf-ab87-d3954262b9fd: pcb drc: native verdict failed; inspect the returned violations
+  drc {'Connection Error': 372, 'No Connection': 372}
+  conn nets [('GND', 56), ('+VLED', 31), ('+5V', 18), ('DATA0', 3), ('SCORE_DATA10', 3), ('SCORE_DATA11', 3), ('SCORE_DATA12', 3), ('SCORE_DATA13', 3), ('SCORE_DATA14', 3), ('SCORE_DATA15', 3)]

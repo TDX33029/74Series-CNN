@@ -1,0 +1,21 @@
+=== B08A-1: move 16 ICs by dy=150.0; plan 93 nets 910 lines 153 vias
+  doc open rc 0
+  move rc 0
+  save+reload 0
+  moved verify: worst deviation 0.000 mil -> OK
+  front bbox overlaps: 0 []
+  rip-up rc 0
+  after rip: 0 tracks / 0 vias
+  chunk 0 (15 nets) ok=True lines=149 vias=25
+  chunk 1 (15 nets) ok=True lines=172 vias=24
+  chunk 2 (15 nets) ok=True lines=167 vias=33
+  chunk 3 (15 nets) ok=True lines=153 vias=20
+  chunk 4 (15 nets) ok=True lines=121 vias=22
+  chunk 5 (15 nets) ok=True lines=127 vias=24
+  chunk 6 (3 nets) ok=True lines=21 vias=5
+  after apply: 910 tracks / 153 vias (+910/+153)
+   retry 1 pcb drc: native verdict failed; inspect the returned violations
+   retry 2 pcb drc: native verdict failed; inspect the returned violations
+   retry 3 pcb drc: native verdict failed; inspect the returned violations
+  drc {'No Connection': 694}
+  conn nets []
