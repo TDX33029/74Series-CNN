@@ -1,0 +1,28 @@
+--- B08A-6_FC1_PCB: verifying plan
+   plan: 2814 segs, 0 clearance errors, functional 202/202 = 100.0%
+   apply-failed rc=1: 
+   chunk 5 attempt 3 rc=1: board does not match the plan after 2 pass(es): 1 mismatch(es), first: net SPARE_53 length
+  chunk 5 (15 nets) rc=1 [695s]
+  ABORT: chunk failed after 3 attempts (no spin)
+
+--- B07A-2_POOL2_PCB: verifying plan
+   plan: 2392 segs, 0 clearance errors, functional 126/126 = 100.0%
+   apply-failed rc=1: B07A-2_POOL2_PCB: tracks=2417/2392 drc={'Clearance Error': 1, 'Safe Spacing': 1, 'Connection Error': 110, 'No Connection': 110} -> NOT OK [2577s]
+--- B04R_CONV1-5_PCB: verifying plan
+   plan: 1824 segs, 0 clearance errors, functional 123/123 = 100.0%
+   apply-failed rc=1: B04R_CONV1-5_PCB: 123 nets, 1824 lines, chunk=15
+  ctx[0]: ok=True proj=B08R_FC1 
+  ctx[1]: ok=None proj=None 
+  ctx[2]: ok=None proj=None 
+  CTX LOST
+
+--- B07A-3_POOL2_PCB: verifying plan
+   plan: 813 segs, 0 clearance errors, functional 44/45 = 97.8%
+   apply-failed rc=1: B07A-3_POOL2_PCB: 93 nets, 813 lines, chunk=15
+  ctx[0]: ok=None proj=None 
+  ctx[1]: ok=None proj=None 
+  ctx[2]: ok=None proj=None 
+  CTX LOST
+
+--- B05A-4_POOL1_PCB: verifying plan
+   plan: 1155 segs, 0 clearance errors, functional 153/158 = 96.8%

@@ -1,0 +1,3409 @@
+{
+  "id": "req_57480",
+  "type": "response",
+  "version": "v1",
+  "windowId": "11d7b1fd-e5a2-420d-9398-7d016e431770",
+  "createdAt": "2026-12-04T00:06:14.708806Z",
+  "ok": true,
+  "result": {
+    "passed": false,
+    "violations": [
+      {
+        "count": 1,
+        "list": [
+          {
+            "count": 1,
+            "list": [
+              {
+                "errorObjType": "Hole to Hole",
+                "errorType": "Clearance Error",
+                "explanation": {
+                  "errData": {
+                    "clearance": 1.1811,
+                    "errorType": "Other Spacing",
+                    "globalIndex": "err612",
+                    "isInSameComponent": false,
+                    "layerIds": [
+                      12
+                    ],
+                    "line": {
+                      "_end": {
+                        "x": 252.00199999999998,
+                        "y": 226.673
+                      },
+                      "_start": {
+                        "x": 252.00199999999998,
+                        "y": 226.673
+                      },
+                      "type": "Line"
+                    },
+                    "minDistance": 0,
+                    "name": "otherClearance",
+                    "obj1": "19e5b40cb259aaebe31",
+                    "obj1Suffix": "(+5V): U9186_12",
+                    "obj1Type": "Hole",
+                    "obj2": "ebc3e9c0ff4b0d00",
+                    "obj2Suffix": "(+5V): e923",
+                    "obj2Type": "Hole",
+                    "position": {
+                      "x": 252.00199999999998,
+                      "y": 226.673
+                    }
+                  },
+                  "param": {
+                    "minDistance": "0mil",
+                    "obj1": "Object 1",
+                    "obj2": "object 2",
+                    "shouldBe": "\u003e= 11.8mil",
+                    "type": "ClearanceError"
+                  },
+                  "str": "{obj1} to {obj2} distance is {minDistance}, should be {shouldBe}"
+                },
+                "globalIndex": "err612",
+                "layer": "Multi-Layer",
+                "obj1": {
+                  "suffix": "(+5V): U9186_12",
+                  "typeName": "Hole"
+                },
+                "obj2": {
+                  "suffix": "(+5V): e923",
+                  "typeName": "Hole"
+                },
+                "objs": [
+                  "19e5b40cb259aaebe31",
+                  "ebc3e9c0ff4b0d00"
+                ],
+                "parentId": "DRCTab|_|Errors|_|Clearance Error|_|Hole to Hole",
+                "pos": {
+                  "x": 252.00199999999998,
+                  "y": 226.673
+                },
+                "ruleName": "otherClearance",
+                "ruleTypeName": "Other Spacing",
+                "visible": true
+              }
+            ],
+            "name": "Hole to Hole",
+            "title": [
+              "Hole",
+              "to",
+              "Hole",
+              "(1)"
+            ],
+            "visible": true
+          }
+        ],
+        "name": "Clearance Error",
+        "title": [
+          "Clearance Error",
+          "(1)"
+        ],
+        "visible": true
+      },
+      {
+        "count": 67,
+        "list": [
+          {
+            "count": 2,
+            "doNotTranslate": true,
+            "list": [
+              {
+                "errorObjType": "TH Pad",
+                "errorType": "Connection Error",
+                "explanation": {
+                  "errData": {
+                    "errorType": "No Connection",
+                    "globalIndex": "err613",
+                    "isFree": false,
+                    "layerIds": [
+                      12
+                    ],
+                    "name": "Common",
+                    "net": "GND",
+                    "obj1": "d6aac4301f7ce6f3e50",
+                    "obj1Suffix": "(GND): U9079_8",
+                    "obj1Type": "TH Pad",
+                    "position": {
+                      "x": 175.40035,
+                      "y": 237.1174
+                    }
+                  },
+                  "param": {
+                    "obj1": "Object 1",
+                    "type": "ConnectError"
+                  },
+                  "str": "{obj1} is disconnected from other objects of the same network"
+                },
+                "globalIndex": "err613",
+                "isFree": false,
+                "net": "GND",
+                "obj1": {
+                  "suffix": "(GND): U9079_8",
+                  "typeName": "TH Pad"
+                },
+                "objs": [
+                  "d6aac4301f7ce6f3e50"
+                ],
+                "parentId": "DRCTab|_|Errors|_|Connection Error|_|GND",
+                "pos": {
+                  "x": 175.40035,
+                  "y": 237.1174
+                },
+                "ruleName": "Common",
+                "visible": true
+              },
+              {
+                "errorObjType": "TH Pad",
+                "errorType": "Connection Error",
+                "explanation": {
+                  "errData": {
+                    "errorType": "No Connection",
+                    "globalIndex": "err614",
+                    "isFree": false,
+                    "layerIds": [
+                      12
+                    ],
+                    "name": "Common",
+                    "net": "GND",
+                    "obj1": "2ec998f263faf4e7e50",
+                    "obj1Suffix": "(GND): U9074_8",
+                    "obj1Type": "TH Pad",
+                    "position": {
+                      "x": 215.0826,
+                      "y": 267.80035
+                    }
+                  },
+                  "param": {
+                    "obj1": "Object 1",
+                    "type": "ConnectError"
+                  },
+                  "str": "{obj1} is disconnected from other objects of the same network"
+                },
+                "globalIndex": "err614",
+                "isFree": false,
+                "net": "GND",
+                "obj1": {
+                  "suffix": "(GND): U9074_8",
+                  "typeName": "TH Pad"
+                },
+                "objs": [
+                  "2ec998f263faf4e7e50"
+                ],
+                "parentId": "DRCTab|_|Errors|_|Connection Error|_|GND",
+                "pos": {
+                  "x": 215.0826,
+                  "y": 267.80035
+                },
+                "ruleName": "Common",
+                "visible": true
+              }
+            ],
+            "name": "GND",
+            "title": "GND (2)",
+            "visible": true
+          },
+          {
+            "count": 2,
+            "doNotTranslate": true,
+            "list": [
+              {
+                "errorObjType": "Track",
+                "errorType": "Connection Error",
+                "explanation": {
+                  "errData": {
+                    "errorType": "No Connection",
+                    "globalIndex": "err615",
+                    "isFree": false,
+                    "layerIds": [
+                      1
+                    ],
+                    "name": "Common",
+                    "net": "+5V",
+                    "obj1": "dddddc885674628a",
+                    "obj1Suffix": "(+5V): e4508",
+                    "obj1Type": "Track",
+                    "position": {
+                      "x": 255.7875,
+                      "y": 210.73499999999999
+                    }
+                  },
+                  "param": {
+                    "obj1": "Object 1",
+                    "type": "ConnectError"
+                  },
+                  "str": "{obj1} is disconnected from other objects of the same network"
+                },
+                "globalIndex": "err615",
+                "isFree": false,
+                "net": "+5V",
+                "obj1": {
+                  "suffix": "(+5V): e4508",
+                  "typeName": "Track"
+                },
+                "objs": [
+                  "dddddc885674628a"
+                ],
+                "parentId": "DRCTab|_|Errors|_|Connection Error|_|+5V",
+                "pos": {
+                  "x": 255.7875,
+                  "y": 210.73499999999999
+                },
+                "ruleName": "Common",
+                "visible": true
+              },
+              {
+                "errorObjType": "TH Pad",
+                "errorType": "Connection Error",
+                "explanation": {
+                  "errData": {
+                    "errorType": "No Connection",
+                    "globalIndex": "err616",
+                    "isFree": false,
+                    "layerIds": [
+                      12
+                    ],
+                    "name": "Common",
+                    "net": "+5V",
+                    "obj1": "19e5b40cb259aaebe29",
+                    "obj1Suffix": "(+5V): U9186_10",
+                    "obj1Type": "TH Pad",
+                    "position": {
+                      "x": 271.17310000000003,
+                      "y": 226.3231
+                    }
+                  },
+                  "param": {
+                    "obj1": "Object 1",
+                    "type": "ConnectError"
+                  },
+                  "str": "{obj1} is disconnected from other objects of the same network"
+                },
+                "globalIndex": "err616",
+                "isFree": false,
+                "net": "+5V",
+                "obj1": {
+                  "suffix": "(+5V): U9186_10",
+                  "typeName": "TH Pad"
+                },
+                "objs": [
+                  "19e5b40cb259aaebe29"
+                ],
+                "parentId": "DRCTab|_|Errors|_|Connection Error|_|+5V",
+                "pos": {
+                  "x": 271.17310000000003,
+                  "y": 226.3231
+                },
+                "ruleName": "Common",
+                "visible": true
+              }
+            ],
+            "name": "+5V",
+            "title": "+5V (2)",
+            "visible": true
+          },
+          {
+            "count": 7,
+            "doNotTranslate": true,
+            "list": [
+              {
+                "errorObjType": "Track",
+                "errorType": "Connection Error",
+                "explanation": {
+                  "errData": {
+                    "errorType": "No Connection",
+                    "globalIndex": "err617",
+                    "isFree": false,
+                    "layerIds": [
+                      2
+                    ],
+                    "name": "Common",
+                    "net": "+VLED",
+                    "obj1": "fed4497d70d70786",
+                    "obj1Suffix": "(+VLED): e4511",
+                    "obj1Type": "Track",
+                    "position": {
+                      "x": 83.757,
+                      "y": 305.26800000000003
+                    }
+                  },
+                  "param": {
+                    "obj1": "Object 1",
+                    "type": "ConnectError"
+                  },
+                  "str": "{obj1} is disconnected from other objects of the same network"
+                },
+                "globalIndex": "err617",
+                "isFree": false,
+                "net": "+VLED",
+                "obj1": {
+                  "suffix": "(+VLED): e4511",
+                  "typeName": "Track"
+                },
+                "objs": [
+                  "fed4497d70d70786"
+                ],
+                "parentId": "DRCTab|_|Errors|_|Connection Error|_|+VLED",
+                "pos": {
+                  "x": 83.757,
+                  "y": 305.26800000000003
+                },
+                "ruleName": "Common",
+                "visible": true
+              },
+              {
+                "errorObjType": "Track",
+                "errorType": "Connection Error",
+                "explanation": {
+                  "errData": {
+                    "errorType": "No Connection",
+                    "globalIndex": "err618",
+                    "isFree": false,
+                    "layerIds": [
+                      1
+                    ],
+                    "name": "Common",
+                    "net": "+VLED",
+                    "obj1": "a7407d5a826cc0fb",
+                    "obj1Suffix": "(+VLED): e4519",
+                    "obj1Type": "Track",
+                    "position": {
+                      "x": 89.988,
+                      "y": 296.3355
+                    }
+                  },
+                  "param": {
+                    "obj1": "Object 1",
+                    "type": "ConnectError"
+                  },
+                  "str": "{obj1} is disconnected from other objects of the same network"
+                },
+                "globalIndex": "err618",
+                "isFree": false,
+                "net": "+VLED",
+                "obj1": {
+                  "suffix": "(+VLED): e4519",
+                  "typeName": "Track"
+                },
+                "objs": [
+                  "a7407d5a826cc0fb"
+                ],
+                "parentId": "DRCTab|_|Errors|_|Connection Error|_|+VLED",
+                "pos": {
+                  "x": 89.988,
+                  "y": 296.3355
+                },
+                "ruleName": "Common",
+                "visible": true
+              },
+              {
+                "errorObjType": "SMD Pad",
+                "errorType": "Connection Error",
+                "explanation": {
+                  "errData": {
+                    "errorType": "No Connection",
+                    "globalIndex": "err619",
+                    "isFree": false,
+                    "layerIds": [
+                      2
+                    ],
+                    "name": "Common",
+                    "net": "+VLED",
+                    "obj1": "a2157ad994123eefe13",
+                    "obj1Suffix": "(+VLED): R431_1",
+                    "obj1Type": "SMD Pad",
+                    "position": {
+                      "x": 362.66999999999996,
+                      "y": 121.49600000000001
+                    }
+                  },
+                  "param": {
+                    "obj1": "Object 1",
+                    "type": "ConnectError"
+                  },
+                  "str": "{obj1} is disconnected from other objects of the same network"
+                },
+                "globalIndex": "err619",
+                "isFree": false,
+                "net": "+VLED",
+                "obj1": {
+                  "suffix": "(+VLED): R431_1",
+                  "typeName": "SMD Pad"
+                },
+                "objs": [
+                  "a2157ad994123eefe13"
+                ],
+                "parentId": "DRCTab|_|Errors|_|Connection Error|_|+VLED",
+                "pos": {
+                  "x": 362.66999999999996,
+                  "y": 121.49600000000001
+                },
+                "ruleName": "Common",
+                "visible": true
+              },
+              {
+                "errorObjType": "Via",
+                "errorType": "Connection Error",
+                "explanation": {
+                  "errData": {
+                    "errorType": "No Connection",
+                    "globalIndex": "err620",
+                    "isFree": false,
+                    "layerIds": [
+                      12
+                    ],
+                    "name": "Common",
+                    "net": "+VLED",
+                    "obj1": "610288bb0fafebad",
+                    "obj1Suffix": "(+VLED): e926",
+                    "obj1Type": "Via",
+                    "position": {
+                      "x": 362.66999999999996,
+                      "y": 132.628
+                    }
+                  },
+                  "param": {
+                    "obj1": "Object 1",
+                    "type": "ConnectError"
+                  },
+                  "str": "{obj1} is disconnected from other objects of the same network"
+                },
+                "globalIndex": "err620",
+                "isFree": false,
+                "net": "+VLED",
+                "obj1": {
+                  "suffix": "(+VLED): e926",
+                  "typeName": "Via"
+                },
+                "objs": [
+                  "610288bb0fafebad"
+                ],
+                "parentId": "DRCTab|_|Errors|_|Connection Error|_|+VLED",
+                "pos": {
+                  "x": 362.66999999999996,
+                  "y": 132.628
+                },
+                "ruleName": "Common",
+                "visible": true
+              },
+              {
+                "errorObjType": "Via",
+                "errorType": "Connection Error",
+                "explanation": {
+                  "errData": {
+                    "errorType": "No Connection",
+                    "globalIndex": "err621",
+                    "isFree": false,
+                    "layerIds": [
+                      12
+                    ],
+                    "name": "Common",
+                    "net": "+VLED",
+                    "obj1": "11a5760be3389ef7",
+                    "obj1Suffix": "(+VLED): e927",
+                    "obj1Type": "Via",
+                    "position": {
+                      "x": 362.66999999999996,
+                      "y": 84.896
+                    }
+                  },
+                  "param": {
+                    "obj1": "Object 1",
+                    "type": "ConnectError"
+                  },
+                  "str": "{obj1} is disconnected from other objects of the same network"
+                },
+                "globalIndex": "err621",
+                "isFree": false,
+                "net": "+VLED",
+                "obj1": {
+                  "suffix": "(+VLED): e927",
+                  "typeName": "Via"
+                },
+                "objs": [
+                  "11a5760be3389ef7"
+                ],
+                "parentId": "DRCTab|_|Errors|_|Connection Error|_|+VLED",
+                "pos": {
+                  "x": 362.66999999999996,
+                  "y": 84.896
+                },
+                "ruleName": "Common",
+                "visible": true
+              },
+              {
+                "errorObjType": "SMD Pad",
+                "errorType": "Connection Error",
+                "explanation": {
+                  "errData": {
+                    "errorType": "No Connection",
+                    "globalIndex": "err622",
+                    "isFree": false,
+                    "layerIds": [
+                      2
+                    ],
+                    "name": "Common",
+                    "net": "+VLED",
+                    "obj1": "9b466cb39819a540e13",
+                    "obj1Suffix": "(+VLED): R435_1",
+                    "obj1Type": "SMD Pad",
+                    "position": {
+                      "x": 362.66999999999996,
+                      "y": 97.096
+                    }
+                  },
+                  "param": {
+                    "obj1": "Object 1",
+                    "type": "ConnectError"
+                  },
+                  "str": "{obj1} is disconnected from other objects of the same network"
+                },
+                "globalIndex": "err622",
+                "isFree": false,
+                "net": "+VLED",
+                "obj1": {
+                  "suffix": "(+VLED): R435_1",
+                  "typeName": "SMD Pad"
+                },
+                "objs": [
+                  "9b466cb39819a540e13"
+                ],
+                "parentId": "DRCTab|_|Errors|_|Connection Error|_|+VLED",
+                "pos": {
+                  "x": 362.66999999999996,
+                  "y": 97.096
+                },
+                "ruleName": "Common",
+                "visible": true
+              },
+              {
+                "errorObjType": "SMD Pad",
+                "errorType": "Connection Error",
+                "explanation": {
+                  "errData": {
+                    "errorType": "No Connection",
+                    "globalIndex": "err623",
+                    "isFree": false,
+                    "layerIds": [
+                      2
+                    ],
+                    "name": "Common",
+                    "net": "+VLED",
+                    "obj1": "f1b4efef5b3ada48e13",
+                    "obj1Suffix": "(+VLED): R437_1",
+                    "obj1Type": "SMD Pad",
+                    "position": {
+                      "x": 362.66999999999996,
+                      "y": 109.29599999999999
+                    }
+                  },
+                  "param": {
+                    "obj1": "Object 1",
+                    "type": "ConnectError"
+                  },
+                  "str": "{obj1} is disconnected from other objects of the same network"
+                },
+                "globalIndex": "err623",
+                "isFree": false,
+                "net": "+VLED",
+                "obj1": {
+                  "suffix": "(+VLED): R437_1",
+                  "typeName": "SMD Pad"
+                },
+                "objs": [
+                  "f1b4efef5b3ada48e13"
+                ],
+                "parentId": "DRCTab|_|Errors|_|Connection Error|_|+VLED",
+                "pos": {
+                  "x": 362.66999999999996,
+                  "y": 109.29599999999999
+                },
+                "ruleName": "Common",
+                "visible": true
+              }
+            ],
+            "name": "+VLED",
+            "title": "+VLED (7)",
+            "visible": true
+          },
+          {
+            "count": 2,
+            "doNotTranslate": true,
+            "list": [
+              {
+                "errorObjType": "SMD Pad",
+                "errorType": "Connection Error",
+                "explanation": {
+                  "errData": {
+                    "errorType": "No Connection",
+                    "globalIndex": "err624",
+                    "isFree": false,
+                    "layerIds": [
+                      1
+                    ],
+                    "name": "Common",
+                    "net": "/B08_S09_FC1/FC_BM8",
+                    "obj1": "fb1f3229c3bb982fe46",
+                    "obj1Suffix": "(/B08_S09_FC1/FC_BM8): J3_19",
+                    "obj1Type": "SMD Pad",
+                    "position": {
+                      "x": 141.8,
+                      "y": 9.523000000000001
+                    }
+                  },
+                  "param": {
+                    "obj1": "Object 1",
+                    "type": "ConnectError"
+                  },
+                  "str": "{obj1} is disconnected from other objects of the same network"
+                },
+                "globalIndex": "err624",
+                "isFree": false,
+                "net": "/B08_S09_FC1/FC_BM8",
+                "obj1": {
+                  "suffix": "(/B08_S09_FC1/FC_BM8): J3_19",
+                  "typeName": "SMD Pad"
+                },
+                "objs": [
+                  "fb1f3229c3bb982fe46"
+                ],
+                "parentId": "DRCTab|_|Errors|_|Connection Error|_|/B08_S09_FC1/FC_BM8",
+                "pos": {
+                  "x": 141.8,
+                  "y": 9.523000000000001
+                },
+                "ruleName": "Common",
+                "visible": true
+              },
+              {
+                "errorObjType": "SMD Pad",
+                "errorType": "Connection Error",
+                "explanation": {
+                  "errData": {
+                    "errorType": "No Connection",
+                    "globalIndex": "err625",
+                    "isFree": false,
+                    "layerIds": [
+                      1
+                    ],
+                    "name": "Common",
+                    "net": "/B08_S09_FC1/FC_BM8",
+                    "obj1": "e18a18b19caf0113e14",
+                    "obj1Suffix": "(/B08_S09_FC1/FC_BM8): J1_58",
+                    "obj1Type": "SMD Pad",
+                    "position": {
+                      "x": 331.8,
+                      "y": 313.3116
+                    }
+                  },
+                  "param": {
+                    "obj1": "Object 1",
+                    "type": "ConnectError"
+                  },
+                  "str": "{obj1} is disconnected from other objects of the same network"
+                },
+                "globalIndex": "err625",
+                "isFree": false,
+                "net": "/B08_S09_FC1/FC_BM8",
+                "obj1": {
+                  "suffix": "(/B08_S09_FC1/FC_BM8): J1_58",
+                  "typeName": "SMD Pad"
+                },
+                "objs": [
+                  "e18a18b19caf0113e14"
+                ],
+                "parentId": "DRCTab|_|Errors|_|Connection Error|_|/B08_S09_FC1/FC_BM8",
+                "pos": {
+                  "x": 331.8,
+                  "y": 313.3116
+                },
+                "ruleName": "Common",
+                "visible": true
+              }
+            ],
+            "name": "/B08_S09_FC1/FC_BM8",
+            "title": "/B08_S09_FC1/FC_BM8 (2)",
+            "visible": true
+          },
+          {
+            "count": 2,
+            "doNotTranslate": true,
+            "list": [
+              {
+                "errorObjType": "SMD Pad",
+                "errorType": "Connection Error",
+                "explanation": {
+                  "errData": {
+                    "errorType": "No Connection",
+                    "globalIndex": "err626",
+                    "isFree": false,
+                    "layerIds": [
+                      1
+                    ],
+                    "name": "Common",
+                    "net": "/B08_S09_FC1/FC_BM4",
+                    "obj1": "fb1f3229c3bb982fe37",
+                    "obj1Suffix": "(/B08_S09_FC1/FC_BM4): J3_15",
+                    "obj1Type": "SMD Pad",
+                    "position": {
+                      "x": 121.80000000000001,
+                      "y": 9.523000000000001
+                    }
+                  },
+                  "param": {
+                    "obj1": "Object 1",
+                    "type": "ConnectError"
+                  },
+                  "str": "{obj1} is disconnected from other objects of the same network"
+                },
+                "globalIndex": "err626",
+                "isFree": false,
+                "net": "/B08_S09_FC1/FC_BM4",
+                "obj1": {
+                  "suffix": "(/B08_S09_FC1/FC_BM4): J3_15",
+                  "typeName": "SMD Pad"
+                },
+                "objs": [
+                  "fb1f3229c3bb982fe37"
+                ],
+                "parentId": "DRCTab|_|Errors|_|Connection Error|_|/B08_S09_FC1/FC_BM4",
+                "pos": {
+                  "x": 121.80000000000001,
+                  "y": 9.523000000000001
+                },
+                "ruleName": "Common",
+                "visible": true
+              },
+              {
+                "errorObjType": "SMD Pad",
+                "errorType": "Connection Error",
+                "explanation": {
+                  "errData": {
+                    "errorType": "No Connection",
+                    "globalIndex": "err627",
+                    "isFree": false,
+                    "layerIds": [
+                      1
+                    ],
+                    "name": "Common",
+                    "net": "/B08_S09_FC1/FC_BM4",
+                    "obj1": "e18a18b19caf0113e16",
+                    "obj1Suffix": "(/B08_S09_FC1/FC_BM4): J1_54",
+                    "obj1Type": "SMD Pad",
+                    "position": {
+                      "x": 311.8,
+                      "y": 313.3116
+                    }
+                  },
+                  "param": {
+                    "obj1": "Object 1",
+                    "type": "ConnectError"
+                  },
+                  "str": "{obj1} is disconnected from other objects of the same network"
+                },
+                "globalIndex": "err627",
+                "isFree": false,
+                "net": "/B08_S09_FC1/FC_BM4",
+                "obj1": {
+                  "suffix": "(/B08_S09_FC1/FC_BM4): J1_54",
+                  "typeName": "SMD Pad"
+                },
+                "objs": [
+                  "e18a18b19caf0113e16"
+                ],
+                "parentId": "DRCTab|_|Errors|_|Connection Error|_|/B08_S09_FC1/FC_BM4",
+                "pos": {
+                  "x": 311.8,
+                  "y": 313.3116
+                },
+                "ruleName": "Common",
+                "visible": true
+              }
+            ],
+            "name": "/B08_S09_FC1/FC_BM4",
+            "title": "/B08_S09_FC1/FC_BM4 (2)",
+            "visible": true
+          },
+          {
+            "count": 2,
+            "doNotTranslate": true,
+            "list": [
+              {
+                "errorObjType": "SMD Pad",
+                "errorType": "Connection Error",
+                "explanation": {
+                  "errData": {
+                    "errorType": "No Connection",
+                    "globalIndex": "err628",
+                    "isFree": false,
+                    "layerIds": [
+                      1
+                    ],
+                    "name": "Common",
+                    "net": "/B08_S09_FC1/FC_BM6",
+                    "obj1": "fb1f3229c3bb982fe38",
+                    "obj1Suffix": "(/B08_S09_FC1/FC_BM6): J3_17",
+                    "obj1Type": "SMD Pad",
+                    "position": {
+                      "x": 131.8,
+                      "y": 9.523000000000001
+                    }
+                  },
+                  "param": {
+                    "obj1": "Object 1",
+                    "type": "ConnectError"
+                  },
+                  "str": "{obj1} is disconnected from other objects of the same network"
+                },
+                "globalIndex": "err628",
+                "isFree": false,
+                "net": "/B08_S09_FC1/FC_BM6",
+                "obj1": {
+                  "suffix": "(/B08_S09_FC1/FC_BM6): J3_17",
+                  "typeName": "SMD Pad"
+                },
+                "objs": [
+                  "fb1f3229c3bb982fe38"
+                ],
+                "parentId": "DRCTab|_|Errors|_|Connection Error|_|/B08_S09_FC1/FC_BM6",
+                "pos": {
+                  "x": 131.8,
+                  "y": 9.523000000000001
+                },
+                "ruleName": "Common",
+                "visible": true
+              },
+              {
+                "errorObjType": "SMD Pad",
+                "errorType": "Connection Error",
+                "explanation": {
+                  "errData": {
+                    "errorType": "No Connection",
+                    "globalIndex": "err629",
+                    "isFree": false,
+                    "layerIds": [
+                      1
+                    ],
+                    "name": "Common",
+                    "net": "/B08_S09_FC1/FC_BM6",
+                    "obj1": "e18a18b19caf0113e17",
+                    "obj1Suffix": "(/B08_S09_FC1/FC_BM6): J1_56",
+                    "obj1Type": "SMD Pad",
+                    "position": {
+                      "x": 321.8,
+                      "y": 313.3116
+                    }
+                  },
+                  "param": {
+                    "obj1": "Object 1",
+                    "type": "ConnectError"
+                  },
+                  "str": "{obj1} is disconnected from other objects of the same network"
+                },
+                "globalIndex": "err629",
+                "isFree": false,
+                "net": "/B08_S09_FC1/FC_BM6",
+                "obj1": {
+                  "suffix": "(/B08_S09_FC1/FC_BM6): J1_56",
+                  "typeName": "SMD Pad"
+                },
+                "objs": [
+                  "e18a18b19caf0113e17"
+                ],
+                "parentId": "DRCTab|_|Errors|_|Connection Error|_|/B08_S09_FC1/FC_BM6",
+                "pos": {
+                  "x": 321.8,
+                  "y": 313.3116
+                },
+                "ruleName": "Common",
+                "visible": true
+              }
+            ],
+            "name": "/B08_S09_FC1/FC_BM6",
+            "title": "/B08_S09_FC1/FC_BM6 (2)",
+            "visible": true
+          },
+          {
+            "count": 2,
+            "doNotTranslate": true,
+            "list": [
+              {
+                "errorObjType": "SMD Pad",
+                "errorType": "Connection Error",
+                "explanation": {
+                  "errData": {
+                    "errorType": "No Connection",
+                    "globalIndex": "err630",
+                    "isFree": false,
+                    "layerIds": [
+                      1
+                    ],
+                    "name": "Common",
+                    "net": "/B08_S09_FC1/FC_BM9",
+                    "obj1": "fb1f3229c3bb982fe19",
+                    "obj1Suffix": "(/B08_S09_FC1/FC_BM9): J3_20",
+                    "obj1Type": "SMD Pad",
+                    "position": {
+                      "x": 141.8,
+                      "y": 31.57
+                    }
+                  },
+                  "param": {
+                    "obj1": "Object 1",
+                    "type": "ConnectError"
+                  },
+                  "str": "{obj1} is disconnected from other objects of the same network"
+                },
+                "globalIndex": "err630",
+                "isFree": false,
+                "net": "/B08_S09_FC1/FC_BM9",
+                "obj1": {
+                  "suffix": "(/B08_S09_FC1/FC_BM9): J3_20",
+                  "typeName": "SMD Pad"
+                },
+                "objs": [
+                  "fb1f3229c3bb982fe19"
+                ],
+                "parentId": "DRCTab|_|Errors|_|Connection Error|_|/B08_S09_FC1/FC_BM9",
+                "pos": {
+                  "x": 141.8,
+                  "y": 31.57
+                },
+                "ruleName": "Common",
+                "visible": true
+              },
+              {
+                "errorObjType": "SMD Pad",
+                "errorType": "Connection Error",
+                "explanation": {
+                  "errData": {
+                    "errorType": "No Connection",
+                    "globalIndex": "err631",
+                    "isFree": false,
+                    "layerIds": [
+                      1
+                    ],
+                    "name": "Common",
+                    "net": "/B08_S09_FC1/FC_BM9",
+                    "obj1": "e18a18b19caf0113e50",
+                    "obj1Suffix": "(/B08_S09_FC1/FC_BM9): J1_59",
+                    "obj1Type": "SMD Pad",
+                    "position": {
+                      "x": 341.8,
+                      "y": 291.2646
+                    }
+                  },
+                  "param": {
+                    "obj1": "Object 1",
+                    "type": "ConnectError"
+                  },
+                  "str": "{obj1} is disconnected from other objects of the same network"
+                },
+                "globalIndex": "err631",
+                "isFree": false,
+                "net": "/B08_S09_FC1/FC_BM9",
+                "obj1": {
+                  "suffix": "(/B08_S09_FC1/FC_BM9): J1_59",
+                  "typeName": "SMD Pad"
+                },
+                "objs": [
+                  "e18a18b19caf0113e50"
+                ],
+                "parentId": "DRCTab|_|Errors|_|Connection Error|_|/B08_S09_FC1/FC_BM9",
+                "pos": {
+                  "x": 341.8,
+                  "y": 291.2646
+                },
+                "ruleName": "Common",
+                "visible": true
+              }
+            ],
+            "name": "/B08_S09_FC1/FC_BM9",
+            "title": "/B08_S09_FC1/FC_BM9 (2)",
+            "visible": true
+          },
+          {
+            "count": 2,
+            "doNotTranslate": true,
+            "list": [
+              {
+                "errorObjType": "TH Pad",
+                "errorType": "Connection Error",
+                "explanation": {
+                  "errData": {
+                    "errorType": "No Connection",
+                    "globalIndex": "err632",
+                    "isFree": false,
+                    "layerIds": [
+                      12
+                    ],
+                    "name": "Common",
+                    "net": "/B08_S09_FC1/FC_A_LAT5",
+                    "obj1": "eeda9f40bd6fe31ee64",
+                    "obj1Suffix": "(/B08_S09_FC1/FC_A_LAT5): U9037_14",
+                    "obj1Type": "TH Pad",
+                    "position": {
+                      "x": 165.52000000000004,
+                      "y": 110.99998000000001
+                    }
+                  },
+                  "param": {
+                    "obj1": "Object 1",
+                    "type": "ConnectError"
+                  },
+                  "str": "{obj1} is disconnected from other objects of the same network"
+                },
+                "globalIndex": "err632",
+                "isFree": false,
+                "net": "/B08_S09_FC1/FC_A_LAT5",
+                "obj1": {
+                  "suffix": "(/B08_S09_FC1/FC_A_LAT5): U9037_14",
+                  "typeName": "TH Pad"
+                },
+                "objs": [
+                  "eeda9f40bd6fe31ee64"
+                ],
+                "parentId": "DRCTab|_|Errors|_|Connection Error|_|/B08_S09_FC1/FC_A_LAT5",
+                "pos": {
+                  "x": 165.52000000000004,
+                  "y": 110.99998000000001
+                },
+                "ruleName": "Common",
+                "visible": true
+              },
+              {
+                "errorObjType": "SMD Pad",
+                "errorType": "Connection Error",
+                "explanation": {
+                  "errData": {
+                    "errorType": "No Connection",
+                    "globalIndex": "err633",
+                    "isFree": false,
+                    "layerIds": [
+                      1
+                    ],
+                    "name": "Common",
+                    "net": "/B08_S09_FC1/FC_A_LAT5",
+                    "obj1": "e18a18b19caf0113e59",
+                    "obj1Suffix": "(/B08_S09_FC1/FC_A_LAT5): J1_33",
+                    "obj1Type": "SMD Pad",
+                    "position": {
+                      "x": 211.8,
+                      "y": 291.2646
+                    }
+                  },
+                  "param": {
+                    "obj1": "Object 1",
+                    "type": "ConnectError"
+                  },
+                  "str": "{obj1} is disconnected from other objects of the same network"
+                },
+                "globalIndex": "err633",
+                "isFree": false,
+                "net": "/B08_S09_FC1/FC_A_LAT5",
+                "obj1": {
+                  "suffix": "(/B08_S09_FC1/FC_A_LAT5): J1_33",
+                  "typeName": "SMD Pad"
+                },
+                "objs": [
+                  "e18a18b19caf0113e59"
+                ],
+                "parentId": "DRCTab|_|Errors|_|Connection Error|_|/B08_S09_FC1/FC_A_LAT5",
+                "pos": {
+                  "x": 211.8,
+                  "y": 291.2646
+                },
+                "ruleName": "Common",
+                "visible": true
+              }
+            ],
+            "name": "/B08_S09_FC1/FC_A_LAT5",
+            "title": "/B08_S09_FC1/FC_A_LAT5 (2)",
+            "visible": true
+          },
+          {
+            "count": 2,
+            "doNotTranslate": true,
+            "list": [
+              {
+                "errorObjType": "TH Pad",
+                "errorType": "Connection Error",
+                "explanation": {
+                  "errData": {
+                    "errorType": "No Connection",
+                    "globalIndex": "err634",
+                    "isFree": false,
+                    "layerIds": [
+                      12
+                    ],
+                    "name": "Common",
+                    "net": "/B08_S09_FC1/FC_A_LAT3",
+                    "obj1": "eeda9f40bd6fe31ee60",
+                    "obj1Suffix": "(/B08_S09_FC1/FC_A_LAT3): U9037_16",
+                    "obj1Type": "TH Pad",
+                    "position": {
+                      "x": 165.52000000000004,
+                      "y": 90.99998000000001
+                    }
+                  },
+                  "param": {
+                    "obj1": "Object 1",
+                    "type": "ConnectError"
+                  },
+                  "str": "{obj1} is disconnected from other objects of the same network"
+                },
+                "globalIndex": "err634",
+                "isFree": false,
+                "net": "/B08_S09_FC1/FC_A_LAT3",
+                "obj1": {
+                  "suffix": "(/B08_S09_FC1/FC_A_LAT3): U9037_16",
+                  "typeName": "TH Pad"
+                },
+                "objs": [
+                  "eeda9f40bd6fe31ee60"
+                ],
+                "parentId": "DRCTab|_|Errors|_|Connection Error|_|/B08_S09_FC1/FC_A_LAT3",
+                "pos": {
+                  "x": 165.52000000000004,
+                  "y": 90.99998000000001
+                },
+                "ruleName": "Common",
+                "visible": true
+              },
+              {
+                "errorObjType": "SMD Pad",
+                "errorType": "Connection Error",
+                "explanation": {
+                  "errData": {
+                    "errorType": "No Connection",
+                    "globalIndex": "err635",
+                    "isFree": false,
+                    "layerIds": [
+                      1
+                    ],
+                    "name": "Common",
+                    "net": "/B08_S09_FC1/FC_A_LAT3",
+                    "obj1": "e18a18b19caf0113e61",
+                    "obj1Suffix": "(/B08_S09_FC1/FC_A_LAT3): J1_31",
+                    "obj1Type": "SMD Pad",
+                    "position": {
+                      "x": 201.8,
+                      "y": 291.2646
+                    }
+                  },
+                  "param": {
+                    "obj1": "Object 1",
+                    "type": "ConnectError"
+                  },
+                  "str": "{obj1} is disconnected from other objects of the same network"
+                },
+                "globalIndex": "err635",
+                "isFree": false,
+                "net": "/B08_S09_FC1/FC_A_LAT3",
+                "obj1": {
+                  "suffix": "(/B08_S09_FC1/FC_A_LAT3): J1_31",
+                  "typeName": "SMD Pad"
+                },
+                "objs": [
+                  "e18a18b19caf0113e61"
+                ],
+                "parentId": "DRCTab|_|Errors|_|Connection Error|_|/B08_S09_FC1/FC_A_LAT3",
+                "pos": {
+                  "x": 201.8,
+                  "y": 291.2646
+                },
+                "ruleName": "Common",
+                "visible": true
+              }
+            ],
+            "name": "/B08_S09_FC1/FC_A_LAT3",
+            "title": "/B08_S09_FC1/FC_A_LAT3 (2)",
+            "visible": true
+          },
+          {
+            "count": 2,
+            "doNotTranslate": true,
+            "list": [
+              {
+                "errorObjType": "TH Pad",
+                "errorType": "Connection Error",
+                "explanation": {
+                  "errData": {
+                    "errorType": "No Connection",
+                    "globalIndex": "err636",
+                    "isFree": false,
+                    "layerIds": [
+                      12
+                    ],
+                    "name": "Common",
+                    "net": "/B08_S09_FC1/FC_P1_5",
+                    "obj1": "8874520e46180ef0e55",
+                    "obj1Suffix": "(/B08_S09_FC1/FC_P1_5): U9072_3",
+                    "obj1Type": "TH Pad",
+                    "position": {
+                      "x": 94.18260000000001,
+                      "y": 217.80034999999998
+                    }
+                  },
+                  "param": {
+                    "obj1": "Object 1",
+                    "type": "ConnectError"
+                  },
+                  "str": "{obj1} is disconnected from other objects of the same network"
+                },
+                "globalIndex": "err636",
+                "isFree": false,
+                "net": "/B08_S09_FC1/FC_P1_5",
+                "obj1": {
+                  "suffix": "(/B08_S09_FC1/FC_P1_5): U9072_3",
+                  "typeName": "TH Pad"
+                },
+                "objs": [
+                  "8874520e46180ef0e55"
+                ],
+                "parentId": "DRCTab|_|Errors|_|Connection Error|_|/B08_S09_FC1/FC_P1_5",
+                "pos": {
+                  "x": 94.18260000000001,
+                  "y": 217.80034999999998
+                },
+                "ruleName": "Common",
+                "visible": true
+              },
+              {
+                "errorObjType": "SMD Pad",
+                "errorType": "Connection Error",
+                "explanation": {
+                  "errData": {
+                    "errorType": "No Connection",
+                    "globalIndex": "err637",
+                    "isFree": false,
+                    "layerIds": [
+                      2
+                    ],
+                    "name": "Common",
+                    "net": "/B08_S09_FC1/FC_P1_5",
+                    "obj1": "9310053bd6cc93ede3",
+                    "obj1Suffix": "(/B08_S09_FC1/FC_P1_5): J2_30",
+                    "obj1Type": "SMD Pad",
+                    "position": {
+                      "x": 191.8,
+                      "y": 291.2646
+                    }
+                  },
+                  "param": {
+                    "obj1": "Object 1",
+                    "type": "ConnectError"
+                  },
+                  "str": "{obj1} is disconnected from other objects of the same network"
+                },
+                "globalIndex": "err637",
+                "isFree": false,
+                "net": "/B08_S09_FC1/FC_P1_5",
+                "obj1": {
+                  "suffix": "(/B08_S09_FC1/FC_P1_5): J2_30",
+                  "typeName": "SMD Pad"
+                },
+                "objs": [
+                  "9310053bd6cc93ede3"
+                ],
+                "parentId": "DRCTab|_|Errors|_|Connection Error|_|/B08_S09_FC1/FC_P1_5",
+                "pos": {
+                  "x": 191.8,
+                  "y": 291.2646
+                },
+                "ruleName": "Common",
+                "visible": true
+              }
+            ],
+            "name": "/B08_S09_FC1/FC_P1_5",
+            "title": "/B08_S09_FC1/FC_P1_5 (2)",
+            "visible": true
+          },
+          {
+            "count": 2,
+            "doNotTranslate": true,
+            "list": [
+              {
+                "errorObjType": "SMD Pad",
+                "errorType": "Connection Error",
+                "explanation": {
+                  "errData": {
+                    "errorType": "No Connection",
+                    "globalIndex": "err638",
+                    "isFree": false,
+                    "layerIds": [
+                      2
+                    ],
+                    "name": "Common",
+                    "net": "/B08_S09_FC1/FC_P1_13",
+                    "obj1": "9310053bd6cc93ede20",
+                    "obj1Suffix": "(/B08_S09_FC1/FC_P1_13): J2_24",
+                    "obj1Type": "SMD Pad",
+                    "position": {
+                      "x": 161.8,
+                      "y": 291.2646
+                    }
+                  },
+                  "param": {
+                    "obj1": "Object 1",
+                    "type": "ConnectError"
+                  },
+                  "str": "{obj1} is disconnected from other objects of the same network"
+                },
+                "globalIndex": "err638",
+                "isFree": false,
+                "net": "/B08_S09_FC1/FC_P1_13",
+                "obj1": {
+                  "suffix": "(/B08_S09_FC1/FC_P1_13): J2_24",
+                  "typeName": "SMD Pad"
+                },
+                "objs": [
+                  "9310053bd6cc93ede20"
+                ],
+                "parentId": "DRCTab|_|Errors|_|Connection Error|_|/B08_S09_FC1/FC_P1_13",
+                "pos": {
+                  "x": 161.8,
+                  "y": 291.2646
+                },
+                "ruleName": "Common",
+                "visible": true
+              },
+              {
+                "errorObjType": "TH Pad",
+                "errorType": "Connection Error",
+                "explanation": {
+                  "errData": {
+                    "errorType": "No Connection",
+                    "globalIndex": "err639",
+                    "isFree": false,
+                    "layerIds": [
+                      12
+                    ],
+                    "name": "Common",
+                    "net": "/B08_S09_FC1/FC_P1_13",
+                    "obj1": "2ec998f263faf4e7e55",
+                    "obj1Suffix": "(/B08_S09_FC1/FC_P1_13): U9074_3",
+                    "obj1Type": "TH Pad",
+                    "position": {
+                      "x": 215.0826,
+                      "y": 217.80034999999998
+                    }
+                  },
+                  "param": {
+                    "obj1": "Object 1",
+                    "type": "ConnectError"
+                  },
+                  "str": "{obj1} is disconnected from other objects of the same network"
+                },
+                "globalIndex": "err639",
+                "isFree": false,
+                "net": "/B08_S09_FC1/FC_P1_13",
+                "obj1": {
+                  "suffix": "(/B08_S09_FC1/FC_P1_13): U9074_3",
+                  "typeName": "TH Pad"
+                },
+                "objs": [
+                  "2ec998f263faf4e7e55"
+                ],
+                "parentId": "DRCTab|_|Errors|_|Connection Error|_|/B08_S09_FC1/FC_P1_13",
+                "pos": {
+                  "x": 215.0826,
+                  "y": 217.80034999999998
+                },
+                "ruleName": "Common",
+                "visible": true
+              }
+            ],
+            "name": "/B08_S09_FC1/FC_P1_13",
+            "title": "/B08_S09_FC1/FC_P1_13 (2)",
+            "visible": true
+          },
+          {
+            "count": 2,
+            "doNotTranslate": true,
+            "list": [
+              {
+                "errorObjType": "TH Pad",
+                "errorType": "Connection Error",
+                "explanation": {
+                  "errData": {
+                    "errorType": "No Connection",
+                    "globalIndex": "err640",
+                    "isFree": false,
+                    "layerIds": [
+                      12
+                    ],
+                    "name": "Common",
+                    "net": "/B08_S09_FC1/FC_P1_11",
+                    "obj1": "f03d6eaa160b2c9de46",
+                    "obj1Suffix": "(/B08_S09_FC1/FC_P1_11): U9073_12",
+                    "obj1Type": "TH Pad",
+                    "position": {
+                      "x": 145.40035,
+                      "y": 227.6174
+                    }
+                  },
+                  "param": {
+                    "obj1": "Object 1",
+                    "type": "ConnectError"
+                  },
+                  "str": "{obj1} is disconnected from other objects of the same network"
+                },
+                "globalIndex": "err640",
+                "isFree": false,
+                "net": "/B08_S09_FC1/FC_P1_11",
+                "obj1": {
+                  "suffix": "(/B08_S09_FC1/FC_P1_11): U9073_12",
+                  "typeName": "TH Pad"
+                },
+                "objs": [
+                  "f03d6eaa160b2c9de46"
+                ],
+                "parentId": "DRCTab|_|Errors|_|Connection Error|_|/B08_S09_FC1/FC_P1_11",
+                "pos": {
+                  "x": 145.40035,
+                  "y": 227.6174
+                },
+                "ruleName": "Common",
+                "visible": true
+              },
+              {
+                "errorObjType": "SMD Pad",
+                "errorType": "Connection Error",
+                "explanation": {
+                  "errData": {
+                    "errorType": "No Connection",
+                    "globalIndex": "err641",
+                    "isFree": false,
+                    "layerIds": [
+                      2
+                    ],
+                    "name": "Common",
+                    "net": "/B08_S09_FC1/FC_P1_11",
+                    "obj1": "9310053bd6cc93ede21",
+                    "obj1Suffix": "(/B08_S09_FC1/FC_P1_11): J2_22",
+                    "obj1Type": "SMD Pad",
+                    "position": {
+                      "x": 151.8,
+                      "y": 291.2646
+                    }
+                  },
+                  "param": {
+                    "obj1": "Object 1",
+                    "type": "ConnectError"
+                  },
+                  "str": "{obj1} is disconnected from other objects of the same network"
+                },
+                "globalIndex": "err641",
+                "isFree": false,
+                "net": "/B08_S09_FC1/FC_P1_11",
+                "obj1": {
+                  "suffix": "(/B08_S09_FC1/FC_P1_11): J2_22",
+                  "typeName": "SMD Pad"
+                },
+                "objs": [
+                  "9310053bd6cc93ede21"
+                ],
+                "parentId": "DRCTab|_|Errors|_|Connection Error|_|/B08_S09_FC1/FC_P1_11",
+                "pos": {
+                  "x": 151.8,
+                  "y": 291.2646
+                },
+                "ruleName": "Common",
+                "visible": true
+              }
+            ],
+            "name": "/B08_S09_FC1/FC_P1_11",
+            "title": "/B08_S09_FC1/FC_P1_11 (2)",
+            "visible": true
+          },
+          {
+            "count": 2,
+            "doNotTranslate": true,
+            "list": [
+              {
+                "errorObjType": "SMD Pad",
+                "errorType": "Connection Error",
+                "explanation": {
+                  "errData": {
+                    "errorType": "No Connection",
+                    "globalIndex": "err642",
+                    "isFree": false,
+                    "layerIds": [
+                      2
+                    ],
+                    "name": "Common",
+                    "net": "/B08_S09_FC1/FC_MEM_STAT_BUSY",
+                    "obj1": "9310053bd6cc93ede27",
+                    "obj1Suffix": "(/B08_S09_FC1/FC_MEM_STAT_BUSY): J2_18",
+                    "obj1Type": "SMD Pad",
+                    "position": {
+                      "x": 131.8,
+                      "y": 291.2646
+                    }
+                  },
+                  "param": {
+                    "obj1": "Object 1",
+                    "type": "ConnectError"
+                  },
+                  "str": "{obj1} is disconnected from other objects of the same network"
+                },
+                "globalIndex": "err642",
+                "isFree": false,
+                "net": "/B08_S09_FC1/FC_MEM_STAT_BUSY",
+                "obj1": {
+                  "suffix": "(/B08_S09_FC1/FC_MEM_STAT_BUSY): J2_18",
+                  "typeName": "SMD Pad"
+                },
+                "objs": [
+                  "9310053bd6cc93ede27"
+                ],
+                "parentId": "DRCTab|_|Errors|_|Connection Error|_|/B08_S09_FC1/FC_MEM_STAT_BUSY",
+                "pos": {
+                  "x": 131.8,
+                  "y": 291.2646
+                },
+                "ruleName": "Common",
+                "visible": true
+              },
+              {
+                "errorObjType": "SMD Pad",
+                "errorType": "Connection Error",
+                "explanation": {
+                  "errData": {
+                    "errorType": "No Connection",
+                    "globalIndex": "err643",
+                    "isFree": false,
+                    "layerIds": [
+                      1
+                    ],
+                    "name": "Common",
+                    "net": "/B08_S09_FC1/FC_MEM_STAT_BUSY",
+                    "obj1": "fb1f3229c3bb982fe21",
+                    "obj1Suffix": "(/B08_S09_FC1/FC_MEM_STAT_BUSY): J3_22",
+                    "obj1Type": "SMD Pad",
+                    "position": {
+                      "x": 151.8,
+                      "y": 31.57
+                    }
+                  },
+                  "param": {
+                    "obj1": "Object 1",
+                    "type": "ConnectError"
+                  },
+                  "str": "{obj1} is disconnected from other objects of the same network"
+                },
+                "globalIndex": "err643",
+                "isFree": false,
+                "net": "/B08_S09_FC1/FC_MEM_STAT_BUSY",
+                "obj1": {
+                  "suffix": "(/B08_S09_FC1/FC_MEM_STAT_BUSY): J3_22",
+                  "typeName": "SMD Pad"
+                },
+                "objs": [
+                  "fb1f3229c3bb982fe21"
+                ],
+                "parentId": "DRCTab|_|Errors|_|Connection Error|_|/B08_S09_FC1/FC_MEM_STAT_BUSY",
+                "pos": {
+                  "x": 151.8,
+                  "y": 31.57
+                },
+                "ruleName": "Common",
+                "visible": true
+              }
+            ],
+            "name": "/B08_S09_FC1/FC_MEM_STAT_BUSY",
+            "title": "/B08_S09_FC1/FC_MEM_STAT_BUSY (2)",
+            "visible": true
+          },
+          {
+            "count": 2,
+            "doNotTranslate": true,
+            "list": [
+              {
+                "errorObjType": "SMD Pad",
+                "errorType": "Connection Error",
+                "explanation": {
+                  "errData": {
+                    "errorType": "No Connection",
+                    "globalIndex": "err644",
+                    "isFree": false,
+                    "layerIds": [
+                      2
+                    ],
+                    "name": "Common",
+                    "net": "/B08_S09_FC1/FC_P1_14",
+                    "obj1": "9310053bd6cc93ede42",
+                    "obj1Suffix": "(/B08_S09_FC1/FC_P1_14): J2_25",
+                    "obj1Type": "SMD Pad",
+                    "position": {
+                      "x": 171.8,
+                      "y": 313.3116
+                    }
+                  },
+                  "param": {
+                    "obj1": "Object 1",
+                    "type": "ConnectError"
+                  },
+                  "str": "{obj1} is disconnected from other objects of the same network"
+                },
+                "globalIndex": "err644",
+                "isFree": false,
+                "net": "/B08_S09_FC1/FC_P1_14",
+                "obj1": {
+                  "suffix": "(/B08_S09_FC1/FC_P1_14): J2_25",
+                  "typeName": "SMD Pad"
+                },
+                "objs": [
+                  "9310053bd6cc93ede42"
+                ],
+                "parentId": "DRCTab|_|Errors|_|Connection Error|_|/B08_S09_FC1/FC_P1_14",
+                "pos": {
+                  "x": 171.8,
+                  "y": 313.3116
+                },
+                "ruleName": "Common",
+                "visible": true
+              },
+              {
+                "errorObjType": "TH Pad",
+                "errorType": "Connection Error",
+                "explanation": {
+                  "errData": {
+                    "errorType": "No Connection",
+                    "globalIndex": "err645",
+                    "isFree": false,
+                    "layerIds": [
+                      12
+                    ],
+                    "name": "Common",
+                    "net": "/B08_S09_FC1/FC_P1_14",
+                    "obj1": "2ec998f263faf4e7e44",
+                    "obj1Suffix": "(/B08_S09_FC1/FC_P1_14): U9074_14",
+                    "obj1Type": "TH Pad",
+                    "position": {
+                      "x": 185.0826,
+                      "y": 217.80034999999998
+                    }
+                  },
+                  "param": {
+                    "obj1": "Object 1",
+                    "type": "ConnectError"
+                  },
+                  "str": "{obj1} is disconnected from other objects of the same network"
+                },
+                "globalIndex": "err645",
+                "isFree": false,
+                "net": "/B08_S09_FC1/FC_P1_14",
+                "obj1": {
+                  "suffix": "(/B08_S09_FC1/FC_P1_14): U9074_14",
+                  "typeName": "TH Pad"
+                },
+                "objs": [
+                  "2ec998f263faf4e7e44"
+                ],
+                "parentId": "DRCTab|_|Errors|_|Connection Error|_|/B08_S09_FC1/FC_P1_14",
+                "pos": {
+                  "x": 185.0826,
+                  "y": 217.80034999999998
+                },
+                "ruleName": "Common",
+                "visible": true
+              }
+            ],
+            "name": "/B08_S09_FC1/FC_P1_14",
+            "title": "/B08_S09_FC1/FC_P1_14 (2)",
+            "visible": true
+          },
+          {
+            "count": 2,
+            "doNotTranslate": true,
+            "list": [
+              {
+                "errorObjType": "SMD Pad",
+                "errorType": "Connection Error",
+                "explanation": {
+                  "errData": {
+                    "errorType": "No Connection",
+                    "globalIndex": "err646",
+                    "isFree": false,
+                    "layerIds": [
+                      2
+                    ],
+                    "name": "Common",
+                    "net": "/B08_S09_FC1/FC_P1_12",
+                    "obj1": "9310053bd6cc93ede45",
+                    "obj1Suffix": "(/B08_S09_FC1/FC_P1_12): J2_23",
+                    "obj1Type": "SMD Pad",
+                    "position": {
+                      "x": 161.8,
+                      "y": 313.3116
+                    }
+                  },
+                  "param": {
+                    "obj1": "Object 1",
+                    "type": "ConnectError"
+                  },
+                  "str": "{obj1} is disconnected from other objects of the same network"
+                },
+                "globalIndex": "err646",
+                "isFree": false,
+                "net": "/B08_S09_FC1/FC_P1_12",
+                "obj1": {
+                  "suffix": "(/B08_S09_FC1/FC_P1_12): J2_23",
+                  "typeName": "SMD Pad"
+                },
+                "objs": [
+                  "9310053bd6cc93ede45"
+                ],
+                "parentId": "DRCTab|_|Errors|_|Connection Error|_|/B08_S09_FC1/FC_P1_12",
+                "pos": {
+                  "x": 161.8,
+                  "y": 313.3116
+                },
+                "ruleName": "Common",
+                "visible": true
+              },
+              {
+                "errorObjType": "TH Pad",
+                "errorType": "Connection Error",
+                "explanation": {
+                  "errData": {
+                    "errorType": "No Connection",
+                    "globalIndex": "err647",
+                    "isFree": false,
+                    "layerIds": [
+                      12
+                    ],
+                    "name": "Common",
+                    "net": "/B08_S09_FC1/FC_P1_12",
+                    "obj1": "2ec998f263faf4e7e53",
+                    "obj1Suffix": "(/B08_S09_FC1/FC_P1_12): U9074_5",
+                    "obj1Type": "TH Pad",
+                    "position": {
+                      "x": 215.0826,
+                      "y": 237.80034999999998
+                    }
+                  },
+                  "param": {
+                    "obj1": "Object 1",
+                    "type": "ConnectError"
+                  },
+                  "str": "{obj1} is disconnected from other objects of the same network"
+                },
+                "globalIndex": "err647",
+                "isFree": false,
+                "net": "/B08_S09_FC1/FC_P1_12",
+                "obj1": {
+                  "suffix": "(/B08_S09_FC1/FC_P1_12): U9074_5",
+                  "typeName": "TH Pad"
+                },
+                "objs": [
+                  "2ec998f263faf4e7e53"
+                ],
+                "parentId": "DRCTab|_|Errors|_|Connection Error|_|/B08_S09_FC1/FC_P1_12",
+                "pos": {
+                  "x": 215.0826,
+                  "y": 237.80034999999998
+                },
+                "ruleName": "Common",
+                "visible": true
+              }
+            ],
+            "name": "/B08_S09_FC1/FC_P1_12",
+            "title": "/B08_S09_FC1/FC_P1_12 (2)",
+            "visible": true
+          },
+          {
+            "count": 2,
+            "doNotTranslate": true,
+            "list": [
+              {
+                "errorObjType": "TH Pad",
+                "errorType": "Connection Error",
+                "explanation": {
+                  "errData": {
+                    "errorType": "No Connection",
+                    "globalIndex": "err648",
+                    "isFree": false,
+                    "layerIds": [
+                      12
+                    ],
+                    "name": "Common",
+                    "net": "/B08_S09_FC1/FC_P1_4",
+                    "obj1": "8874520e46180ef0e53",
+                    "obj1Suffix": "(/B08_S09_FC1/FC_P1_4): U9072_5",
+                    "obj1Type": "TH Pad",
+                    "position": {
+                      "x": 94.18260000000001,
+                      "y": 237.80034999999998
+                    }
+                  },
+                  "param": {
+                    "obj1": "Object 1",
+                    "type": "ConnectError"
+                  },
+                  "str": "{obj1} is disconnected from other objects of the same network"
+                },
+                "globalIndex": "err648",
+                "isFree": false,
+                "net": "/B08_S09_FC1/FC_P1_4",
+                "obj1": {
+                  "suffix": "(/B08_S09_FC1/FC_P1_4): U9072_5",
+                  "typeName": "TH Pad"
+                },
+                "objs": [
+                  "8874520e46180ef0e53"
+                ],
+                "parentId": "DRCTab|_|Errors|_|Connection Error|_|/B08_S09_FC1/FC_P1_4",
+                "pos": {
+                  "x": 94.18260000000001,
+                  "y": 237.80034999999998
+                },
+                "ruleName": "Common",
+                "visible": true
+              },
+              {
+                "errorObjType": "SMD Pad",
+                "errorType": "Connection Error",
+                "explanation": {
+                  "errData": {
+                    "errorType": "No Connection",
+                    "globalIndex": "err649",
+                    "isFree": false,
+                    "layerIds": [
+                      2
+                    ],
+                    "name": "Common",
+                    "net": "/B08_S09_FC1/FC_P1_4",
+                    "obj1": "9310053bd6cc93ede62",
+                    "obj1Suffix": "(/B08_S09_FC1/FC_P1_4): J2_29",
+                    "obj1Type": "SMD Pad",
+                    "position": {
+                      "x": 191.8,
+                      "y": 313.3116
+                    }
+                  },
+                  "param": {
+                    "obj1": "Object 1",
+                    "type": "ConnectError"
+                  },
+                  "str": "{obj1} is disconnected from other objects of the same network"
+                },
+                "globalIndex": "err649",
+                "isFree": false,
+                "net": "/B08_S09_FC1/FC_P1_4",
+                "obj1": {
+                  "suffix": "(/B08_S09_FC1/FC_P1_4): J2_29",
+                  "typeName": "SMD Pad"
+                },
+                "objs": [
+                  "9310053bd6cc93ede62"
+                ],
+                "parentId": "DRCTab|_|Errors|_|Connection Error|_|/B08_S09_FC1/FC_P1_4",
+                "pos": {
+                  "x": 191.8,
+                  "y": 313.3116
+                },
+                "ruleName": "Common",
+                "visible": true
+              }
+            ],
+            "name": "/B08_S09_FC1/FC_P1_4",
+            "title": "/B08_S09_FC1/FC_P1_4 (2)",
+            "visible": true
+          },
+          {
+            "count": 4,
+            "doNotTranslate": true,
+            "list": [
+              {
+                "errorObjType": "TH Pad",
+                "errorType": "Connection Error",
+                "explanation": {
+                  "errData": {
+                    "errorType": "No Connection",
+                    "globalIndex": "err650",
+                    "isFree": false,
+                    "layerIds": [
+                      12
+                    ],
+                    "name": "Common",
+                    "net": "DATA1",
+                    "obj1": "347bcf0e1be623c9e55",
+                    "obj1Suffix": "(DATA1): U9038_3",
+                    "obj1Type": "TH Pad",
+                    "position": {
+                      "x": 228.59998000000002,
+                      "y": 48.019999999999996
+                    }
+                  },
+                  "param": {
+                    "obj1": "Object 1",
+                    "type": "ConnectError"
+                  },
+                  "str": "{obj1} is disconnected from other objects of the same network"
+                },
+                "globalIndex": "err650",
+                "isFree": false,
+                "net": "DATA1",
+                "obj1": {
+                  "suffix": "(DATA1): U9038_3",
+                  "typeName": "TH Pad"
+                },
+                "objs": [
+                  "347bcf0e1be623c9e55"
+                ],
+                "parentId": "DRCTab|_|Errors|_|Connection Error|_|DATA1",
+                "pos": {
+                  "x": 228.59998000000002,
+                  "y": 48.019999999999996
+                },
+                "ruleName": "Common",
+                "visible": true
+              },
+              {
+                "errorObjType": "SMD Pad",
+                "errorType": "Connection Error",
+                "explanation": {
+                  "errData": {
+                    "errorType": "No Connection",
+                    "globalIndex": "err651",
+                    "isFree": false,
+                    "layerIds": [
+                      1
+                    ],
+                    "name": "Common",
+                    "net": "DATA1",
+                    "obj1": "fb1f3229c3bb982fe8",
+                    "obj1Suffix": "(DATA1): J3_38",
+                    "obj1Type": "SMD Pad",
+                    "position": {
+                      "x": 231.8,
+                      "y": 31.57
+                    }
+                  },
+                  "param": {
+                    "obj1": "Object 1",
+                    "type": "ConnectError"
+                  },
+                  "str": "{obj1} is disconnected from other objects of the same network"
+                },
+                "globalIndex": "err651",
+                "isFree": false,
+                "net": "DATA1",
+                "obj1": {
+                  "suffix": "(DATA1): J3_38",
+                  "typeName": "SMD Pad"
+                },
+                "objs": [
+                  "fb1f3229c3bb982fe8"
+                ],
+                "parentId": "DRCTab|_|Errors|_|Connection Error|_|DATA1",
+                "pos": {
+                  "x": 231.8,
+                  "y": 31.57
+                },
+                "ruleName": "Common",
+                "visible": true
+              },
+              {
+                "errorObjType": "TH Pad",
+                "errorType": "Connection Error",
+                "explanation": {
+                  "errData": {
+                    "errorType": "No Connection",
+                    "globalIndex": "err652",
+                    "isFree": false,
+                    "layerIds": [
+                      12
+                    ],
+                    "name": "Common",
+                    "net": "DATA1",
+                    "obj1": "eeda9f40bd6fe31ee55",
+                    "obj1Suffix": "(DATA1): U9037_3",
+                    "obj1Type": "TH Pad",
+                    "position": {
+                      "x": 196.78000000000003,
+                      "y": 70.99998000000001
+                    }
+                  },
+                  "param": {
+                    "obj1": "Object 1",
+                    "type": "ConnectError"
+                  },
+                  "str": "{obj1} is disconnected from other objects of the same network"
+                },
+                "globalIndex": "err652",
+                "isFree": false,
+                "net": "DATA1",
+                "obj1": {
+                  "suffix": "(DATA1): U9037_3",
+                  "typeName": "TH Pad"
+                },
+                "objs": [
+                  "eeda9f40bd6fe31ee55"
+                ],
+                "parentId": "DRCTab|_|Errors|_|Connection Error|_|DATA1",
+                "pos": {
+                  "x": 196.78000000000003,
+                  "y": 70.99998000000001
+                },
+                "ruleName": "Common",
+                "visible": true
+              },
+              {
+                "errorObjType": "SMD Pad",
+                "errorType": "Connection Error",
+                "explanation": {
+                  "errData": {
+                    "errorType": "No Connection",
+                    "globalIndex": "err653",
+                    "isFree": false,
+                    "layerIds": [
+                      2
+                    ],
+                    "name": "Common",
+                    "net": "DATA1",
+                    "obj1": "4c882241a6838690e12",
+                    "obj1Suffix": "(DATA1): R436_2",
+                    "obj1Type": "SMD Pad",
+                    "position": {
+                      "x": 357.9,
+                      "y": 100.50400000000002
+                    }
+                  },
+                  "param": {
+                    "obj1": "Object 1",
+                    "type": "ConnectError"
+                  },
+                  "str": "{obj1} is disconnected from other objects of the same network"
+                },
+                "globalIndex": "err653",
+                "isFree": false,
+                "net": "DATA1",
+                "obj1": {
+                  "suffix": "(DATA1): R436_2",
+                  "typeName": "SMD Pad"
+                },
+                "objs": [
+                  "4c882241a6838690e12"
+                ],
+                "parentId": "DRCTab|_|Errors|_|Connection Error|_|DATA1",
+                "pos": {
+                  "x": 357.9,
+                  "y": 100.50400000000002
+                },
+                "ruleName": "Common",
+                "visible": true
+              }
+            ],
+            "name": "DATA1",
+            "title": "DATA1 (4)",
+            "visible": true
+          },
+          {
+            "count": 2,
+            "doNotTranslate": true,
+            "list": [
+              {
+                "errorObjType": "SMD Pad",
+                "errorType": "Connection Error",
+                "explanation": {
+                  "errData": {
+                    "errorType": "No Connection",
+                    "globalIndex": "err654",
+                    "isFree": false,
+                    "layerIds": [
+                      2
+                    ],
+                    "name": "Common",
+                    "net": "SPARE_48",
+                    "obj1": "5b4f9f5864b67284e9",
+                    "obj1Suffix": "(SPARE_48): J4_48",
+                    "obj1Type": "SMD Pad",
+                    "position": {
+                      "x": 281.8,
+                      "y": 9.523000000000012
+                    }
+                  },
+                  "param": {
+                    "obj1": "Object 1",
+                    "type": "ConnectError"
+                  },
+                  "str": "{obj1} is disconnected from other objects of the same network"
+                },
+                "globalIndex": "err654",
+                "isFree": false,
+                "net": "SPARE_48",
+                "obj1": {
+                  "suffix": "(SPARE_48): J4_48",
+                  "typeName": "SMD Pad"
+                },
+                "objs": [
+                  "5b4f9f5864b67284e9"
+                ],
+                "parentId": "DRCTab|_|Errors|_|Connection Error|_|SPARE_48",
+                "pos": {
+                  "x": 281.8,
+                  "y": 9.523000000000012
+                },
+                "ruleName": "Common",
+                "visible": true
+              },
+              {
+                "errorObjType": "SMD Pad",
+                "errorType": "Connection Error",
+                "explanation": {
+                  "errData": {
+                    "errorType": "No Connection",
+                    "globalIndex": "err655",
+                    "isFree": false,
+                    "layerIds": [
+                      1
+                    ],
+                    "name": "Common",
+                    "net": "SPARE_48",
+                    "obj1": "fb1f3229c3bb982fe9",
+                    "obj1Suffix": "(SPARE_48): J3_48",
+                    "obj1Type": "SMD Pad",
+                    "position": {
+                      "x": 281.8,
+                      "y": 31.57
+                    }
+                  },
+                  "param": {
+                    "obj1": "Object 1",
+                    "type": "ConnectError"
+                  },
+                  "str": "{obj1} is disconnected from other objects of the same network"
+                },
+                "globalIndex": "err655",
+                "isFree": false,
+                "net": "SPARE_48",
+                "obj1": {
+                  "suffix": "(SPARE_48): J3_48",
+                  "typeName": "SMD Pad"
+                },
+                "objs": [
+                  "fb1f3229c3bb982fe9"
+                ],
+                "parentId": "DRCTab|_|Errors|_|Connection Error|_|SPARE_48",
+                "pos": {
+                  "x": 281.8,
+                  "y": 31.57
+                },
+                "ruleName": "Common",
+                "visible": true
+              }
+            ],
+            "name": "SPARE_48",
+            "title": "SPARE_48 (2)",
+            "visible": true
+          },
+          {
+            "count": 2,
+            "doNotTranslate": true,
+            "list": [
+              {
+                "errorObjType": "SMD Pad",
+                "errorType": "Connection Error",
+                "explanation": {
+                  "errData": {
+                    "errorType": "No Connection",
+                    "globalIndex": "err656",
+                    "isFree": false,
+                    "layerIds": [
+                      2
+                    ],
+                    "name": "Common",
+                    "net": "SPARE_50",
+                    "obj1": "5b4f9f5864b67284e10",
+                    "obj1Suffix": "(SPARE_50): J4_50",
+                    "obj1Type": "SMD Pad",
+                    "position": {
+                      "x": 291.8,
+                      "y": 9.523000000000014
+                    }
+                  },
+                  "param": {
+                    "obj1": "Object 1",
+                    "type": "ConnectError"
+                  },
+                  "str": "{obj1} is disconnected from other objects of the same network"
+                },
+                "globalIndex": "err656",
+                "isFree": false,
+                "net": "SPARE_50",
+                "obj1": {
+                  "suffix": "(SPARE_50): J4_50",
+                  "typeName": "SMD Pad"
+                },
+                "objs": [
+                  "5b4f9f5864b67284e10"
+                ],
+                "parentId": "DRCTab|_|Errors|_|Connection Error|_|SPARE_50",
+                "pos": {
+                  "x": 291.8,
+                  "y": 9.523000000000014
+                },
+                "ruleName": "Common",
+                "visible": true
+              },
+              {
+                "errorObjType": "SMD Pad",
+                "errorType": "Connection Error",
+                "explanation": {
+                  "errData": {
+                    "errorType": "No Connection",
+                    "globalIndex": "err657",
+                    "isFree": false,
+                    "layerIds": [
+                      1
+                    ],
+                    "name": "Common",
+                    "net": "SPARE_50",
+                    "obj1": "fb1f3229c3bb982fe10",
+                    "obj1Suffix": "(SPARE_50): J3_50",
+                    "obj1Type": "SMD Pad",
+                    "position": {
+                      "x": 291.8,
+                      "y": 31.57
+                    }
+                  },
+                  "param": {
+                    "obj1": "Object 1",
+                    "type": "ConnectError"
+                  },
+                  "str": "{obj1} is disconnected from other objects of the same network"
+                },
+                "globalIndex": "err657",
+                "isFree": false,
+                "net": "SPARE_50",
+                "obj1": {
+                  "suffix": "(SPARE_50): J3_50",
+                  "typeName": "SMD Pad"
+                },
+                "objs": [
+                  "fb1f3229c3bb982fe10"
+                ],
+                "parentId": "DRCTab|_|Errors|_|Connection Error|_|SPARE_50",
+                "pos": {
+                  "x": 291.8,
+                  "y": 31.57
+                },
+                "ruleName": "Common",
+                "visible": true
+              }
+            ],
+            "name": "SPARE_50",
+            "title": "SPARE_50 (2)",
+            "visible": true
+          },
+          {
+            "count": 2,
+            "doNotTranslate": true,
+            "list": [
+              {
+                "errorObjType": "SMD Pad",
+                "errorType": "Connection Error",
+                "explanation": {
+                  "errData": {
+                    "errorType": "No Connection",
+                    "globalIndex": "err658",
+                    "isFree": false,
+                    "layerIds": [
+                      2
+                    ],
+                    "name": "Common",
+                    "net": "SPARE_56",
+                    "obj1": "5b4f9f5864b67284e17",
+                    "obj1Suffix": "(SPARE_56): J4_56",
+                    "obj1Type": "SMD Pad",
+                    "position": {
+                      "x": 321.8,
+                      "y": 9.523000000000017
+                    }
+                  },
+                  "param": {
+                    "obj1": "Object 1",
+                    "type": "ConnectError"
+                  },
+                  "str": "{obj1} is disconnected from other objects of the same network"
+                },
+                "globalIndex": "err658",
+                "isFree": false,
+                "net": "SPARE_56",
+                "obj1": {
+                  "suffix": "(SPARE_56): J4_56",
+                  "typeName": "SMD Pad"
+                },
+                "objs": [
+                  "5b4f9f5864b67284e17"
+                ],
+                "parentId": "DRCTab|_|Errors|_|Connection Error|_|SPARE_56",
+                "pos": {
+                  "x": 321.8,
+                  "y": 9.523000000000017
+                },
+                "ruleName": "Common",
+                "visible": true
+              },
+              {
+                "errorObjType": "SMD Pad",
+                "errorType": "Connection Error",
+                "explanation": {
+                  "errData": {
+                    "errorType": "No Connection",
+                    "globalIndex": "err659",
+                    "isFree": false,
+                    "layerIds": [
+                      1
+                    ],
+                    "name": "Common",
+                    "net": "SPARE_56",
+                    "obj1": "fb1f3229c3bb982fe17",
+                    "obj1Suffix": "(SPARE_56): J3_56",
+                    "obj1Type": "SMD Pad",
+                    "position": {
+                      "x": 321.8,
+                      "y": 31.57
+                    }
+                  },
+                  "param": {
+                    "obj1": "Object 1",
+                    "type": "ConnectError"
+                  },
+                  "str": "{obj1} is disconnected from other objects of the same network"
+                },
+                "globalIndex": "err659",
+                "isFree": false,
+                "net": "SPARE_56",
+                "obj1": {
+                  "suffix": "(SPARE_56): J3_56",
+                  "typeName": "SMD Pad"
+                },
+                "objs": [
+                  "fb1f3229c3bb982fe17"
+                ],
+                "parentId": "DRCTab|_|Errors|_|Connection Error|_|SPARE_56",
+                "pos": {
+                  "x": 321.8,
+                  "y": 31.57
+                },
+                "ruleName": "Common",
+                "visible": true
+              }
+            ],
+            "name": "SPARE_56",
+            "title": "SPARE_56 (2)",
+            "visible": true
+          },
+          {
+            "count": 3,
+            "doNotTranslate": true,
+            "list": [
+              {
+                "errorObjType": "TH Pad",
+                "errorType": "Connection Error",
+                "explanation": {
+                  "errData": {
+                    "errorType": "No Connection",
+                    "globalIndex": "err660",
+                    "isFree": false,
+                    "layerIds": [
+                      12
+                    ],
+                    "name": "Common",
+                    "net": "/B08_S09_FC1/FC_PSUM0",
+                    "obj1": "d6aac4301f7ce6f3e54",
+                    "obj1Suffix": "(/B08_S09_FC1/FC_PSUM0): U9079_4",
+                    "obj1Type": "TH Pad",
+                    "position": {
+                      "x": 135.40035,
+                      "y": 237.1174
+                    }
+                  },
+                  "param": {
+                    "obj1": "Object 1",
+                    "type": "ConnectError"
+                  },
+                  "str": "{obj1} is disconnected from other objects of the same network"
+                },
+                "globalIndex": "err660",
+                "isFree": false,
+                "net": "/B08_S09_FC1/FC_PSUM0",
+                "obj1": {
+                  "suffix": "(/B08_S09_FC1/FC_PSUM0): U9079_4",
+                  "typeName": "TH Pad"
+                },
+                "objs": [
+                  "d6aac4301f7ce6f3e54"
+                ],
+                "parentId": "DRCTab|_|Errors|_|Connection Error|_|/B08_S09_FC1/FC_PSUM0",
+                "pos": {
+                  "x": 135.40035,
+                  "y": 237.1174
+                },
+                "ruleName": "Common",
+                "visible": true
+              },
+              {
+                "errorObjType": "SMD Pad",
+                "errorType": "Connection Error",
+                "explanation": {
+                  "errData": {
+                    "errorType": "No Connection",
+                    "globalIndex": "err661",
+                    "isFree": false,
+                    "layerIds": [
+                      1
+                    ],
+                    "name": "Common",
+                    "net": "/B08_S09_FC1/FC_PSUM0",
+                    "obj1": "fb1f3229c3bb982fe20",
+                    "obj1Suffix": "(/B08_S09_FC1/FC_PSUM0): J3_24",
+                    "obj1Type": "SMD Pad",
+                    "position": {
+                      "x": 161.8,
+                      "y": 31.57
+                    }
+                  },
+                  "param": {
+                    "obj1": "Object 1",
+                    "type": "ConnectError"
+                  },
+                  "str": "{obj1} is disconnected from other objects of the same network"
+                },
+                "globalIndex": "err661",
+                "isFree": false,
+                "net": "/B08_S09_FC1/FC_PSUM0",
+                "obj1": {
+                  "suffix": "(/B08_S09_FC1/FC_PSUM0): J3_24",
+                  "typeName": "SMD Pad"
+                },
+                "objs": [
+                  "fb1f3229c3bb982fe20"
+                ],
+                "parentId": "DRCTab|_|Errors|_|Connection Error|_|/B08_S09_FC1/FC_PSUM0",
+                "pos": {
+                  "x": 161.8,
+                  "y": 31.57
+                },
+                "ruleName": "Common",
+                "visible": true
+              },
+              {
+                "errorObjType": "SMD Pad",
+                "errorType": "Connection Error",
+                "explanation": {
+                  "errData": {
+                    "errorType": "No Connection",
+                    "globalIndex": "err662",
+                    "isFree": false,
+                    "layerIds": [
+                      2
+                    ],
+                    "name": "Common",
+                    "net": "/B08_S09_FC1/FC_PSUM0",
+                    "obj1": "15bc7edab2544ba8e12",
+                    "obj1Suffix": "(/B08_S09_FC1/FC_PSUM0): R422_2",
+                    "obj1Type": "SMD Pad",
+                    "position": {
+                      "x": 357.9,
+                      "y": 185.904
+                    }
+                  },
+                  "param": {
+                    "obj1": "Object 1",
+                    "type": "ConnectError"
+                  },
+                  "str": "{obj1} is disconnected from other objects of the same network"
+                },
+                "globalIndex": "err662",
+                "isFree": false,
+                "net": "/B08_S09_FC1/FC_PSUM0",
+                "obj1": {
+                  "suffix": "(/B08_S09_FC1/FC_PSUM0): R422_2",
+                  "typeName": "SMD Pad"
+                },
+                "objs": [
+                  "15bc7edab2544ba8e12"
+                ],
+                "parentId": "DRCTab|_|Errors|_|Connection Error|_|/B08_S09_FC1/FC_PSUM0",
+                "pos": {
+                  "x": 357.9,
+                  "y": 185.904
+                },
+                "ruleName": "Common",
+                "visible": true
+              }
+            ],
+            "name": "/B08_S09_FC1/FC_PSUM0",
+            "title": "/B08_S09_FC1/FC_PSUM0 (3)",
+            "visible": true
+          },
+          {
+            "count": 2,
+            "doNotTranslate": true,
+            "list": [
+              {
+                "errorObjType": "SMD Pad",
+                "errorType": "Connection Error",
+                "explanation": {
+                  "errData": {
+                    "errorType": "No Connection",
+                    "globalIndex": "err663",
+                    "isFree": false,
+                    "layerIds": [
+                      1
+                    ],
+                    "name": "Common",
+                    "net": "SPARE_51",
+                    "obj1": "fb1f3229c3bb982fe47",
+                    "obj1Suffix": "(SPARE_51): J3_51",
+                    "obj1Type": "SMD Pad",
+                    "position": {
+                      "x": 301.8,
+                      "y": 9.523000000000001
+                    }
+                  },
+                  "param": {
+                    "obj1": "Object 1",
+                    "type": "ConnectError"
+                  },
+                  "str": "{obj1} is disconnected from other objects of the same network"
+                },
+                "globalIndex": "err663",
+                "isFree": false,
+                "net": "SPARE_51",
+                "obj1": {
+                  "suffix": "(SPARE_51): J3_51",
+                  "typeName": "SMD Pad"
+                },
+                "objs": [
+                  "fb1f3229c3bb982fe47"
+                ],
+                "parentId": "DRCTab|_|Errors|_|Connection Error|_|SPARE_51",
+                "pos": {
+                  "x": 301.8,
+                  "y": 9.523000000000001
+                },
+                "ruleName": "Common",
+                "visible": true
+              },
+              {
+                "errorObjType": "SMD Pad",
+                "errorType": "Connection Error",
+                "explanation": {
+                  "errData": {
+                    "errorType": "No Connection",
+                    "globalIndex": "err664",
+                    "isFree": false,
+                    "layerIds": [
+                      2
+                    ],
+                    "name": "Common",
+                    "net": "SPARE_51",
+                    "obj1": "5b4f9f5864b67284e47",
+                    "obj1Suffix": "(SPARE_51): J4_51",
+                    "obj1Type": "SMD Pad",
+                    "position": {
+                      "x": 301.8,
+                      "y": 31.570000000000014
+                    }
+                  },
+                  "param": {
+                    "obj1": "Object 1",
+                    "type": "ConnectError"
+                  },
+                  "str": "{obj1} is disconnected from other objects of the same network"
+                },
+                "globalIndex": "err664",
+                "isFree": false,
+                "net": "SPARE_51",
+                "obj1": {
+                  "suffix": "(SPARE_51): J4_51",
+                  "typeName": "SMD Pad"
+                },
+                "objs": [
+                  "5b4f9f5864b67284e47"
+                ],
+                "parentId": "DRCTab|_|Errors|_|Connection Error|_|SPARE_51",
+                "pos": {
+                  "x": 301.8,
+                  "y": 31.570000000000014
+                },
+                "ruleName": "Common",
+                "visible": true
+              }
+            ],
+            "name": "SPARE_51",
+            "title": "SPARE_51 (2)",
+            "visible": true
+          },
+          {
+            "count": 2,
+            "doNotTranslate": true,
+            "list": [
+              {
+                "errorObjType": "SMD Pad",
+                "errorType": "Connection Error",
+                "explanation": {
+                  "errData": {
+                    "errorType": "No Connection",
+                    "globalIndex": "err665",
+                    "isFree": false,
+                    "layerIds": [
+                      1
+                    ],
+                    "name": "Common",
+                    "net": "SPARE_55",
+                    "obj1": "fb1f3229c3bb982fe48",
+                    "obj1Suffix": "(SPARE_55): J3_55",
+                    "obj1Type": "SMD Pad",
+                    "position": {
+                      "x": 321.8,
+                      "y": 9.523000000000001
+                    }
+                  },
+                  "param": {
+                    "obj1": "Object 1",
+                    "type": "ConnectError"
+                  },
+                  "str": "{obj1} is disconnected from other objects of the same network"
+                },
+                "globalIndex": "err665",
+                "isFree": false,
+                "net": "SPARE_55",
+                "obj1": {
+                  "suffix": "(SPARE_55): J3_55",
+                  "typeName": "SMD Pad"
+                },
+                "objs": [
+                  "fb1f3229c3bb982fe48"
+                ],
+                "parentId": "DRCTab|_|Errors|_|Connection Error|_|SPARE_55",
+                "pos": {
+                  "x": 321.8,
+                  "y": 9.523000000000001
+                },
+                "ruleName": "Common",
+                "visible": true
+              },
+              {
+                "errorObjType": "SMD Pad",
+                "errorType": "Connection Error",
+                "explanation": {
+                  "errData": {
+                    "errorType": "No Connection",
+                    "globalIndex": "err666",
+                    "isFree": false,
+                    "layerIds": [
+                      2
+                    ],
+                    "name": "Common",
+                    "net": "SPARE_55",
+                    "obj1": "5b4f9f5864b67284e48",
+                    "obj1Suffix": "(SPARE_55): J4_55",
+                    "obj1Type": "SMD Pad",
+                    "position": {
+                      "x": 321.8,
+                      "y": 31.570000000000014
+                    }
+                  },
+                  "param": {
+                    "obj1": "Object 1",
+                    "type": "ConnectError"
+                  },
+                  "str": "{obj1} is disconnected from other objects of the same network"
+                },
+                "globalIndex": "err666",
+                "isFree": false,
+                "net": "SPARE_55",
+                "obj1": {
+                  "suffix": "(SPARE_55): J4_55",
+                  "typeName": "SMD Pad"
+                },
+                "objs": [
+                  "5b4f9f5864b67284e48"
+                ],
+                "parentId": "DRCTab|_|Errors|_|Connection Error|_|SPARE_55",
+                "pos": {
+                  "x": 321.8,
+                  "y": 31.570000000000014
+                },
+                "ruleName": "Common",
+                "visible": true
+              }
+            ],
+            "name": "SPARE_55",
+            "title": "SPARE_55 (2)",
+            "visible": true
+          },
+          {
+            "count": 2,
+            "doNotTranslate": true,
+            "list": [
+              {
+                "errorObjType": "SMD Pad",
+                "errorType": "Connection Error",
+                "explanation": {
+                  "errData": {
+                    "errorType": "No Connection",
+                    "globalIndex": "err667",
+                    "isFree": false,
+                    "layerIds": [
+                      1
+                    ],
+                    "name": "Common",
+                    "net": "SPARE_53",
+                    "obj1": "fb1f3229c3bb982fe49",
+                    "obj1Suffix": "(SPARE_53): J3_53",
+                    "obj1Type": "SMD Pad",
+                    "position": {
+                      "x": 311.8,
+                      "y": 9.523000000000001
+                    }
+                  },
+                  "param": {
+                    "obj1": "Object 1",
+                    "type": "ConnectError"
+                  },
+                  "str": "{obj1} is disconnected from other objects of the same network"
+                },
+                "globalIndex": "err667",
+                "isFree": false,
+                "net": "SPARE_53",
+                "obj1": {
+                  "suffix": "(SPARE_53): J3_53",
+                  "typeName": "SMD Pad"
+                },
+                "objs": [
+                  "fb1f3229c3bb982fe49"
+                ],
+                "parentId": "DRCTab|_|Errors|_|Connection Error|_|SPARE_53",
+                "pos": {
+                  "x": 311.8,
+                  "y": 9.523000000000001
+                },
+                "ruleName": "Common",
+                "visible": true
+              },
+              {
+                "errorObjType": "SMD Pad",
+                "errorType": "Connection Error",
+                "explanation": {
+                  "errData": {
+                    "errorType": "No Connection",
+                    "globalIndex": "err668",
+                    "isFree": false,
+                    "layerIds": [
+                      2
+                    ],
+                    "name": "Common",
+                    "net": "SPARE_53",
+                    "obj1": "5b4f9f5864b67284e49",
+                    "obj1Suffix": "(SPARE_53): J4_53",
+                    "obj1Type": "SMD Pad",
+                    "position": {
+                      "x": 311.8,
+                      "y": 31.570000000000014
+                    }
+                  },
+                  "param": {
+                    "obj1": "Object 1",
+                    "type": "ConnectError"
+                  },
+                  "str": "{obj1} is disconnected from other objects of the same network"
+                },
+                "globalIndex": "err668",
+                "isFree": false,
+                "net": "SPARE_53",
+                "obj1": {
+                  "suffix": "(SPARE_53): J4_53",
+                  "typeName": "SMD Pad"
+                },
+                "objs": [
+                  "5b4f9f5864b67284e49"
+                ],
+                "parentId": "DRCTab|_|Errors|_|Connection Error|_|SPARE_53",
+                "pos": {
+                  "x": 311.8,
+                  "y": 31.570000000000014
+                },
+                "ruleName": "Common",
+                "visible": true
+              }
+            ],
+            "name": "SPARE_53",
+            "title": "SPARE_53 (2)",
+            "visible": true
+          },
+          {
+            "count": 2,
+            "doNotTranslate": true,
+            "list": [
+              {
+                "errorObjType": "SMD Pad",
+                "errorType": "Connection Error",
+                "explanation": {
+                  "errData": {
+                    "errorType": "No Connection",
+                    "globalIndex": "err669",
+                    "isFree": false,
+                    "layerIds": [
+                      1
+                    ],
+                    "name": "Common",
+                    "net": "SPARE_57",
+                    "obj1": "fb1f3229c3bb982fe51",
+                    "obj1Suffix": "(SPARE_57): J3_57",
+                    "obj1Type": "SMD Pad",
+                    "position": {
+                      "x": 331.8,
+                      "y": 9.523000000000001
+                    }
+                  },
+                  "param": {
+                    "obj1": "Object 1",
+                    "type": "ConnectError"
+                  },
+                  "str": "{obj1} is disconnected from other objects of the same network"
+                },
+                "globalIndex": "err669",
+                "isFree": false,
+                "net": "SPARE_57",
+                "obj1": {
+                  "suffix": "(SPARE_57): J3_57",
+                  "typeName": "SMD Pad"
+                },
+                "objs": [
+                  "fb1f3229c3bb982fe51"
+                ],
+                "parentId": "DRCTab|_|Errors|_|Connection Error|_|SPARE_57",
+                "pos": {
+                  "x": 331.8,
+                  "y": 9.523000000000001
+                },
+                "ruleName": "Common",
+                "visible": true
+              },
+              {
+                "errorObjType": "SMD Pad",
+                "errorType": "Connection Error",
+                "explanation": {
+                  "errData": {
+                    "errorType": "No Connection",
+                    "globalIndex": "err670",
+                    "isFree": false,
+                    "layerIds": [
+                      2
+                    ],
+                    "name": "Common",
+                    "net": "SPARE_57",
+                    "obj1": "5b4f9f5864b67284e51",
+                    "obj1Suffix": "(SPARE_57): J4_57",
+                    "obj1Type": "SMD Pad",
+                    "position": {
+                      "x": 331.8,
+                      "y": 31.570000000000014
+                    }
+                  },
+                  "param": {
+                    "obj1": "Object 1",
+                    "type": "ConnectError"
+                  },
+                  "str": "{obj1} is disconnected from other objects of the same network"
+                },
+                "globalIndex": "err670",
+                "isFree": false,
+                "net": "SPARE_57",
+                "obj1": {
+                  "suffix": "(SPARE_57): J4_57",
+                  "typeName": "SMD Pad"
+                },
+                "objs": [
+                  "5b4f9f5864b67284e51"
+                ],
+                "parentId": "DRCTab|_|Errors|_|Connection Error|_|SPARE_57",
+                "pos": {
+                  "x": 331.8,
+                  "y": 31.570000000000014
+                },
+                "ruleName": "Common",
+                "visible": true
+              }
+            ],
+            "name": "SPARE_57",
+            "title": "SPARE_57 (2)",
+            "visible": true
+          },
+          {
+            "count": 3,
+            "doNotTranslate": true,
+            "list": [
+              {
+                "errorObjType": "SMD Pad",
+                "errorType": "Connection Error",
+                "explanation": {
+                  "errData": {
+                    "errorType": "No Connection",
+                    "globalIndex": "err671",
+                    "isFree": false,
+                    "layerIds": [
+                      1
+                    ],
+                    "name": "Common",
+                    "net": "DATA4",
+                    "obj1": "fb1f3229c3bb982fe52",
+                    "obj1Suffix": "(DATA4): J3_41",
+                    "obj1Type": "SMD Pad",
+                    "position": {
+                      "x": 251.8,
+                      "y": 9.523000000000001
+                    }
+                  },
+                  "param": {
+                    "obj1": "Object 1",
+                    "type": "ConnectError"
+                  },
+                  "str": "{obj1} is disconnected from other objects of the same network"
+                },
+                "globalIndex": "err671",
+                "isFree": false,
+                "net": "DATA4",
+                "obj1": {
+                  "suffix": "(DATA4): J3_41",
+                  "typeName": "SMD Pad"
+                },
+                "objs": [
+                  "fb1f3229c3bb982fe52"
+                ],
+                "parentId": "DRCTab|_|Errors|_|Connection Error|_|DATA4",
+                "pos": {
+                  "x": 251.8,
+                  "y": 9.523000000000001
+                },
+                "ruleName": "Common",
+                "visible": true
+              },
+              {
+                "errorObjType": "TH Pad",
+                "errorType": "Connection Error",
+                "explanation": {
+                  "errData": {
+                    "errorType": "No Connection",
+                    "globalIndex": "err672",
+                    "isFree": false,
+                    "layerIds": [
+                      12
+                    ],
+                    "name": "Common",
+                    "net": "DATA4",
+                    "obj1": "347bcf0e1be623c9e61",
+                    "obj1Suffix": "(DATA4): U9038_6",
+                    "obj1Type": "TH Pad",
+                    "position": {
+                      "x": 258.59998,
+                      "y": 48.019999999999996
+                    }
+                  },
+                  "param": {
+                    "obj1": "Object 1",
+                    "type": "ConnectError"
+                  },
+                  "str": "{obj1} is disconnected from other objects of the same network"
+                },
+                "globalIndex": "err672",
+                "isFree": false,
+                "net": "DATA4",
+                "obj1": {
+                  "suffix": "(DATA4): U9038_6",
+                  "typeName": "TH Pad"
+                },
+                "objs": [
+                  "347bcf0e1be623c9e61"
+                ],
+                "parentId": "DRCTab|_|Errors|_|Connection Error|_|DATA4",
+                "pos": {
+                  "x": 258.59998,
+                  "y": 48.019999999999996
+                },
+                "ruleName": "Common",
+                "visible": true
+              },
+              {
+                "errorObjType": "TH Pad",
+                "errorType": "Connection Error",
+                "explanation": {
+                  "errData": {
+                    "errorType": "No Connection",
+                    "globalIndex": "err673",
+                    "isFree": false,
+                    "layerIds": [
+                      12
+                    ],
+                    "name": "Common",
+                    "net": "DATA4",
+                    "obj1": "eeda9f40bd6fe31ee61",
+                    "obj1Suffix": "(DATA4): U9037_6",
+                    "obj1Type": "TH Pad",
+                    "position": {
+                      "x": 196.78000000000003,
+                      "y": 100.99998000000001
+                    }
+                  },
+                  "param": {
+                    "obj1": "Object 1",
+                    "type": "ConnectError"
+                  },
+                  "str": "{obj1} is disconnected from other objects of the same network"
+                },
+                "globalIndex": "err673",
+                "isFree": false,
+                "net": "DATA4",
+                "obj1": {
+                  "suffix": "(DATA4): U9037_6",
+                  "typeName": "TH Pad"
+                },
+                "objs": [
+                  "eeda9f40bd6fe31ee61"
+                ],
+                "parentId": "DRCTab|_|Errors|_|Connection Error|_|DATA4",
+                "pos": {
+                  "x": 196.78000000000003,
+                  "y": 100.99998000000001
+                },
+                "ruleName": "Common",
+                "visible": true
+              }
+            ],
+            "name": "DATA4",
+            "title": "DATA4 (3)",
+            "visible": true
+          },
+          {
+            "count": 2,
+            "doNotTranslate": true,
+            "list": [
+              {
+                "errorObjType": "SMD Pad",
+                "errorType": "Connection Error",
+                "explanation": {
+                  "errData": {
+                    "errorType": "No Connection",
+                    "globalIndex": "err674",
+                    "isFree": false,
+                    "layerIds": [
+                      1
+                    ],
+                    "name": "Common",
+                    "net": "SPARE_49",
+                    "obj1": "fb1f3229c3bb982fe55",
+                    "obj1Suffix": "(SPARE_49): J3_49",
+                    "obj1Type": "SMD Pad",
+                    "position": {
+                      "x": 291.8,
+                      "y": 9.523000000000001
+                    }
+                  },
+                  "param": {
+                    "obj1": "Object 1",
+                    "type": "ConnectError"
+                  },
+                  "str": "{obj1} is disconnected from other objects of the same network"
+                },
+                "globalIndex": "err674",
+                "isFree": false,
+                "net": "SPARE_49",
+                "obj1": {
+                  "suffix": "(SPARE_49): J3_49",
+                  "typeName": "SMD Pad"
+                },
+                "objs": [
+                  "fb1f3229c3bb982fe55"
+                ],
+                "parentId": "DRCTab|_|Errors|_|Connection Error|_|SPARE_49",
+                "pos": {
+                  "x": 291.8,
+                  "y": 9.523000000000001
+                },
+                "ruleName": "Common",
+                "visible": true
+              },
+              {
+                "errorObjType": "SMD Pad",
+                "errorType": "Connection Error",
+                "explanation": {
+                  "errData": {
+                    "errorType": "No Connection",
+                    "globalIndex": "err675",
+                    "isFree": false,
+                    "layerIds": [
+                      2
+                    ],
+                    "name": "Common",
+                    "net": "SPARE_49",
+                    "obj1": "5b4f9f5864b67284e55",
+                    "obj1Suffix": "(SPARE_49): J4_49",
+                    "obj1Type": "SMD Pad",
+                    "position": {
+                      "x": 291.8,
+                      "y": 31.570000000000014
+                    }
+                  },
+                  "param": {
+                    "obj1": "Object 1",
+                    "type": "ConnectError"
+                  },
+                  "str": "{obj1} is disconnected from other objects of the same network"
+                },
+                "globalIndex": "err675",
+                "isFree": false,
+                "net": "SPARE_49",
+                "obj1": {
+                  "suffix": "(SPARE_49): J4_49",
+                  "typeName": "SMD Pad"
+                },
+                "objs": [
+                  "5b4f9f5864b67284e55"
+                ],
+                "parentId": "DRCTab|_|Errors|_|Connection Error|_|SPARE_49",
+                "pos": {
+                  "x": 291.8,
+                  "y": 31.570000000000014
+                },
+                "ruleName": "Common",
+                "visible": true
+              }
+            ],
+            "name": "SPARE_49",
+            "title": "SPARE_49 (2)",
+            "visible": true
+          },
+          {
+            "count": 4,
+            "doNotTranslate": true,
+            "list": [
+              {
+                "errorObjType": "TH Pad",
+                "errorType": "Connection Error",
+                "explanation": {
+                  "errData": {
+                    "errorType": "No Connection",
+                    "globalIndex": "err676",
+                    "isFree": false,
+                    "layerIds": [
+                      12
+                    ],
+                    "name": "Common",
+                    "net": "DATA2",
+                    "obj1": "347bcf0e1be623c9e57",
+                    "obj1Suffix": "(DATA2): U9038_4",
+                    "obj1Type": "TH Pad",
+                    "position": {
+                      "x": 238.59998000000002,
+                      "y": 48.019999999999996
+                    }
+                  },
+                  "param": {
+                    "obj1": "Object 1",
+                    "type": "ConnectError"
+                  },
+                  "str": "{obj1} is disconnected from other objects of the same network"
+                },
+                "globalIndex": "err676",
+                "isFree": false,
+                "net": "DATA2",
+                "obj1": {
+                  "suffix": "(DATA2): U9038_4",
+                  "typeName": "TH Pad"
+                },
+                "objs": [
+                  "347bcf0e1be623c9e57"
+                ],
+                "parentId": "DRCTab|_|Errors|_|Connection Error|_|DATA2",
+                "pos": {
+                  "x": 238.59998000000002,
+                  "y": 48.019999999999996
+                },
+                "ruleName": "Common",
+                "visible": true
+              },
+              {
+                "errorObjType": "SMD Pad",
+                "errorType": "Connection Error",
+                "explanation": {
+                  "errData": {
+                    "errorType": "No Connection",
+                    "globalIndex": "err677",
+                    "isFree": false,
+                    "layerIds": [
+                      1
+                    ],
+                    "name": "Common",
+                    "net": "DATA2",
+                    "obj1": "fb1f3229c3bb982fe58",
+                    "obj1Suffix": "(DATA2): J3_39",
+                    "obj1Type": "SMD Pad",
+                    "position": {
+                      "x": 241.8,
+                      "y": 9.523000000000001
+                    }
+                  },
+                  "param": {
+                    "obj1": "Object 1",
+                    "type": "ConnectError"
+                  },
+                  "str": "{obj1} is disconnected from other objects of the same network"
+                },
+                "globalIndex": "err677",
+                "isFree": false,
+                "net": "DATA2",
+                "obj1": {
+                  "suffix": "(DATA2): J3_39",
+                  "typeName": "SMD Pad"
+                },
+                "objs": [
+                  "fb1f3229c3bb982fe58"
+                ],
+                "parentId": "DRCTab|_|Errors|_|Connection Error|_|DATA2",
+                "pos": {
+                  "x": 241.8,
+                  "y": 9.523000000000001
+                },
+                "ruleName": "Common",
+                "visible": true
+              },
+              {
+                "errorObjType": "TH Pad",
+                "errorType": "Connection Error",
+                "explanation": {
+                  "errData": {
+                    "errorType": "No Connection",
+                    "globalIndex": "err678",
+                    "isFree": false,
+                    "layerIds": [
+                      12
+                    ],
+                    "name": "Common",
+                    "net": "DATA2",
+                    "obj1": "eeda9f40bd6fe31ee57",
+                    "obj1Suffix": "(DATA2): U9037_4",
+                    "obj1Type": "TH Pad",
+                    "position": {
+                      "x": 196.78000000000003,
+                      "y": 80.99998000000001
+                    }
+                  },
+                  "param": {
+                    "obj1": "Object 1",
+                    "type": "ConnectError"
+                  },
+                  "str": "{obj1} is disconnected from other objects of the same network"
+                },
+                "globalIndex": "err678",
+                "isFree": false,
+                "net": "DATA2",
+                "obj1": {
+                  "suffix": "(DATA2): U9037_4",
+                  "typeName": "TH Pad"
+                },
+                "objs": [
+                  "eeda9f40bd6fe31ee57"
+                ],
+                "parentId": "DRCTab|_|Errors|_|Connection Error|_|DATA2",
+                "pos": {
+                  "x": 196.78000000000003,
+                  "y": 80.99998000000001
+                },
+                "ruleName": "Common",
+                "visible": true
+              },
+              {
+                "errorObjType": "SMD Pad",
+                "errorType": "Connection Error",
+                "explanation": {
+                  "errData": {
+                    "errorType": "No Connection",
+                    "globalIndex": "err679",
+                    "isFree": false,
+                    "layerIds": [
+                      2
+                    ],
+                    "name": "Common",
+                    "net": "DATA2",
+                    "obj1": "0336a2cc2d65c80be12",
+                    "obj1Suffix": "(DATA2): R438_2",
+                    "obj1Type": "SMD Pad",
+                    "position": {
+                      "x": 357.9,
+                      "y": 112.70400000000001
+                    }
+                  },
+                  "param": {
+                    "obj1": "Object 1",
+                    "type": "ConnectError"
+                  },
+                  "str": "{obj1} is disconnected from other objects of the same network"
+                },
+                "globalIndex": "err679",
+                "isFree": false,
+                "net": "DATA2",
+                "obj1": {
+                  "suffix": "(DATA2): R438_2",
+                  "typeName": "SMD Pad"
+                },
+                "objs": [
+                  "0336a2cc2d65c80be12"
+                ],
+                "parentId": "DRCTab|_|Errors|_|Connection Error|_|DATA2",
+                "pos": {
+                  "x": 357.9,
+                  "y": 112.70400000000001
+                },
+                "ruleName": "Common",
+                "visible": true
+              }
+            ],
+            "name": "DATA2",
+            "title": "DATA2 (4)",
+            "visible": true
+          }
+        ],
+        "name": "Connection Error",
+        "title": [
+          "Connection Error",
+          "(67)"
+        ],
+        "visible": true
+      }
+    ]
+  },
+  "context": {
+    "projectUuid": "197637d5cdfa4d5cbfd230d61ead03b7",
+    "projectName": "B08R_FC1",
+    "documentUuid": "3ba667cffae54fb2",
+    "documentType": "pcb",
+    "tabId": "3ba667cffae54fb2@197637d5cdfa4d5cbfd230d61ead03b7",
+    "pageVisibility": "visible"
+  },
+  "mutationContext": {
+    "projectUuid": "197637d5cdfa4d5cbfd230d61ead03b7",
+    "projectName": "B08R_FC1",
+    "documentUuid": "3ba667cffae54fb2",
+    "documentType": "pcb",
+    "tabId": "3ba667cffae54fb2@197637d5cdfa4d5cbfd230d61ead03b7",
+    "pageVisibility": "visible"
+  },
+  "mutationContextAvailable": true,
+  "seq": 5723,
+  "seqAbandoned": 4,
+  "abandonedIds": [
+    "req_44302",
+    "req_50457",
+    "req_50589",
+    "req_50589_qblock"
+  ]
+}
+pcb drc: native verdict failed (Clearance Error 1 row(s) across 1 net(s); Connection Error 67 row(s) across 28 net(s)); inspect the returned violations

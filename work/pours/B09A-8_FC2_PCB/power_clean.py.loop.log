@@ -1,0 +1,32 @@
+
+### 16:54:03 power_clean.py B09A-8_FC2_PCB --rounds 2
+=== clean B09A-8_FC2_PCB round 0
+  drc: power-unconnected=17 {'GND': 2, '+5V': 2, '+VLED': 13} clearance=7 {'Via->Via': 1, 'Hole->Hole': 4, 'Via->Hole': 1, 'Hole->Via': 1}
+  via-delete 11 rc=0
+=== clean B09A-8_FC2_PCB round 1
+  drc: power-unconnected=15 {'GND': 2, '+VLED': 13} clearance=0 {}
+  nothing of ours violates -> done
+
+### 17:05:13 power_clean.py B09A-8_FC2_PCB --rounds 2
+=== clean B09A-8_FC2_PCB round 0
+  drc: power-unconnected=17 {'GND': 2, '+VLED': 15} clearance=15 {'Track->Via': 6, 'Track->Hole': 4, 'Hole->Hole': 5}
+  via-delete 12 rc=0
+=== clean B09A-8_FC2_PCB round 1
+  drc: power-unconnected=16 {'GND': 2, '+VLED': 14} clearance=0 {}
+  via-delete 2 rc=0
+
+### 17:33:24 power_clean.py B09A-8_FC2_PCB --rounds 2
+=== clean B09A-8_FC2_PCB round 0
+  drc: power-unconnected=18 {'GND': 3, '+5V': 3, '+VLED': 12} clearance=5 {'Via->Via': 1, 'Hole->Hole': 2, 'Via->Hole': 1, 'Hole->Via': 1}
+  via-delete 4 rc=0
+=== clean B09A-8_FC2_PCB round 1
+  drc: power-unconnected=16 {'GND': 2, '+5V': 2, '+VLED': 12} clearance=0 {}
+  nothing of ours violates -> done
+
+### 17:43:13 power_clean.py B09A-8_FC2_PCB --rounds 2
+=== clean B09A-8_FC2_PCB round 0
+  drc: power-unconnected=16 {'GND': 2, '+5V': 2, '+VLED': 12} clearance=3 {'Hole->Hole': 3}
+  via-delete 6 rc=0
+=== clean B09A-8_FC2_PCB round 1
+  drc: power-unconnected=16 {'GND': 2, '+5V': 2, '+VLED': 12} clearance=0 {}
+  nothing of ours violates -> done

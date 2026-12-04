@@ -1,0 +1,27 @@
+
+### 18:08:19 power_write.py B08A-3_FC1_PCB --rounds 1
+=== B08A-3_FC1_PCB round 0
+  ctx ok
+  pour-fit GND L1 rc=0
+  pour-fit +5V L2 rc=0
+  pour-fit GND L15 rc=0
+  pour-fit +5V L16 rc=0
+  pour-fit GND L17 rc=0
+  pour-fit +VLED L18 rc=0
+  plan: 33 track segs, 53 stub vias, 12 island vias
+  drc: power-unconnected=13 {'GND': 2, '+5V': 6, '+VLED': 5} clearance=9 {'Track->Via': 1, 'hole-hole': 7, 'Via->Via': 1} [801s]
+board B08A-3_FC1_PCB done in 13.4 min
+
+### 18:24:36 power_write.py B08A-3_FC1_PCB --topup --rounds 1
+=== B08A-3_FC1_PCB round 0
+  ctx ok
+  plan: 5 track segs, 9 stub vias, 3 island vias
+  drc: power-unconnected=12 {'GND': 2, '+5V': 6, '+VLED': 4} clearance=0 {} [328s]
+board B08A-3_FC1_PCB done in 5.5 min
+
+### 18:32:21 power_write.py B08A-3_FC1_PCB --topup --rounds 1
+=== B08A-3_FC1_PCB round 0
+  ctx ok
+  plan: 3 track segs, 1 stub vias, 1 island vias
+  drc: power-unconnected=12 {'GND': 2, '+5V': 6, '+VLED': 4} clearance=0 {} [283s]
+board B08A-3_FC1_PCB done in 4.7 min

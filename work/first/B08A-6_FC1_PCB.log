@@ -1,0 +1,36 @@
+--- first-pass on 12 failed nets
+[w] ASTAR_W=2.0
+[first] 12 nets get top priority
+[order] nets=215 edges=305
+  pass0 expand cap 250000 (mid 1000000 >600mil, full 8000000 >1800mil)
+  pass0 20/305 pending=285 47s
+  pass0 40/305 pending=265 206s
+  pass0 60/305 pending=245 269s
+  pass0 80/305 pending=225 383s
+  pass0 100/305 pending=205 475s
+  pass0 120/305 pending=186 571s
+  pass0 140/305 pending=166 611s
+  pass0 160/305 pending=148 627s
+  pass0 180/305 pending=131 641s
+  pass0 200/305 pending=113 648s
+  pass0 220/305 pending=98 716s
+  pass0 240/305 pending=78 810s
+  pass0 260/305 pending=58 842s
+  pass0 280/305 pending=38 868s
+  pass0 300/305 pending=18 882s
+  [iter 0] cap 3000000 pending 13
+[iter 0] pending=3 retried_fixed=10 941s
+  [rip-max] limited to 8: ['/B08_S09_FC1/FC_ACC_MR_N', '/B08_S09_FC1/FC_BM7', '/B08_S09_FC1/FC_BM8', '/B08_S09_FC1/FC_B_LOAD', '/B08_S09_FC1/FC_OUT_DATA2', '/B08_S09_FC1/FC_SUM10', 'CLK', 'FC1_ACC17']
+  [DATA7] ripping ['/B08_S09_FC1/FC_ACC_MR_N', '/B08_S09_FC1/FC_BM7', '/B08_S09_FC1/FC_BM8', '/B08_S09_FC1/FC_B_LOAD', '/B08_S09_FC1/FC_OUT_DATA2', '/B08_S09_FC1/FC_SUM10', 'CLK', 'FC1_ACC17']
+  [iter 1] cap 8000000 pending 3
+[iter 1] pending=2 retried_fixed=1 1002s
+  [CLK] ripping ['/B08_S09_FC1/FC_BM12', '/B08_S09_FC1/FC_BM13', '/B08_S09_FC1/FC_B_LOAD', '/B08_S09_FC1/FC_PSUM14', '/B08_S09_FC1/FC_SUM10', '/B08_S17_FC1/FC_RQ_SAT1', 'FC1_ACC11', 'FC1_REQ_Q0']
+  [iter 2] cap 8000000 pending 2
+[iter 2] pending=2 retried_fixed=0 1044s
+  [/B08_S09_FC1/FC_PSUM14] ripping ['/B08_S09_FC1/FC_PSUM13', '/B08_S09_FC1/FC_PSUM2', '/B08_S09_FC1/FC_PSUM3', 'FC1_ACC11', 'FC1_ACC18', 'FC1_ACC19', 'FC1_REQ_Q3']
+  [iter 3] cap 8000000 pending 1
+[iter 3] pending=1 retried_fixed=0 1144s
+  [rip-max] limited to 8: ['/B08_S09_FC1/FC_MEM_STAT_NWE', '/B08_S09_FC1/FC_OUT_DATA3', '/B08_S09_FC1/FC_SUM4', '/B08_S09_FC1/FC_SUM5', '/B08_S17_FC1/FC_RQ_B23_1', 'DATA3', 'FC1_ACC10', 'FC1_ACC11']
+  [/B08_S09_FC1/FC_BM9] ripping ['/B08_S09_FC1/FC_MEM_STAT_NWE', '/B08_S09_FC1/FC_OUT_DATA3', '/B08_S09_FC1/FC_SUM4', '/B08_S09_FC1/FC_SUM5', '/B08_S17_FC1/FC_RQ_B23_1', 'DATA3', 'FC1_ACC10', 'FC1_ACC11']
+{"routed": 215, "failed": 0, "lines": 2857, "vias": 561, "elapsed": 1201.8}
+failed: []

@@ -1,0 +1,26 @@
+[w] ASTAR_W=2.0
+[order] nets=111 edges=125
+  pass0 expand cap 250000 (mid 1000000 >600mil, full 4000000 >1800mil)
+  pass0 20/125 pending=106 367s
+  pass0 40/125 pending=87 996s
+  pass0 60/125 pending=76 1706s
+  pass0 80/125 pending=56 2081s
+  pass0 100/125 pending=39 2157s
+  pass0 120/125 pending=21 2180s
+  [iter 0] cap 1500000 pending 16
+[iter 0] pending=16 retried_fixed=0 2426s
+  [SPARE_55] ripping ['FC2_ACC12', 'FC2_ACC14', 'SPARE_51', 'SPARE_53', 'SPARE_56']
+  [iter 1] cap 4000000 pending 17
+[iter 1] pending=15 retried_fixed=2 3135s
+  [rip-max] limited to 8: ['/B09_S09_FC2/FC_NW10', '/B09_S17_FC2/FC_RQ_Q8_5', '/B09_S17_FC2/FC_RQ_Q8_7', '/B09_S17_FC2/FC_RQ_Q_LOAD', '/B09_S17_FC2/FC_RQ_SAT_POS', 'SPARE_35', 'SPARE_36', 'SPARE_37']
+  [SPARE_38] ripping ['/B09_S09_FC2/FC_NW10', '/B09_S17_FC2/FC_RQ_Q8_5', '/B09_S17_FC2/FC_RQ_Q8_7', '/B09_S17_FC2/FC_RQ_Q_LOAD', '/B09_S17_FC2/FC_RQ_SAT_POS', 'SPARE_35', 'SPARE_36', 'SPARE_37']
+  [iter 2] cap 8000000 pending 14
+[iter 2] pending=14 retried_fixed=0 4026s
+  [SPARE_28] ripping ['/B09_S09_FC2/FC_INDEX8', '/B09_S09_FC2/FC_NEURON1', '/B09_S09_FC2/FC_NEURON_EN', '/B09_S09_FC2/FC_NEU_STB', '/B09_S09_FC2/FC_WA_C1', 'SPARE_18', 'SPARE_29']
+  [iter 3] cap 8000000 pending 14
+[iter 3] pending=14 retried_fixed=0 5215s
+  [rip-max] limited to 8: ['/B09_S09_FC2/FC_NEURON2', '/B09_S09_FC2/FC_NEURON3', '/B09_S09_FC2/FC_NEURON_EN', '/B09_S09_FC2/FC_NW8', 'FC2_BUSY_N', 'SPARE_19', 'SPARE_23', 'SPARE_29']
+  [SPARE_27] ripping ['/B09_S09_FC2/FC_NEURON2', '/B09_S09_FC2/FC_NEURON3', '/B09_S09_FC2/FC_NEURON_EN', '/B09_S09_FC2/FC_NW8', 'FC2_BUSY_N', 'SPARE_19', 'SPARE_23', 'SPARE_29']
+  time budget hit
+{"routed": 96, "failed": 15, "lines": 814, "vias": 180, "elapsed": 5538.8}
+failed: ['FC2_BUSY_N', '/B09_S09_FC2/FC_N400_C1', '/B09_S09_FC2/FC_INDEX8', 'FC2_ACC11', 'FC2_ACC13', 'SPARE_20', 'SPARE_24', 'SPARE_22', 'SPARE_26', 'SPARE_25', 'SPARE_21', 'SPARE_23', '/B09_S09_FC2/FC_N400A_9', '/B09_S09_FC2/FC_N400A_8', '/B09_S09_FC2/FC_N400A_10']

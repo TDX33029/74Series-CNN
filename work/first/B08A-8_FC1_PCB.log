@@ -1,0 +1,32 @@
+--- first-pass on 13 failed nets
+[w] ASTAR_W=2.0
+[first] 13 nets get top priority
+[order] nets=175 edges=249
+  pass0 expand cap 250000 (mid 1000000 >600mil, full 8000000 >1800mil)
+  pass0 20/249 pending=229 167s
+  pass0 40/249 pending=211 393s
+  pass0 60/249 pending=196 569s
+  pass0 80/249 pending=180 883s
+  pass0 100/249 pending=160 950s
+  pass0 120/249 pending=144 1001s
+  pass0 140/249 pending=127 1050s
+  pass0 160/249 pending=113 1062s
+  pass0 180/249 pending=99 1104s
+  pass0 200/249 pending=79 1190s
+  pass0 220/249 pending=62 1246s
+  pass0 240/249 pending=42 1258s
+  [iter 0] cap 3000000 pending 33
+[iter 0] pending=21 retried_fixed=12 1417s
+  [rip-max] limited to 8: ['FC1_ACC18', 'FC1_ACC21', 'MEM_NCE', 'RESET_N', 'SPARE_44', 'SPARE_47', 'SPARE_48', 'SPARE_50']
+  [SPARE_49] ripping ['FC1_ACC18', 'FC1_ACC21', 'MEM_NCE', 'RESET_N', 'SPARE_44', 'SPARE_47', 'SPARE_48', 'SPARE_50']
+  [iter 1] cap 8000000 pending 21
+[iter 1] pending=20 retried_fixed=1 1513s
+  [SPARE_58] ripping ['AUTO_2N2403', 'AUTO_2N2422_51A52D', 'AUTO_2N2424', 'AUTO_2N2471_3EC839', 'AUTO_2N2473', 'SPARE_57']
+  [iter 2] cap 8000000 pending 20
+[iter 2] pending=20 retried_fixed=0 1603s
+  [SPARE_58] ripping ['AUTO_2N2382', 'SPARE_55', 'SPARE_56', 'SPARE_57']
+  [iter 3] cap 8000000 pending 20
+[iter 3] pending=20 retried_fixed=0 1732s
+  [SPARE_58] ripping ['SPARE_55', 'SPARE_56', 'SPARE_57']
+{"routed": 155, "failed": 20, "lines": 1887, "vias": 397, "elapsed": 1800.6}
+failed: ['/B08_S09_FC1/FC_PSUM3', '/B08_S09_FC1/FC_PSUM1', 'FC1_ACC18', 'FC1_ACC21', 'CLK', '/B08_S09_FC1/FC_WAIT_A', 'FC1_DONE', '/B08_S09_FC1/FC_NEURON31_LO_N', 'SPARE_58', 'SPARE_56', 'SPARE_25', 'SPARE_27', 'SPARE_23', 'SPARE_55', 'SPARE_53', 'SPARE_57', 'SPARE_33', 'SPARE_35', 'SPARE_31', 'SPARE_29']

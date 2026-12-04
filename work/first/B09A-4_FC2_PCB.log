@@ -1,0 +1,30 @@
+--- first-pass on 16 failed nets
+[w] ASTAR_W=2.0
+[first] 16 nets get top priority
+[order] nets=155 edges=219
+  pass0 expand cap 250000 (mid 1000000 >600mil, full 8000000 >1800mil)
+  pass0 20/219 pending=199 290s
+  pass0 40/219 pending=181 676s
+  pass0 60/219 pending=162 743s
+  pass0 80/219 pending=143 773s
+  pass0 100/219 pending=125 788s
+  pass0 120/219 pending=107 799s
+  pass0 140/219 pending=87 808s
+  pass0 160/219 pending=67 825s
+  pass0 180/219 pending=47 859s
+  pass0 200/219 pending=27 904s
+  [iter 0] cap 3000000 pending 10
+[iter 0] pending=8 retried_fixed=2 1041s
+  [LEDPWR_A] ripping ['/B09_S09_FC2/FC_A0_4', '/B09_S09_FC2/FC_B0_5', '/B09_S09_FC2/FC_B0_6', '/B09_S09_FC2/FC_B0_7', 'AUTO_2N2359', 'DATA1', 'FC2_ACC19', 'SPARE_46']
+  [iter 1] cap 8000000 pending 7
+[iter 1] pending=7 retried_fixed=0 1274s
+  [rip-max] limited to 8: ['/B09_S09_FC2/FC_A0_1', '/B09_S09_FC2/FC_PSUM10', '/B09_S09_FC2/FC_PSUM11', '/B09_S09_FC2/FC_PSUM2', '/B09_S09_FC2/FC_PSUM8', 'AUTO_2N2374', 'AUTO_2N2376', 'AUTO_2N2378']
+  [CLK] ripping ['/B09_S09_FC2/FC_A0_1', '/B09_S09_FC2/FC_PSUM10', '/B09_S09_FC2/FC_PSUM11', '/B09_S09_FC2/FC_PSUM2', '/B09_S09_FC2/FC_PSUM8', 'AUTO_2N2374', 'AUTO_2N2376', 'AUTO_2N2378']
+  [iter 2] cap 8000000 pending 7
+[iter 2] pending=7 retried_fixed=0 1627s
+  [SPARE_54] ripping ['DATA4', 'LEDPWR_A', 'SPARE_50', 'SPARE_51', 'SPARE_53']
+  [iter 3] cap 8000000 pending 6
+[iter 3] pending=6 retried_fixed=0 1859s
+  [SPARE_52] ripping ['SPARE_50', 'SPARE_51']
+{"routed": 150, "failed": 5, "lines": 1643, "vias": 337, "elapsed": 1871.2}
+failed: ['DATA1', '/B09_S09_FC2/FC_PSUM9', 'DATA5', '/B09_S09_FC2/FC_PSUM8', '/B09_S09_FC2/FC_PSUM2']

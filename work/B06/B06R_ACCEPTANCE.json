@@ -1,0 +1,211 @@
+{
+  "scope": "B06R route B / offline target only",
+  "eda_touched": false,
+  "n_boards": 10,
+  "n_slots": 19,
+  "device_counts": [
+    10,
+    98,
+    38,
+    69,
+    67,
+    46,
+    94,
+    109,
+    100,
+    104
+  ],
+  "total_devices": 735,
+  "unique_refs": 735,
+  "source_devices_total": 111,
+  "added_devices": 110,
+  "removed_devices": [
+    "J20505"
+  ],
+  "source_64p_signal_nets": 41,
+  "source_64p_signal_nets_all_present_in_b06a": true,
+  "pin_integrity": {
+    "missing": 0,
+    "net_diff": 0,
+    "no_net_pins": 10
+  },
+  "seams_before": [
+    50,
+    54,
+    96,
+    38,
+    53,
+    25,
+    47,
+    31,
+    38
+  ],
+  "seams_after": [
+    50,
+    54,
+    96,
+    38,
+    53,
+    28,
+    54,
+    53,
+    59
+  ],
+  "max_seam": 96,
+  "connmap_checks": {
+    "6": {
+      "up": 53,
+      "dn": 28
+    },
+    "7": {
+      "up": 28,
+      "dn": 54
+    },
+    "8": {
+      "up": 54,
+      "dn": 53
+    },
+    "9": {
+      "up": 53,
+      "dn": 59
+    },
+    "10": {
+      "up": 59,
+      "dn": 0
+    }
+  },
+  "layout_verify": "V1-V9 PASS 4/4 (B07-B10)",
+  "layout": {
+    "7": {
+      "parts": 94,
+      "conns": {
+        "J1": [
+          1968,
+          2993,
+          1
+        ],
+        "J2": [
+          1968,
+          3052.762,
+          2
+        ],
+        "J3": [
+          1968,
+          175.5845,
+          1
+        ],
+        "J4": [
+          1968,
+          235.34645339999997,
+          2
+        ]
+      },
+      "verify": "V1-V9 PASS",
+      "file": "D:\\Document\\tempPrj\\74Series-CNN\\work\\B06\\B06R_pcb_b7.json",
+      "ic": 17,
+      "led": 20,
+      "ic_area_pct": 84.7,
+      "gap": 6,
+      "max_y": 2878,
+      "min_cross_pad_mil": 8.31
+    },
+    "8": {
+      "parts": 109,
+      "conns": {
+        "J1": [
+          1968,
+          2993,
+          1
+        ],
+        "J2": [
+          1968,
+          3052.762,
+          2
+        ],
+        "J3": [
+          1968,
+          175.5845,
+          1
+        ],
+        "J4": [
+          1968,
+          235.34645339999997,
+          2
+        ]
+      },
+      "verify": "V1-V9 PASS",
+      "file": "D:\\Document\\tempPrj\\74Series-CNN\\work\\B06\\B06R_pcb_b8.json",
+      "ic": 22,
+      "led": 22,
+      "ic_area_pct": 83.7,
+      "gap": 6,
+      "max_y": 3122,
+      "min_cross_pad_mil": 8.21
+    },
+    "9": {
+      "parts": 100,
+      "conns": {
+        "J1": [
+          1968,
+          2993,
+          1
+        ],
+        "J2": [
+          1968,
+          3052.762,
+          2
+        ],
+        "J3": [
+          1968,
+          175.5845,
+          1
+        ],
+        "J4": [
+          1968,
+          235.34645339999997,
+          2
+        ]
+      },
+      "verify": "V1-V9 PASS",
+      "file": "D:\\Document\\tempPrj\\74Series-CNN\\work\\B06\\B06R_pcb_b9.json",
+      "ic": 18,
+      "led": 21,
+      "ic_area_pct": 67.9,
+      "gap": 16,
+      "max_y": 3000,
+      "min_cross_pad_mil": 6.95
+    },
+    "10": {
+      "parts": 104,
+      "conns": {
+        "J1": [
+          1968,
+          2993,
+          1
+        ],
+        "J2": [
+          1968,
+          175.5845,
+          1
+        ]
+      },
+      "verify": "V1-V9 PASS",
+      "file": "D:\\Document\\tempPrj\\74Series-CNN\\work\\B06\\B06R_pcb_b10.json",
+      "ic": 22,
+      "led": 21,
+      "ic_area_pct": 81.9,
+      "gap": 8,
+      "max_y": 3000,
+      "min_cross_pad_mil": 8.31
+    }
+  },
+  "open_items": [
+    "未写 EDA；未做 30p 连接器 pin/net 标签落地；未导出新网表",
+    "未做 PCB 渲染/布线/真实 DRC；未重跑 16 向量或实物",
+    "B06-5 的 28 个 IC 库预检（K15）尚未做；B06R 只做了 lib_uuid 映射",
+    "B06A-6 只改连接器 pin map（J3/J4 25->28），器件布局未动",
+    "B06-5 的 J20505 按路线 B 删除（41 信号网已在 B06A，不产生空网）",
+    "LEDP1 两脚均 GND（源板如此），无信号驱动；RP1 为单 R；两者无 role",
+    "B07/B08 的 LED 驱动件 / 连接器布局已过 V1-V9；未做真实 DRC"
+  ]
+}

@@ -1,0 +1,25 @@
+--- first-pass on 15 failed nets
+[w] ASTAR_W=2.0
+[first] 15 nets get top priority
+[order] nets=111 edges=125
+  pass0 expand cap 250000 (mid 1000000 >600mil, full 8000000 >1800mil)
+  pass0 20/125 pending=105 203s
+  pass0 40/125 pending=85 295s
+  pass0 60/125 pending=66 684s
+  pass0 80/125 pending=46 930s
+  pass0 100/125 pending=27 1031s
+  pass0 120/125 pending=8 1047s
+  [iter 0] cap 3000000 pending 3
+[iter 0] pending=3 retried_fixed=0 1113s
+  [SPARE_58] ripping ['SPARE_55', 'SPARE_56', 'SPARE_57']
+  [iter 1] cap 8000000 pending 2
+[iter 1] pending=2 retried_fixed=0 1226s
+  [SPARE_53] ripping ['/B09_S17_FC2/FC_RQ_Q_LOAD', 'FC2_ACC11', 'FC2_ACC12', 'SPARE_51', 'SPARE_52', 'SPARE_54']
+  [iter 2] cap 8000000 pending 1
+[iter 2] pending=1 retried_fixed=0 1380s
+  [SPARE_28] ripping ['/B09_S09_FC2/FC_INDEX31_HI_N', '/B09_S09_FC2/FC_NEURON1', '/B09_S09_FC2/FC_NEURON_EN', '/B09_S09_FC2/FC_NEU_STB', '/B09_S09_FC2/FC_WA_C1', 'SPARE_26', 'SPARE_27']
+  [iter 3] cap 8000000 pending 1
+[iter 3] pending=1 retried_fixed=0 1600s
+  [SPARE_27] ripping ['/B09_S09_FC2/FC_INDEX31_HI_N', '/B09_S09_FC2/FC_N400A_C1', '/B09_S09_FC2/FC_NEURON2', '/B09_S09_FC2/FC_NEURON_EN', '/B09_S09_FC2/FC_NW8', '/B09_S09_FC2/FC_WA_C1', 'SPARE_20', 'SPARE_22']
+{"routed": 111, "failed": 0, "lines": 959, "vias": 229, "elapsed": 1743.0}
+failed: []

@@ -1,0 +1,32 @@
+--- first-pass on 14 failed nets
+[w] ASTAR_W=2.0
+[first] 14 nets get top priority
+[order] nets=163 edges=238
+  pass0 expand cap 250000 (mid 1000000 >600mil, full 8000000 >1800mil)
+  pass0 20/238 pending=218 9s
+  pass0 40/238 pending=202 606s
+  pass0 60/238 pending=182 761s
+  pass0 80/238 pending=163 945s
+  pass0 100/238 pending=145 976s
+  pass0 120/238 pending=127 993s
+  pass0 140/238 pending=109 995s
+  pass0 160/238 pending=89 1013s
+  pass0 180/238 pending=69 1050s
+  pass0 200/238 pending=49 1090s
+  pass0 220/238 pending=32 1144s
+  [iter 0] cap 3000000 pending 15
+[iter 0] pending=11 retried_fixed=4 1403s
+  [SPARE_58] ripping ['SPARE_55', 'SPARE_56', 'SPARE_57']
+  [iter 1] cap 8000000 pending 10
+[iter 1] pending=10 retried_fixed=0 1586s
+  [rip-max] limited to 8: ['/B08_S09_FC1/FC_MEM_STAT_NWE', '/B08_S09_FC1/FC_PSUM12', '/B08_S09_FC1/FC_PSUM13', '/B08_S09_FC1/FC_PSUM3', 'FC1_ACC13', 'FC1_ACC14', 'FC1_ACC18', 'FC1_ACC27']
+  [FC1_ACC16] ripping ['/B08_S09_FC1/FC_MEM_STAT_NWE', '/B08_S09_FC1/FC_PSUM12', '/B08_S09_FC1/FC_PSUM13', '/B08_S09_FC1/FC_PSUM3', 'FC1_ACC13', 'FC1_ACC14', 'FC1_ACC18', 'FC1_ACC27']
+  [iter 2] cap 8000000 pending 9
+[iter 2] pending=6 retried_fixed=3 1834s
+  [rip-max] limited to 8: ['/B08_S09_FC1/FC_BM14', '/B08_S09_FC1/FC_BM8', '/B08_S09_FC1/FC_MEM_STAT_NWE', '/B08_S09_FC1/FC_SUM12', '/B08_S09_FC1/FC_SUM26', 'DATA7', 'FC1_ACC15', 'FC1_ACC26']
+  [FC1_ACC12] ripping ['/B08_S09_FC1/FC_BM14', '/B08_S09_FC1/FC_BM8', '/B08_S09_FC1/FC_MEM_STAT_NWE', '/B08_S09_FC1/FC_SUM12', '/B08_S09_FC1/FC_SUM26', 'DATA7', 'FC1_ACC15', 'FC1_ACC26']
+  [iter 3] cap 8000000 pending 5
+[iter 3] pending=5 retried_fixed=0 2127s
+  [/B08_S09_FC1/FC_PSUM0] ripping ['FC1_ACC13', 'FC1_ACC15', 'FC1_ACC17', 'FC1_ACC25']
+{"routed": 157, "failed": 6, "lines": 1828, "vias": 345, "elapsed": 2189.8}
+failed: ['/B08_S09_FC1/FC_BM9', '/B08_S09_FC1/FC_PSUM0', '/B08_S09_FC1/FC_MEM_STAT_BUSY', '/B08_S09_FC1/FC_BM7', '/B08_S09_FC1/FC_B_LOAD', 'FC1_ACC15']

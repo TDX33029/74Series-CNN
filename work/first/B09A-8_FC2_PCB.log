@@ -1,0 +1,32 @@
+--- first-pass on 14 failed nets
+[w] ASTAR_W=2.0
+[first] 14 nets get top priority
+[order] nets=178 edges=222
+  pass0 expand cap 250000 (mid 1000000 >600mil, full 8000000 >1800mil)
+  pass0 20/222 pending=202 60s
+  pass0 40/222 pending=182 233s
+  pass0 60/222 pending=162 588s
+  pass0 80/222 pending=143 842s
+  pass0 100/222 pending=124 978s
+  pass0 120/222 pending=105 1075s
+  pass0 140/222 pending=92 1110s
+  pass0 160/222 pending=72 1113s
+  pass0 180/222 pending=54 1139s
+  pass0 200/222 pending=39 1230s
+  pass0 220/222 pending=21 1271s
+  [iter 0] cap 3000000 pending 19
+[iter 0] pending=9 retried_fixed=10 1502s
+  [rip-max] limited to 8: ['/B09_S09_FC2/FC_ST10', 'AUTO_2N2408', 'AUTO_2N2412', 'CLK', 'FC2_ACC28', 'SPARE_24', 'SPARE_26', 'SPARE_50']
+  [/B09_S09_FC2/FC_NEURON31_LO_N] ripping ['/B09_S09_FC2/FC_ST10', 'AUTO_2N2408', 'AUTO_2N2412', 'CLK', 'FC2_ACC28', 'SPARE_24', 'SPARE_26', 'SPARE_50']
+  [iter 1] cap 8000000 pending 7
+[iter 1] pending=6 retried_fixed=1 1620s
+  [SPARE_58] ripping ['FC2_ACC16', 'FC2_ACC22', 'FC2_ACC24', 'FC2_ACC31', 'FC2_REQ_START', 'SPARE_53', 'SPARE_56', 'SPARE_57']
+  [iter 2] cap 8000000 pending 6
+[iter 2] pending=5 retried_fixed=1 1740s
+  [SPARE_56] ripping ['FC2_ACC14', 'FC2_ACC15', 'FC2_ACC16', 'FC2_ACC31', 'FC2_BYTE1', 'SPARE_51', 'SPARE_54']
+  [iter 3] cap 8000000 pending 5
+[iter 3] pending=5 retried_fixed=0 1838s
+  [rip-max] limited to 8: ['FC2_ACC12', 'FC2_ACC13', 'FC2_ACC14', 'FC2_BUSY_N', 'FC2_BYTE1', 'SPARE_49', 'SPARE_51', 'SPARE_52']
+  [SPARE_54] ripping ['FC2_ACC12', 'FC2_ACC13', 'FC2_ACC14', 'FC2_BUSY_N', 'FC2_BYTE1', 'SPARE_49', 'SPARE_51', 'SPARE_52']
+{"routed": 173, "failed": 5, "lines": 1823, "vias": 354, "elapsed": 1926.4}
+failed: ['/B09_S09_FC2/FC_MEM_STAT_DONE', 'SPARE_52', 'RESET_N', '/B09_S09_FC2/FC_NEURON_PE_N', '/B09_S09_FC2/FC_NEURON_EN']

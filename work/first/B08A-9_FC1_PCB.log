@@ -1,0 +1,29 @@
+--- first-pass on 13 failed nets
+[w] ASTAR_W=2.0
+[first] 13 nets get top priority
+[order] nets=152 edges=211
+  pass0 expand cap 250000 (mid 1000000 >600mil, full 8000000 >1800mil)
+  pass0 20/211 pending=192 299s
+  pass0 40/211 pending=172 619s
+  pass0 60/211 pending=155 1280s
+  pass0 80/211 pending=140 2034s
+  pass0 100/211 pending=125 2266s
+  pass0 120/211 pending=111 2286s
+  pass0 140/211 pending=92 2288s
+  pass0 160/211 pending=72 2325s
+  pass0 180/211 pending=52 2338s
+  pass0 200/211 pending=32 2345s
+  [iter 0] cap 3000000 pending 21
+[iter 0] pending=21 retried_fixed=0 2753s
+  [SPARE_58] ripping ['SPARE_55', 'SPARE_56', 'SPARE_57']
+  [iter 1] cap 8000000 pending 20
+[iter 1] pending=20 retried_fixed=0 3287s
+  [SPARE_51] ripping ['/B08_S09_FC1/FC_MX1_4', '/B08_S09_FC1/FC_PSUM2', 'CLK', 'RESET_N', 'SPARE_26', 'SPARE_28', 'SPARE_47', 'SPARE_52']
+  [iter 2] cap 8000000 pending 19
+[iter 2] pending=18 retried_fixed=1 3919s
+  [SPARE_48] ripping ['/B08_S09_FC1/FC_PSUM0', 'LEDPWR_A', 'MEM_NCE', 'SPARE_25', 'SPARE_45', 'SPARE_47', 'SPARE_49']
+  [iter 3] cap 8000000 pending 18
+[iter 3] pending=18 retried_fixed=0 4518s
+  [SPARE_46] ripping ['/B08_S09_FC1/FC_NW6', 'FC1_REQ_QSTB', 'FC1_REQ_START', 'LEDPWR_A', 'MEM_NCE', 'SPARE_43', 'SPARE_45']
+{"routed": 134, "failed": 18, "lines": 1495, "vias": 276, "elapsed": 4669.7}
+failed: ['/B08_S09_FC1/FC_NEURON_PE_N', '/B08_S09_FC1/FC_BM1', '/B08_S09_FC1/FC_BM3', '/B08_S09_FC1/FC_CNT_RESET_N', '/B08_S09_FC1/FC_INDEX_PE_N', '/B08_S09_FC1/FC_BYTE1', '/B08_S09_FC1/FC_PSUM0', 'SPARE_30', 'SPARE_32', 'SPARE_40', 'SPARE_44', 'SPARE_46', 'SPARE_42', '/B08_S09_FC1/FC_INDEX8', '/B08_S09_FC1/FC_WA_C1', '/B08_S09_FC1/FC_NW4', '/B08_S09_FC1/FC_N400A_C0', '/B08_S09_FC1/FC_MX1_6']

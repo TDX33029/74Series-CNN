@@ -1,0 +1,31 @@
+--- first-pass on 16 failed nets
+[w] ASTAR_W=2.0
+[first] 16 nets get top priority
+[order] nets=178 edges=223
+  pass0 expand cap 250000 (mid 1000000 >600mil, full 8000000 >1800mil)
+  pass0 20/223 pending=204 100s
+  pass0 40/223 pending=184 205s
+  pass0 60/223 pending=165 373s
+  pass0 80/223 pending=145 598s
+  pass0 100/223 pending=125 705s
+  pass0 120/223 pending=105 717s
+  pass0 140/223 pending=89 725s
+  pass0 160/223 pending=78 756s
+  pass0 180/223 pending=58 790s
+  pass0 200/223 pending=38 805s
+  pass0 220/223 pending=18 809s
+  [iter 0] cap 3000000 pending 15
+[iter 0] pending=13 retried_fixed=2 1130s
+  [rip-max] limited to 8: ['AUTO_5N2640', 'AUTO_5N2643', 'AUTO_5N2996', 'AUTO_5N3001', 'CLK', 'DATA2', 'POOL1_IN_ADDR10', 'SPARE_58']
+  [AUTO_5N2999] ripping ['AUTO_5N2640', 'AUTO_5N2643', 'AUTO_5N2996', 'AUTO_5N3001', 'CLK', 'DATA2', 'POOL1_IN_ADDR10', 'SPARE_58']
+  [iter 1] cap 8000000 pending 14
+[iter 1] pending=13 retried_fixed=1 1653s
+  [AUTO_5N2999] ripping ['AUTO_5N2640', 'AUTO_5N2643', 'AUTO_5N3001', 'CLK', 'DATA2', 'SPARE_59', 'SPARE_60']
+  [iter 2] cap 8000000 pending 12
+[iter 2] pending=10 retried_fixed=2 1998s
+  [AUTO_5N2763] ripping ['AUTO_5N2395', 'AUTO_5N2434', 'AUTO_5N2762', 'IN_DATA15', 'POOL1_MEM_REQ', 'SPARE_59', 'SPARE_60']
+  [iter 3] cap 8000000 pending 9
+[iter 3] pending=6 retried_fixed=3 2221s
+  [AUTO_5N2742] ripping ['AUTO_5N2427', 'AUTO_5N2437', 'AUTO_5N2567', 'AUTO_5N2741', 'IN_DATA14', 'IN_DATA16', 'POOL1_MEM_WE']
+{"routed": 173, "failed": 5, "lines": 1372, "vias": 287, "elapsed": 2247.4}
+failed: ['AUTO_5N2707', 'AUTO_5N2637', 'AUTO_5N2423', 'AUTO_5N2444', 'AUTO_5N2738']

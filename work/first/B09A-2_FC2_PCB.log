@@ -1,0 +1,34 @@
+--- first-pass on 23 failed nets
+[w] ASTAR_W=2.0
+[first] 23 nets get top priority
+[order] nets=248 edges=292
+  pass0 expand cap 250000 (mid 1000000 >600mil, full 8000000 >1800mil)
+  pass0 20/292 pending=272 50s
+  pass0 40/292 pending=253 275s
+  pass0 60/292 pending=241 856s
+  pass0 80/292 pending=223 977s
+  pass0 100/292 pending=206 1046s
+  pass0 120/292 pending=191 1089s
+  pass0 140/292 pending=176 1147s
+  pass0 160/292 pending=163 1171s
+  pass0 180/292 pending=146 1177s
+  pass0 200/292 pending=127 1180s
+  pass0 220/292 pending=107 1181s
+  pass0 240/292 pending=87 1223s
+  pass0 260/292 pending=68 1279s
+  pass0 280/292 pending=48 1293s
+  [iter 0] cap 3000000 pending 36
+[iter 0] pending=34 retried_fixed=2 1644s
+  [rip-max] limited to 8: ['/B09_S09_FC2/FC_A2_4', '/B09_S09_FC2/FC_B2_D1', '/B09_S09_FC2/FC_B2_D6', '/B09_S09_FC2/FC_PSUM11', '/B09_S09_FC2/FC_S12_11', 'AUTO_3N10230', 'AUTO_3N10232', 'SPARE_36']
+  [/B09_S09_FC2/FC_PSUM17] ripping ['/B09_S09_FC2/FC_A2_4', '/B09_S09_FC2/FC_B2_D1', '/B09_S09_FC2/FC_B2_D6', '/B09_S09_FC2/FC_PSUM11', '/B09_S09_FC2/FC_S12_11', 'AUTO_3N10230', 'AUTO_3N10232', 'SPARE_36']
+  [iter 1] cap 8000000 pending 36
+[iter 1] pending=35 retried_fixed=1 2134s
+  [/B09_S09_FC2/FC_S12_11] ripping ['/B09_S09_FC2/FC_S34_11', '/B09_S09_FC2/FC_SHIFT_EN', 'AUTO_3N10101', 'AUTO_3N10104', 'AUTO_3N10105', 'SPARE_46']
+  [iter 2] cap 8000000 pending 35
+[iter 2] pending=35 retried_fixed=0 2568s
+  [/B09_S09_FC2/FC_S12_11] ripping ['AUTO_3N10101', 'AUTO_3N10104', 'AUTO_3N10105', 'SPARE_46']
+  [iter 3] cap 8000000 pending 35
+[iter 3] pending=35 retried_fixed=0 2977s
+  [/B09_S09_FC2/FC_S12_11] ripping ['AUTO_3N10101', 'AUTO_3N10104', 'AUTO_3N10105', 'SPARE_46']
+{"routed": 216, "failed": 32, "lines": 1997, "vias": 408, "elapsed": 2993.3}
+failed: ['/B09_S09_FC2/FC_SHIFT_EN', 'SPARE_30', 'SPARE_48', 'SPARE_50', 'SPARE_52', 'SPARE_20', 'SPARE_24', 'SPARE_22', 'SPARE_26', 'SPARE_49', 'SPARE_47', '/B09_S09_FC2/FC_PSUM0', '/B09_S09_FC2/FC_PSUM16', '/B09_S09_FC2/FC_PSUM2', '/B09_S09_FC2/FC_B1_4', '/B09_S09_FC2/FC_B1_2', '/B09_S09_FC2/FC_B1_6', '/B09_S09_FC2/FC_B1_5', '/B09_S09_FC2/FC_B1_7', '/B09_S09_FC2/FC_B1_1', '/B09_S09_FC2/FC_B1_3', '/B09_S09_FC2/FC_S12_4', '/B09_S09_FC2/FC_S12_6', '/B09_S09_FC2/FC_PSUM9', '/B09_S09_FC2/FC_S12_1', '/B09_S09_FC2/FC_PSUM_C3', '/B09_S09_FC2/FC_S12_2', '/B09_S09_FC2/FC_S12_11', '/B09_S09_FC2/FC_PSUM3', '/B09_S09_FC2/FC_PSUM1', '/B09_S09_FC2/FC_PSUM11', '/B09_S09_FC2/FC_BM7']

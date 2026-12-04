@@ -1,0 +1,50 @@
+{
+  "ok": false,
+  "dryRun": false,
+  "reconciled": false,
+  "replaceNets": [
+    "+5V",
+    "+VLED",
+    "GND"
+  ],
+  "passes": 3,
+  "linesDeleted": 54,
+  "viasDeleted": 3,
+  "linesCreated": 45,
+  "viasCreated": 3,
+  "leftoverSweeps": 0,
+  "otherNetsIntact": true,
+  "mismatches": [
+    {
+      "net": "+5V",
+      "layer": 1,
+      "kind": "length",
+      "expectedMil": 450,
+      "actualMil": 345
+    },
+    {
+      "net": "+VLED",
+      "kind": "via-extra",
+      "x": 55.25,
+      "y": 46.349999999999994
+    },
+    {
+      "net": "+VLED",
+      "kind": "via-missing",
+      "x": 55.25,
+      "y": 46.35
+    },
+    {
+      "net": "GND",
+      "layer": 1,
+      "kind": "length",
+      "expectedMil": 225,
+      "actualMil": 212.4
+    }
+  ]
+}
+⚠ staleRisk: PCB was mutated by pcb.via.create since the last reload — pcb.line.list (and DRC) may read stale engine state; authoritative workflows should save, run `easyeda doc reload`, then read back; if refresh fails, treat the data as unavailable
+⚠ staleRisk: PCB was mutated by pcb.via.create since the last reload — pcb.via.list (and DRC) may read stale engine state; authoritative workflows should save, run `easyeda doc reload`, then read back; if refresh fails, treat the data as unavailable
+⚠ staleRisk: PCB was mutated by pcb.route.delete since the last reload — pcb.line.list (and DRC) may read stale engine state; authoritative workflows should save, run `easyeda doc reload`, then read back; if refresh fails, treat the data as unavailable
+⚠ staleRisk: PCB was mutated by pcb.route.delete since the last reload — pcb.via.list (and DRC) may read stale engine state; authoritative workflows should save, run `easyeda doc reload`, then read back; if refresh fails, treat the data as unavailable
+board does not match the plan after 3 pass(es): 4 mismatch(es), first: net +5V length

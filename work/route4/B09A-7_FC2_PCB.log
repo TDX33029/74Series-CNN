@@ -1,0 +1,31 @@
+[w] ASTAR_W=2.0
+[order] nets=144 edges=200
+  pass0 expand cap 250000 (mid 1000000 >600mil, full 4000000 >1800mil)
+  pass0 20/200 pending=182 554s
+  pass0 40/200 pending=163 797s
+  pass0 60/200 pending=148 1406s
+  pass0 80/200 pending=133 1799s
+  pass0 100/200 pending=116 1838s
+  pass0 120/200 pending=99 1849s
+  pass0 140/200 pending=80 1857s
+  pass0 160/200 pending=63 2020s
+  pass0 180/200 pending=48 2145s
+  pass0 200/200 pending=30 2190s
+  [iter 0] cap 1500000 pending 30
+[iter 0] pending=28 retried_fixed=2 2570s
+  [SPARE_58] ripping ['FC2_ACC15', 'SPARE_55', 'SPARE_56', 'SPARE_57']
+  [iter 1] cap 4000000 pending 27
+[iter 1] pending=18 retried_fixed=9 3510s
+  [SPARE_59] ripping ['FC2_ACC24', 'FC2_ACC31', 'SPARE_60']
+  [iter 2] cap 8000000 pending 18
+[iter 2] pending=18 retried_fixed=0 4370s
+  [SPARE_59] ripping ['FC2_ACC24', 'FC2_ACC31', 'SPARE_60']
+  [iter 3] cap 8000000 pending 18
+[iter 3] pending=18 retried_fixed=0 5129s
+  [SPARE_59] ripping ['FC2_ACC24', 'FC2_ACC31', 'SPARE_60']
+  [iter 4] cap 8000000 pending 18
+[iter 4] pending=18 retried_fixed=0 5738s
+  [SPARE_59] ripping ['FC2_ACC24', 'FC2_ACC31', 'SPARE_60']
+  time budget hit
+{"routed": 126, "failed": 18, "lines": 1448, "vias": 318, "elapsed": 5792.4}
+failed: ['FC2_BYTE0', 'SPARE_58', 'SPARE_56', '/B09_S17_FC2/FC_RQ_Q8_4', 'SPARE_55', 'SPARE_59', 'SPARE_57', 'SPARE_49', 'SPARE_47', 'FC2_ACC22', 'SPARE_40', 'SPARE_38', 'SPARE_33', '/B09_S09_FC2/FC_WAIT_B_N', '/B09_S09_FC2/FC_SHIFT_N', 'RESET_N', 'FC2_REQ_START', 'FC2_MEM_REQ']

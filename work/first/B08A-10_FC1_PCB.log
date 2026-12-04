@@ -1,0 +1,33 @@
+--- first-pass on 18 failed nets
+[w] ASTAR_W=2.0
+[first] 18 nets get top priority
+[order] nets=188 edges=251
+  pass0 expand cap 250000 (mid 1000000 >600mil, full 8000000 >1800mil)
+  pass0 20/251 pending=231 71s
+  pass0 40/251 pending=211 295s
+  pass0 60/251 pending=191 499s
+  pass0 80/251 pending=172 754s
+  pass0 100/251 pending=152 988s
+  pass0 120/251 pending=138 1058s
+  pass0 140/251 pending=123 1122s
+  pass0 160/251 pending=108 1127s
+  pass0 180/251 pending=88 1130s
+  pass0 200/251 pending=70 1155s
+  pass0 220/251 pending=54 1235s
+  pass0 240/251 pending=34 1246s
+  [iter 0] cap 3000000 pending 23
+[iter 0] pending=17 retried_fixed=6 1480s
+  [rip-max] limited to 8: ['/B08_S09_FC1/FC_CNT_RESET_N', '/B08_S09_FC1/FC_NW6', '/B08_S09_FC1/FC_PSUM0', '/B08_S09_FC1/FC_PSUM1', 'CLK', 'SPARE_48', 'SPARE_49', 'SPARE_52']
+  [SPARE_51] ripping ['/B08_S09_FC1/FC_CNT_RESET_N', '/B08_S09_FC1/FC_NW6', '/B08_S09_FC1/FC_PSUM0', '/B08_S09_FC1/FC_PSUM1', 'CLK', 'SPARE_48', 'SPARE_49', 'SPARE_52']
+  [iter 1] cap 8000000 pending 15
+[iter 1] pending=14 retried_fixed=1 1674s
+  [rip-max] limited to 8: ['/B08_S09_FC1/FC_BYTE_LAST_LO_N', '/B08_S09_FC1/FC_N400A_7', '/B08_S09_FC1/FC_N400_7', '/B08_S09_FC1/FC_NEURON4', 'FC1_BUSY_N', 'SPARE_21', 'SPARE_22', 'SPARE_25']
+  [/B08_S09_FC1/FC_NEURON3] ripping ['/B08_S09_FC1/FC_BYTE_LAST_LO_N', '/B08_S09_FC1/FC_N400A_7', '/B08_S09_FC1/FC_N400_7', '/B08_S09_FC1/FC_NEURON4', 'FC1_BUSY_N', 'SPARE_21', 'SPARE_22', 'SPARE_25']
+  [iter 2] cap 8000000 pending 14
+[iter 2] pending=14 retried_fixed=0 1836s
+  [/B08_S09_FC1/FC_NEURON3] ripping ['/B08_S09_FC1/FC_BYTE_LAST_LO_N', '/B08_S09_FC1/FC_N400A_7', '/B08_S09_FC1/FC_N400_7', '/B08_S09_FC1/FC_NEURON4', 'SPARE_15', 'SPARE_21', 'SPARE_22', 'SPARE_25']
+  [iter 3] cap 8000000 pending 14
+[iter 3] pending=14 retried_fixed=0 2013s
+  [/B08_S09_FC1/FC_NEURON3] ripping ['/B08_S09_FC1/FC_BYTE_LAST_LO_N', '/B08_S09_FC1/FC_N400A_7', '/B08_S09_FC1/FC_N400_7', '/B08_S09_FC1/FC_NEURON4', 'SPARE_15', 'SPARE_21', 'SPARE_22', 'SPARE_25']
+{"routed": 176, "failed": 12, "lines": 1763, "vias": 335, "elapsed": 2092.1}
+failed: ['CLK', '/B08_S09_FC1/FC_NEURON_EN', '/B08_S09_FC1/FC_PSUM2', 'SPARE_40', 'SPARE_43', '/B08_S09_FC1/FC_NEURON1', '/B08_S09_FC1/FC_NEURON4', '/B08_S09_FC1/FC_NEURON3', '/B08_S09_FC1/FC_NEURON_TC0', '/B08_S09_FC1/FC_N400_C1', 'AUTO_4N100', '/B08_S09_FC1/FC_BYTE_LAST_LO_N']

@@ -1,0 +1,33 @@
+--- first-pass on 24 failed nets
+[w] ASTAR_W=2.0
+[first] 24 nets get top priority
+[order] nets=175 edges=269
+  pass0 expand cap 250000 (mid 1000000 >600mil, full 8000000 >1800mil)
+  pass0 20/269 pending=249 2s
+  pass0 40/269 pending=229 252s
+  pass0 60/269 pending=209 784s
+  pass0 80/269 pending=190 1215s
+  pass0 100/269 pending=170 1261s
+  pass0 120/269 pending=151 1342s
+  pass0 140/269 pending=132 1353s
+  pass0 160/269 pending=112 1355s
+  pass0 180/269 pending=94 1447s
+  pass0 200/269 pending=75 1534s
+  pass0 220/269 pending=55 1572s
+  pass0 240/269 pending=38 1613s
+  pass0 260/269 pending=21 1639s
+  [iter 0] cap 3000000 pending 12
+[iter 0] pending=4 retried_fixed=8 1800s
+  [SPARE_27] ripping ['/B07_S05_POOL2/POOL_DONE', '/B07_S05_POOL2/S_WT', 'POOL2_IN_ADDR11', 'POOL2_IN_ADDR8', 'POOL2_OUT_ADDR1', 'POOL2_OUT_ADDR10', 'SPARE_25', 'SPARE_28']
+  [iter 1] cap 8000000 pending 5
+[iter 1] pending=4 retried_fixed=1 2001s
+  [POOL2_IN_ADDR8] ripping ['POOL2_IN_ADDR11', 'POOL2_MEM_REQ', 'SPARE_24', 'SPARE_25', 'SPARE_41', 'SPARE_43']
+  [iter 2] cap 8000000 pending 3
+[iter 2] pending=3 retried_fixed=0 2158s
+  [rip-max] limited to 8: ['/B07_S05_POOL2/IDLE', 'AUTO_2N1003', 'P2_START', 'POOL2_BUSY', 'POOL2_MEM_NCE_OUT', 'POOL2_OUT_DATA7', 'SPARE_53', 'SPARE_59']
+  [AUTO_2N1001] ripping ['/B07_S05_POOL2/IDLE', 'AUTO_2N1003', 'P2_START', 'POOL2_BUSY', 'POOL2_MEM_NCE_OUT', 'POOL2_OUT_DATA7', 'SPARE_53', 'SPARE_59']
+  [iter 3] cap 8000000 pending 2
+[iter 3] pending=1 retried_fixed=1 2224s
+  [/B07_S05_POOL2/CLR_N] ripping ['/B07_S05_POOL2/ADC1', '/B07_S05_POOL2/D_DONE', '/B07_S05_POOL2/D_WAIT', '/B07_S05_POOL2/NEXT_DONE', '/B07_S05_POOL2/S_WT', 'SPARE_12', 'SPARE_16', 'SPARE_25']
+{"routed": 174, "failed": 1, "lines": 2362, "vias": 475, "elapsed": 2305.5}
+failed: ['/B07_S05_POOL2/NEXT_DONE']

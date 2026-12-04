@@ -1,0 +1,22 @@
+[edalock] removed stale lock pid=22980
+=== B10A-4_ARGMAX_PCB round 0
+  ctx ok
+  stubs: 50 tracks, 50 vias
+  drc: power-unconnected=8 {'GND': 6, '+VLED': 2} clearance=18
+=== B10A-4_ARGMAX_PCB round 1
+  ctx ok
+  stubs: 6 tracks, 6 vias
+  drc: power-unconnected=8 {'GND': 6, '+VLED': 2} clearance=21
+=== B10A-4_ARGMAX_PCB round 2
+  ctx ok
+  stubs: 6 tracks, 6 vias
+Traceback (most recent call last):
+  File "D:\Document\tempPrj\74Series-CNN\work\power_write.py", line 216, in <module>
+    sys.exit(main())
+  File "D:\Document\tempPrj\74Series-CNN\work\power_write.py", line 202, in main
+    rows = drc_rows(dpath)
+  File "D:\Document\tempPrj\74Series-CNN\work\power_write.py", line 78, in drc_rows
+    d, _ = json.JSONDecoder().raw_decode(s.lstrip())
+  File "C:\Users\Lenovo\AppData\Local\Programs\Python\Python310\lib\json\decoder.py", line 355, in raw_decode
+    raise JSONDecodeError("Expecting value", s, err.value) from None
+json.decoder.JSONDecodeError: Expecting value: line 1 column 1 (char 0)

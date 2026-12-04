@@ -1,0 +1,31 @@
+[w] ASTAR_W=2.0
+[order] nets=155 edges=219
+  pass0 expand cap 250000 (mid 1000000 >600mil, full 4000000 >1800mil)
+  pass0 20/219 pending=208 896s
+  pass0 40/219 pending=191 1307s
+  pass0 60/219 pending=171 1418s
+  pass0 80/219 pending=151 1448s
+  pass0 100/219 pending=131 1471s
+  pass0 120/219 pending=118 1478s
+  pass0 140/219 pending=98 1532s
+  pass0 160/219 pending=79 1637s
+  pass0 180/219 pending=67 1749s
+  pass0 200/219 pending=53 1844s
+  [iter 0] cap 1500000 pending 36
+[iter 0] pending=32 retried_fixed=4 2405s
+  [SPARE_53] ripping ['DATA2', 'LEDPWR_A', 'SPARE_47', 'SPARE_54']
+  [iter 1] cap 4000000 pending 31
+[iter 1] pending=18 retried_fixed=13 3440s
+  [SPARE_51] ripping ['/B09_S09_FC2/FC_PSUM8', 'DATA0', 'DATA2', 'DATA5', 'SPARE_52']
+  [iter 2] cap 8000000 pending 17
+[iter 2] pending=17 retried_fixed=0 4335s
+  [SPARE_50] ripping ['/B09_S09_FC2/FC_PSUM8', 'DATA0', 'DATA2']
+  [iter 3] cap 8000000 pending 16
+[iter 3] pending=16 retried_fixed=0 5275s
+  [SPARE_49] ripping ['/B09_S09_FC2/FC_PSUM8', 'DATA0', 'DATA2', 'SPARE_50']
+  [iter 4] cap 8000000 pending 16
+[iter 4] pending=16 retried_fixed=0 6067s
+  [SPARE_48] ripping ['DATA0', 'LEDPWR_A', 'SPARE_47']
+  time budget hit
+{"routed": 139, "failed": 16, "lines": 1580, "vias": 282, "elapsed": 6077.2}
+failed: ['/B09_S09_FC2/FC_BM7', '/B09_S09_FC2/FC_A1_D6', 'FC2_SAT_FLAG', 'DATA7', '/B09_S09_FC2/FC_B_LOAD', 'DATA2', 'DATA6', 'DATA4', 'FC2_ACC19', '/B09_S09_FC2/FC_PSUM16', '/B09_S09_FC2/FC_PSUM2', '/B09_S09_FC2/FC_PSUM12', '/B09_S09_FC2/FC_PSUM14', '/B09_S09_FC2/FC_PSUM10', 'SPARE_46', 'SPARE_47']

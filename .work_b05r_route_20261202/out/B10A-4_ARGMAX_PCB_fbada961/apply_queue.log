@@ -1,0 +1,15 @@
+=== B10A-4_ARGMAX_PCB: move 0 ICs by dy=0.0; plan 166 nets 1289 lines 206 vias
+Traceback (most recent call last):
+  File "D:\Document\tempPrj\74Series-CNN\work\move_block_apply.py", line 230, in <module>
+    sys.exit(main())
+  File "D:\Document\tempPrj\74Series-CNN\work\move_block_apply.py", line 71, in main
+    run(['project', 'open', '--project-uuid', proj, '--allow-discard-unsaved',
+  File "D:\Document\tempPrj\74Series-CNN\work\move_block_apply.py", line 29, in run
+    w = live_win()
+  File "D:\Document\tempPrj\74Series-CNN\work\move_block_apply.py", line 23, in live_win
+    return live_window()
+  File "D:\Document\tempPrj\74Series-CNN\.work_b05r_route_20261202\win.py", line 17, in live_window
+    return my_window(project_uuid)
+  File "D:\Document\tempPrj\74Series-CNN\.work_b05r_route_20261202\..\work\mywin.py", line 49, in my_window
+    raise RuntimeError(f'cannot identify my window among {len(ws)} candidates; '
+RuntimeError: cannot identify my window among 0 candidates; projects=[]

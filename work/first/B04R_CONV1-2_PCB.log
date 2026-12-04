@@ -1,0 +1,35 @@
+--- first-pass on 24 failed nets
+[w] ASTAR_W=2.0
+[first] 24 nets get top priority
+[order] nets=204 edges=268
+  pass0 expand cap 250000 (mid 1000000 >600mil, full 8000000 >1800mil)
+  pass0 20/268 pending=248 6s
+  pass0 40/268 pending=228 28s
+  pass0 60/268 pending=210 61s
+  pass0 80/268 pending=197 83s
+  pass0 100/268 pending=184 109s
+  pass0 120/268 pending=168 130s
+  pass0 140/268 pending=150 279s
+  pass0 160/268 pending=130 372s
+  pass0 180/268 pending=110 449s
+  pass0 200/268 pending=94 519s
+  pass0 220/268 pending=85 661s
+  pass0 240/268 pending=71 740s
+  pass0 260/268 pending=57 789s
+  [iter 0] cap 3000000 pending 49
+[iter 0] pending=16 retried_fixed=33 1914s
+  [rip-max] limited to 8: ['/B04_S07_CONV1/C1_OUT_D4', '/B04_S07_CONV1/C1_OUT_DATA4', 'AUTO_2N2777', 'AUTO_2N2784', 'DATA2', 'DATA3', 'DATA6', 'DATA7']
+  [AUTO_6N244] ripping ['/B04_S07_CONV1/C1_OUT_D4', '/B04_S07_CONV1/C1_OUT_DATA4', 'AUTO_2N2777', 'AUTO_2N2784', 'DATA2', 'DATA3', 'DATA6', 'DATA7']
+  [iter 1] cap 8000000 pending 15
+[iter 1] pending=14 retried_fixed=1 2273s
+  [rip-max] limited to 8: ['AUTO_2N2782', 'AUTO_2N2784', 'AUTO_6N250', 'DATA2', 'DATA3', 'DATA5', 'DATA6', 'DATA7']
+  [AUTO_6N242] ripping ['AUTO_2N2782', 'AUTO_2N2784', 'AUTO_6N250', 'DATA2', 'DATA3', 'DATA5', 'DATA6', 'DATA7']
+  [iter 2] cap 8000000 pending 14
+[iter 2] pending=13 retried_fixed=1 2556s
+  [rip-max] limited to 8: ['AUTO_2N2556', 'AUTO_2N2782', 'AUTO_2N2784', 'AUTO_6N242', 'DATA1', 'DATA3', 'DATA5', 'DATA7']
+  [DATA6] ripping ['AUTO_2N2556', 'AUTO_2N2782', 'AUTO_2N2784', 'AUTO_6N242', 'DATA1', 'DATA3', 'DATA5', 'DATA7']
+  [iter 3] cap 8000000 pending 12
+[iter 3] pending=12 retried_fixed=0 2889s
+  [AUTO_3N94] ripping ['AUTO_2N2782', 'AUTO_3N9453', 'AUTO_3N96', 'AUTO_3N97', 'AUTO_6N248', 'DATA2', 'DATA6']
+{"routed": 192, "failed": 12, "lines": 2075, "vias": 363, "elapsed": 2903.7}
+failed: ['AUTO_2N2545', 'AUTO_2N2768', 'AUTO_2N2789', 'AUTO_2N2563', 'AUTO_2N2669', 'AUTO_2N2676', 'AUTO_2N2683', 'AUTO_2N2779', 'AUTO_2N2786', 'AUTO_2N2560', 'DATA6', '/B04_S07_CONV1/C1_OUT_BUF_N']
