@@ -1,0 +1,13 @@
+[15:21:00] 待写 41 块
+[15:21:00] B05A_POOL1_b1 已写过（tracks=1413），跳过
+[15:21:00] B05A_POOL1_b3 已写过（tracks=176），跳过
+[15:21:00] B05A_POOL1_b4 已写过（tracks=1286），跳过
+[15:21:00] B06A_CONV2_b10 已写过（tracks=716），跳过
+[15:21:00] == B06A_CONV2_b1 errors=0 failed=1 写板
+[15:34:29]    rc=0 809s tracks=err no json in D:/Document/tempPrj/74Series-CNN\.work_route_20261205/out\B06A_CONV2_b1\apply_tracks.json vias=err no json in D:/Document/tempPrj/74Series-CNN\.work_route_20261205/out\B06A_CONV2_b1\apply_tracks.json drc=err no json in D:/Document/tempPrj/74Series-CNN\.work_route_20261205/out\B06A_CONV2_b1\apply_drc.json 信号网未连=0 PASS
+Traceback (most recent call last):
+  File "D:\Document\tempPrj\74Series-CNN\work\apply_all.py", line 134, in <module>
+    # 合并而不是覆盖：多轮写板（--skip-done / --only）的结论要累积，
+  File "D:\Document\tempPrj\74Series-CNN\work\apply_all.py", line 116, in main
+    if drc.get('Netlist Error'):
+AttributeError: 'str' object has no attribute 'get'

@@ -1,0 +1,557 @@
+{
+ "plan": "D:/Document/tempPrj/74Series-CNN\\.work_route_20261205/out\\B06A_CONV2_b7\\plan_n4.json",
+ "routed_nets": 93,
+ "failed": [
+  "C2_ACC23",
+  "C2_ACC20",
+  "/B06_S08_CONV2/C2_POINT_LAST_C",
+  "/B06_S08_CONV2/C2_OUT_BUF_N",
+  "/B06_S08_CONV2/C2_POINT_LAST",
+  "C2_ACC31",
+  "C2_ACC19",
+  "C2_ACC21",
+  "/B06_S08_CONV2/C2_SHIFT_EN",
+  "C2_REQ_START"
+ ],
+ "total_segments": 658,
+ "min_pad_clearance": 6.263,
+ "min_track_clearance": 8.142,
+ "min_edge_clearance": 17.0,
+ "vias": 90,
+ "min_via_pad": 10.99,
+ "min_via_track": 7.351,
+ "min_via_via": 7.603,
+ "min_via_edge": 67.99,
+ "errors": [],
+ "warnings": [
+  "CLK: plan has 4 vias",
+  "DATA4: plan has 2 vias",
+  "DATA7: plan has 2 vias",
+  "/B06_S15_REQUANT_C2/C2_RQ_NEG_N: plan has 2 vias",
+  "C2_REQ_QSTB: plan has 1 vias",
+  "C2_REQ_BUSY: plan has 2 vias",
+  "/B06_S08_CONV2/C2_B_LOAD: plan has 1 vias",
+  "/B06_S08_CONV2/C2_ACC_MR_N: plan has 1 vias",
+  "/B06_S08_CONV2/C2_MEM_STAT_DONE: plan has 1 vias",
+  "/B06_S08_CONV2/C2_ACC_LD: plan has 1 vias",
+  "/B06_S08_CONV2/C2_A_LOAD: plan has 1 vias",
+  "C2_REQ_DONE: plan has 2 vias",
+  "DATA5: plan has 2 vias",
+  "RESET_N: plan has 4 vias",
+  "DATA0: plan has 1 vias",
+  "/B06_S08_CONV2/C2_MAC_EN: plan has 1 vias",
+  "/B06_S08_CONV2/C2_ADD_SEL0: plan has 1 vias",
+  "/B06_S08_CONV2/C2_CNT_RESET_N: plan has 1 vias",
+  "/B06_S08_CONV2/C2_ADD_SEL1: plan has 1 vias",
+  "/B06_S08_CONV2/C2_MEM_STAT_NOE: plan has 1 vias",
+  "/B06_S08_CONV2/C2_OC_LAST: plan has 1 vias",
+  "/B06_S08_CONV2/C2_LOOP_CLR_N: plan has 1 vias",
+  "MEM_NCE: plan has 1 vias",
+  "C2_BUSY_N: plan has 1 vias",
+  "/B06_S08_CONV2/C2_SP_LAST: plan has 1 vias",
+  "/B06_S08_CONV2/C2_OUT_STB: plan has 1 vias",
+  "AUTO_3N84: plan has 1 vias",
+  "AUTO_2N2815: plan has 1 vias",
+  "AUTO_2N2759: plan has 1 vias",
+  "AUTO_2N2766: plan has 1 vias",
+  "AUTO_2N2773: plan has 1 vias",
+  "AUTO_3N82: plan has 2 vias",
+  "AUTO_2N2761: plan has 2 vias",
+  "AUTO_2N2768: plan has 2 vias",
+  "AUTO_2N2775: plan has 2 vias",
+  "AUTO_2N2817: plan has 2 vias",
+  "/B06_S08_CONV2/C2_LANE_LAST: plan has 1 vias",
+  "/B06_S08_CONV2/C2_MEM_STAT_ACK: plan has 1 vias",
+  "/B06_S08_CONV2/C2_REQ_START_N: plan has 3 vias",
+  "C2_BUSY: plan has 1 vias",
+  "MEM_DONE: plan has 2 vias",
+  "/B06_S08_CONV2/C2_MC1_7: plan has 1 vias",
+  "/B06_S08_CONV2/C2_MC1_6: plan has 1 vias",
+  "/B06_S08_CONV2/C2_MC1_5: plan has 1 vias",
+  "/B06_S08_CONV2/C2_MC1_1: plan has 1 vias",
+  "/B06_S08_CONV2/C2_MC1_0: plan has 1 vias",
+  "/B06_S08_CONV2/C2_ST0: plan has 1 vias",
+  "/B06_S08_CONV2/C2_ST1: plan has 3 vias",
+  "/B06_S08_CONV2/C2_ST2: plan has 2 vias",
+  "C2_START: plan has 2 vias",
+  "MEM_ACK: plan has 2 vias",
+  "/B06_S08_CONV2/C2_ST3: plan has 1 vias",
+  "/B06_S08_CONV2/C2_MC2_7: plan has 1 vias",
+  "/B06_S08_CONV2/C2_MC2_5: plan has 1 vias",
+  "/B06_S08_CONV2/C2_MC2_2: plan has 1 vias",
+  "/B06_S08_CONV2/C2_ACC_N: plan has 2 vias",
+  "/B06_S08_CONV2/C2_WAIT_B_N: plan has 1 vias",
+  "/B06_S08_CONV2/C2_SHIFT_N: plan has 1 vias",
+  "/B06_S08_CONV2/C2_WAIT_A: plan has 2 vias",
+  "/B06_S08_CONV2/C2_WAIT_B: plan has 1 vias",
+  "/B06_S08_CONV2/C2_ACC_EN: plan has 2 vias",
+  "/B06_S08_CONV2/C2_LANE1: plan has 1 vias"
+ ],
+ "per_net": {
+  "CLK": {
+   "pads": 8,
+   "segs": 36,
+   "missing": []
+  },
+  "DATA4": {
+   "pads": 2,
+   "segs": 7,
+   "missing": []
+  },
+  "DATA7": {
+   "pads": 2,
+   "segs": 7,
+   "missing": []
+  },
+  "/B06_S15_REQUANT_C2/C2_RQ_NEG_N": {
+   "pads": 2,
+   "segs": 15,
+   "missing": []
+  },
+  "C2_REQ_QSTB": {
+   "pads": 3,
+   "segs": 9,
+   "missing": []
+  },
+  "C2_REQ_BUSY": {
+   "pads": 2,
+   "segs": 12,
+   "missing": []
+  },
+  "/B06_S08_CONV2/C2_B_LOAD": {
+   "pads": 2,
+   "segs": 7,
+   "missing": []
+  },
+  "/B06_S08_CONV2/C2_ACC_MR_N": {
+   "pads": 2,
+   "segs": 4,
+   "missing": []
+  },
+  "/B06_S08_CONV2/C2_MEM_STAT_DONE": {
+   "pads": 3,
+   "segs": 11,
+   "missing": []
+  },
+  "/B06_S08_CONV2/C2_ACC_LD": {
+   "pads": 2,
+   "segs": 8,
+   "missing": []
+  },
+  "/B06_S08_CONV2/C2_A_LOAD": {
+   "pads": 2,
+   "segs": 5,
+   "missing": []
+  },
+  "C2_REQ_DONE": {
+   "pads": 4,
+   "segs": 22,
+   "missing": []
+  },
+  "DATA5": {
+   "pads": 2,
+   "segs": 8,
+   "missing": []
+  },
+  "RESET_N": {
+   "pads": 5,
+   "segs": 25,
+   "missing": []
+  },
+  "DATA0": {
+   "pads": 2,
+   "segs": 5,
+   "missing": []
+  },
+  "C2_MEM_REQ": {
+   "pads": 2,
+   "segs": 7,
+   "missing": []
+  },
+  "/B06_S08_CONV2/C2_MAC_EN": {
+   "pads": 2,
+   "segs": 9,
+   "missing": []
+  },
+  "/B06_S08_CONV2/C2_ADD_SEL0": {
+   "pads": 2,
+   "segs": 6,
+   "missing": []
+  },
+  "/B06_S08_CONV2/C2_ACC_CLR_N": {
+   "pads": 2,
+   "segs": 7,
+   "missing": []
+  },
+  "/B06_S08_CONV2/C2_CNT_RESET_N": {
+   "pads": 2,
+   "segs": 15,
+   "missing": []
+  },
+  "/B06_S08_CONV2/C2_ADD_SEL1": {
+   "pads": 2,
+   "segs": 6,
+   "missing": []
+  },
+  "/B06_S08_CONV2/C2_MEM_STAT_NOE": {
+   "pads": 2,
+   "segs": 6,
+   "missing": []
+  },
+  "/B06_S08_CONV2/C2_OC_LAST": {
+   "pads": 2,
+   "segs": 7,
+   "missing": []
+  },
+  "/B06_S08_CONV2/C2_LOOP_CLR_N": {
+   "pads": 2,
+   "segs": 7,
+   "missing": []
+  },
+  "MEM_NCE": {
+   "pads": 2,
+   "segs": 4,
+   "missing": []
+  },
+  "C2_MEM_WE": {
+   "pads": 2,
+   "segs": 7,
+   "missing": []
+  },
+  "C2_BUSY_N": {
+   "pads": 2,
+   "segs": 7,
+   "missing": []
+  },
+  "/B06_S08_CONV2/C2_SP_LAST": {
+   "pads": 3,
+   "segs": 11,
+   "missing": []
+  },
+  "/B06_S08_CONV2/C2_OUT_STB": {
+   "pads": 2,
+   "segs": 6,
+   "missing": []
+  },
+  "AUTO_3N84": {
+   "pads": 2,
+   "segs": 4,
+   "missing": []
+  },
+  "AUTO_3N85": {
+   "pads": 2,
+   "segs": 3,
+   "missing": []
+  },
+  "AUTO_2N2815": {
+   "pads": 2,
+   "segs": 4,
+   "missing": []
+  },
+  "AUTO_2N2813": {
+   "pads": 2,
+   "segs": 3,
+   "missing": []
+  },
+  "AUTO_2N2808": {
+   "pads": 2,
+   "segs": 5,
+   "missing": []
+  },
+  "AUTO_2N2806": {
+   "pads": 2,
+   "segs": 3,
+   "missing": []
+  },
+  "AUTO_2N2759": {
+   "pads": 2,
+   "segs": 3,
+   "missing": []
+  },
+  "AUTO_2N2757": {
+   "pads": 2,
+   "segs": 3,
+   "missing": []
+  },
+  "AUTO_2N2766": {
+   "pads": 2,
+   "segs": 5,
+   "missing": []
+  },
+  "AUTO_2N2764": {
+   "pads": 2,
+   "segs": 3,
+   "missing": []
+  },
+  "AUTO_2N2773": {
+   "pads": 2,
+   "segs": 4,
+   "missing": []
+  },
+  "AUTO_2N2771": {
+   "pads": 2,
+   "segs": 3,
+   "missing": []
+  },
+  "AUTO_2N2703": {
+   "pads": 2,
+   "segs": 2,
+   "missing": []
+  },
+  "AUTO_2N2704": {
+   "pads": 2,
+   "segs": 3,
+   "missing": []
+  },
+  "AUTO_2N2801": {
+   "pads": 2,
+   "segs": 2,
+   "missing": []
+  },
+  "AUTO_2N2799": {
+   "pads": 2,
+   "segs": 3,
+   "missing": []
+  },
+  "AUTO_3N82": {
+   "pads": 2,
+   "segs": 4,
+   "missing": []
+  },
+  "AUTO_2N2700": {
+   "pads": 2,
+   "segs": 3,
+   "missing": []
+  },
+  "AUTO_2N2761": {
+   "pads": 2,
+   "segs": 6,
+   "missing": []
+  },
+  "AUTO_2N2768": {
+   "pads": 2,
+   "segs": 4,
+   "missing": []
+  },
+  "AUTO_2N2775": {
+   "pads": 2,
+   "segs": 5,
+   "missing": []
+  },
+  "AUTO_2N2803": {
+   "pads": 2,
+   "segs": 3,
+   "missing": []
+  },
+  "AUTO_2N2810": {
+   "pads": 2,
+   "segs": 4,
+   "missing": []
+  },
+  "AUTO_2N2817": {
+   "pads": 2,
+   "segs": 4,
+   "missing": []
+  },
+  "/B06_S08_CONV2/C2_MEM_STAT_NCE": {
+   "pads": 2,
+   "segs": 3,
+   "missing": []
+  },
+  "/B06_S08_CONV2/C2_LANE_LAST": {
+   "pads": 4,
+   "segs": 12,
+   "missing": []
+  },
+  "/B06_S08_CONV2/C2_MEM_STAT_ACK": {
+   "pads": 2,
+   "segs": 4,
+   "missing": []
+  },
+  "/B06_S08_CONV2/C2_MEM_STAT_BUSY": {
+   "pads": 2,
+   "segs": 5,
+   "missing": []
+  },
+  "/B06_S08_CONV2/C2_REQ_START_N": {
+   "pads": 3,
+   "segs": 14,
+   "missing": []
+  },
+  "C2_BUSY": {
+   "pads": 3,
+   "segs": 11,
+   "missing": []
+  },
+  "MEM_DONE": {
+   "pads": 3,
+   "segs": 11,
+   "missing": []
+  },
+  "/B06_S08_CONV2/C2_MC1_7": {
+   "pads": 2,
+   "segs": 4,
+   "missing": []
+  },
+  "/B06_S08_CONV2/C2_MC1_6": {
+   "pads": 2,
+   "segs": 4,
+   "missing": []
+  },
+  "/B06_S08_CONV2/C2_MC1_5": {
+   "pads": 2,
+   "segs": 5,
+   "missing": []
+  },
+  "/B06_S08_CONV2/C2_MC1_4": {
+   "pads": 2,
+   "segs": 3,
+   "missing": []
+  },
+  "/B06_S08_CONV2/C2_MC1_3": {
+   "pads": 2,
+   "segs": 3,
+   "missing": []
+  },
+  "/B06_S08_CONV2/C2_MC1_2": {
+   "pads": 2,
+   "segs": 4,
+   "missing": []
+  },
+  "/B06_S08_CONV2/C2_MC1_1": {
+   "pads": 2,
+   "segs": 4,
+   "missing": []
+  },
+  "/B06_S08_CONV2/C2_MC1_0": {
+   "pads": 2,
+   "segs": 3,
+   "missing": []
+  },
+  "/B06_S08_CONV2/C2_ST0": {
+   "pads": 5,
+   "segs": 14,
+   "missing": []
+  },
+  "/B06_S08_CONV2/C2_ST1": {
+   "pads": 5,
+   "segs": 13,
+   "missing": []
+  },
+  "/B06_S08_CONV2/C2_ST2": {
+   "pads": 5,
+   "segs": 11,
+   "missing": []
+  },
+  "/B06_S08_CONV2/C2_ST4": {
+   "pads": 3,
+   "segs": 8,
+   "missing": []
+  },
+  "C2_START": {
+   "pads": 2,
+   "segs": 6,
+   "missing": []
+  },
+  "MEM_ACK": {
+   "pads": 5,
+   "segs": 18,
+   "missing": []
+  },
+  "/B06_S08_CONV2/C2_ST3": {
+   "pads": 5,
+   "segs": 13,
+   "missing": []
+  },
+  "/B06_S08_CONV2/C2_MC2_7": {
+   "pads": 2,
+   "segs": 6,
+   "missing": []
+  },
+  "/B06_S08_CONV2/C2_MC2_6": {
+   "pads": 2,
+   "segs": 6,
+   "missing": []
+  },
+  "/B06_S08_CONV2/C2_MC2_5": {
+   "pads": 2,
+   "segs": 5,
+   "missing": []
+  },
+  "/B06_S08_CONV2/C2_MC2_4": {
+   "pads": 2,
+   "segs": 5,
+   "missing": []
+  },
+  "/B06_S08_CONV2/C2_MC2_3": {
+   "pads": 2,
+   "segs": 5,
+   "missing": []
+  },
+  "/B06_S08_CONV2/C2_MC2_2": {
+   "pads": 2,
+   "segs": 4,
+   "missing": []
+  },
+  "/B06_S08_CONV2/C2_MC2_1": {
+   "pads": 2,
+   "segs": 5,
+   "missing": []
+  },
+  "/B06_S08_CONV2/C2_MC2_0": {
+   "pads": 2,
+   "segs": 3,
+   "missing": []
+  },
+  "/B06_S08_CONV2/C2_ACC_N": {
+   "pads": 2,
+   "segs": 6,
+   "missing": []
+  },
+  "/B06_S08_CONV2/C2_WAIT_A_N": {
+   "pads": 2,
+   "segs": 7,
+   "missing": []
+  },
+  "/B06_S08_CONV2/C2_WAIT_B_N": {
+   "pads": 2,
+   "segs": 6,
+   "missing": []
+  },
+  "/B06_S08_CONV2/C2_SHIFT_N": {
+   "pads": 2,
+   "segs": 6,
+   "missing": []
+  },
+  "/B06_S08_CONV2/C2_WAIT_A": {
+   "pads": 2,
+   "segs": 9,
+   "missing": []
+  },
+  "/B06_S08_CONV2/C2_WAIT_B": {
+   "pads": 2,
+   "segs": 10,
+   "missing": []
+  },
+  "/B06_S08_CONV2/C2_ACC_EN": {
+   "pads": 5,
+   "segs": 14,
+   "missing": []
+  },
+  "/B06_S08_CONV2/C2_LANE0": {
+   "pads": 2,
+   "segs": 5,
+   "missing": []
+  },
+  "/B06_S08_CONV2/C2_LANE1": {
+   "pads": 2,
+   "segs": 6,
+   "missing": []
+  },
+  "/B06_S08_CONV2/C2_LANE_PE_N": {
+   "pads": 2,
+   "segs": 5,
+   "missing": []
+  }
+ }
+}

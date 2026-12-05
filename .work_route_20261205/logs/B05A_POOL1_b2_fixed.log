@@ -1,0 +1,100 @@
+
+--- launch 13:21:52 budget=7200
+    | [w] ASTAR_W=2.0
+    | [order] nets=126 edges=198
+    |   pass0 expand cap 250000 (mid 1000000 >600mil, full 8000000 >1800mil)
+    |   pass0 20/198 pending=178 3s
+    |   pass0 40/198 pending=158 30s
+    |   pass0 60/198 pending=144 115s
+    |   pass0 80/198 pending=127 120s
+    |   pass0 100/198 pending=108 127s
+    |   pass0 120/198 pending=88 131s
+    |   pass0 140/198 pending=68 137s
+    |   pass0 160/198 pending=48 140s
+    |   pass0 180/198 pending=28 142s
+    |   [iter 0] cap 1000000 pending 10
+    | [iter 0] pending=10 retried_fixed=0 187s
+    |   [POOL1_OUT_DATA7] ripping ['MEM_DONE']
+    |   [iter 1] cap 3000000 pending 10
+    | [iter 1] pending=10 retried_fixed=0 357s
+    |   [POOL1_OUT_DATA7] ripping ['MEM_DONE']
+    |   [iter 2] cap 8000000 pending 10
+    | [iter 2] pending=10 retried_fixed=0 652s
+    |   [POOL1_OUT_DATA7] ripping ['MEM_DONE']
+    |   [iter 3] cap 8000000 pending 10
+    | [iter 3] pending=10 retried_fixed=0 977s
+    |   [POOL1_OUT_DATA7] ripping ['MEM_DONE']
+    |   [iter 4] cap 8000000 pending 10
+    | [iter 4] pending=10 retried_fixed=0 1311s
+    |   [POOL1_OUT_DATA7] ripping ['MEM_DONE']
+    |   [iter 5] cap 8000000 pending 10
+    | [iter 5] pending=10 retried_fixed=0 1627s
+    |   [POOL1_OUT_DATA7] ripping ['MEM_DONE']
+    |   [iter 6] cap 8000000 pending 10
+    | [iter 6] pending=10 retried_fixed=0 1899s
+    |   [POOL1_OUT_DATA7] ripping ['MEM_DONE']
+    |   [iter 7] cap 8000000 pending 10
+    | [iter 7] pending=10 retried_fixed=0 2223s
+    |   [POOL1_OUT_DATA7] ripping ['MEM_DONE']
+    | {"routed": 116, "failed": 10, "lines": 950, "vias": 157, "elapsed": 2297.9}
+    | failed: ['P1_DONE', 'POOL1_IN_ADDR8', 'POOL1_OUT_DATA4', 'POOL1_OUT_DATA7', 'POOL1_OUT_ADDR4', 'POOL1_OUT_DATA1', '/B05_S05_POOL1/NPOOL_SEL', '/B05_S05_POOL1/GT', 'P1_START', '/B05_S05_POOL1/UPDATE']
+[r1] rc=0 2298s failed: ['P1_DONE', 'POOL1_IN_ADDR8', 'POOL1_OUT_DATA4', 'POOL1_OUT_DATA7', 'POOL1_OUT_ADDR4', 'POOL1_OUT_DATA1', '/B05_S05_POOL1/NPOOL_SEL', '/B05_S05_POOL1/GT', 'P1_START', '/B05_S05_POOL1/UPDATE']
+[r1] verify errors=196 failed=10 
+    | [w] ASTAR_W=2.0
+    | [order] nets=126 edges=198
+    | [seed] failed nets=68 pending edges=128
+    |   [iter 0] cap 1000000 pending 128
+    | [iter 0] pending=14 retried_fixed=114 110s
+    |   [POOL1_OUT_DATA7] ripping ['MEM_DONE']
+    |   [iter 1] cap 3000000 pending 14
+    | [iter 1] pending=14 retried_fixed=0 304s
+    |   [POOL1_OUT_DATA7] ripping ['MEM_DONE']
+    |   [iter 2] cap 8000000 pending 14
+    | [iter 2] pending=14 retried_fixed=0 656s
+    |   [POOL1_OUT_DATA7] ripping ['MEM_DONE']
+    |   [iter 3] cap 8000000 pending 14
+    | [iter 3] pending=14 retried_fixed=0 1045s
+    |   [POOL1_OUT_DATA7] ripping ['MEM_DONE']
+    | {"routed": 112, "failed": 14, "lines": 943, "vias": 143, "elapsed": 1122.8}
+    | failed: ['MEM_ACK', 'POOL1_OUT_DATA4', 'POOL1_OUT_DATA7', 'POOL1_OUT_ADDR4', 'POOL1_OUT_DATA1', '/B05_S05_POOL1/OY_EN', '/B05_S05_POOL1/KC1', '/B05_S05_POOL1/OY_EQ_N', '/B05_S05_POOL1/ROW_STEP', '/B05_S05_POOL1/OX_PE_N', 'POOL1_OUT_ADDR3', 'POOL1_BUSY_N', 'POOL1_MEM_WE', 'POOL1_MEM_NCE_OUT']
+[r2] reroute 68 nets rc=0 1123s failed: ['MEM_ACK', 'POOL1_OUT_DATA4', 'POOL1_OUT_DATA7', 'POOL1_OUT_ADDR4', 'POOL1_OUT_DATA1', '/B05_S05_POOL1/OY_EN', '/B05_S05_POOL1/KC1', '/B05_S05_POOL1/OY_EQ_N', '/B05_S05_POOL1/ROW_STEP', '/B05_S05_POOL1/OX_PE_N', 'POOL1_OUT_ADDR3', 'POOL1_BUSY_N', 'POOL1_MEM_WE', 'POOL1_MEM_NCE_OUT']
+[r2] verify errors=135 failed=14
+    | [w] ASTAR_W=2.0
+    | [order] nets=126 edges=198
+    | [seed] failed nets=51 pending edges=103
+    |   [iter 0] cap 1000000 pending 103
+    | [iter 0] pending=13 retried_fixed=90 79s
+    |   [POOL1_OUT_DATA7] ripping ['MEM_DONE']
+    |   [iter 1] cap 3000000 pending 13
+    | [iter 1] pending=13 retried_fixed=0 275s
+    |   [POOL1_OUT_DATA7] ripping ['MEM_DONE']
+    |   [iter 2] cap 8000000 pending 13
+    | [iter 2] pending=13 retried_fixed=0 608s
+    |   [POOL1_OUT_DATA7] ripping ['MEM_DONE']
+    |   [iter 3] cap 8000000 pending 13
+    | [iter 3] pending=13 retried_fixed=0 963s
+    |   [POOL1_OUT_DATA7] ripping ['MEM_DONE']
+    | {"routed": 113, "failed": 13, "lines": 955, "vias": 154, "elapsed": 1034.6}
+    | failed: ['POOL1_OUT_DATA4', 'POOL1_OUT_DATA7', 'POOL1_OUT_ADDR4', 'POOL1_OUT_DATA1', '/B05_S05_POOL1/OY_EN', '/B05_S05_POOL1/KC1', '/B05_S05_POOL1/OY_EQ_N', '/B05_S05_POOL1/ROW_STEP', '/B05_S05_POOL1/OX_PE_N', 'POOL1_OUT_ADDR3', 'POOL1_BUSY_N', 'POOL1_MEM_WE', 'POOL1_MEM_NCE_OUT']
+[r3] reroute 51 nets rc=0 1035s failed: ['POOL1_OUT_DATA4', 'POOL1_OUT_DATA7', 'POOL1_OUT_ADDR4', 'POOL1_OUT_DATA1', '/B05_S05_POOL1/OY_EN', '/B05_S05_POOL1/KC1', '/B05_S05_POOL1/OY_EQ_N', '/B05_S05_POOL1/ROW_STEP', '/B05_S05_POOL1/OX_PE_N', 'POOL1_OUT_ADDR3', 'POOL1_BUSY_N', 'POOL1_MEM_WE', 'POOL1_MEM_NCE_OUT']
+[r3] verify errors=142 failed=13
+    | [w] ASTAR_W=2.0
+    | [order] nets=126 edges=198
+    | [seed] failed nets=46 pending edges=95
+    |   [iter 0] cap 1000000 pending 95
+    | [iter 0] pending=13 retried_fixed=82 83s
+    |   [POOL1_OUT_DATA7] ripping ['MEM_DONE']
+    |   [iter 1] cap 3000000 pending 13
+    | [iter 1] pending=13 retried_fixed=0 287s
+    |   [POOL1_OUT_DATA7] ripping ['MEM_DONE']
+    |   [iter 2] cap 8000000 pending 13
+    | [iter 2] pending=13 retried_fixed=0 637s
+    |   [POOL1_OUT_DATA7] ripping ['MEM_DONE']
+    |   [iter 3] cap 8000000 pending 13
+    | [iter 3] pending=13 retried_fixed=0 1023s
+    |   [POOL1_OUT_DATA7] ripping ['MEM_DONE']
+    | {"routed": 113, "failed": 13, "lines": 960, "vias": 155, "elapsed": 1101.5}
+    | failed: ['POOL1_OUT_DATA4', 'POOL1_OUT_DATA7', 'POOL1_OUT_ADDR4', 'POOL1_OUT_DATA1', '/B05_S05_POOL1/OY_EN', '/B05_S05_POOL1/KC1', '/B05_S05_POOL1/OY_EQ_N', '/B05_S05_POOL1/ROW_STEP', '/B05_S05_POOL1/OX_PE_N', 'POOL1_OUT_ADDR3', 'POOL1_BUSY_N', 'POOL1_MEM_WE', 'POOL1_MEM_NCE_OUT']
+[r4] reroute 46 nets rc=0 1102s failed: ['POOL1_OUT_DATA4', 'POOL1_OUT_DATA7', 'POOL1_OUT_ADDR4', 'POOL1_OUT_DATA1', '/B05_S05_POOL1/OY_EN', '/B05_S05_POOL1/KC1', '/B05_S05_POOL1/OY_EQ_N', '/B05_S05_POOL1/ROW_STEP', '/B05_S05_POOL1/OX_PE_N', 'POOL1_OUT_ADDR3', 'POOL1_BUSY_N', 'POOL1_MEM_WE', 'POOL1_MEM_NCE_OUT']
+[r4] verify errors=148 failed=13
+{"errors": 135, "failed": 14, "nets": 112, "segs": 934, "vias": 143}

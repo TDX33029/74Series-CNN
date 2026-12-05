@@ -1,0 +1,50 @@
+
+--- v2 launch 18:58:36
+    | [w] ASTAR_W=2.0
+    | [order] nets=131 edges=201
+    |   pass0 expand cap 250000 (mid 1000000 >600mil, full 8000000 >1800mil)
+    |   pass0 20/201 pending=181 4s
+    |   pass0 40/201 pending=161 34s
+    |   pass0 60/201 pending=141 75s
+    |   pass0 80/201 pending=121 200s
+    |   pass0 100/201 pending=103 901s
+    |   pass0 120/201 pending=83 1000s
+    |   pass0 140/201 pending=63 1029s
+    |   pass0 160/201 pending=48 1160s
+    |   pass0 180/201 pending=30 1197s
+    |   pass0 200/201 pending=10 1201s
+    |   [iter 0] cap 1000000 pending 9
+    | [iter 0] pending=8 retried_fixed=1 1301s
+    |   [/B08_S09_FC1/FC_S12_7] ripping ['/B08_S09_FC1/FC_MEM_STAT_BUSY', '/B08_S09_FC1/FC_P3_0', '/B08_S09_FC1/FC_S12_10', '/B08_S09_FC1/FC_S12_14', '/B08_S09_FC1/FC_S12_5', '/B08_S09_FC1/FC_S12_6']
+    |   [iter 1] cap 3000000 pending 9
+    | [iter 1] pending=3 retried_fixed=6 1565s
+    |   [/B08_S09_FC1/FC_S12_14] ripping ['/B08_S09_FC1/FC_BM5', '/B08_S09_FC1/FC_BM7', '/B08_S09_FC1/FC_S12_12', '/B08_S09_FC1/FC_S12_13']
+    |   [iter 2] cap 8000000 pending 3
+    | [iter 2] pending=1 retried_fixed=2 1826s
+    |   [/B08_S09_FC1/FC_S12_11] ripping ['/B08_S09_FC1/FC_B2_6', '/B08_S09_FC1/FC_BM10', '/B08_S09_FC1/FC_BM11', '/B08_S09_FC1/FC_PSUM14', '/B08_S09_FC1/FC_PSUM_C0', '/B08_S09_FC1/FC_PSUM_C3']
+    | {"routed": 131, "failed": 0, "lines": 1356, "vias": 255, "elapsed": 1973.9}
+    | failed: []
+[r1] rc=0 1974s failed: []
+[r1] verify errors=3 failed=0 
+    | [w] ASTAR_W=2.0
+    | [order] nets=131 edges=201
+    | [seed] failed nets=0 pending edges=0
+    | {"routed": 131, "failed": 0, "lines": 1318, "vias": 255, "elapsed": 1.1}
+    | failed: []
+[r2] reroute 1 nets rc=0 1s failed: []
+[r2] verify errors=3 failed=0
+    | [w] ASTAR_W=2.0
+    | [order] nets=131 edges=201
+    | [seed] failed nets=0 pending edges=0
+    | {"routed": 131, "failed": 0, "lines": 1318, "vias": 255, "elapsed": 1.0}
+    | failed: []
+[r3] reroute 1 nets rc=0 1s failed: []
+[r3] verify errors=3 failed=0
+    | [w] ASTAR_W=2.0
+    | [order] nets=131 edges=201
+    | [seed] failed nets=0 pending edges=0
+    | {"routed": 131, "failed": 0, "lines": 1318, "vias": 255, "elapsed": 0.9}
+    | failed: []
+[r4] reroute 1 nets rc=0 1s failed: []
+[r4] verify errors=3 failed=0
+{"errors": 3, "failed": 0, "nets": 131, "segs": 1318, "vias": 255}

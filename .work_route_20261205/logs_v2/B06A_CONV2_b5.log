@@ -1,0 +1,102 @@
+
+--- v2 launch 17:03:18
+    | [w] ASTAR_W=2.0
+    | [order] nets=165 edges=201
+    |   pass0 expand cap 250000 (mid 1000000 >600mil, full 8000000 >1800mil)
+    |   pass0 20/201 pending=181 2s
+    |   pass0 40/201 pending=161 5s
+    |   pass0 60/201 pending=143 21s
+    |   pass0 80/201 pending=123 47s
+    |   pass0 100/201 pending=109 67s
+    |   pass0 120/201 pending=92 132s
+    |   pass0 140/201 pending=72 204s
+    |   pass0 160/201 pending=52 219s
+    |   pass0 180/201 pending=32 248s
+    |   pass0 200/201 pending=13 260s
+    |   [iter 0] cap 1000000 pending 12
+    | [iter 0] pending=12 retried_fixed=0 269s
+    |   [rip-max] limited to 6: ['AUTO_5N8189', 'AUTO_8N340', 'AUTO_8N342', 'AUTO_8N343', 'C2_ACC14', 'DATA4']
+    |   [DATA3] ripping ['AUTO_5N8189', 'AUTO_8N340', 'AUTO_8N342', 'AUTO_8N343', 'C2_ACC14', 'DATA4']
+    |   [iter 1] cap 3000000 pending 12
+    | [iter 1] pending=11 retried_fixed=1 286s
+    |   [DATA3] ripping ['AUTO_5N8189', 'AUTO_8N340', 'AUTO_8N342', 'AUTO_8N343', 'C2_ACC10', 'C2_ACC14']
+    |   [iter 2] cap 8000000 pending 11
+    | [iter 2] pending=11 retried_fixed=0 288s
+    |   [DATA3] ripping ['AUTO_5N8189', 'AUTO_8N340', 'AUTO_8N342', 'AUTO_8N343', 'C2_ACC10', 'C2_ACC14']
+    |   [iter 3] cap 8000000 pending 11
+    | [iter 3] pending=11 retried_fixed=0 290s
+    |   [DATA3] ripping ['AUTO_5N8189', 'AUTO_8N340', 'AUTO_8N342', 'AUTO_8N343', 'C2_ACC10', 'C2_ACC14']
+    |   [iter 4] cap 8000000 pending 11
+    | [iter 4] pending=11 retried_fixed=0 292s
+    |   [DATA3] ripping ['AUTO_5N8189', 'AUTO_8N340', 'AUTO_8N342', 'AUTO_8N343', 'C2_ACC10', 'C2_ACC14']
+    |   [iter 5] cap 8000000 pending 11
+    | [iter 5] pending=11 retried_fixed=0 293s
+    |   [DATA3] ripping ['AUTO_5N8189', 'AUTO_8N340', 'AUTO_8N342', 'AUTO_8N343', 'C2_ACC10', 'C2_ACC14']
+    |   [iter 6] cap 8000000 pending 11
+    | [iter 6] pending=11 retried_fixed=0 295s
+    |   [DATA3] ripping ['AUTO_5N8189', 'AUTO_8N340', 'AUTO_8N342', 'AUTO_8N343', 'C2_ACC10', 'C2_ACC14']
+    |   [iter 7] cap 8000000 pending 11
+    | [iter 7] pending=11 retried_fixed=0 297s
+    |   [DATA3] ripping ['AUTO_5N8189', 'AUTO_8N340', 'AUTO_8N342', 'AUTO_8N343', 'C2_ACC10', 'C2_ACC14']
+    | {"routed": 156, "failed": 9, "lines": 1129, "vias": 153, "elapsed": 298.0}
+    | failed: ['DATA5', 'DATA7', 'DATA2', '/B06_S08_CONV2/C2_PSUM12', 'DATA1', 'DATA3', '/B06_S08_CONV2/C2_PSUM6', '/B06_S08_CONV2/C2_BM14', '/B06_S08_CONV2/C2_BM12']
+[r1] rc=0 298s failed: ['DATA5', 'DATA7', 'DATA2', '/B06_S08_CONV2/C2_PSUM12', 'DATA1', 'DATA3', '/B06_S08_CONV2/C2_PSUM6', '/B06_S08_CONV2/C2_BM14', '/B06_S08_CONV2/C2_BM12']
+[r1] verify errors=2 failed=9 
+    | [w] ASTAR_W=2.0
+    | [order] nets=165 edges=201
+    | [seed] failed nets=11 pending edges=16
+    |   [iter 0] cap 1000000 pending 16
+    | [iter 0] pending=11 retried_fixed=5 2s
+    |   [DATA3] ripping ['AUTO_5N8189', 'AUTO_8N340', 'AUTO_8N342', 'AUTO_8N343', 'C2_ACC10', 'C2_ACC14']
+    |   [iter 1] cap 3000000 pending 11
+    | [iter 1] pending=11 retried_fixed=0 5s
+    |   [DATA3] ripping ['AUTO_5N8189', 'AUTO_8N340', 'AUTO_8N342', 'AUTO_8N343', 'C2_ACC10', 'C2_ACC14']
+    |   [iter 2] cap 8000000 pending 11
+    | [iter 2] pending=11 retried_fixed=0 6s
+    |   [DATA3] ripping ['AUTO_5N8189', 'AUTO_8N340', 'AUTO_8N342', 'AUTO_8N343', 'C2_ACC10', 'C2_ACC14']
+    |   [iter 3] cap 8000000 pending 11
+    | [iter 3] pending=11 retried_fixed=0 8s
+    |   [DATA3] ripping ['AUTO_5N8189', 'AUTO_8N340', 'AUTO_8N342', 'AUTO_8N343', 'C2_ACC10', 'C2_ACC14']
+    | {"routed": 156, "failed": 9, "lines": 1121, "vias": 153, "elapsed": 9.0}
+    | failed: ['DATA5', 'DATA7', 'DATA2', '/B06_S08_CONV2/C2_PSUM12', 'DATA1', 'DATA3', '/B06_S08_CONV2/C2_PSUM6', '/B06_S08_CONV2/C2_BM14', '/B06_S08_CONV2/C2_BM12']
+[r2] reroute 11 nets rc=0 9s failed: ['DATA5', 'DATA7', 'DATA2', '/B06_S08_CONV2/C2_PSUM12', 'DATA1', 'DATA3', '/B06_S08_CONV2/C2_PSUM6', '/B06_S08_CONV2/C2_BM14', '/B06_S08_CONV2/C2_BM12']
+[r2] verify errors=0 failed=9
+    | [w] ASTAR_W=2.0
+    | [order] nets=165 edges=201
+    | [seed] failed nets=9 pending edges=14
+    |   [iter 0] cap 1000000 pending 14
+    | [iter 0] pending=11 retried_fixed=3 2s
+    |   [DATA3] ripping ['AUTO_5N8189', 'AUTO_8N340', 'AUTO_8N342', 'AUTO_8N343', 'C2_ACC10', 'C2_ACC14']
+    |   [iter 1] cap 3000000 pending 11
+    | [iter 1] pending=11 retried_fixed=0 4s
+    |   [DATA3] ripping ['AUTO_5N8189', 'AUTO_8N340', 'AUTO_8N342', 'AUTO_8N343', 'C2_ACC10', 'C2_ACC14']
+    |   [iter 2] cap 8000000 pending 11
+    | [iter 2] pending=11 retried_fixed=0 6s
+    |   [DATA3] ripping ['AUTO_5N8189', 'AUTO_8N340', 'AUTO_8N342', 'AUTO_8N343', 'C2_ACC10', 'C2_ACC14']
+    |   [iter 3] cap 8000000 pending 11
+    | [iter 3] pending=11 retried_fixed=0 7s
+    |   [DATA3] ripping ['AUTO_5N8189', 'AUTO_8N340', 'AUTO_8N342', 'AUTO_8N343', 'C2_ACC10', 'C2_ACC14']
+    | {"routed": 156, "failed": 9, "lines": 1121, "vias": 153, "elapsed": 8.5}
+    | failed: ['DATA5', 'DATA7', 'DATA2', '/B06_S08_CONV2/C2_PSUM12', 'DATA1', 'DATA3', '/B06_S08_CONV2/C2_PSUM6', '/B06_S08_CONV2/C2_BM14', '/B06_S08_CONV2/C2_BM12']
+[r3] reroute 9 nets rc=0 9s failed: ['DATA5', 'DATA7', 'DATA2', '/B06_S08_CONV2/C2_PSUM12', 'DATA1', 'DATA3', '/B06_S08_CONV2/C2_PSUM6', '/B06_S08_CONV2/C2_BM14', '/B06_S08_CONV2/C2_BM12']
+[r3] verify errors=0 failed=9
+    | [w] ASTAR_W=2.0
+    | [order] nets=165 edges=201
+    | [seed] failed nets=9 pending edges=14
+    |   [iter 0] cap 1000000 pending 14
+    | [iter 0] pending=11 retried_fixed=3 2s
+    |   [DATA3] ripping ['AUTO_5N8189', 'AUTO_8N340', 'AUTO_8N342', 'AUTO_8N343', 'C2_ACC10', 'C2_ACC14']
+    |   [iter 1] cap 3000000 pending 11
+    | [iter 1] pending=11 retried_fixed=0 4s
+    |   [DATA3] ripping ['AUTO_5N8189', 'AUTO_8N340', 'AUTO_8N342', 'AUTO_8N343', 'C2_ACC10', 'C2_ACC14']
+    |   [iter 2] cap 8000000 pending 11
+    | [iter 2] pending=11 retried_fixed=0 6s
+    |   [DATA3] ripping ['AUTO_5N8189', 'AUTO_8N340', 'AUTO_8N342', 'AUTO_8N343', 'C2_ACC10', 'C2_ACC14']
+    |   [iter 3] cap 8000000 pending 11
+    | [iter 3] pending=11 retried_fixed=0 7s
+    |   [DATA3] ripping ['AUTO_5N8189', 'AUTO_8N340', 'AUTO_8N342', 'AUTO_8N343', 'C2_ACC10', 'C2_ACC14']
+    | {"routed": 156, "failed": 9, "lines": 1121, "vias": 153, "elapsed": 8.3}
+    | failed: ['DATA5', 'DATA7', 'DATA2', '/B06_S08_CONV2/C2_PSUM12', 'DATA1', 'DATA3', '/B06_S08_CONV2/C2_PSUM6', '/B06_S08_CONV2/C2_BM14', '/B06_S08_CONV2/C2_BM12']
+[r4] reroute 9 nets rc=0 9s failed: ['DATA5', 'DATA7', 'DATA2', '/B06_S08_CONV2/C2_PSUM12', 'DATA1', 'DATA3', '/B06_S08_CONV2/C2_PSUM6', '/B06_S08_CONV2/C2_BM14', '/B06_S08_CONV2/C2_BM12']
+[r4] verify errors=0 failed=9
+{"errors": 0, "failed": 9, "nets": 156, "segs": 1121, "vias": 153}

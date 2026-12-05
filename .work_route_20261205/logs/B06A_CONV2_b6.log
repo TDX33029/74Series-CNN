@@ -1,0 +1,100 @@
+
+--- launch 07:28:00 budget=7200
+    | [w] ASTAR_W=2.0
+    | [order] nets=127 edges=194
+    |   pass0 expand cap 250000 (mid 1000000 >600mil, full 8000000 >1800mil)
+    |   pass0 20/194 pending=174 36s
+    |   pass0 40/194 pending=162 259s
+    |   pass0 60/194 pending=153 274s
+    |   pass0 80/194 pending=139 283s
+    |   pass0 100/194 pending=119 351s
+    |   pass0 120/194 pending=99 524s
+    |   pass0 140/194 pending=79 599s
+    |   pass0 160/194 pending=60 748s
+    |   pass0 180/194 pending=41 782s
+    |   [iter 0] cap 1000000 pending 27
+    | [iter 0] pending=24 retried_fixed=3 982s
+    |   [DATA0] ripping ['/B06_S15_REQUANT_C2/C2_RQ_HIGH_L2_0', 'DATA5']
+    |   [iter 1] cap 3000000 pending 25
+    | [iter 1] pending=22 retried_fixed=3 1382s
+    |   [DATA5] ripping ['DATA7']
+    |   [iter 2] cap 8000000 pending 22
+    | [iter 2] pending=22 retried_fixed=0 2604s
+    |   [DATA5] ripping ['DATA7']
+    |   [iter 3] cap 8000000 pending 22
+    | [iter 3] pending=22 retried_fixed=0 3342s
+    |   [DATA5] ripping ['DATA7']
+    |   [iter 4] cap 8000000 pending 22
+    | [iter 4] pending=22 retried_fixed=0 4276s
+    |   [DATA5] ripping ['DATA7']
+    |   [iter 5] cap 8000000 pending 22
+    | [iter 5] pending=22 retried_fixed=0 5050s
+    |   [DATA5] ripping ['DATA7']
+    |   [iter 6] cap 8000000 pending 22
+    | [iter 6] pending=22 retried_fixed=0 5739s
+    |   [DATA5] ripping ['DATA7']
+    |   [iter 7] cap 8000000 pending 22
+    | [iter 7] pending=22 retried_fixed=0 6374s
+    |   [DATA5] ripping ['DATA7']
+    | {"routed": 105, "failed": 22, "lines": 928, "vias": 133, "elapsed": 6553.0}
+    | failed: ['DATA5', '/B06_S08_CONV2/C2_SHIFT_EN', '/B06_S15_REQUANT_C2/C2_RQ_SAT0', 'C2_ACC11', 'C2_REQ_QSTB', '/B06_S08_CONV2/C2_MEM_STAT_DONE', '/B06_S08_CONV2/C2_BM9', '/B06_S08_CONV2/C2_PSUM16', '/B06_S08_CONV2/C2_POINT_LAST', '/B06_S08_CONV2/C2_BM11', '/B06_S08_CONV2/C2_ACC_MR_N', '/B06_S08_CONV2/C2_OUT_BUF_N', '/B06_S08_CONV2/C2_POINT_LAST_C', '/B06_S08_CONV2/C2_BM8', '/B06_S08_CONV2/C2_B_LOAD', 'C2_REQ_START', 'C2_ACC12', 'C2_ACC14', 'C2_ACC10', '/B06_S15_REQUANT_C2/C2_RQ_NEG_N', '/B06_S15_REQUANT_C2/C2_RQ_HIGH_L2_0', '/B06_S08_CONV2/C2_PSUM17']
+[r1] rc=0 6554s failed: ['DATA5', '/B06_S08_CONV2/C2_SHIFT_EN', '/B06_S15_REQUANT_C2/C2_RQ_SAT0', 'C2_ACC11', 'C2_REQ_QSTB', '/B06_S08_CONV2/C2_MEM_STAT_DONE', '/B06_S08_CONV2/C2_BM9', '/B06_S08_CONV2/C2_PSUM16', '/B06_S08_CONV2/C2_POINT_LAST', '/B06_S08_CONV2/C2_BM11', '/B06_S08_CONV2/C2_ACC_MR_N', '/B06_S08_CONV2/C2_OUT_BUF_N', '/B06_S08_CONV2/C2_POINT_LAST_C', '/B06_S08_CONV2/C2_BM8', '/B06_S08_CONV2/C2_B_LOAD', 'C2_REQ_START', 'C2_ACC12', 'C2_ACC14', 'C2_ACC10', '/B06_S15_REQUANT_C2/C2_RQ_NEG_N', '/B06_S15_REQUANT_C2/C2_RQ_HIGH_L2_0', '/B06_S08_CONV2/C2_PSUM17']
+[r1] verify errors=1 failed=22 
+    | [w] ASTAR_W=2.0
+    | [order] nets=127 edges=194
+    | [seed] failed nets=23 pending edges=36
+    |   [iter 0] cap 1000000 pending 36
+    | [iter 0] pending=25 retried_fixed=11 213s
+    |   [rip-max] limited to 8: ['/B06_S08_CONV2/C2_BM12', '/B06_S08_CONV2/C2_SUM12', '/B06_S08_CONV2/C2_SUM20', 'C2_ACC24', 'C2_ACC25', 'C2_ACC26', 'C2_REQ_DONE', 'CLK']
+    |   [C2_ACC12] ripping ['/B06_S08_CONV2/C2_BM12', '/B06_S08_CONV2/C2_SUM12', '/B06_S08_CONV2/C2_SUM20', 'C2_ACC24', 'C2_ACC25', 'C2_ACC26', 'C2_REQ_DONE', 'CLK']
+    |   [iter 1] cap 3000000 pending 26
+    | [iter 1] pending=20 retried_fixed=6 724s
+    |   [DATA5] ripping ['DATA7']
+    |   [iter 2] cap 8000000 pending 21
+    | [iter 2] pending=17 retried_fixed=4 1576s
+    |   [DATA5] ripping ['DATA7']
+    |   time budget hit
+    | {"routed": 110, "failed": 17, "lines": 1048, "vias": 157, "elapsed": 1920.8}
+    | failed: ['DATA5', '/B06_S08_CONV2/C2_SHIFT_EN', 'C2_ACC11', '/B06_S08_CONV2/C2_POINT_LAST', '/B06_S08_CONV2/C2_BM11', '/B06_S08_CONV2/C2_ACC_MR_N', '/B06_S08_CONV2/C2_OUT_BUF_N', '/B06_S08_CONV2/C2_POINT_LAST_C', '/B06_S08_CONV2/C2_BM8', '/B06_S08_CONV2/C2_B_LOAD', 'C2_REQ_START', 'C2_ACC12', 'C2_ACC14', 'C2_ACC10', '/B06_S15_REQUANT_C2/C2_RQ_NEG_N', '/B06_S15_REQUANT_C2/C2_RQ_HIGH_L2_0', '/B06_S08_CONV2/C2_PSUM17']
+[r2] reroute 23 nets rc=0 1922s failed: ['DATA5', '/B06_S08_CONV2/C2_SHIFT_EN', 'C2_ACC11', '/B06_S08_CONV2/C2_POINT_LAST', '/B06_S08_CONV2/C2_BM11', '/B06_S08_CONV2/C2_ACC_MR_N', '/B06_S08_CONV2/C2_OUT_BUF_N', '/B06_S08_CONV2/C2_POINT_LAST_C', '/B06_S08_CONV2/C2_BM8', '/B06_S08_CONV2/C2_B_LOAD', 'C2_REQ_START', 'C2_ACC12', 'C2_ACC14', 'C2_ACC10', '/B06_S15_REQUANT_C2/C2_RQ_NEG_N', '/B06_S15_REQUANT_C2/C2_RQ_HIGH_L2_0', '/B06_S08_CONV2/C2_PSUM17']
+[r2] verify errors=0 failed=17
+    | [w] ASTAR_W=2.0
+    | [order] nets=127 edges=194
+    | [seed] failed nets=17 pending edges=27
+    |   [iter 0] cap 1000000 pending 27
+    | [iter 0] pending=18 retried_fixed=9 147s
+    |   [rip-max] limited to 8: ['/B06_S08_CONV2/C2_SUM12', '/B06_S08_CONV2/C2_SUM21', '/B06_S15_REQUANT_C2/C2_RQ_SAT3', 'C2_ACC19', 'C2_ACC24', 'C2_ACC25', 'C2_ACC26', 'C2_ACC9']
+    |   [C2_ACC12] ripping ['/B06_S08_CONV2/C2_SUM12', '/B06_S08_CONV2/C2_SUM21', '/B06_S15_REQUANT_C2/C2_RQ_SAT3', 'C2_ACC19', 'C2_ACC24', 'C2_ACC25', 'C2_ACC26', 'C2_ACC9']
+    |   [iter 1] cap 3000000 pending 20
+    | [iter 1] pending=17 retried_fixed=3 698s
+    |   [DATA5] ripping ['DATA7']
+    |   [iter 2] cap 8000000 pending 18
+    | [iter 2] pending=17 retried_fixed=1 1381s
+    |   [DATA5] ripping ['DATA7']
+    |   [iter 3] cap 8000000 pending 17
+    | [iter 3] pending=17 retried_fixed=0 2009s
+    |   [DATA5] ripping ['DATA7']
+    | {"routed": 110, "failed": 17, "lines": 1069, "vias": 156, "elapsed": 2256.5}
+    | failed: ['DATA5', '/B06_S08_CONV2/C2_SHIFT_EN', 'C2_ACC11', '/B06_S08_CONV2/C2_POINT_LAST', '/B06_S08_CONV2/C2_BM11', '/B06_S08_CONV2/C2_ACC_MR_N', '/B06_S08_CONV2/C2_OUT_BUF_N', '/B06_S08_CONV2/C2_POINT_LAST_C', '/B06_S08_CONV2/C2_BM8', '/B06_S08_CONV2/C2_B_LOAD', 'C2_REQ_START', 'C2_ACC14', '/B06_S15_REQUANT_C2/C2_RQ_SAT3', 'C2_ACC10', '/B06_S15_REQUANT_C2/C2_RQ_NEG_N', '/B06_S15_REQUANT_C2/C2_RQ_HIGH_L2_0', '/B06_S08_CONV2/C2_PSUM17']
+[r3] reroute 17 nets rc=0 2257s failed: ['DATA5', '/B06_S08_CONV2/C2_SHIFT_EN', 'C2_ACC11', '/B06_S08_CONV2/C2_POINT_LAST', '/B06_S08_CONV2/C2_BM11', '/B06_S08_CONV2/C2_ACC_MR_N', '/B06_S08_CONV2/C2_OUT_BUF_N', '/B06_S08_CONV2/C2_POINT_LAST_C', '/B06_S08_CONV2/C2_BM8', '/B06_S08_CONV2/C2_B_LOAD', 'C2_REQ_START', 'C2_ACC14', '/B06_S15_REQUANT_C2/C2_RQ_SAT3', 'C2_ACC10', '/B06_S15_REQUANT_C2/C2_RQ_NEG_N', '/B06_S15_REQUANT_C2/C2_RQ_HIGH_L2_0', '/B06_S08_CONV2/C2_PSUM17']
+[r3] verify errors=1 failed=17
+    | [w] ASTAR_W=2.0
+    | [order] nets=127 edges=194
+    | [seed] failed nets=18 pending edges=29
+    |   [iter 0] cap 1000000 pending 29
+    | [iter 0] pending=18 retried_fixed=11 110s
+    |   [DATA5] ripping ['DATA7']
+    |   [iter 1] cap 3000000 pending 19
+    | [iter 1] pending=18 retried_fixed=1 414s
+    |   [DATA7] ripping ['/B06_S08_CONV2/C2_ACCSUM_C1', '/B06_S15_REQUANT_C2/C2_RQ_SAT0', '/B06_S15_REQUANT_C2/C2_RQ_SAT1', 'C2_ACC21', 'C2_REQ_DONE', 'DATA4']
+    |   [iter 2] cap 8000000 pending 19
+    | [iter 2] pending=17 retried_fixed=2 871s
+    |   [C2_REQ_START] ripping ['/B06_S08_CONV2/C2_PSUM17', 'DATA0']
+    |   [iter 3] cap 8000000 pending 17
+    | [iter 3] pending=16 retried_fixed=1 1063s
+    |   [C2_REQ_DONE] ripping ['C2_ACC31', 'C2_REQ_START']
+    | {"routed": 112, "failed": 15, "lines": 1125, "vias": 167, "elapsed": 1158.2}
+    | failed: ['/B06_S08_CONV2/C2_SHIFT_EN', 'C2_ACC11', '/B06_S08_CONV2/C2_POINT_LAST', '/B06_S08_CONV2/C2_BM11', '/B06_S08_CONV2/C2_ACCSUM_C1', '/B06_S08_CONV2/C2_ACC_MR_N', '/B06_S08_CONV2/C2_OUT_BUF_N', '/B06_S08_CONV2/C2_POINT_LAST_C', '/B06_S08_CONV2/C2_BM8', '/B06_S08_CONV2/C2_B_LOAD', 'C2_ACC14', '/B06_S15_REQUANT_C2/C2_RQ_SAT3', 'C2_ACC10', '/B06_S15_REQUANT_C2/C2_RQ_HIGH_L2_0', '/B06_S08_CONV2/C2_PSUM17']
+[r4] reroute 18 nets rc=0 1159s failed: ['/B06_S08_CONV2/C2_SHIFT_EN', 'C2_ACC11', '/B06_S08_CONV2/C2_POINT_LAST', '/B06_S08_CONV2/C2_BM11', '/B06_S08_CONV2/C2_ACCSUM_C1', '/B06_S08_CONV2/C2_ACC_MR_N', '/B06_S08_CONV2/C2_OUT_BUF_N', '/B06_S08_CONV2/C2_POINT_LAST_C', '/B06_S08_CONV2/C2_BM8', '/B06_S08_CONV2/C2_B_LOAD', 'C2_ACC14', '/B06_S15_REQUANT_C2/C2_RQ_SAT3', 'C2_ACC10', '/B06_S15_REQUANT_C2/C2_RQ_HIGH_L2_0', '/B06_S08_CONV2/C2_PSUM17']
+[r4] verify errors=1 failed=15
+{"errors": 0, "failed": 17, "nets": 110, "segs": 1030, "vias": 157}

@@ -1,0 +1,44 @@
+
+--- v2 launch 19:23:53
+    | [w] ASTAR_W=2.0
+    | [order] nets=127 edges=194
+    |   pass0 expand cap 250000 (mid 1000000 >600mil, full 8000000 >1800mil)
+    |   pass0 20/194 pending=174 2s
+    |   pass0 40/194 pending=154 18s
+    |   pass0 60/194 pending=135 75s
+    |   pass0 80/194 pending=120 199s
+    |   pass0 100/194 pending=101 561s
+    |   pass0 120/194 pending=81 641s
+    |   pass0 140/194 pending=62 691s
+    |   pass0 160/194 pending=48 773s
+    |   pass0 180/194 pending=28 784s
+    |   [iter 0] cap 1000000 pending 14
+    | [iter 0] pending=14 retried_fixed=0 917s
+    |   [DATA5] ripping ['/B06_S08_CONV2/C2_BM8', '/B06_S15_REQUANT_C2/C2_RQ_NEG_N', 'C2_REQ_START', 'DATA7']
+    |   [iter 1] cap 3000000 pending 14
+    | [iter 1] pending=5 retried_fixed=9 1250s
+    |   [DATA7] ripping ['/B06_S15_REQUANT_C2/C2_RQ_SAT0', '/B06_S15_REQUANT_C2/C2_RQ_SAT2', 'C2_ACC23', 'C2_REQ_QSTB', 'DATA4', 'DATA5']
+    |   [iter 2] cap 8000000 pending 5
+    | [iter 2] pending=2 retried_fixed=3 1534s
+    |   [DATA5] ripping ['/B06_S15_REQUANT_C2/C2_RQ_NEG_N', 'C2_REQ_DONE', 'C2_REQ_START', 'DATA0', 'DATA7']
+    |   [iter 3] cap 8000000 pending 2
+    | [iter 3] pending=2 retried_fixed=0 1752s
+    |   [DATA0] ripping ['/B06_S08_CONV2/C2_BM14', '/B06_S15_REQUANT_C2/C2_RQ_HIGH_L2_0', 'C2_ACC19', 'C2_ACC21', 'C2_REQ_DONE', 'C2_REQ_START']
+    |   [iter 4] cap 8000000 pending 2
+    | [iter 4] pending=1 retried_fixed=1 1784s
+    |   [rip-max] limited to 6: ['/B06_S08_CONV2/C2_BM8', '/B06_S08_CONV2/C2_SUM10', 'C2_ACC10', 'C2_ACC22', 'C2_ACC29', 'C2_ACC31']
+    |   [C2_ACC21] ripping ['/B06_S08_CONV2/C2_BM8', '/B06_S08_CONV2/C2_SUM10', 'C2_ACC10', 'C2_ACC22', 'C2_ACC29', 'C2_ACC31']
+    | {"routed": 127, "failed": 0, "lines": 1167, "vias": 186, "elapsed": 1819.5}
+    | failed: []
+[r1] rc=0 1820s failed: []
+[r1] verify errors=1 failed=0 
+    | [w] ASTAR_W=2.0
+    | [order] nets=127 edges=194
+    | [seed] failed nets=1 pending edges=1
+    |   [iter 0] cap 1000000 pending 1
+    | [iter 0] pending=0 retried_fixed=1 1s
+    | {"routed": 127, "failed": 0, "lines": 1148, "vias": 186, "elapsed": 1.0}
+    | failed: []
+[r2] reroute 1 nets rc=0 1s failed: []
+[r2] verify errors=0 failed=0
+{"errors": 0, "failed": 0, "nets": 127, "segs": 1148, "vias": 186}

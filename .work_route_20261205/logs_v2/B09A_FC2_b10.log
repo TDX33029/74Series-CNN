@@ -1,0 +1,98 @@
+
+--- v2 launch 19:27:09
+    | [w] ASTAR_W=2.0
+    | [order] nets=109 edges=153
+    |   pass0 expand cap 250000 (mid 1000000 >600mil, full 8000000 >1800mil)
+    |   pass0 20/153 pending=133 4s
+    |   pass0 40/153 pending=113 75s
+    |   pass0 60/153 pending=93 149s
+    |   pass0 80/153 pending=78 802s
+    |   pass0 100/153 pending=58 825s
+    |   pass0 120/153 pending=38 851s
+    |   pass0 140/153 pending=18 856s
+    |   [iter 0] cap 1000000 pending 5
+    | [iter 0] pending=5 retried_fixed=0 904s
+    |   [RESET_N] ripping ['/B09_S17_FC2/FC_RQ_Q8_1', '/B09_S17_FC2/FC_RQ_Q8_3', '/B09_S17_FC2/FC_RQ_Q_LOAD']
+    |   [iter 1] cap 3000000 pending 4
+    | [iter 1] pending=4 retried_fixed=0 1024s
+    |   [FC2_ACC9] ripping ['/B09_S09_FC2/FC_NW6', '/B09_S17_FC2/FC_RQ_Q8_1', 'RESET_N']
+    |   [iter 2] cap 8000000 pending 4
+    | [iter 2] pending=4 retried_fixed=0 1331s
+    |   [RESET_N] ripping ['/B09_S17_FC2/FC_RQ_Q8_3', '/B09_S17_FC2/FC_RQ_Q_LOAD', 'FC2_ACC9']
+    |   [iter 3] cap 8000000 pending 4
+    | [iter 3] pending=4 retried_fixed=0 1692s
+    |   [FC2_ACC9] ripping ['/B09_S17_FC2/FC_RQ_Q8_1', 'RESET_N']
+    |   [iter 4] cap 8000000 pending 4
+    | [iter 4] pending=4 retried_fixed=0 2126s
+    |   [RESET_N] ripping ['/B09_S17_FC2/FC_RQ_Q8_3', '/B09_S17_FC2/FC_RQ_Q_LOAD', 'FC2_ACC9']
+    |   [iter 5] cap 8000000 pending 4
+    | [iter 5] pending=4 retried_fixed=0 2626s
+    |   [FC2_ACC9] ripping ['/B09_S17_FC2/FC_RQ_Q8_1', 'RESET_N']
+    |   [iter 6] cap 8000000 pending 4
+    | [iter 6] pending=4 retried_fixed=0 3113s
+    |   [RESET_N] ripping ['/B09_S17_FC2/FC_RQ_Q8_3', '/B09_S17_FC2/FC_RQ_Q_LOAD', 'FC2_ACC9']
+    |   [iter 7] cap 8000000 pending 4
+    | [iter 7] pending=4 retried_fixed=0 3598s
+    |   [FC2_ACC9] ripping ['/B09_S17_FC2/FC_RQ_Q8_1', 'RESET_N']
+    | {"routed": 105, "failed": 4, "lines": 786, "vias": 126, "elapsed": 3685.3}
+    | failed: ['RESET_N', 'FC2_ACC15', 'FC2_ACC13', 'FC2_ACC22']
+[r1] rc=0 3686s failed: ['RESET_N', 'FC2_ACC15', 'FC2_ACC13', 'FC2_ACC22']
+[r1] verify errors=2 failed=4 
+    | [w] ASTAR_W=2.0
+    | [order] nets=109 edges=153
+    | [seed] failed nets=6 pending edges=6
+    |   [iter 0] cap 1000000 pending 6
+    | [iter 0] pending=4 retried_fixed=2 44s
+    |   [RESET_N] ripping ['/B09_S17_FC2/FC_RQ_Q8_3', '/B09_S17_FC2/FC_RQ_Q_LOAD', 'FC2_ACC9']
+    |   [iter 1] cap 3000000 pending 4
+    | [iter 1] pending=4 retried_fixed=0 187s
+    |   [FC2_ACC9] ripping ['/B09_S17_FC2/FC_RQ_Q8_1', 'RESET_N']
+    |   [iter 2] cap 8000000 pending 4
+    | [iter 2] pending=4 retried_fixed=0 560s
+    |   [RESET_N] ripping ['/B09_S17_FC2/FC_RQ_Q8_3', '/B09_S17_FC2/FC_RQ_Q_LOAD', 'FC2_ACC9']
+    |   [iter 3] cap 8000000 pending 4
+    | [iter 3] pending=4 retried_fixed=0 966s
+    |   [FC2_ACC9] ripping ['/B09_S17_FC2/FC_RQ_Q8_1', 'RESET_N']
+    | {"routed": 105, "failed": 4, "lines": 786, "vias": 126, "elapsed": 1045.0}
+    | failed: ['RESET_N', 'FC2_ACC15', 'FC2_ACC13', 'FC2_ACC22']
+[r2] reroute 6 nets rc=0 1045s failed: ['RESET_N', 'FC2_ACC15', 'FC2_ACC13', 'FC2_ACC22']
+[r2] verify errors=0 failed=4
+    | [w] ASTAR_W=2.0
+    | [order] nets=109 edges=153
+    | [seed] failed nets=4 pending edges=4
+    |   [iter 0] cap 1000000 pending 4
+    | [iter 0] pending=4 retried_fixed=0 39s
+    |   [RESET_N] ripping ['/B09_S17_FC2/FC_RQ_Q8_3', '/B09_S17_FC2/FC_RQ_Q_LOAD', 'FC2_ACC9']
+    |   [iter 1] cap 3000000 pending 4
+    | [iter 1] pending=4 retried_fixed=0 165s
+    |   [FC2_ACC9] ripping ['/B09_S17_FC2/FC_RQ_Q8_1', 'RESET_N']
+    |   [iter 2] cap 8000000 pending 4
+    | [iter 2] pending=4 retried_fixed=0 512s
+    |   [RESET_N] ripping ['/B09_S17_FC2/FC_RQ_Q8_3', '/B09_S17_FC2/FC_RQ_Q_LOAD', 'FC2_ACC9']
+    |   [iter 3] cap 8000000 pending 4
+    | [iter 3] pending=4 retried_fixed=0 923s
+    |   [FC2_ACC9] ripping ['/B09_S17_FC2/FC_RQ_Q8_1', 'RESET_N']
+    | {"routed": 105, "failed": 4, "lines": 786, "vias": 126, "elapsed": 1004.9}
+    | failed: ['RESET_N', 'FC2_ACC15', 'FC2_ACC13', 'FC2_ACC22']
+[r3] reroute 4 nets rc=0 1005s failed: ['RESET_N', 'FC2_ACC15', 'FC2_ACC13', 'FC2_ACC22']
+[r3] verify errors=0 failed=4
+    | [w] ASTAR_W=2.0
+    | [order] nets=109 edges=153
+    | [seed] failed nets=4 pending edges=4
+    |   [iter 0] cap 1000000 pending 4
+    | [iter 0] pending=4 retried_fixed=0 40s
+    |   [RESET_N] ripping ['/B09_S17_FC2/FC_RQ_Q8_3', '/B09_S17_FC2/FC_RQ_Q_LOAD', 'FC2_ACC9']
+    |   [iter 1] cap 3000000 pending 4
+    | [iter 1] pending=4 retried_fixed=0 174s
+    |   [FC2_ACC9] ripping ['/B09_S17_FC2/FC_RQ_Q8_1', 'RESET_N']
+    |   [iter 2] cap 8000000 pending 4
+    | [iter 2] pending=4 retried_fixed=0 522s
+    |   [RESET_N] ripping ['/B09_S17_FC2/FC_RQ_Q8_3', '/B09_S17_FC2/FC_RQ_Q_LOAD', 'FC2_ACC9']
+    |   [iter 3] cap 8000000 pending 4
+    | [iter 3] pending=4 retried_fixed=0 928s
+    |   [FC2_ACC9] ripping ['/B09_S17_FC2/FC_RQ_Q8_1', 'RESET_N']
+    | {"routed": 105, "failed": 4, "lines": 786, "vias": 126, "elapsed": 1017.8}
+    | failed: ['RESET_N', 'FC2_ACC15', 'FC2_ACC13', 'FC2_ACC22']
+[r4] reroute 4 nets rc=0 1018s failed: ['RESET_N', 'FC2_ACC15', 'FC2_ACC13', 'FC2_ACC22']
+[r4] verify errors=0 failed=4
+{"errors": 0, "failed": 4, "nets": 105, "segs": 786, "vias": 126}

@@ -1,0 +1,73 @@
+    | [w] ASTAR_W=2.0
+    | [order] nets=175 edges=222
+    |   pass0 expand cap 250000 (mid 1000000 >600mil, full 8000000 >1800mil)
+    |   pass0 20/222 pending=202 3s
+    |   pass0 40/222 pending=182 16s
+    |   pass0 60/222 pending=162 41s
+    |   pass0 80/222 pending=142 86s
+    |   pass0 100/222 pending=122 134s
+
+--- v2 launch 17:30:05
+    | [w] ASTAR_W=2.0
+    | [order] nets=175 edges=222
+    |   pass0 expand cap 250000 (mid 1000000 >600mil, full 8000000 >1800mil)
+    |   pass0 20/222 pending=202 3s
+    |   pass0 40/222 pending=182 11s
+    |   pass0 60/222 pending=162 30s
+    |   pass0 80/222 pending=142 71s
+    |   pass0 100/222 pending=122 110s
+    |   pass0 120/222 pending=102 481s
+
+--- v2 launch 17:56:43
+    | [w] ASTAR_W=2.0
+    | [order] nets=175 edges=222
+    |   pass0 expand cap 250000 (mid 1000000 >600mil, full 8000000 >1800mil)
+    |   pass0 20/222 pending=202 2s
+    |   pass0 40/222 pending=182 8s
+    |   pass0 60/222 pending=162 24s
+    |   pass0 80/222 pending=142 50s
+    |   pass0 100/222 pending=122 76s
+    |   pass0 120/222 pending=102 482s
+    |   pass0 140/222 pending=83 1494s
+    |   pass0 160/222 pending=63 1517s
+    |   pass0 180/222 pending=43 1605s
+    |   pass0 200/222 pending=24 1629s
+    |   pass0 220/222 pending=4 1642s
+    |   [iter 0] cap 1000000 pending 2
+    | [iter 0] pending=2 retried_fixed=0 1669s
+    |   [rip-max] limited to 6: ['/B06_S08_CONV2/C2_A1_D6', '/B06_S08_CONV2/C2_A_LOAD', '/B06_S08_CONV2/C2_B1_0', '/B06_S08_CONV2/C2_B1_1', '/B06_S08_CONV2/C2_B1_7', '/B06_S08_CONV2/C2_PSUM15']
+    |   [/B06_S08_CONV2/C2_PSUM17] ripping ['/B06_S08_CONV2/C2_A1_D6', '/B06_S08_CONV2/C2_A_LOAD', '/B06_S08_CONV2/C2_B1_0', '/B06_S08_CONV2/C2_B1_1', '/B06_S08_CONV2/C2_B1_7', '/B06_S08_CONV2/C2_PSUM15']
+    |   [iter 1] cap 3000000 pending 3
+    | [iter 1] pending=2 retried_fixed=1 1799s
+    |   [/B06_S08_CONV2/C2_PSUM17] ripping ['/B06_S08_CONV2/C2_A1_D0', '/B06_S08_CONV2/C2_A1_D6', '/B06_S08_CONV2/C2_B1_0', '/B06_S08_CONV2/C2_B1_1', '/B06_S08_CONV2/C2_B1_7']
+    |   [iter 2] cap 8000000 pending 2
+    | [iter 2] pending=1 retried_fixed=1 1997s
+    |   [/B06_S08_CONV2/C2_PSUM17] ripping ['/B06_S08_CONV2/C2_A1_D0', '/B06_S08_CONV2/C2_A1_D6', '/B06_S08_CONV2/C2_B1_0', '/B06_S08_CONV2/C2_B1_1', '/B06_S08_CONV2/C2_B1_7', '/B06_S08_CONV2/C2_PSUM15']
+    | {"routed": 175, "failed": 0, "lines": 1332, "vias": 271, "elapsed": 2107.9}
+    | failed: []
+[r1] rc=0 2108s failed: []
+[r1] verify errors=4 failed=0 
+    | [w] ASTAR_W=2.0
+    | [order] nets=175 edges=222
+    | [seed] failed nets=1 pending edges=1
+    |   [iter 0] cap 1000000 pending 1
+    | [iter 0] pending=0 retried_fixed=1 1s
+    | {"routed": 175, "failed": 0, "lines": 1326, "vias": 271, "elapsed": 1.5}
+    | failed: []
+[r2] reroute 2 nets rc=0 2s failed: []
+[r2] verify errors=3 failed=0
+    | [w] ASTAR_W=2.0
+    | [order] nets=175 edges=222
+    | [seed] failed nets=0 pending edges=0
+    | {"routed": 175, "failed": 0, "lines": 1326, "vias": 271, "elapsed": 0.9}
+    | failed: []
+[r3] reroute 1 nets rc=0 1s failed: []
+[r3] verify errors=3 failed=0
+    | [w] ASTAR_W=2.0
+    | [order] nets=175 edges=222
+    | [seed] failed nets=0 pending edges=0
+    | {"routed": 175, "failed": 0, "lines": 1326, "vias": 271, "elapsed": 1.0}
+    | failed: []
+[r4] reroute 1 nets rc=0 1s failed: []
+[r4] verify errors=3 failed=0
+{"errors": 3, "failed": 0, "nets": 175, "segs": 1326, "vias": 271}

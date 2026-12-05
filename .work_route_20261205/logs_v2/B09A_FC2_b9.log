@@ -1,0 +1,35 @@
+
+--- v2 launch 19:07:51
+    | [w] ASTAR_W=2.0
+    | [order] nets=147 edges=200
+    |   pass0 expand cap 250000 (mid 1000000 >600mil, full 8000000 >1800mil)
+    |   pass0 20/200 pending=180 2s
+    |   pass0 40/200 pending=160 4s
+    |   pass0 60/200 pending=140 37s
+    |   pass0 80/200 pending=120 52s
+    |   pass0 100/200 pending=102 156s
+    |   pass0 120/200 pending=82 658s
+    |   pass0 140/200 pending=62 669s
+    |   pass0 160/200 pending=42 686s
+    |   pass0 180/200 pending=22 699s
+    |   pass0 200/200 pending=2 701s
+    |   [iter 0] cap 1000000 pending 2
+    | [iter 0] pending=2 retried_fixed=0 701s
+    |   [/B09_S09_FC2/FC_MX1_7] ripping ['/B09_S09_FC2/FC_N400A_C1', '/B09_S09_FC2/FC_N400_C1', '/B09_S09_FC2/FC_NEU_STB', '/B09_S09_FC2/FC_OUT_ADDR6', '/B09_S17_FC2/FC_RQ_Q8_0']
+    |   [iter 1] cap 3000000 pending 1
+    | [iter 1] pending=1 retried_fixed=0 708s
+    |   [/B09_S09_FC2/FC_MX1_6] ripping ['/B09_S09_FC2/FC_MX1_5', '/B09_S09_FC2/FC_MX1_7', '/B09_S09_FC2/FC_N400A_C0', '/B09_S09_FC2/FC_NEURON_PE_N', '/B09_S09_FC2/FC_OUT_ADDR6', '/B09_S17_FC2/FC_RQ_HIGH']
+    | {"routed": 147, "failed": 0, "lines": 1035, "vias": 163, "elapsed": 736.4}
+    | failed: []
+[r1] rc=0 737s failed: []
+[r1] verify errors=2 failed=0 
+    | [w] ASTAR_W=2.0
+    | [order] nets=147 edges=200
+    | [seed] failed nets=2 pending edges=2
+    |   [iter 0] cap 1000000 pending 2
+    | [iter 0] pending=0 retried_fixed=2 1s
+    | {"routed": 147, "failed": 0, "lines": 1028, "vias": 163, "elapsed": 1.4}
+    | failed: []
+[r2] reroute 2 nets rc=0 2s failed: []
+[r2] verify errors=0 failed=0
+{"errors": 0, "failed": 0, "nets": 147, "segs": 1028, "vias": 163}

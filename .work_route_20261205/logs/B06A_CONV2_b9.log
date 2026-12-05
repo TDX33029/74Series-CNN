@@ -1,0 +1,99 @@
+
+--- launch 07:29:39 budget=7200
+    | [w] ASTAR_W=2.0
+    | [order] nets=146 edges=175
+    |   pass0 expand cap 250000 (mid 1000000 >600mil, full 8000000 >1800mil)
+    |   pass0 20/175 pending=155 68s
+    |   pass0 40/175 pending=136 109s
+    |   pass0 60/175 pending=123 144s
+    |   pass0 80/175 pending=110 163s
+    |   pass0 100/175 pending=90 173s
+    |   pass0 120/175 pending=70 197s
+    |   pass0 140/175 pending=51 368s
+    |   pass0 160/175 pending=31 392s
+    |   [iter 0] cap 1000000 pending 16
+    | [iter 0] pending=14 retried_fixed=2 556s
+    |   [DATA7] ripping ['/B06_S08_CONV2/C2_SX0', '/B06_S08_CONV2/C2_T1_C0', 'C2_REQ_BUSY', 'DATA4']
+    |   [iter 1] cap 3000000 pending 14
+    | [iter 1] pending=14 retried_fixed=0 1016s
+    |   [C2_REQ_BUSY] ripping ['/B06_S08_CONV2/C2_W1_0', '/B06_S08_CONV2/C2_W1_2', 'C2_ACC21', 'C2_BUSY_N', 'CLK', 'DATA7']
+    |   [iter 2] cap 8000000 pending 14
+    | [iter 2] pending=10 retried_fixed=4 1615s
+    |   [C2_ACC31] ripping ['/B06_S08_CONV2/C2_SX3', '/B06_S08_CONV2/C2_W1_0', 'C2_ACC19', 'C2_BUSY_N', 'C2_REQ_BUSY', 'CLK']
+    |   [iter 3] cap 8000000 pending 10
+    | [iter 3] pending=10 retried_fixed=0 2550s
+    |   [C2_REQ_BUSY] ripping ['/B06_S08_CONV2/C2_W1_0', '/B06_S08_CONV2/C2_W1_2', 'C2_ACC31', 'C2_BUSY_N', 'CLK', 'DATA7']
+    |   [iter 4] cap 8000000 pending 11
+    | [iter 4] pending=10 retried_fixed=1 2967s
+    |   [DATA7] ripping ['/B06_S08_CONV2/C2_SX0', '/B06_S08_CONV2/C2_T1_C0', 'C2_REQ_BUSY', 'DATA4']
+    |   [iter 5] cap 8000000 pending 10
+    | [iter 5] pending=9 retried_fixed=1 4297s
+    |   [C2_REQ_BUSY] ripping ['/B06_S08_CONV2/C2_OY_EN', '/B06_S08_CONV2/C2_W1_0', '/B06_S08_CONV2/C2_W1_2', 'C2_BUSY_N', 'CLK', 'DATA7']
+    |   [iter 6] cap 8000000 pending 9
+    | [iter 6] pending=9 retried_fixed=0 4672s
+    |   [C2_ACC31] ripping ['/B06_S08_CONV2/C2_SX3', '/B06_S08_CONV2/C2_W1_0', 'C2_ACC19', 'C2_ACC20', 'C2_BUSY_N', 'CLK']
+    |   [iter 7] cap 8000000 pending 10
+    | [iter 7] pending=9 retried_fixed=1 4880s
+    |   [CLK] ripping ['/B06_S08_CONV2/C2_T1_C0', '/B06_S08_CONV2/C2_W1_1', '/B06_S08_CONV2/C2_W1_3', 'C2_ACC20', 'C2_BUSY_N', 'C2_REQ_BUSY']
+    | {"routed": 138, "failed": 8, "lines": 795, "vias": 122, "elapsed": 4909.4}
+    | failed: ['C2_ACC19', 'C2_ACC21', '/B06_S08_CONV2/C2_OX_LAST_LO_N', '/B06_S08_CONV2/C2_OY_PE_N', '/B06_S08_CONV2/C2_OY_EN', '/B06_S15_REQUANT_C2/C2_RQ_NEG_N', '/B06_S08_CONV2/C2_SY12_C0', '/B06_S08_CONV2/C2_SY0']
+[r1] rc=0 4912s failed: ['C2_ACC19', 'C2_ACC21', '/B06_S08_CONV2/C2_OX_LAST_LO_N', '/B06_S08_CONV2/C2_OY_PE_N', '/B06_S08_CONV2/C2_OY_EN', '/B06_S15_REQUANT_C2/C2_RQ_NEG_N', '/B06_S08_CONV2/C2_SY12_C0', '/B06_S08_CONV2/C2_SY0']
+[r1] verify errors=0 failed=8 
+    | [w] ASTAR_W=2.0
+    | [order] nets=146 edges=175
+    | [seed] failed nets=8 pending edges=10
+    |   [iter 0] cap 1000000 pending 10
+    | [iter 0] pending=7 retried_fixed=3 8s
+    |   [C2_ACC21] ripping ['/B06_S08_CONV2/C2_SX2', '/B06_S08_CONV2/C2_SX3', '/B06_S08_CONV2/C2_SY1', 'C2_ACC20', 'C2_ACC31', 'MEM_NCE']
+    |   [iter 1] cap 3000000 pending 8
+    | [iter 1] pending=8 retried_fixed=0 14s
+    |   [C2_ACC31] ripping ['/B06_S08_CONV2/C2_SY1', '/B06_S08_CONV2/C2_W1_0', 'C2_ACC20', 'CLK']
+    |   [iter 2] cap 8000000 pending 9
+    | [iter 2] pending=9 retried_fixed=0 92s
+    |   [C2_ACC31] ripping ['/B06_S08_CONV2/C2_W1_0', 'C2_ACC20', 'CLK']
+    |   [iter 3] cap 8000000 pending 9
+    | [iter 3] pending=9 retried_fixed=0 154s
+    |   [C2_ACC31] ripping ['/B06_S08_CONV2/C2_W1_0', 'C2_ACC20', 'CLK']
+    | {"routed": 137, "failed": 9, "lines": 789, "vias": 121, "elapsed": 187.7}
+    | failed: ['C2_ACC19', 'C2_ACC21', 'C2_ACC31', '/B06_S08_CONV2/C2_OX_LAST_LO_N', '/B06_S08_CONV2/C2_OY_PE_N', '/B06_S08_CONV2/C2_OY_EN', '/B06_S08_CONV2/C2_SY1', '/B06_S08_CONV2/C2_SY12_C0', '/B06_S08_CONV2/C2_SY0']
+[r2] reroute 8 nets rc=0 189s failed: ['C2_ACC19', 'C2_ACC21', 'C2_ACC31', '/B06_S08_CONV2/C2_OX_LAST_LO_N', '/B06_S08_CONV2/C2_OY_PE_N', '/B06_S08_CONV2/C2_OY_EN', '/B06_S08_CONV2/C2_SY1', '/B06_S08_CONV2/C2_SY12_C0', '/B06_S08_CONV2/C2_SY0']
+[r2] verify errors=0 failed=9
+    | [w] ASTAR_W=2.0
+    | [order] nets=146 edges=175
+    | [seed] failed nets=9 pending edges=11
+    |   [iter 0] cap 1000000 pending 11
+    | [iter 0] pending=9 retried_fixed=2 5s
+    |   [C2_ACC31] ripping ['/B06_S08_CONV2/C2_W1_0', 'C2_ACC20', 'CLK']
+    |   [iter 1] cap 3000000 pending 10
+    | [iter 1] pending=9 retried_fixed=1 80s
+    |   [C2_ACC31] ripping ['/B06_S08_CONV2/C2_W1_0', 'C2_ACC20', 'CLK']
+    |   [iter 2] cap 8000000 pending 9
+    | [iter 2] pending=9 retried_fixed=0 125s
+    |   [C2_ACC31] ripping ['/B06_S08_CONV2/C2_W1_0', 'C2_ACC20', 'CLK']
+    |   [iter 3] cap 8000000 pending 9
+    | [iter 3] pending=9 retried_fixed=0 191s
+    |   [C2_ACC31] ripping ['/B06_S08_CONV2/C2_W1_0', 'C2_ACC20', 'CLK']
+    | {"routed": 137, "failed": 9, "lines": 789, "vias": 121, "elapsed": 225.2}
+    | failed: ['C2_ACC19', 'C2_ACC21', 'C2_ACC31', '/B06_S08_CONV2/C2_OX_LAST_LO_N', '/B06_S08_CONV2/C2_OY_PE_N', '/B06_S08_CONV2/C2_OY_EN', '/B06_S08_CONV2/C2_SY1', '/B06_S08_CONV2/C2_SY12_C0', '/B06_S08_CONV2/C2_SY0']
+[r3] reroute 9 nets rc=0 226s failed: ['C2_ACC19', 'C2_ACC21', 'C2_ACC31', '/B06_S08_CONV2/C2_OX_LAST_LO_N', '/B06_S08_CONV2/C2_OY_PE_N', '/B06_S08_CONV2/C2_OY_EN', '/B06_S08_CONV2/C2_SY1', '/B06_S08_CONV2/C2_SY12_C0', '/B06_S08_CONV2/C2_SY0']
+[r3] verify errors=0 failed=9
+    | [w] ASTAR_W=2.0
+    | [order] nets=146 edges=175
+    | [seed] failed nets=9 pending edges=11
+    |   [iter 0] cap 1000000 pending 11
+    | [iter 0] pending=9 retried_fixed=2 7s
+    |   [C2_ACC31] ripping ['/B06_S08_CONV2/C2_W1_0', 'C2_ACC20', 'CLK']
+    |   [iter 1] cap 3000000 pending 10
+    | [iter 1] pending=9 retried_fixed=1 67s
+    |   [C2_ACC31] ripping ['/B06_S08_CONV2/C2_W1_0', 'C2_ACC20', 'CLK']
+    |   [iter 2] cap 8000000 pending 9
+    | [iter 2] pending=9 retried_fixed=0 102s
+    |   [C2_ACC31] ripping ['/B06_S08_CONV2/C2_W1_0', 'C2_ACC20', 'CLK']
+    |   [iter 3] cap 8000000 pending 9
+    | [iter 3] pending=9 retried_fixed=0 168s
+    |   [C2_ACC31] ripping ['/B06_S08_CONV2/C2_W1_0', 'C2_ACC20', 'CLK']
+    | {"routed": 137, "failed": 9, "lines": 789, "vias": 121, "elapsed": 246.7}
+    | failed: ['C2_ACC19', 'C2_ACC21', 'C2_ACC31', '/B06_S08_CONV2/C2_OX_LAST_LO_N', '/B06_S08_CONV2/C2_OY_PE_N', '/B06_S08_CONV2/C2_OY_EN', '/B06_S08_CONV2/C2_SY1', '/B06_S08_CONV2/C2_SY12_C0', '/B06_S08_CONV2/C2_SY0']
+[r4] reroute 9 nets rc=0 248s failed: ['C2_ACC19', 'C2_ACC21', 'C2_ACC31', '/B06_S08_CONV2/C2_OX_LAST_LO_N', '/B06_S08_CONV2/C2_OY_PE_N', '/B06_S08_CONV2/C2_OY_EN', '/B06_S08_CONV2/C2_SY1', '/B06_S08_CONV2/C2_SY12_C0', '/B06_S08_CONV2/C2_SY0']
+[r4] verify errors=0 failed=9
+{"errors": 0, "failed": 8, "nets": 138, "segs": 793, "vias": 122}

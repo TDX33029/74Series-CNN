@@ -1,0 +1,37 @@
+
+--- v2 launch 18:35:47
+    | [w] ASTAR_W=2.0
+    | [order] nets=131 edges=213
+    |   pass0 expand cap 250000 (mid 1000000 >600mil, full 8000000 >1800mil)
+    |   pass0 20/213 pending=193 2s
+    |   pass0 40/213 pending=173 4s
+    |   pass0 60/213 pending=153 6s
+    |   pass0 80/213 pending=133 24s
+    |   pass0 100/213 pending=113 52s
+    |   pass0 120/213 pending=94 291s
+    |   pass0 140/213 pending=75 325s
+    |   pass0 160/213 pending=55 379s
+    |   pass0 180/213 pending=35 413s
+    |   pass0 200/213 pending=15 439s
+    |   [iter 0] cap 1000000 pending 3
+    | [iter 0] pending=2 retried_fixed=1 490s
+    |   [rip-max] limited to 6: ['CLK', 'DATA2', 'DATA4', 'DATA5', 'DATA7', 'SCORE_DATA6']
+    |   [SCORE_DATA7] ripping ['CLK', 'DATA2', 'DATA4', 'DATA5', 'DATA7', 'SCORE_DATA6']
+    |   [iter 1] cap 3000000 pending 1
+    | [iter 1] pending=1 retried_fixed=0 554s
+    |   [rip-max] limited to 6: ['ARGMAX_START', 'AUTO_5N3978', 'AUTO_5N3980', 'AUTO_5N3981', 'DATA4', 'DATA5']
+    |   [DATA3] ripping ['ARGMAX_START', 'AUTO_5N3978', 'AUTO_5N3980', 'AUTO_5N3981', 'DATA4', 'DATA5']
+    | {"routed": 131, "failed": 0, "lines": 1229, "vias": 196, "elapsed": 567.8}
+    | failed: []
+[r1] rc=0 568s failed: []
+[r1] verify errors=2 failed=0 
+    | [w] ASTAR_W=2.0
+    | [order] nets=131 edges=213
+    | [seed] failed nets=2 pending edges=2
+    |   [iter 0] cap 1000000 pending 2
+    | [iter 0] pending=0 retried_fixed=2 1s
+    | {"routed": 131, "failed": 0, "lines": 1220, "vias": 196, "elapsed": 1.3}
+    | failed: []
+[r2] reroute 2 nets rc=0 2s failed: []
+[r2] verify errors=0 failed=0
+{"errors": 0, "failed": 0, "nets": 131, "segs": 1220, "vias": 196}

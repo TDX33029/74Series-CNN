@@ -1,0 +1,133 @@
+[06:48:05] == dump B05A_POOL1 proj=2a6c04d9a5634c1a9af943051daac1b3 板=[1, 2, 3, 4]
+[06:48:39]   !! 调用失败(rc=1)，看门狗恢复后重试 1/3: tor did not respond — context deadline exceeded — retain this failure and inspect typed connection/context evidence before any further write
+[06:48:39]   !! 看门狗：EDA 无响应，强制恢复
+[06:49:57]   !! 看门狗：EDA 无响应，强制恢复
+[06:54:50] == dump B06A_CONV2 proj=e454e80a3103434389e53635d4a89db0 板=[1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+[06:55:13] 板1  rip {'tracks': None, 'vias': None, 'removed': None} OK dump=B06A_CONV2_b1.json(411519 B)
+[06:55:32] 板2  rip {'tracks': None, 'vias': None, 'removed': None} OK dump=B06A_CONV2_b2.json(1063576 B)
+[06:55:48] 板3  rip {'tracks': None, 'vias': None, 'removed': None} OK dump=B06A_CONV2_b3.json(700826 B)
+[06:56:05] 板4  rip {'tracks': None, 'vias': None, 'removed': None} OK dump=B06A_CONV2_b4.json(791245 B)
+[06:56:25] 板5  rip {'tracks': None, 'vias': None, 'removed': None} OK dump=B06A_CONV2_b5.json(857289 B)
+[06:56:47] 板6  rip {'tracks': None, 'vias': None, 'removed': None} OK dump=B06A_CONV2_b6.json(701291 B)
+[06:57:09] 板7  rip {'tracks': None, 'vias': None, 'removed': None} OK dump=B06A_CONV2_b7.json(708864 B)
+[06:57:33] 板8  rip {'tracks': None, 'vias': None, 'removed': None} OK dump=B06A_CONV2_b8.json(728920 B)
+[06:58:29]   !! 调用失败(rc=1)，重试 1/3: y still land) — read back before any retry
+save before reload failed: pcb.save failed: connector did not respond — context deadline exceeded
+[06:58:29]   !! 看门狗：EDA 无响应，强制恢复 
+[07:05:17] == dump B07A_POOL2 proj=78a055e2e4a14292a593ca57aec5a066 板=[1, 2, 3, 4]
+[edalock] removed stale lock pid=33292
+[07:05:28]      project open 失败(rc=1)，重试: OT blind-retry. Worst road(s): schematic.pages.list
+project.open failed: Official openProject returned false; inspect state before retrying.
+[07:05:32]      project open 失败(rc=1)，重试: OT blind-retry. Worst road(s): schematic.pages.list
+project.open failed: Official openProject returned false; inspect state before retrying.
+[07:05:35]      project open 失败(rc=1)，重试: OT blind-retry. Worst road(s): schematic.pages.list
+project.open failed: Official openProject returned false; inspect state before retrying.
+Traceback (most recent call last):
+  File "D:\Document\tempPrj\74Series-CNN\work\dump_group.py", line 65, in <module>
+    raise SystemExit(main())
+  File "D:\Document\tempPrj\74Series-CNN\work\dump_group.py", line 54, in main
+    G.ensure_project(proj)
+  File "D:\Document\tempPrj\74Series-CNN\work\groups.py", line 168, in ensure_project
+    raise RuntimeError('无法打开工程 %s: %s' % (proj, last.strip()[-200:]))
+RuntimeError: 无法打开工程 78a055e2e4a14292a593ca57aec5a066: (假失败定律): verify with a light read before resending, and do NOT blind-retry. Worst road(s): schematic.pages.list
+project.open failed: Official openProject returned false; inspect state before retrying.
+[07:05:38] == dump B08A_FC1 proj=197637d5cdfa4d5cbfd230d61ead03b7 板=[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+[07:05:39]      project open 失败(rc=1)，重试: . Worst road(s): project.open, schematic.pages.list
+project.open failed: Official openProject returned false; inspect state before retrying.
+[07:05:43]      project open 失败(rc=1)，重试: . Worst road(s): project.open, schematic.pages.list
+project.open failed: Official openProject returned false; inspect state before retrying.
+[07:05:46]      project open 失败(rc=1)，重试: . Worst road(s): project.open, schematic.pages.list
+project.open failed: Official openProject returned false; inspect state before retrying.
+Traceback (most recent call last):
+  File "D:\Document\tempPrj\74Series-CNN\work\dump_group.py", line 65, in <module>
+    raise SystemExit(main())
+  File "D:\Document\tempPrj\74Series-CNN\work\dump_group.py", line 54, in main
+    G.ensure_project(proj)
+  File "D:\Document\tempPrj\74Series-CNN\work\groups.py", line 168, in ensure_project
+    raise RuntimeError('无法打开工程 %s: %s' % (proj, last.strip()[-200:]))
+RuntimeError: 无法打开工程 197637d5cdfa4d5cbfd230d61ead03b7: y with a light read before resending, and do NOT blind-retry. Worst road(s): project.open, schematic.pages.list
+project.open failed: Official openProject returned false; inspect state before retrying.
+[07:05:49] == dump B09A_FC2 proj=dd45b3642e5d47e3ac763f4cfff3b711 板=[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+[07:05:49]      project open 失败(rc=1)，重试: . Worst road(s): project.open, schematic.pages.list
+project.open failed: Official openProject returned false; inspect state before retrying.
+[07:05:52]      project open 失败(rc=1)，重试: . Worst road(s): project.open, schematic.pages.list
+project.open failed: Official openProject returned false; inspect state before retrying.
+[07:05:56]      project open 失败(rc=1)，重试: . Worst road(s): project.open, schematic.pages.list
+project.open failed: Official openProject returned false; inspect state before retrying.
+Traceback (most recent call last):
+  File "D:\Document\tempPrj\74Series-CNN\work\dump_group.py", line 65, in <module>
+    raise SystemExit(main())
+  File "D:\Document\tempPrj\74Series-CNN\work\dump_group.py", line 54, in main
+    G.ensure_project(proj)
+  File "D:\Document\tempPrj\74Series-CNN\work\groups.py", line 168, in ensure_project
+    raise RuntimeError('无法打开工程 %s: %s' % (proj, last.strip()[-200:]))
+RuntimeError: 无法打开工程 dd45b3642e5d47e3ac763f4cfff3b711: y with a light read before resending, and do NOT blind-retry. Worst road(s): project.open, schematic.pages.list
+project.open failed: Official openProject returned false; inspect state before retrying.
+[07:05:59] == dump B10A_ARGMAX proj=5e8116b7091c4a7cbbeb685238d0ff3b 板=[1, 2, 3, 4]
+[07:05:59]      project open 失败(rc=1)，重试: . Worst road(s): project.open, schematic.pages.list
+project.open failed: Official openProject returned false; inspect state before retrying.
+[07:06:02]      project open 失败(rc=1)，重试: . Worst road(s): project.open, schematic.pages.list
+project.open failed: Official openProject returned false; inspect state before retrying.
+[07:06:06]      project open 失败(rc=1)，重试: . Worst road(s): project.open, schematic.pages.list
+project.open failed: Official openProject returned false; inspect state before retrying.
+Traceback (most recent call last):
+  File "D:\Document\tempPrj\74Series-CNN\work\dump_group.py", line 65, in <module>
+    raise SystemExit(main())
+  File "D:\Document\tempPrj\74Series-CNN\work\dump_group.py", line 54, in main
+    G.ensure_project(proj)
+  File "D:\Document\tempPrj\74Series-CNN\work\groups.py", line 168, in ensure_project
+    raise RuntimeError('无法打开工程 %s: %s' % (proj, last.strip()[-200:]))
+RuntimeError: 无法打开工程 5e8116b7091c4a7cbbeb685238d0ff3b: y with a light read before resending, and do NOT blind-retry. Worst road(s): project.open, schematic.pages.list
+project.open failed: Official openProject returned false; inspect state before retrying.
+[07:10:47] == dump B06A_CONV2 proj=e454e80a3103434389e53635d4a89db0 板=[1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+[07:10:59] 板1  已有 dump，跳过
+[07:10:59] 板2  已有 dump，跳过
+[07:10:59] 板3  已有 dump，跳过
+[07:10:59] 板4  已有 dump，跳过
+[07:10:59] 板5  已有 dump，跳过
+[07:10:59] 板6  已有 dump，跳过
+[07:10:59] 板7  已有 dump，跳过
+[07:10:59] 板8  已有 dump，跳过
+[07:11:25] 板9  rip {'tracks': None, 'vias': None, 'removed': None} OK dump=B06A_CONV2_b9.json(927314 B)
+[07:11:49] 板10 rip {'tracks': None, 'vias': None, 'removed': None} OK dump=B06A_CONV2_b10.json(817026 B)
+[07:11:49] == 完成，失败 []
+[07:11:49] == dump B07A_POOL2 proj=78a055e2e4a14292a593ca57aec5a066 板=[1, 2, 3, 4]
+[07:12:15] 板1  rip {'tracks': None, 'vias': None, 'removed': None} OK dump=B07A_POOL2_b1.json(981801 B)
+[07:12:35] 板2  rip {'tracks': None, 'vias': None, 'removed': None} OK dump=B07A_POOL2_b2.json(731283 B)
+[07:12:54] 板3  rip {'tracks': None, 'vias': None, 'removed': None} OK dump=B07A_POOL2_b3.json(361760 B)
+[07:13:20] 板4  rip {'tracks': None, 'vias': None, 'removed': None} OK dump=B07A_POOL2_b4.json(950096 B)
+[07:13:20] == 完成，失败 []
+[07:13:20] == dump B08A_FC1 proj=197637d5cdfa4d5cbfd230d61ead03b7 板=[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+[07:13:58] 板1  rip {'tracks': None, 'vias': None, 'removed': None} OK dump=B08A_FC1_b1.json(882667 B)
+[07:14:24] 板2  rip {'tracks': None, 'vias': None, 'removed': None} OK dump=B08A_FC1_b2.json(516322 B)
+[07:14:50] 板3  rip {'tracks': None, 'vias': None, 'removed': None} OK dump=B08A_FC1_b3.json(1865879 B)
+[07:15:23] 板4  rip {'tracks': None, 'vias': None, 'removed': None} OK dump=B08A_FC1_b4.json(2110585 B)
+[07:15:56] 板5  rip {'tracks': None, 'vias': None, 'removed': None} OK dump=B08A_FC1_b5.json(714428 B)
+[07:16:25] 板6  rip {'tracks': None, 'vias': None, 'removed': None} OK dump=B08A_FC1_b6.json(959710 B)
+[07:16:54] 板7  rip {'tracks': None, 'vias': None, 'removed': None} OK dump=B08A_FC1_b7.json(657084 B)
+[07:17:26] 板8  rip {'tracks': None, 'vias': None, 'removed': None} OK dump=B08A_FC1_b8.json(797889 B)
+[07:18:01] 板9  rip {'tracks': None, 'vias': None, 'removed': None} OK dump=B08A_FC1_b9.json(675815 B)
+[07:18:39] 板10 rip {'tracks': None, 'vias': None, 'removed': None} OK dump=B08A_FC1_b10.json(883161 B)
+[07:19:14] 板11 rip {'tracks': None, 'vias': None, 'removed': None} OK dump=B08A_FC1_b11.json(747888 B)
+[07:20:09] 板12 rip {'tracks': None, 'vias': None, 'removed': None} OK dump=B08A_FC1_b12.json(2895262 B)
+[07:20:09] == 完成，失败 []
+[07:20:10] == dump B09A_FC2 proj=dd45b3642e5d47e3ac763f4cfff3b711 板=[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+[07:21:04] 板1  rip {'tracks': None, 'vias': None, 'removed': None} OK dump=B09A_FC2_b1.json(1357706 B)
+[07:21:30] 板2  rip {'tracks': None, 'vias': None, 'removed': None} OK dump=B09A_FC2_b2.json(986242 B)
+[07:22:01] 板3  rip {'tracks': None, 'vias': None, 'removed': None} OK dump=B09A_FC2_b3.json(870044 B)
+[07:22:33] 板4  rip {'tracks': None, 'vias': None, 'removed': None} OK dump=B09A_FC2_b4.json(598741 B)
+[07:23:05] 板5  rip {'tracks': None, 'vias': None, 'removed': None} OK dump=B09A_FC2_b5.json(914175 B)
+[07:23:38] 板6  rip {'tracks': None, 'vias': None, 'removed': None} OK dump=B09A_FC2_b6.json(742380 B)
+[07:24:10] 板7  rip {'tracks': None, 'vias': None, 'removed': None} OK dump=B09A_FC2_b7.json(669904 B)
+[07:24:50] 板8  rip {'tracks': None, 'vias': None, 'removed': None} OK dump=B09A_FC2_b8.json(2417498 B)
+[07:25:25] 板9  rip {'tracks': None, 'vias': None, 'removed': None} OK dump=B09A_FC2_b9.json(861874 B)
+[07:26:00] 板10 rip {'tracks': None, 'vias': None, 'removed': None} OK dump=B09A_FC2_b10.json(627913 B)
+[07:26:37] 板11 rip {'tracks': None, 'vias': None, 'removed': None} OK dump=B09A_FC2_b11.json(360186 B)
+[07:27:12] 板12 rip {'tracks': None, 'vias': None, 'removed': None} OK dump=B09A_FC2_b12.json(866781 B)
+[07:27:12] == 完成，失败 []
+[07:27:12] == dump B10A_ARGMAX proj=5e8116b7091c4a7cbbeb685238d0ff3b 板=[1, 2, 3, 4]
+[07:27:42] 板1  rip {'tracks': None, 'vias': None, 'removed': None} OK dump=B10A_ARGMAX_b1.json(877852 B)
+[07:28:04] 板2  rip {'tracks': None, 'vias': None, 'removed': None} OK dump=B10A_ARGMAX_b2.json(789649 B)
+[07:28:26] 板3  rip {'tracks': None, 'vias': None, 'removed': None} OK dump=B10A_ARGMAX_b3.json(877824 B)
+[07:28:53] 板4  rip {'tracks': None, 'vias': None, 'removed': None} OK dump=B10A_ARGMAX_b4.json(2054333 B)
+[07:28:53] == 完成，失败 []

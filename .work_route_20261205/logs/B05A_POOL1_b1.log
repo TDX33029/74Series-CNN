@@ -1,0 +1,120 @@
+
+--- launch 06:54:53 budget=7200
+    | [w] ASTAR_W=1.35
+    | [order] nets=163 edges=227
+    |   pass0 expand cap 250000 (mid 1000000 >600mil, full 8000000 >1800mil)
+
+--- launch 06:56:45 budget=7200
+    | [w] ASTAR_W=2.0
+    | [order] nets=163 edges=227
+    |   pass0 expand cap 250000 (mid 1000000 >600mil, full 8000000 >1800mil)
+
+--- launch 06:57:45 budget=7200
+    | [w] ASTAR_W=2.0
+    | [order] nets=163 edges=227
+    |   pass0 expand cap 250000 (mid 1000000 >600mil, full 8000000 >1800mil)
+
+--- launch 06:58:58 budget=7200
+    | [w] ASTAR_W=2.0
+    | [order] nets=163 edges=227
+    |   pass0 expand cap 250000 (mid 1000000 >600mil, full 8000000 >1800mil)
+    |   pass0 20/227 pending=207 462s
+    |   pass0 40/227 pending=187 857s
+    |   pass0 60/227 pending=167 953s
+    |   pass0 80/227 pending=147 991s
+    |   pass0 100/227 pending=127 996s
+    |   pass0 120/227 pending=109 998s
+    |   pass0 140/227 pending=89 1005s
+    |   pass0 160/227 pending=72 1362s
+    |   pass0 180/227 pending=54 1438s
+    |   pass0 200/227 pending=34 1454s
+    |   pass0 220/227 pending=15 1475s
+    |   [iter 0] cap 1000000 pending 8
+    | [iter 0] pending=8 retried_fixed=0 1516s
+    |   [rip-max] limited to 6: ['/B05_S05_POOL1/KC2', '/B05_S05_POOL1/WB4', '/B05_S05_POOL1/WB5', '/B05_S05_POOL1/WBN5', 'POOL1_IN_ADDR3', 'POOL1_IN_ADDR6']
+    |   [POOL1_IN_ADDR2] ripping ['/B05_S05_POOL1/KC2', '/B05_S05_POOL1/WB4', '/B05_S05_POOL1/WB5', '/B05_S05_POOL1/WBN5', 'POOL1_IN_ADDR3', 'POOL1_IN_ADDR6']
+    |   [iter 1] cap 3000000 pending 8
+    | [iter 1] pending=7 retried_fixed=1 1667s
+    |   [POOL1_IN_ADDR3] ripping ['/B05_S05_POOL1/V0', 'CLK']
+    |   [iter 2] cap 8000000 pending 7
+    | [iter 2] pending=7 retried_fixed=0 1816s
+    |   [POOL1_IN_ADDR3] ripping ['/B05_S05_POOL1/V0', 'CLK']
+    |   [iter 3] cap 8000000 pending 7
+    | [iter 3] pending=7 retried_fixed=0 1994s
+    |   [CLK] ripping ['/B05_S05_POOL1/C0', '/B05_S05_POOL1/OX_EN', '/B05_S05_POOL1/V1', '/B05_S05_POOL1/WB6']
+    |   [iter 4] cap 8000000 pending 8
+    | [iter 4] pending=8 retried_fixed=0 2115s
+    |   [rip-max] limited to 6: ['AUTO_2N809', 'AUTO_2N947', 'AUTO_4N124', 'DATA4', 'POOL1_IN_ADDR11', 'POOL1_OUT_ADDR3']
+    |   [AUTO_4N122] ripping ['AUTO_2N809', 'AUTO_2N947', 'AUTO_4N124', 'DATA4', 'POOL1_IN_ADDR11', 'POOL1_OUT_ADDR3']
+    |   [iter 5] cap 8000000 pending 9
+    | [iter 5] pending=9 retried_fixed=0 2502s
+    |   [rip-max] limited to 6: ['/B05_S05_POOL1/ROW_STEP', 'AUTO_2N812', 'AUTO_2N947', 'DATA4', 'POOL1_IN_ADDR8', 'POOL1_OUT_ADDR5']
+    |   [POOL1_IN_ADDR11] ripping ['/B05_S05_POOL1/ROW_STEP', 'AUTO_2N812', 'AUTO_2N947', 'DATA4', 'POOL1_IN_ADDR8', 'POOL1_OUT_ADDR5']
+    |   [iter 6] cap 8000000 pending 8
+    | [iter 6] pending=8 retried_fixed=0 2731s
+    |   [rip-max] limited to 6: ['AUTO_2N1043', 'AUTO_2N851', 'AUTO_2N853', 'LEDPWR_A', 'POOL1_IN_ADDR5', 'POOL1_IN_ADDR7']
+    |   [AUTO_2N854] ripping ['AUTO_2N1043', 'AUTO_2N851', 'AUTO_2N853', 'LEDPWR_A', 'POOL1_IN_ADDR5', 'POOL1_IN_ADDR7']
+    |   [iter 7] cap 8000000 pending 9
+    | [iter 7] pending=8 retried_fixed=1 2909s
+    |   [rip-max] limited to 6: ['/B05_S05_POOL1/ADC0', '/B05_S05_POOL1/ROW_STEP', 'AUTO_2N851', 'AUTO_2N853', 'LEDPWR_A', 'POOL1_IN_ADDR5']
+    |   [POOL1_IN_ADDR7] ripping ['/B05_S05_POOL1/ADC0', '/B05_S05_POOL1/ROW_STEP', 'AUTO_2N851', 'AUTO_2N853', 'LEDPWR_A', 'POOL1_IN_ADDR5']
+    | {"routed": 155, "failed": 8, "lines": 1418, "vias": 214, "elapsed": 2958.3}
+    | failed: ['/B05_S05_POOL1/CLR_N', 'AUTO_2N821', 'AUTO_2N1055', 'AUTO_2N1043', 'AUTO_2N809', 'POOL1_IN_ADDR7', '/B05_S05_POOL1/WB6', 'AUTO_2N1046']
+[r1] rc=0 2959s failed: ['/B05_S05_POOL1/CLR_N', 'AUTO_2N821', 'AUTO_2N1055', 'AUTO_2N1043', 'AUTO_2N809', 'POOL1_IN_ADDR7', '/B05_S05_POOL1/WB6', 'AUTO_2N1046']
+[r1] verify errors=0 failed=8 
+    | [w] ASTAR_W=2.0
+    | [order] nets=163 edges=227
+    | [seed] failed nets=8 pending edges=15
+    |   [iter 0] cap 1000000 pending 15
+    | [iter 0] pending=8 retried_fixed=7 56s
+    |   [rip-max] limited to 8: ['/B05_S05_POOL1/ADC0', '/B05_S05_POOL1/ROW_STEP', '/B05_S05_POOL1/WB6', '/B05_S05_POOL1/WBN4', 'AUTO_2N851', 'AUTO_2N853', 'LEDPWR_A', 'POOL1_IN_ADDR5']
+    |   [POOL1_IN_ADDR7] ripping ['/B05_S05_POOL1/ADC0', '/B05_S05_POOL1/ROW_STEP', '/B05_S05_POOL1/WB6', '/B05_S05_POOL1/WBN4', 'AUTO_2N851', 'AUTO_2N853', 'LEDPWR_A', 'POOL1_IN_ADDR5']
+    |   [iter 1] cap 3000000 pending 8
+    | [iter 1] pending=8 retried_fixed=0 434s
+    |   [POOL1_IN_ADDR7] ripping ['/B05_S05_POOL1/ADC0', '/B05_S05_POOL1/OFF1', 'AUTO_2N851', 'AUTO_2N853', 'AUTO_2N854', 'POOL1_IN_ADDR5']
+    |   [iter 2] cap 8000000 pending 8
+    | [iter 2] pending=8 retried_fixed=0 1291s
+    |   [POOL1_IN_ADDR5] ripping ['/B05_S05_POOL1/WB6', '/B05_S05_POOL1/WBN5', 'POOL1_IN_ADDR2', 'POOL1_IN_ADDR4', 'POOL1_IN_ADDR6', 'POOL1_OUT_DATA2', 'POOL1_OUT_DATA7']
+    |   [iter 3] cap 8000000 pending 10
+    | [iter 3] pending=10 retried_fixed=0 2433s
+    |   [rip-max] limited to 8: ['/B05_S05_POOL1/WB4', '/B05_S05_POOL1/WB5', '/B05_S05_POOL1/WB6', '/B05_S05_POOL1/WBN4', 'CLK', 'POOL1_IN_ADDR0', 'POOL1_IN_ADDR5', 'POOL1_IN_ADDR7']
+    |   [POOL1_IN_ADDR6] ripping ['/B05_S05_POOL1/WB4', '/B05_S05_POOL1/WB5', '/B05_S05_POOL1/WB6', '/B05_S05_POOL1/WBN4', 'CLK', 'POOL1_IN_ADDR0', 'POOL1_IN_ADDR5', 'POOL1_IN_ADDR7']
+    | {"routed": 152, "failed": 11, "lines": 1451, "vias": 226, "elapsed": 2697.4}
+    | failed: ['/B05_S05_POOL1/CLR_N', 'POOL1_IN_ADDR2', 'AUTO_2N821', 'AUTO_2N1055', 'AUTO_2N1043', 'AUTO_2N809', 'AUTO_2N851', '/B05_S05_POOL1/WB6', '/B05_S05_POOL1/WB5', '/B05_S05_POOL1/WBN4', 'AUTO_2N1046']
+[r2] reroute 8 nets rc=0 2700s failed: ['/B05_S05_POOL1/CLR_N', 'POOL1_IN_ADDR2', 'AUTO_2N821', 'AUTO_2N1055', 'AUTO_2N1043', 'AUTO_2N809', 'AUTO_2N851', '/B05_S05_POOL1/WB6', '/B05_S05_POOL1/WB5', '/B05_S05_POOL1/WBN4', 'AUTO_2N1046']
+[r2] verify errors=0 failed=11
+    | [w] ASTAR_W=2.0
+    | [order] nets=163 edges=227
+    | [seed] failed nets=11 pending edges=19
+    |   [iter 0] cap 1000000 pending 19
+    | [iter 0] pending=10 retried_fixed=9 99s
+    |   [POOL1_IN_ADDR2] ripping ['/B05_S05_POOL1/WB5', '/B05_S05_POOL1/WB7', 'POOL1_IN_ADDR0', 'POOL1_IN_ADDR3', 'POOL1_IN_ADDR4']
+    |   [iter 1] cap 3000000 pending 12
+    | [iter 1] pending=10 retried_fixed=2 716s
+    |   [POOL1_IN_ADDR4] ripping ['/B05_S05_POOL1/OFF4', 'POOL1_IN_ADDR5']
+    |   [iter 2] cap 8000000 pending 10
+    | [iter 2] pending=10 retried_fixed=0 1364s
+    |   [POOL1_IN_ADDR5] ripping ['POOL1_IN_ADDR0', 'POOL1_IN_ADDR2', 'POOL1_IN_ADDR4', 'POOL1_IN_ADDR6', 'POOL1_OUT_DATA1', 'POOL1_OUT_DATA2']
+    |   time budget hit
+    | {"routed": 153, "failed": 10, "lines": 1431, "vias": 234, "elapsed": 1873.0}
+    | failed: ['/B05_S05_POOL1/CLR_N', 'POOL1_IN_ADDR2', 'AUTO_2N821', 'AUTO_2N1055', 'POOL1_IN_ADDR3', 'AUTO_2N1043', 'POOL1_IN_ADDR6', 'AUTO_2N851', 'POOL1_IN_ADDR0', 'AUTO_2N1046']
+[r3] reroute 11 nets rc=0 1875s failed: ['/B05_S05_POOL1/CLR_N', 'POOL1_IN_ADDR2', 'AUTO_2N821', 'AUTO_2N1055', 'POOL1_IN_ADDR3', 'AUTO_2N1043', 'POOL1_IN_ADDR6', 'AUTO_2N851', 'POOL1_IN_ADDR0', 'AUTO_2N1046']
+[r3] verify errors=0 failed=10
+    | [w] ASTAR_W=2.0
+    | [order] nets=163 edges=227
+    | [seed] failed nets=10 pending edges=19
+    |   [iter 0] cap 1000000 pending 19
+    | [iter 0] pending=11 retried_fixed=8 223s
+    |   [POOL1_IN_ADDR3] ripping ['/B05_S05_POOL1/ADC0', '/B05_S05_POOL1/ADC1', '/B05_S05_POOL1/V0', 'AUTO_2N797', 'AUTO_2N824', 'AUTO_2N827', 'AUTO_2N829', 'AUTO_2N830']
+    |   [iter 1] cap 3000000 pending 13
+    | [iter 1] pending=10 retried_fixed=3 829s
+    |   [POOL1_IN_ADDR6] ripping ['/B05_S05_POOL1/WB5', '/B05_S05_POOL1/WB7', 'POOL1_IN_ADDR0', 'POOL1_IN_ADDR4', 'POOL1_IN_ADDR5', 'POOL1_IN_ADDR7']
+    |   [iter 2] cap 8000000 pending 10
+    | [iter 2] pending=10 retried_fixed=0 1674s
+    |   [POOL1_IN_ADDR7] ripping ['/B05_S05_POOL1/ADC0', '/B05_S05_POOL1/OFF1', 'POOL1_IN_ADDR4', 'POOL1_IN_ADDR5']
+    |   time budget hit
+    | {"routed": 153, "failed": 10, "lines": 1401, "vias": 228, "elapsed": 1808.4}
+    | failed: ['/B05_S05_POOL1/ADC1', '/B05_S05_POOL1/CLR_N', 'POOL1_IN_ADDR2', 'AUTO_2N1055', 'POOL1_IN_ADDR3', 'AUTO_2N827', 'AUTO_2N1043', 'POOL1_IN_ADDR5', 'AUTO_2N851', 'POOL1_IN_ADDR0']
+[r4] reroute 10 nets rc=0 1810s failed: ['/B05_S05_POOL1/ADC1', '/B05_S05_POOL1/CLR_N', 'POOL1_IN_ADDR2', 'AUTO_2N1055', 'POOL1_IN_ADDR3', 'AUTO_2N827', 'AUTO_2N1043', 'POOL1_IN_ADDR5', 'AUTO_2N851', 'POOL1_IN_ADDR0']
+[r4] verify errors=0 failed=10
+{"errors": 0, "failed": 8, "nets": 155, "segs": 1409, "vias": 214}

@@ -1,0 +1,31 @@
+[16:47:27] 待写 42 块
+[16:47:27]      前置窗口 BM1746N1 -> ok=False
+[16:47:27] B05A_POOL1_b1 已写过（tracks=1413），跳过
+[16:47:27] == B05A_POOL1_b2 errors=0 failed=15 写板
+[16:47:32]    写入未通过（rc=1, d back)
+⚠ project.open got no answer within 58000ms; write state is UNKNOWN (it may still land) — read back before any retry
+project.open failed: connector did not respond — context deadline exceeded
+），重启 daemon 后整块重写
+[16:47:32]   !! 看门狗：EDA 无响应 apply failed
+[16:47:32]   !! 重启 CLI daemon（不动 EDA 应用）
+[16:47:44]      daemon 已恢复（12s，窗口 2 个）
+[16:47:45]      前置窗口 B05R_POOL1 -> ok=False
+[16:47:55]    rc=1 0s tracks=None vias=None drc=- 信号网未连=0 CHECK
+[16:47:55] B05A_POOL1_b3 已写过（tracks=176），跳过
+[16:47:55] B05A_POOL1_b4 已写过（tracks=1286），跳过
+[16:47:55] B06A_CONV2_b10 已写过（tracks=716），跳过
+[16:47:55] B06A_CONV2_b1 已写过（tracks=852），跳过
+[16:47:55] == B06A_CONV2_b2 errors=0 failed=70 写板
+[16:48:00]    写入未通过（rc=1, save/reload failed at final），重启 daemon 后整块重写
+[16:48:06]    rc=1 0s tracks=None vias=err no json in D:/Document/tempPrj/74Series-CNN\.work_route_20261205/out\B06A_CONV2_b2\apply_tracks.json drc=- 信号网未连=0 CHECK
+[16:48:06] B06A_CONV2_b4 已写过（tracks=1181），跳过
+[16:48:06] == B06A_CONV2_b5 errors=0 failed=38 写板
+[16:48:06]    写入未通过（rc=1, doc open: 
+document.open failed: connector did not respond — context deadline exceeded
+），重启 daemon 后整块重写
+[16:48:12]    rc=1 0s tracks=None vias=None drc=- 信号网未连=0 CHECK
+[16:48:12] B06A_CONV2_b6 已写过（tracks=1037），跳过
+[16:48:12] == B06A_CONV2_b7 errors=0 failed=10 写板
+[16:48:13]    写入未通过（rc=1, doc open: 
+document.open failed: connector did not respond — context deadline exceeded
+），重启 daemon 后整块重写

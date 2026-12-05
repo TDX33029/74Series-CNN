@@ -1,0 +1,146 @@
+[16:49:11] 待写 42 块
+[16:49:11]      前置窗口 B05R_POOL1 -> ok=True
+[16:49:11] B05A_POOL1_b1 已写过（tracks=1413），跳过
+[16:49:11] == B05A_POOL1_b2 errors=0 failed=15 写板
+[16:49:12]    写入未通过（rc=1, d back)
+⚠ project.open got no answer within 58000ms; write state is UNKNOWN (it may still land) — read back before any retry
+project.open failed: connector did not respond — context deadline exceeded
+），重启 daemon 后整块重写
+[16:49:12]   !! 看门狗：EDA 无响应 apply failed
+[16:49:12]   !! 重启 CLI daemon（不动 EDA 应用）
+[16:49:25]      daemon 已恢复（13s，窗口 1 个）
+[16:49:25]      前置窗口 B05R_POOL1 -> ok=True
+[16:49:36]    rc=1 0s tracks=None vias=None drc=- 信号网未连=0 CHECK
+[16:49:36] B05A_POOL1_b3 已写过（tracks=176），跳过
+[16:49:36] B05A_POOL1_b4 已写过（tracks=1286），跳过
+[16:49:36] B06A_CONV2_b10 已写过（tracks=716），跳过
+[16:49:36] B06A_CONV2_b1 已写过（tracks=852），跳过
+[16:49:36] == B06A_CONV2_b2 errors=0 failed=70 写板
+[16:49:42]    写入未通过（rc=1, save/reload failed at final），重启 daemon 后整块重写
+[16:49:48]    rc=1 0s tracks=None vias=err no json in D:/Document/tempPrj/74Series-CNN\.work_route_20261205/out\B06A_CONV2_b2\apply_tracks.json drc=- 信号网未连=0 CHECK
+[16:49:48] B06A_CONV2_b4 已写过（tracks=1181），跳过
+[16:49:48] == B06A_CONV2_b5 errors=0 failed=38 写板
+[16:49:49]    写入未通过（rc=1, doc open: 
+document.open failed: connector did not respond — context deadline exceeded
+），重启 daemon 后整块重写
+[16:49:55]    rc=1 0s tracks=None vias=None drc=- 信号网未连=0 CHECK
+[16:49:55] B06A_CONV2_b6 已写过（tracks=1037），跳过
+[16:49:55] == B06A_CONV2_b7 errors=0 failed=10 写板
+[16:49:55]    写入未通过（rc=1, doc open: 
+document.open failed: connector did not respond — context deadline exceeded
+），重启 daemon 后整块重写
+[16:50:01]    rc=1 0s tracks=None vias=None drc=- 信号网未连=0 CHECK
+[16:50:01] == B06A_CONV2_b8 errors=0 failed=13 写板
+[16:50:02]    写入未通过（rc=1, doc open: 
+document.open failed: connector did not respond — context deadline exceeded
+），重启 daemon 后整块重写
+[16:50:08]    rc=1 0s tracks=None vias=None drc=- 信号网未连=0 CHECK
+[16:50:08] == B06A_CONV2_b9 errors=0 failed=8 写板
+[16:50:08]    写入未通过（rc=1, ntinues; this step cannot be rolled back)
+project.open failed: a write/document transition is being verified on this window — wait for its readback; do not interleave another write or document switch
+），重启 daemon 后整块重写
+[16:50:14]    rc=1 0s tracks=None vias=None drc=- 信号网未连=0 CHECK
+[16:50:14] == B07A_POOL2_b1 errors=0 failed=0 写板
+[16:50:18]    写入未通过（rc=1, no summary），重启 daemon 后整块重写
+[16:50:24]    rc=1 0s tracks=None vias=None drc=- 信号网未连=0 CHECK
+[16:50:24]    无 summary（写入未落到盘上）: ['  File "D:\\Document\\tempPrj\\74Series-CNN\\.work_b05r_route_20261202\\apply_plan.py", line 84, in _main', "    log(f'  project 已是前台 ({dt:.0f}s)，跳过 project open')", "UnboundLocalError: local variable 'dt' referenced before assignment"]
+[16:50:24] B07A_POOL2_b2 跳过：errors=1 failed=16
+[16:50:24] == B07A_POOL2_b3 errors=0 failed=0 写板
+[16:50:24]    写入未通过（rc=1, no summary），重启 daemon 后整块重写
+[16:50:30]    rc=1 0s tracks=None vias=None drc=- 信号网未连=0 CHECK
+[16:50:30]    无 summary（写入未落到盘上）: ['  File "D:\\Document\\tempPrj\\74Series-CNN\\.work_b05r_route_20261202\\apply_plan.py", line 84, in _main', "    log(f'  project 已是前台 ({dt:.0f}s)，跳过 project open')", "UnboundLocalError: local variable 'dt' referenced before assignment"]
+[16:50:30] == B07A_POOL2_b4 errors=0 failed=12 写板
+[16:50:30]    写入未通过（rc=1, no summary），重启 daemon 后整块重写
+[16:51:37]      引擎正在结算上次写入，等 45s
+[16:52:25]    rc=1 0s tracks=None vias=None drc=- 信号网未连=0 CHECK
+[16:52:25]    无 summary（写入未落到盘上）: ['  File "D:\\Document\\tempPrj\\74Series-CNN\\.work_b05r_route_20261202\\apply_plan.py", line 84, in _main', "    log(f'  project 已是前台 ({dt:.0f}s)，跳过 project open')", "UnboundLocalError: local variable 'dt' referenced before assignment"]
+[16:52:25] == B08A_FC1_b10 errors=0 failed=15 写板
+[16:52:32]    写入未通过（rc=1, no summary），重启 daemon 后整块重写
+[16:52:32]   !! 看门狗：EDA 无响应 apply failed
+[16:52:32]   !! 重启 CLI daemon（不动 EDA 应用）
+[16:52:45]      daemon 已恢复（13s，窗口 2 个）
+[16:52:45]      前置窗口 B08R_FC1 -> ok=False
+[16:52:56]    rc=1 0s tracks=None vias=None drc=- 信号网未连=0 CHECK
+[16:52:56]    无 summary（写入未落到盘上）: ['  File "D:\\Document\\tempPrj\\74Series-CNN\\.work_b05r_route_20261202\\apply_plan.py", line 84, in _main', "    log(f'  project 已是前台 ({dt:.0f}s)，跳过 project open')", "UnboundLocalError: local variable 'dt' referenced before assignment"]
+[16:52:56] == B08A_FC1_b11 errors=0 failed=0 写板
+[16:52:57]    写入未通过（rc=1, no summary），重启 daemon 后整块重写
+[16:53:03]    rc=1 0s tracks=None vias=None drc=- 信号网未连=0 CHECK
+[16:53:03]    无 summary（写入未落到盘上）: ['  File "D:\\Document\\tempPrj\\74Series-CNN\\.work_b05r_route_20261202\\apply_plan.py", line 84, in _main', "    log(f'  project 已是前台 ({dt:.0f}s)，跳过 project open')", "UnboundLocalError: local variable 'dt' referenced before assignment"]
+[16:53:03] == B08A_FC1_b12 errors=0 failed=1 写板
+[16:53:03]    写入未通过（rc=1, no summary），重启 daemon 后整块重写
+[16:53:09]    rc=1 0s tracks=None vias=None drc=- 信号网未连=0 CHECK
+[16:53:09]    无 summary（写入未落到盘上）: ['  File "D:\\Document\\tempPrj\\74Series-CNN\\.work_b05r_route_20261202\\apply_plan.py", line 84, in _main', "    log(f'  project 已是前台 ({dt:.0f}s)，跳过 project open')", "UnboundLocalError: local variable 'dt' referenced before assignment"]
+[16:53:09] == B08A_FC1_b1 errors=0 failed=1 写板
+[16:53:09]    写入未通过（rc=1, no summary），重启 daemon 后整块重写
+[16:53:15]    rc=1 0s tracks=None vias=None drc=- 信号网未连=0 CHECK
+[16:53:15]    无 summary（写入未落到盘上）: ['  File "D:\\Document\\tempPrj\\74Series-CNN\\.work_b05r_route_20261202\\apply_plan.py", line 84, in _main', "    log(f'  project 已是前台 ({dt:.0f}s)，跳过 project open')", "UnboundLocalError: local variable 'dt' referenced before assignment"]
+[16:53:15] B08A_FC1_b2 跳过：errors=9 failed=18
+[16:53:15] == B08A_FC1_b3 errors=0 failed=31 写板
+[16:53:16]    写入未通过（rc=1, no summary），重启 daemon 后整块重写
+[16:53:21]    rc=1 0s tracks=None vias=None drc=- 信号网未连=0 CHECK
+[16:53:21]    无 summary（写入未落到盘上）: ['  File "D:\\Document\\tempPrj\\74Series-CNN\\.work_b05r_route_20261202\\apply_plan.py", line 84, in _main', "    log(f'  project 已是前台 ({dt:.0f}s)，跳过 project open')", "UnboundLocalError: local variable 'dt' referenced before assignment"]
+[16:53:21] == B08A_FC1_b4 errors=0 failed=28 写板
+[16:53:22]    写入未通过（rc=1, no summary），重启 daemon 后整块重写
+[16:53:28]    rc=1 0s tracks=None vias=None drc=- 信号网未连=0 CHECK
+[16:53:28]    无 summary（写入未落到盘上）: ['  File "D:\\Document\\tempPrj\\74Series-CNN\\.work_b05r_route_20261202\\apply_plan.py", line 84, in _main', "    log(f'  project 已是前台 ({dt:.0f}s)，跳过 project open')", "UnboundLocalError: local variable 'dt' referenced before assignment"]
+[16:53:28] == B08A_FC1_b5 errors=0 failed=21 写板
+[16:53:28]    写入未通过（rc=1, no summary），重启 daemon 后整块重写
+[16:53:34]    rc=1 0s tracks=None vias=None drc=- 信号网未连=0 CHECK
+[16:53:34]    无 summary（写入未落到盘上）: ['  File "D:\\Document\\tempPrj\\74Series-CNN\\.work_b05r_route_20261202\\apply_plan.py", line 84, in _main', "    log(f'  project 已是前台 ({dt:.0f}s)，跳过 project open')", "UnboundLocalError: local variable 'dt' referenced before assignment"]
+[16:53:34] == B08A_FC1_b6 errors=0 failed=39 写板
+[16:53:35]    写入未通过（rc=1, no summary），重启 daemon 后整块重写
+[16:53:40]    rc=1 0s tracks=None vias=None drc=- 信号网未连=0 CHECK
+[16:53:40]    无 summary（写入未落到盘上）: ['  File "D:\\Document\\tempPrj\\74Series-CNN\\.work_b05r_route_20261202\\apply_plan.py", line 84, in _main', "    log(f'  project 已是前台 ({dt:.0f}s)，跳过 project open')", "UnboundLocalError: local variable 'dt' referenced before assignment"]
+[16:53:40] == B08A_FC1_b7 errors=0 failed=19 写板
+[16:53:41]    写入未通过（rc=1, no summary），重启 daemon 后整块重写
+[16:53:47]    rc=1 0s tracks=None vias=None drc=- 信号网未连=0 CHECK
+[16:53:47]    无 summary（写入未落到盘上）: ['  File "D:\\Document\\tempPrj\\74Series-CNN\\.work_b05r_route_20261202\\apply_plan.py", line 84, in _main', "    log(f'  project 已是前台 ({dt:.0f}s)，跳过 project open')", "UnboundLocalError: local variable 'dt' referenced before assignment"]
+[16:53:47] == B08A_FC1_b8 errors=0 failed=5 写板
+[16:53:47]    写入未通过（rc=1, no summary），重启 daemon 后整块重写
+[16:53:53]    rc=1 0s tracks=None vias=None drc=- 信号网未连=0 CHECK
+[16:53:53]    无 summary（写入未落到盘上）: ['  File "D:\\Document\\tempPrj\\74Series-CNN\\.work_b05r_route_20261202\\apply_plan.py", line 84, in _main', "    log(f'  project 已是前台 ({dt:.0f}s)，跳过 project open')", "UnboundLocalError: local variable 'dt' referenced before assignment"]
+[16:53:53] == B08A_FC1_b9 errors=0 failed=15 写板
+[16:53:53]    写入未通过（rc=1, no summary），重启 daemon 后整块重写
+[16:53:59]    rc=1 0s tracks=None vias=None drc=- 信号网未连=0 CHECK
+[16:53:59]    无 summary（写入未落到盘上）: ['  File "D:\\Document\\tempPrj\\74Series-CNN\\.work_b05r_route_20261202\\apply_plan.py", line 84, in _main', "    log(f'  project 已是前台 ({dt:.0f}s)，跳过 project open')", "UnboundLocalError: local variable 'dt' referenced before assignment"]
+[16:53:59] == B09A_FC2_b10 errors=0 failed=16 写板
+[16:54:05]    写入未通过（rc=1, no summary），重启 daemon 后整块重写
+[16:54:11]    rc=1 0s tracks=None vias=None drc=- 信号网未连=0 CHECK
+[16:54:11]    无 summary（写入未落到盘上）: ['  File "D:\\Document\\tempPrj\\74Series-CNN\\.work_b05r_route_20261202\\apply_plan.py", line 84, in _main', "    log(f'  project 已是前台 ({dt:.0f}s)，跳过 project open')", "UnboundLocalError: local variable 'dt' referenced before assignment"]
+[16:54:11] == B09A_FC2_b11 errors=0 failed=17 写板
+[16:54:12]    写入未通过（rc=1, no summary），重启 daemon 后整块重写
+[16:54:18]    rc=1 0s tracks=None vias=None drc=- 信号网未连=0 CHECK
+[16:54:18]    无 summary（写入未落到盘上）: ['  File "D:\\Document\\tempPrj\\74Series-CNN\\.work_b05r_route_20261202\\apply_plan.py", line 84, in _main', "    log(f'  project 已是前台 ({dt:.0f}s)，跳过 project open')", "UnboundLocalError: local variable 'dt' referenced before assignment"]
+[16:54:18] == B09A_FC2_b12 errors=0 failed=4 写板
+[16:54:18]    写入未通过（rc=1, no summary），重启 daemon 后整块重写
+[16:54:47]    rc=1 0s tracks=None vias=None drc=- 信号网未连=0 CHECK
+[16:54:47]    无 summary（写入未落到盘上）: ['  File "D:\\Document\\tempPrj\\74Series-CNN\\.work_b05r_route_20261202\\apply_plan.py", line 84, in _main', "    log(f'  project 已是前台 ({dt:.0f}s)，跳过 project open')", "UnboundLocalError: local variable 'dt' referenced before assignment"]
+[16:54:47] == B09A_FC2_b1 errors=0 failed=1 写板
+[16:54:47]    写入未通过（rc=1, no summary），重启 daemon 后整块重写
+[16:54:54]    rc=1 0s tracks=None vias=None drc=- 信号网未连=0 CHECK
+[16:54:54]    无 summary（写入未落到盘上）: ['  File "D:\\Document\\tempPrj\\74Series-CNN\\.work_b05r_route_20261202\\apply_plan.py", line 84, in _main', "    log(f'  project 已是前台 ({dt:.0f}s)，跳过 project open')", "UnboundLocalError: local variable 'dt' referenced before assignment"]
+[16:54:54] == B09A_FC2_b2 errors=0 failed=10 写板
+[16:54:55]    写入未通过（rc=1, no summary），重启 daemon 后整块重写
+[16:55:01]    rc=1 0s tracks=None vias=None drc=- 信号网未连=0 CHECK
+[16:55:01]    无 summary（写入未落到盘上）: ['  File "D:\\Document\\tempPrj\\74Series-CNN\\.work_b05r_route_20261202\\apply_plan.py", line 84, in _main', "    log(f'  project 已是前台 ({dt:.0f}s)，跳过 project open')", "UnboundLocalError: local variable 'dt' referenced before assignment"]
+[16:55:01] == B09A_FC2_b6 errors=0 failed=18 写板
+[16:55:01]    写入未通过（rc=1, no summary），重启 daemon 后整块重写
+[16:55:07]    rc=1 0s tracks=None vias=None drc=- 信号网未连=0 CHECK
+[16:55:07]    无 summary（写入未落到盘上）: ['  File "D:\\Document\\tempPrj\\74Series-CNN\\.work_b05r_route_20261202\\apply_plan.py", line 84, in _main', "    log(f'  project 已是前台 ({dt:.0f}s)，跳过 project open')", "UnboundLocalError: local variable 'dt' referenced before assignment"]
+[16:55:07] == B09A_FC2_b7 errors=0 failed=19 写板
+[16:55:08]    写入未通过（rc=1, no summary），重启 daemon 后整块重写
+[16:55:14]    rc=1 0s tracks=None vias=None drc=- 信号网未连=0 CHECK
+[16:55:14]    无 summary（写入未落到盘上）: ['  File "D:\\Document\\tempPrj\\74Series-CNN\\.work_b05r_route_20261202\\apply_plan.py", line 84, in _main', "    log(f'  project 已是前台 ({dt:.0f}s)，跳过 project open')", "UnboundLocalError: local variable 'dt' referenced before assignment"]
+[16:55:14] == B09A_FC2_b8 errors=0 failed=18 写板
+[16:55:14]    写入未通过（rc=1, no summary），重启 daemon 后整块重写
+[16:55:20]    rc=1 0s tracks=None vias=None drc=- 信号网未连=0 CHECK
+[16:55:20]    无 summary（写入未落到盘上）: ['  File "D:\\Document\\tempPrj\\74Series-CNN\\.work_b05r_route_20261202\\apply_plan.py", line 84, in _main', "    log(f'  project 已是前台 ({dt:.0f}s)，跳过 project open')", "UnboundLocalError: local variable 'dt' referenced before assignment"]
+[16:55:20] == B09A_FC2_b9 errors=0 failed=17 写板
+[16:55:21]    写入未通过（rc=1, no summary），重启 daemon 后整块重写
+[16:55:27]    rc=1 0s tracks=None vias=None drc=- 信号网未连=0 CHECK
+[16:55:27]    无 summary（写入未落到盘上）: ['  File "D:\\Document\\tempPrj\\74Series-CNN\\.work_b05r_route_20261202\\apply_plan.py", line 84, in _main', "    log(f'  project 已是前台 ({dt:.0f}s)，跳过 project open')", "UnboundLocalError: local variable 'dt' referenced before assignment"]
+[16:55:27] == B10A_ARGMAX_b1 errors=0 failed=12 写板
+[16:55:31]    写入未通过（rc=1, no summary），重启 daemon 后整块重写
+[16:55:58]    rc=1 0s tracks=None vias=None drc=- 信号网未连=0 CHECK
+[16:55:58]    无 summary（写入未落到盘上）: ['  File "D:\\Document\\tempPrj\\74Series-CNN\\.work_b05r_route_20261202\\apply_plan.py", line 84, in _main', "    log(f'  project 已是前台 ({dt:.0f}s)，跳过 project open')", "UnboundLocalError: local variable 'dt' referenced before assignment"]
+[16:55:58] == B10A_ARGMAX_b2 errors=0 failed=24 写板

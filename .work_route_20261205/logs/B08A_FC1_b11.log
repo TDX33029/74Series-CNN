@@ -1,0 +1,20 @@
+
+--- launch 07:35:43 budget=7200
+    | [w] ASTAR_W=2.0
+    | [order] nets=27 edges=39
+    |   pass0 expand cap 250000 (mid 1000000 >600mil, full 8000000 >1800mil)
+    |   pass0 20/39 pending=21 18s
+    |   [iter 0] cap 1000000 pending 10
+    | [iter 0] pending=9 retried_fixed=1 82s
+    |   [rip-max] limited to 6: ['/B08_S09_FC1/FC_N400_C1', 'CLK', 'FC1_ACC17', 'FC1_BUSY_N', 'FC1_REQ_BUSY', 'FC1_REQ_QSTB']
+    |   [FC1_ACC18] ripping ['/B08_S09_FC1/FC_N400_C1', 'CLK', 'FC1_ACC17', 'FC1_BUSY_N', 'FC1_REQ_BUSY', 'FC1_REQ_QSTB']
+    |   [iter 1] cap 3000000 pending 9
+    | [iter 1] pending=5 retried_fixed=4 94s
+    |   [/B08_S09_FC1/FC_NEURON_TC0] ripping ['/B08_S17_FC1/FC_RQ_BUSY1', 'CLK']
+    |   [iter 2] cap 8000000 pending 4
+    | [iter 2] pending=0 retried_fixed=4 99s
+    | {"routed": 27, "failed": 0, "lines": 121, "vias": 32, "elapsed": 99.0}
+    | failed: []
+[r1] rc=0 101s failed: []
+[r1] verify errors=0 failed=0 
+{"errors": 0, "failed": 0, "nets": 27, "segs": 120, "vias": 32}

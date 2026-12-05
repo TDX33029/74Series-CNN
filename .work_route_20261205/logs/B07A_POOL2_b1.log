@@ -1,0 +1,49 @@
+
+--- launch 07:29:39 budget=7200
+    | [w] ASTAR_W=2.0
+    | [order] nets=163 edges=227
+    |   pass0 expand cap 250000 (mid 1000000 >600mil, full 8000000 >1800mil)
+    |   pass0 20/227 pending=207 116s
+    |   pass0 40/227 pending=187 541s
+    |   pass0 60/227 pending=167 706s
+    |   pass0 80/227 pending=150 801s
+    |   pass0 100/227 pending=132 831s
+    |   pass0 120/227 pending=112 838s
+    |   pass0 140/227 pending=96 879s
+    |   pass0 160/227 pending=81 1741s
+    |   pass0 180/227 pending=61 2209s
+    |   pass0 200/227 pending=43 2515s
+    |   pass0 220/227 pending=23 2530s
+    |   [iter 0] cap 1000000 pending 16
+    | [iter 0] pending=10 retried_fixed=6 2835s
+    |   [rip-max] limited to 6: ['/B07_S05_POOL2/OX_EQ_N', '/B07_S05_POOL2/WBC1', 'MEM_ACK', 'POOL2_BUSY_N', 'POOL2_IN_ADDR8', 'POOL2_MEM_NCE_IN']
+    |   [/B07_S05_POOL2/CLR_N] ripping ['/B07_S05_POOL2/OX_EQ_N', '/B07_S05_POOL2/WBC1', 'MEM_ACK', 'POOL2_BUSY_N', 'POOL2_IN_ADDR8', 'POOL2_MEM_NCE_IN']
+    |   [iter 1] cap 3000000 pending 8
+    | [iter 1] pending=4 retried_fixed=4 3276s
+    |   [rip-max] limited to 6: ['/B07_S05_POOL2/KC1', 'AUTO_2N809', 'AUTO_2N811', 'AUTO_2N812', 'POOL2_IN_ADDR4', 'POOL2_OUT_ADDR3']
+    |   [POOL2_IN_ADDR11] ripping ['/B07_S05_POOL2/KC1', 'AUTO_2N809', 'AUTO_2N811', 'AUTO_2N812', 'POOL2_IN_ADDR4', 'POOL2_OUT_ADDR3']
+    |   [iter 2] cap 8000000 pending 3
+    | [iter 2] pending=3 retried_fixed=0 3492s
+    |   [rip-max] limited to 6: ['AUTO_2N1043', 'AUTO_2N799', 'AUTO_2N824', 'AUTO_2N827', 'AUTO_2N829', 'AUTO_2N830']
+    |   [AUTO_2N821] ripping ['AUTO_2N1043', 'AUTO_2N799', 'AUTO_2N824', 'AUTO_2N827', 'AUTO_2N829', 'AUTO_2N830']
+    |   [iter 3] cap 8000000 pending 3
+    | [iter 3] pending=3 retried_fixed=0 4003s
+    |   [rip-max] limited to 6: ['AUTO_2N799', 'AUTO_2N827', 'AUTO_2N829', 'POOL2_IN_ADDR3', 'POOL2_IN_ADDR7', 'POOL2_OUT_DATA7']
+    |   [AUTO_2N830] ripping ['AUTO_2N799', 'AUTO_2N827', 'AUTO_2N829', 'POOL2_IN_ADDR3', 'POOL2_IN_ADDR7', 'POOL2_OUT_DATA7']
+    |   [iter 4] cap 8000000 pending 3
+    | [iter 4] pending=3 retried_fixed=0 4280s
+    |   [rip-max] limited to 6: ['AUTO_2N1045', 'AUTO_2N799', 'POOL2_IN_ADDR3', 'POOL2_OUT_ADDR4', 'POOL2_OUT_DATA1', 'POOL2_OUT_DATA7']
+    |   [AUTO_2N827] ripping ['AUTO_2N1045', 'AUTO_2N799', 'POOL2_IN_ADDR3', 'POOL2_OUT_ADDR4', 'POOL2_OUT_DATA1', 'POOL2_OUT_DATA7']
+    |   [iter 5] cap 8000000 pending 2
+    | [iter 5] pending=2 retried_fixed=0 4415s
+    |   [rip-max] limited to 6: ['AUTO_2N799', 'AUTO_2N809', 'AUTO_2N821', 'POOL2_OUT_ADDR10', 'POOL2_OUT_ADDR4', 'POOL2_OUT_DATA1']
+    |   [AUTO_2N797] ripping ['AUTO_2N799', 'AUTO_2N809', 'AUTO_2N821', 'POOL2_OUT_ADDR10', 'POOL2_OUT_ADDR4', 'POOL2_OUT_DATA1']
+    |   [iter 6] cap 8000000 pending 1
+    | [iter 6] pending=1 retried_fixed=0 4503s
+    |   [rip-max] limited to 6: ['/B07_S05_POOL2/CLR_N', '/B07_S05_POOL2/C_EN', '/B07_S05_POOL2/IN_RD', '/B07_S05_POOL2/NEXT_DONE', '/B07_S05_POOL2/ROW_STEP', 'MEM_DONE']
+    |   [/B07_S05_POOL2/ADC1] ripping ['/B07_S05_POOL2/CLR_N', '/B07_S05_POOL2/C_EN', '/B07_S05_POOL2/IN_RD', '/B07_S05_POOL2/NEXT_DONE', '/B07_S05_POOL2/ROW_STEP', 'MEM_DONE']
+    | {"routed": 163, "failed": 0, "lines": 1559, "vias": 278, "elapsed": 4570.6}
+    | failed: []
+[r1] rc=0 4571s failed: []
+[r1] verify errors=0 failed=0 
+{"errors": 0, "failed": 0, "nets": 163, "segs": 1547, "vias": 278}

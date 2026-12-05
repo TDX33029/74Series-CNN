@@ -1,0 +1,99 @@
+
+--- launch 07:37:28 budget=7200
+    | [w] ASTAR_W=2.0
+    | [order] nets=129 edges=160
+    |   pass0 expand cap 250000 (mid 1000000 >600mil, full 8000000 >1800mil)
+    |   pass0 20/160 pending=140 107s
+    |   pass0 40/160 pending=121 149s
+    |   pass0 60/160 pending=101 165s
+    |   pass0 80/160 pending=81 174s
+    |   pass0 100/160 pending=61 204s
+    |   pass0 120/160 pending=41 357s
+    |   pass0 140/160 pending=21 418s
+    |   pass0 160/160 pending=1 435s
+    |   [iter 0] cap 1000000 pending 1
+    | [iter 0] pending=1 retried_fixed=0 436s
+    |   [/B08_S09_FC1/FC_NEURON31_LO_N] ripping ['/B08_S09_FC1/FC_NEURON2']
+    |   [iter 1] cap 3000000 pending 1
+    | [iter 1] pending=1 retried_fixed=0 443s
+    |   [/B08_S09_FC1/FC_NEURON31_LO_N] ripping ['/B08_S09_FC1/FC_NEURON2']
+    |   [iter 2] cap 8000000 pending 1
+    | [iter 2] pending=1 retried_fixed=0 449s
+    |   [/B08_S09_FC1/FC_NEURON31_LO_N] ripping ['/B08_S09_FC1/FC_NEURON2']
+    |   [iter 3] cap 8000000 pending 1
+    | [iter 3] pending=1 retried_fixed=0 454s
+    |   [/B08_S09_FC1/FC_NEURON31_LO_N] ripping ['/B08_S09_FC1/FC_NEURON2']
+    |   [iter 4] cap 8000000 pending 1
+    | [iter 4] pending=1 retried_fixed=0 460s
+    |   [/B08_S09_FC1/FC_NEURON31_LO_N] ripping ['/B08_S09_FC1/FC_NEURON2']
+    |   [iter 5] cap 8000000 pending 1
+    | [iter 5] pending=1 retried_fixed=0 466s
+    |   [/B08_S09_FC1/FC_NEURON31_LO_N] ripping ['/B08_S09_FC1/FC_NEURON2']
+    |   [iter 6] cap 8000000 pending 1
+    | [iter 6] pending=1 retried_fixed=0 472s
+    |   [/B08_S09_FC1/FC_NEURON31_LO_N] ripping ['/B08_S09_FC1/FC_NEURON2']
+    |   [iter 7] cap 8000000 pending 1
+    | [iter 7] pending=1 retried_fixed=0 478s
+    |   [/B08_S09_FC1/FC_NEURON31_LO_N] ripping ['/B08_S09_FC1/FC_NEURON2']
+    | {"routed": 128, "failed": 1, "lines": 743, "vias": 100, "elapsed": 482.8}
+    | failed: ['/B08_S09_FC1/FC_NEURON31_LO_N']
+[r1] rc=0 485s failed: ['/B08_S09_FC1/FC_NEURON31_LO_N']
+[r1] verify errors=0 failed=1 
+    | [w] ASTAR_W=2.0
+    | [order] nets=129 edges=160
+    | [seed] failed nets=1 pending edges=2
+    |   [iter 0] cap 1000000 pending 2
+    | [iter 0] pending=1 retried_fixed=1 5s
+    |   [/B08_S09_FC1/FC_NEURON31_LO_N] ripping ['/B08_S09_FC1/FC_NEURON2']
+    |   [iter 1] cap 3000000 pending 1
+    | [iter 1] pending=1 retried_fixed=0 6s
+    |   [/B08_S09_FC1/FC_NEURON31_LO_N] ripping ['/B08_S09_FC1/FC_NEURON2']
+    |   [iter 2] cap 8000000 pending 1
+    | [iter 2] pending=1 retried_fixed=0 12s
+    |   [/B08_S09_FC1/FC_NEURON31_LO_N] ripping ['/B08_S09_FC1/FC_NEURON2']
+    |   [iter 3] cap 8000000 pending 1
+    | [iter 3] pending=1 retried_fixed=0 18s
+    |   [/B08_S09_FC1/FC_NEURON31_LO_N] ripping ['/B08_S09_FC1/FC_NEURON2']
+    | {"routed": 128, "failed": 1, "lines": 738, "vias": 100, "elapsed": 22.7}
+    | failed: ['/B08_S09_FC1/FC_NEURON31_LO_N']
+[r2] reroute 1 nets rc=0 25s failed: ['/B08_S09_FC1/FC_NEURON31_LO_N']
+[r2] verify errors=0 failed=1
+    | [w] ASTAR_W=2.0
+    | [order] nets=129 edges=160
+    | [seed] failed nets=1 pending edges=2
+    |   [iter 0] cap 1000000 pending 2
+    | [iter 0] pending=1 retried_fixed=1 5s
+    |   [/B08_S09_FC1/FC_NEURON31_LO_N] ripping ['/B08_S09_FC1/FC_NEURON2']
+    |   [iter 1] cap 3000000 pending 1
+    | [iter 1] pending=1 retried_fixed=0 8s
+    |   [/B08_S09_FC1/FC_NEURON31_LO_N] ripping ['/B08_S09_FC1/FC_NEURON2']
+    |   [iter 2] cap 8000000 pending 1
+    | [iter 2] pending=1 retried_fixed=0 14s
+    |   [/B08_S09_FC1/FC_NEURON31_LO_N] ripping ['/B08_S09_FC1/FC_NEURON2']
+    |   [iter 3] cap 8000000 pending 1
+    | [iter 3] pending=1 retried_fixed=0 21s
+    |   [/B08_S09_FC1/FC_NEURON31_LO_N] ripping ['/B08_S09_FC1/FC_NEURON2']
+    | {"routed": 128, "failed": 1, "lines": 738, "vias": 100, "elapsed": 25.5}
+    | failed: ['/B08_S09_FC1/FC_NEURON31_LO_N']
+[r3] reroute 1 nets rc=0 28s failed: ['/B08_S09_FC1/FC_NEURON31_LO_N']
+[r3] verify errors=0 failed=1
+    | [w] ASTAR_W=2.0
+    | [order] nets=129 edges=160
+    | [seed] failed nets=1 pending edges=2
+    |   [iter 0] cap 1000000 pending 2
+    | [iter 0] pending=1 retried_fixed=1 5s
+    |   [/B08_S09_FC1/FC_NEURON31_LO_N] ripping ['/B08_S09_FC1/FC_NEURON2']
+    |   [iter 1] cap 3000000 pending 1
+    | [iter 1] pending=1 retried_fixed=0 7s
+    |   [/B08_S09_FC1/FC_NEURON31_LO_N] ripping ['/B08_S09_FC1/FC_NEURON2']
+    |   [iter 2] cap 8000000 pending 1
+    | [iter 2] pending=1 retried_fixed=0 13s
+    |   [/B08_S09_FC1/FC_NEURON31_LO_N] ripping ['/B08_S09_FC1/FC_NEURON2']
+    |   [iter 3] cap 8000000 pending 1
+    | [iter 3] pending=1 retried_fixed=0 19s
+    |   [/B08_S09_FC1/FC_NEURON31_LO_N] ripping ['/B08_S09_FC1/FC_NEURON2']
+    | {"routed": 128, "failed": 1, "lines": 738, "vias": 100, "elapsed": 24.0}
+    | failed: ['/B08_S09_FC1/FC_NEURON31_LO_N']
+[r4] reroute 1 nets rc=0 26s failed: ['/B08_S09_FC1/FC_NEURON31_LO_N']
+[r4] verify errors=0 failed=1
+{"errors": 0, "failed": 1, "nets": 128, "segs": 740, "vias": 100}

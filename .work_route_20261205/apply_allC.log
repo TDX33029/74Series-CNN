@@ -1,0 +1,20 @@
+[16:54:19] 待写 42 块
+[16:54:20]      前置窗口 B09R_FC2 -> ok=True
+[16:54:20] B05A_POOL1_b1 已写过（tracks=1413），跳过
+[16:54:20] == B05A_POOL1_b2 errors=0 failed=15 写板
+[16:54:23]    写入未通过（rc=1, d back)
+⚠ project.open got no answer within 58000ms; write state is UNKNOWN (it may still land) — read back before any retry
+project.open failed: connector did not respond — context deadline exceeded
+），重启 daemon 后整块重写
+[16:54:23]   !! 看门狗：EDA 无响应 apply failed
+[16:54:23]   !! 重启 CLI daemon（不动 EDA 应用）
+[16:54:36]      daemon 已恢复（13s，窗口 2 个）
+[16:54:36]      前置窗口 B05R_POOL1 -> ok=False
+[16:54:47]      引擎正在结算上次写入，等 45s
+[16:55:37]    rc=1 0s tracks=None vias=None drc=- 信号网未连=0 CHECK
+[16:55:37] B05A_POOL1_b3 已写过（tracks=176），跳过
+[16:55:37] B05A_POOL1_b4 已写过（tracks=1286），跳过
+[16:55:37] B06A_CONV2_b10 已写过（tracks=716），跳过
+[16:55:37] B06A_CONV2_b1 已写过（tracks=852），跳过
+[16:55:37] == B06A_CONV2_b2 errors=0 failed=70 写板
+[16:55:47]    写入未通过（rc=1, save/reload failed at final），重启 daemon 后整块重写

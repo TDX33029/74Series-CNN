@@ -1,0 +1,103 @@
+
+--- launch 06:57:25 budget=7200
+    | [w] ASTAR_W=2.0
+    | [order] nets=158 edges=203
+    |   pass0 expand cap 250000 (mid 1000000 >600mil, full 8000000 >1800mil)
+
+--- launch 06:57:45 budget=7200
+    | [w] ASTAR_W=2.0
+    | [order] nets=158 edges=203
+    |   pass0 expand cap 250000 (mid 1000000 >600mil, full 8000000 >1800mil)
+
+--- launch 06:58:58 budget=7200
+    | [w] ASTAR_W=2.0
+    | [order] nets=158 edges=203
+    |   pass0 expand cap 250000 (mid 1000000 >600mil, full 8000000 >1800mil)
+    |   pass0 20/203 pending=184 362s
+    |   pass0 40/203 pending=164 568s
+    |   pass0 60/203 pending=144 674s
+    |   pass0 80/203 pending=125 690s
+    |   pass0 100/203 pending=106 701s
+    |   pass0 120/203 pending=94 732s
+    |   pass0 140/203 pending=81 804s
+    |   pass0 160/203 pending=61 846s
+    |   pass0 180/203 pending=41 878s
+    |   pass0 200/203 pending=24 914s
+    |   [iter 0] cap 1000000 pending 21
+    | [iter 0] pending=17 retried_fixed=4 1150s
+    |   [rip-max] limited to 6: ['AUTO_5N3001', 'POOL1_OUT_ADDR4', 'POOL1_OUT_DATA1', 'POOL1_OUT_DATA2', 'POOL1_OUT_DATA4', 'POOL1_OUT_DATA5']
+    |   [POOL1_OUT_DATA6] ripping ['AUTO_5N3001', 'POOL1_OUT_ADDR4', 'POOL1_OUT_DATA1', 'POOL1_OUT_DATA2', 'POOL1_OUT_DATA4', 'POOL1_OUT_DATA5']
+    |   [iter 1] cap 3000000 pending 18
+    | [iter 1] pending=16 retried_fixed=2 1831s
+    |   [POOL1_OUT_DATA2] ripping ['POOL1_OUT_ADDR4', 'POOL1_OUT_DATA1']
+    |   [iter 2] cap 8000000 pending 15
+    | [iter 2] pending=15 retried_fixed=0 4545s
+    |   [AUTO_5N3001] ripping ['AUTO_5N2647', 'AUTO_5N2651', 'AUTO_5N2706', 'AUTO_5N3002', 'CLK']
+    |   [iter 3] cap 8000000 pending 14
+    | [iter 3] pending=14 retried_fixed=0 6654s
+    |   [rip-max] limited to 6: ['AUTO_5N2647', 'AUTO_5N2706', 'AUTO_5N3002', 'DATA1', 'POOL1_OUT_ADDR9', 'POOL1_OUT_DATA0']
+    |   [AUTO_5N2999] ripping ['AUTO_5N2647', 'AUTO_5N2706', 'AUTO_5N3002', 'DATA1', 'POOL1_OUT_ADDR9', 'POOL1_OUT_DATA0']
+    |   [iter 4] cap 8000000 pending 15
+    | [iter 4] pending=15 retried_fixed=0 8516s
+    |   [rip-max] limited to 6: ['AUTO_5N2587', 'AUTO_5N2706', 'DATA5', 'POOL1_OUT_ADDR6', 'POOL1_OUT_ADDR7', 'POOL1_OUT_ADDR8']
+    |   [POOL1_OUT_ADDR9] ripping ['AUTO_5N2587', 'AUTO_5N2706', 'DATA5', 'POOL1_OUT_ADDR6', 'POOL1_OUT_ADDR7', 'POOL1_OUT_ADDR8']
+    |   time budget hit
+    | {"routed": 143, "failed": 15, "lines": 1211, "vias": 203, "elapsed": 8529.3}
+    | failed: ['AUTO_5N2707', 'AUTO_5N2427', 'AUTO_5N2714', 'AUTO_5N2763', 'AUTO_5N2623', 'AUTO_5N2588', 'AUTO_5N2455', 'AUTO_5N2402', 'AUTO_5N2423', 'AUTO_5N2563', 'AUTO_5N2626', 'AUTO_5N2640', 'AUTO_5N2647', 'AUTO_5N2703', 'POOL1_OUT_ADDR9']
+[r1] rc=0 8530s failed: ['AUTO_5N2707', 'AUTO_5N2427', 'AUTO_5N2714', 'AUTO_5N2763', 'AUTO_5N2623', 'AUTO_5N2588', 'AUTO_5N2455', 'AUTO_5N2402', 'AUTO_5N2423', 'AUTO_5N2563', 'AUTO_5N2626', 'AUTO_5N2640', 'AUTO_5N2647', 'AUTO_5N2703', 'POOL1_OUT_ADDR9']
+[r1] verify errors=0 failed=15 
+    | [w] ASTAR_W=2.0
+    | [order] nets=158 edges=203
+    | [seed] failed nets=15 pending edges=15
+    |   [iter 0] cap 1000000 pending 15
+    | [iter 0] pending=15 retried_fixed=0 304s
+    |   [rip-max] limited to 8: ['/B05_S05_POOL1/MAX7', 'AUTO_5N2587', 'AUTO_5N2643', 'AUTO_5N2644', 'AUTO_5N2706', 'AUTO_5N2996', 'AUTO_5N3002', 'POOL1_OUT_ADDR10']
+    |   [POOL1_OUT_ADDR9] ripping ['/B05_S05_POOL1/MAX7', 'AUTO_5N2587', 'AUTO_5N2643', 'AUTO_5N2644', 'AUTO_5N2706', 'AUTO_5N2996', 'AUTO_5N3002', 'POOL1_OUT_ADDR10']
+    |   [iter 1] cap 3000000 pending 16
+    | [iter 1] pending=15 retried_fixed=1 1662s
+    |   [AUTO_5N3002] ripping ['/B05_S05_POOL1/MAXD2', 'AUTO_5N2643', 'AUTO_5N2644', 'AUTO_5N2706', 'AUTO_5N2707', 'AUTO_5N2999', 'AUTO_5N3001']
+    |   [iter 2] cap 8000000 pending 15
+    | [iter 2] pending=14 retried_fixed=1 3550s
+    |   [AUTO_5N3002] ripping ['/B05_S05_POOL1/MAXD2', 'AUTO_5N2643', 'AUTO_5N2644', 'AUTO_5N2707', 'AUTO_5N2999', 'AUTO_5N3001']
+    |   time budget hit
+    | {"routed": 145, "failed": 13, "lines": 1227, "vias": 210, "elapsed": 3644.8}
+    | failed: ['AUTO_5N2996', 'AUTO_5N2427', 'AUTO_5N2714', 'AUTO_5N2763', 'AUTO_5N2623', 'AUTO_5N2588', 'AUTO_5N2455', 'AUTO_5N2402', 'AUTO_5N2423', 'AUTO_5N2563', 'AUTO_5N2626', 'AUTO_5N2647', 'AUTO_5N2703']
+[r2] reroute 15 nets rc=0 3646s failed: ['AUTO_5N2996', 'AUTO_5N2427', 'AUTO_5N2714', 'AUTO_5N2763', 'AUTO_5N2623', 'AUTO_5N2588', 'AUTO_5N2455', 'AUTO_5N2402', 'AUTO_5N2423', 'AUTO_5N2563', 'AUTO_5N2626', 'AUTO_5N2647', 'AUTO_5N2703']
+[r2] verify errors=0 failed=13
+    | [w] ASTAR_W=2.0
+    | [order] nets=158 edges=203
+    | [seed] failed nets=13 pending edges=13
+    |   [iter 0] cap 1000000 pending 13
+    | [iter 0] pending=13 retried_fixed=0 240s
+    |   [AUTO_5N2996] ripping ['AUTO_5N2587', 'AUTO_5N2643', 'AUTO_5N2644', 'AUTO_5N2987', 'AUTO_5N2993', 'AUTO_5N2995', 'AUTO_5N3001']
+    |   [iter 1] cap 3000000 pending 12
+    | [iter 1] pending=12 retried_fixed=0 943s
+    |   [AUTO_5N2763] ripping ['AUTO_5N2395', 'AUTO_5N2399', 'AUTO_5N2430', 'AUTO_5N2434', 'AUTO_5N2759', 'AUTO_5N2762', 'IN_DATA15', 'POOL1_MEM_REQ']
+    |   [iter 2] cap 8000000 pending 13
+    | [iter 2] pending=13 retried_fixed=0 2159s
+    |   [rip-max] limited to 8: ['AUTO_5N2395', 'AUTO_5N2406', 'AUTO_5N2430', 'AUTO_5N2454', 'AUTO_5N2713', 'AUTO_5N2763', 'IN_DATA10', 'P1_DONE']
+    |   [AUTO_5N2714] ripping ['AUTO_5N2395', 'AUTO_5N2406', 'AUTO_5N2430', 'AUTO_5N2454', 'AUTO_5N2713', 'AUTO_5N2763', 'IN_DATA10', 'P1_DONE']
+    |   time budget hit
+    | {"routed": 146, "failed": 12, "lines": 1280, "vias": 220, "elapsed": 2245.6}
+    | failed: ['AUTO_5N2399', 'AUTO_5N2427', 'AUTO_5N2434', 'AUTO_5N2623', 'AUTO_5N2588', 'AUTO_5N2455', 'AUTO_5N2402', 'AUTO_5N2423', 'AUTO_5N2563', 'AUTO_5N2626', 'AUTO_5N2647', 'AUTO_5N2703']
+[r3] reroute 13 nets rc=0 2246s failed: ['AUTO_5N2399', 'AUTO_5N2427', 'AUTO_5N2434', 'AUTO_5N2623', 'AUTO_5N2588', 'AUTO_5N2455', 'AUTO_5N2402', 'AUTO_5N2423', 'AUTO_5N2563', 'AUTO_5N2626', 'AUTO_5N2647', 'AUTO_5N2703']
+[r3] verify errors=0 failed=12
+    | [w] ASTAR_W=2.0
+    | [order] nets=158 edges=203
+    | [seed] failed nets=12 pending edges=12
+    |   [iter 0] cap 1000000 pending 12
+    | [iter 0] pending=12 retried_fixed=0 171s
+    |   [rip-max] limited to 8: ['AUTO_5N2643', 'AUTO_5N2651', 'AUTO_5N2706', 'AUTO_5N2707', 'AUTO_5N2999', 'AUTO_5N3001', 'AUTO_5N3002', 'CLK']
+    |   [AUTO_5N2703] ripping ['AUTO_5N2643', 'AUTO_5N2651', 'AUTO_5N2706', 'AUTO_5N2707', 'AUTO_5N2999', 'AUTO_5N3001', 'AUTO_5N3002', 'CLK']
+    |   [iter 1] cap 3000000 pending 14
+    | [iter 1] pending=14 retried_fixed=0 772s
+    |   [AUTO_5N3002] ripping ['AUTO_5N2643', 'AUTO_5N2644', 'AUTO_5N2707', 'AUTO_5N2999']
+    |   [iter 2] cap 8000000 pending 14
+    | [iter 2] pending=13 retried_fixed=1 1796s
+    |   [AUTO_5N3002] ripping ['AUTO_5N2643', 'AUTO_5N2644', 'AUTO_5N2999', 'AUTO_5N3001']
+    |   time budget hit
+    | {"routed": 145, "failed": 13, "lines": 1249, "vias": 215, "elapsed": 1892.8}
+    | failed: ['AUTO_5N3002', 'AUTO_5N2399', 'AUTO_5N2427', 'AUTO_5N2434', 'AUTO_5N2623', 'AUTO_5N2588', 'AUTO_5N2651', 'AUTO_5N2455', 'AUTO_5N2402', 'AUTO_5N2423', 'AUTO_5N2563', 'AUTO_5N2626', 'AUTO_5N2647']
+[r4] reroute 12 nets rc=0 1893s failed: ['AUTO_5N3002', 'AUTO_5N2399', 'AUTO_5N2427', 'AUTO_5N2434', 'AUTO_5N2623', 'AUTO_5N2588', 'AUTO_5N2651', 'AUTO_5N2455', 'AUTO_5N2402', 'AUTO_5N2423', 'AUTO_5N2563', 'AUTO_5N2626', 'AUTO_5N2647']
+[r4] verify errors=0 failed=13
+{"errors": 0, "failed": 12, "nets": 146, "segs": 1280, "vias": 220}

@@ -1,0 +1,14 @@
+[16:59:30] 待写 42 块
+[16:59:30] B05A_POOL1_b1 已写过（tracks=1413），跳过
+[16:59:30] == B05A_POOL1_b2 errors=0 failed=15 写板
+[16:59:30]      project open 失败(rc=1)，重试: project.open failed: Official openProject returned false; inspect state before retrying.
+[16:59:33]      project open 失败(rc=1)，重试: project.open failed: Official openProject returned false; inspect state before retrying.
+[16:59:36]      project open 失败(rc=1)，重试: project.open failed: Official openProject returned false; inspect state before retrying.
+Traceback (most recent call last):
+  File "D:\Document\tempPrj\74Series-CNN\work\apply_all.py", line 222, in <module>
+    raise SystemExit(main())
+  File "D:\Document\tempPrj\74Series-CNN\work\apply_all.py", line 115, in main
+    G.ensure_project(proj)
+  File "D:\Document/tempPrj/74Series-CNN\work\groups.py", line 297, in ensure_project
+    raise RuntimeError('无法打开工程 %s: %s' % (proj, last.strip()[-200:]))
+RuntimeError: 无法打开工程 2a6c04d9a5634c1a9af943051daac1b3: project.open failed: Official openProject returned false; inspect state before retrying.

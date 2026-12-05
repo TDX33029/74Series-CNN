@@ -1,0 +1,33 @@
+
+--- v2 launch 18:52:34
+    | [w] ASTAR_W=2.0
+    | [order] nets=140 edges=183
+    |   pass0 expand cap 250000 (mid 1000000 >600mil, full 8000000 >1800mil)
+    |   pass0 20/183 pending=163 2s
+    |   pass0 40/183 pending=143 15s
+    |   pass0 60/183 pending=123 25s
+    |   pass0 80/183 pending=103 44s
+    |   pass0 100/183 pending=83 85s
+    |   pass0 120/183 pending=63 243s
+    |   pass0 140/183 pending=44 248s
+    |   pass0 160/183 pending=25 286s
+    |   pass0 180/183 pending=6 308s
+    |   [iter 0] cap 1000000 pending 3
+    | [iter 0] pending=2 retried_fixed=1 331s
+    |   [/B09_S09_FC2/FC_WAIT_A] ripping ['/B09_S09_FC2/FC_LAST_POINT', '/B09_S09_FC2/FC_POINT_LAST', '/B09_S09_FC2/FC_WAIT_A_N']
+    |   [iter 1] cap 3000000 pending 1
+    | [iter 1] pending=0 retried_fixed=1 342s
+    | {"routed": 140, "failed": 0, "lines": 998, "vias": 173, "elapsed": 342.4}
+    | failed: []
+[r1] rc=0 343s failed: []
+[r1] verify errors=3 failed=0 
+    | [w] ASTAR_W=2.0
+    | [order] nets=140 edges=183
+    | [seed] failed nets=3 pending edges=3
+    |   [iter 0] cap 1000000 pending 3
+    | [iter 0] pending=0 retried_fixed=3 4s
+    | {"routed": 140, "failed": 0, "lines": 995, "vias": 174, "elapsed": 4.0}
+    | failed: []
+[r2] reroute 3 nets rc=0 4s failed: []
+[r2] verify errors=0 failed=0
+{"errors": 0, "failed": 0, "nets": 140, "segs": 995, "vias": 174}

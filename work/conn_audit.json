@@ -1,0 +1,139 @@
+{
+ "started": "2026-12-05 01:44:06",
+ "groups": {
+  "B05A": {
+   "boards": [
+    {
+     "name": "B05A-1_POOL1_PCB",
+     "kind": "first",
+     "ok": true,
+     "why": "",
+     "conns": {
+      "J3": {
+       "layer": 2,
+       "side": "bot",
+       "func": 50
+      },
+      "J4": {
+       "layer": 2,
+       "side": "top",
+       "func": 50
+      }
+     }
+    },
+    {
+     "name": "B05A-2_POOL1_PCB",
+     "kind": "middle",
+     "ok": true,
+     "why": "",
+     "conns": {
+      "J1": {
+       "layer": 1,
+       "side": "top",
+       "func": 50
+      },
+      "J2": {
+       "layer": 2,
+       "side": "top",
+       "func": 50
+      },
+      "J3": {
+       "layer": 1,
+       "side": "bot",
+       "func": 50
+      },
+      "J4": {
+       "layer": 2,
+       "side": "bot",
+       "func": 50
+      }
+     }
+    },
+    {
+     "name": "B05A-3_POOL1_PCB",
+     "kind": "middle",
+     "ok": true,
+     "why": "",
+     "conns": {
+      "J1": {
+       "layer": 1,
+       "side": "top",
+       "func": 50
+      },
+      "J2": {
+       "layer": 2,
+       "side": "top",
+       "func": 50
+      },
+      "J3": {
+       "layer": 1,
+       "side": "bot",
+       "func": 50
+      },
+      "J4": {
+       "layer": 2,
+       "side": "bot",
+       "func": 50
+      }
+     }
+    },
+    {
+     "name": "B05A-4_POOL1_PCB",
+     "kind": "last",
+     "ok": true,
+     "why": "",
+     "conns": {
+      "J1": {
+       "layer": 1,
+       "side": "top",
+       "func": 50
+      },
+      "J2": {
+       "layer": 1,
+       "side": "bot",
+       "func": 50
+      }
+     }
+    }
+   ],
+   "docs": [
+    "B05A-1_POOL1_PCB",
+    "B05A-2_POOL1_PCB",
+    "B05A-3_POOL1_PCB",
+    "B05A-4_POOL1_PCB"
+   ]
+  }
+ },
+ "seams": [
+  {
+   "a": "B05A-1_POOL1_PCB",
+   "b": "B05A-2_POOL1_PCB",
+   "pair": "J3/J1",
+   "common": 50,
+   "same": 0,
+   "ymir": 50,
+   "shift": 0,
+   "ok": true
+  },
+  {
+   "a": "B05A-2_POOL1_PCB",
+   "b": "B05A-3_POOL1_PCB",
+   "pair": "J3/J1",
+   "common": 50,
+   "same": 0,
+   "ymir": 0,
+   "shift": 50,
+   "ok": true
+  },
+  {
+   "a": "B05A-3_POOL1_PCB",
+   "b": "B05A-4_POOL1_PCB",
+   "pair": "J3/J1",
+   "common": 50,
+   "same": 0,
+   "ymir": 0,
+   "shift": 50,
+   "ok": true
+  }
+ ]
+}

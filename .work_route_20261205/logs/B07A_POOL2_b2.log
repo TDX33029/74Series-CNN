@@ -1,0 +1,94 @@
+
+--- launch 07:29:39 budget=7200
+    | [w] ASTAR_W=2.0
+    | [order] nets=126 edges=198
+    |   pass0 expand cap 250000 (mid 1000000 >600mil, full 8000000 >1800mil)
+    |   pass0 20/198 pending=178 177s
+    |   pass0 40/198 pending=160 360s
+    |   pass0 60/198 pending=154 628s
+    |   pass0 80/198 pending=137 642s
+    |   pass0 100/198 pending=117 762s
+    |   pass0 120/198 pending=97 880s
+    |   pass0 140/198 pending=79 1014s
+    |   pass0 160/198 pending=62 1140s
+    |   pass0 180/198 pending=42 1174s
+    |   [iter 0] cap 1000000 pending 24
+    | [iter 0] pending=24 retried_fixed=0 1916s
+    |   [rip-max] limited to 6: ['/B07_S05_POOL2/KC4', '/B07_S05_POOL2/NPOOL_SEL', 'MEM_ACK', 'POOL2_BUSY', 'POOL2_BUSY_N', 'RESET_N']
+    |   [P2_DONE] ripping ['/B07_S05_POOL2/KC4', '/B07_S05_POOL2/NPOOL_SEL', 'MEM_ACK', 'POOL2_BUSY', 'POOL2_BUSY_N', 'RESET_N']
+    |   [iter 1] cap 3000000 pending 23
+    | [iter 1] pending=16 retried_fixed=7 3523s
+    |   [POOL2_OUT_DATA7] ripping ['MEM_DONE', 'POOL2_OUT_DATA6']
+    |   [iter 2] cap 8000000 pending 16
+    | [iter 2] pending=16 retried_fixed=0 4877s
+    |   [POOL2_OUT_DATA7] ripping ['MEM_DONE', 'POOL2_OUT_DATA6']
+    |   [iter 3] cap 8000000 pending 16
+    | [iter 3] pending=16 retried_fixed=0 6102s
+    |   [POOL2_OUT_DATA7] ripping ['MEM_DONE', 'POOL2_OUT_DATA6']
+    |   [iter 4] cap 8000000 pending 16
+    | [iter 4] pending=16 retried_fixed=0 7256s
+    |   [POOL2_OUT_DATA7] ripping ['MEM_DONE', 'POOL2_OUT_DATA6']
+    |   time budget hit
+    | {"routed": 110, "failed": 16, "lines": 1110, "vias": 179, "elapsed": 7416.0}
+    | failed: ['/B07_S05_POOL2/WBC1', 'DATA4', 'POOL2_BUSY', 'POOL2_OUT_ADDR1', 'POOL2_IN_ADDR8', 'POOL2_OUT_DATA4', 'POOL2_OUT_DATA7', 'POOL2_OUT_ADDR4', 'POOL2_OUT_DATA1', 'POOL2_OUT_ADDR2', '/B07_S05_POOL2/S_WT', 'POOL2_OUT_ADDR10', 'P2_START', 'CLK', 'LEDPWR_A', '/B07_S05_POOL2/UPDATE']
+[r1] rc=0 7417s failed: ['/B07_S05_POOL2/WBC1', 'DATA4', 'POOL2_BUSY', 'POOL2_OUT_ADDR1', 'POOL2_IN_ADDR8', 'POOL2_OUT_DATA4', 'POOL2_OUT_DATA7', 'POOL2_OUT_ADDR4', 'POOL2_OUT_DATA1', 'POOL2_OUT_ADDR2', '/B07_S05_POOL2/S_WT', 'POOL2_OUT_ADDR10', 'P2_START', 'CLK', 'LEDPWR_A', '/B07_S05_POOL2/UPDATE']
+[r1] verify errors=1 failed=16 
+    | [w] ASTAR_W=2.0
+    | [order] nets=126 edges=198
+    | [seed] failed nets=17 pending edges=27
+    |   [iter 0] cap 1000000 pending 27
+    | [iter 0] pending=16 retried_fixed=11 286s
+    |   [rip-max] limited to 8: ['/B07_S05_POOL2/BUSY_I', 'AUTO_2N1009', 'AUTO_2N1010', 'AUTO_2N1013', 'DATA4', 'MEM_DONE', 'P2_DONE', 'POOL2_MEM_NCE_IN']
+    |   [POOL2_BUSY] ripping ['/B07_S05_POOL2/BUSY_I', 'AUTO_2N1009', 'AUTO_2N1010', 'AUTO_2N1013', 'DATA4', 'MEM_DONE', 'P2_DONE', 'POOL2_MEM_NCE_IN']
+    |   [iter 1] cap 3000000 pending 16
+    | [iter 1] pending=15 retried_fixed=1 866s
+    |   [POOL2_OUT_DATA7] ripping ['POOL2_OUT_DATA6']
+    |   [iter 2] cap 8000000 pending 15
+    | [iter 2] pending=15 retried_fixed=0 1749s
+    |   [POOL2_OUT_DATA7] no rip-able blockers -> stuck
+    |   [iter 3] cap 8000000 pending 15
+    | [iter 3] pending=15 retried_fixed=0 2432s
+    |   [POOL2_OUT_DATA7] no rip-able blockers -> stuck
+    | {"routed": 111, "failed": 15, "lines": 1115, "vias": 178, "elapsed": 2431.7}
+    | failed: ['/B07_S05_POOL2/WBC1', 'DATA4', 'POOL2_OUT_ADDR1', 'POOL2_IN_ADDR8', 'POOL2_OUT_DATA4', 'POOL2_OUT_DATA7', 'POOL2_OUT_ADDR4', 'POOL2_OUT_DATA1', 'POOL2_OUT_ADDR2', '/B07_S05_POOL2/S_WT', 'POOL2_OUT_ADDR10', 'MEM_DONE', 'CLK', 'LEDPWR_A', '/B07_S05_POOL2/UPDATE']
+[r2] reroute 17 nets rc=0 2433s failed: ['/B07_S05_POOL2/WBC1', 'DATA4', 'POOL2_OUT_ADDR1', 'POOL2_IN_ADDR8', 'POOL2_OUT_DATA4', 'POOL2_OUT_DATA7', 'POOL2_OUT_ADDR4', 'POOL2_OUT_DATA1', 'POOL2_OUT_ADDR2', '/B07_S05_POOL2/S_WT', 'POOL2_OUT_ADDR10', 'MEM_DONE', 'CLK', 'LEDPWR_A', '/B07_S05_POOL2/UPDATE']
+[r2] verify errors=3 failed=15
+    | [w] ASTAR_W=2.0
+    | [order] nets=126 edges=198
+    | [seed] failed nets=15 pending edges=25
+    |   [iter 0] cap 1000000 pending 25
+    | [iter 0] pending=15 retried_fixed=10 161s
+    |   [POOL2_OUT_DATA7] no rip-able blockers -> stuck
+    |   [iter 1] cap 3000000 pending 15
+    | [iter 1] pending=15 retried_fixed=0 596s
+    |   [POOL2_OUT_DATA7] no rip-able blockers -> stuck
+    |   [iter 2] cap 8000000 pending 15
+    | [iter 2] pending=15 retried_fixed=0 1153s
+    |   [POOL2_OUT_DATA7] no rip-able blockers -> stuck
+    |   [iter 3] cap 8000000 pending 15
+    | [iter 3] pending=15 retried_fixed=0 1695s
+    |   [POOL2_OUT_DATA7] no rip-able blockers -> stuck
+    | {"routed": 111, "failed": 15, "lines": 1104, "vias": 178, "elapsed": 1694.7}
+    | failed: ['/B07_S05_POOL2/WBC1', 'DATA4', 'POOL2_OUT_ADDR1', 'POOL2_IN_ADDR8', 'POOL2_OUT_DATA4', 'POOL2_OUT_DATA7', 'POOL2_OUT_ADDR4', 'POOL2_OUT_DATA1', 'POOL2_OUT_ADDR2', '/B07_S05_POOL2/S_WT', 'POOL2_OUT_ADDR10', 'MEM_DONE', 'CLK', 'LEDPWR_A', '/B07_S05_POOL2/UPDATE']
+[r3] reroute 16 nets rc=0 1695s failed: ['/B07_S05_POOL2/WBC1', 'DATA4', 'POOL2_OUT_ADDR1', 'POOL2_IN_ADDR8', 'POOL2_OUT_DATA4', 'POOL2_OUT_DATA7', 'POOL2_OUT_ADDR4', 'POOL2_OUT_DATA1', 'POOL2_OUT_ADDR2', '/B07_S05_POOL2/S_WT', 'POOL2_OUT_ADDR10', 'MEM_DONE', 'CLK', 'LEDPWR_A', '/B07_S05_POOL2/UPDATE']
+[r3] verify errors=3 failed=15
+    | [w] ASTAR_W=2.0
+    | [order] nets=126 edges=198
+    | [seed] failed nets=15 pending edges=25
+    |   [iter 0] cap 1000000 pending 25
+    | [iter 0] pending=15 retried_fixed=10 129s
+    |   [POOL2_OUT_DATA7] no rip-able blockers -> stuck
+    |   [iter 1] cap 3000000 pending 15
+    | [iter 1] pending=15 retried_fixed=0 511s
+    |   [POOL2_OUT_DATA7] no rip-able blockers -> stuck
+    |   [iter 2] cap 8000000 pending 15
+    | [iter 2] pending=15 retried_fixed=0 1012s
+    |   [POOL2_OUT_DATA7] no rip-able blockers -> stuck
+    |   [iter 3] cap 8000000 pending 15
+    | [iter 3] pending=15 retried_fixed=0 1473s
+    |   [POOL2_OUT_DATA7] no rip-able blockers -> stuck
+    | {"routed": 111, "failed": 15, "lines": 1104, "vias": 178, "elapsed": 1473.3}
+    | failed: ['/B07_S05_POOL2/WBC1', 'DATA4', 'POOL2_OUT_ADDR1', 'POOL2_IN_ADDR8', 'POOL2_OUT_DATA4', 'POOL2_OUT_DATA7', 'POOL2_OUT_ADDR4', 'POOL2_OUT_DATA1', 'POOL2_OUT_ADDR2', '/B07_S05_POOL2/S_WT', 'POOL2_OUT_ADDR10', 'MEM_DONE', 'CLK', 'LEDPWR_A', '/B07_S05_POOL2/UPDATE']
+[r4] reroute 16 nets rc=0 1474s failed: ['/B07_S05_POOL2/WBC1', 'DATA4', 'POOL2_OUT_ADDR1', 'POOL2_IN_ADDR8', 'POOL2_OUT_DATA4', 'POOL2_OUT_DATA7', 'POOL2_OUT_ADDR4', 'POOL2_OUT_DATA1', 'POOL2_OUT_ADDR2', '/B07_S05_POOL2/S_WT', 'POOL2_OUT_ADDR10', 'MEM_DONE', 'CLK', 'LEDPWR_A', '/B07_S05_POOL2/UPDATE']
+[r4] verify errors=3 failed=15
+{"errors": 1, "failed": 16, "nets": 110, "segs": 1097, "vias": 179}

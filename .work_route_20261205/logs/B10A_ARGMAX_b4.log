@@ -1,0 +1,48 @@
+
+--- launch 08:38:31 budget=7200
+    | [w] ASTAR_W=2.0
+    | [order] nets=139 edges=204
+    |   pass0 expand cap 250000 (mid 1000000 >600mil, full 8000000 >1800mil)
+    |   pass0 20/204 pending=184 161s
+    |   pass0 40/204 pending=165 219s
+    |   pass0 60/204 pending=145 228s
+    |   pass0 80/204 pending=125 231s
+    |   pass0 100/204 pending=105 302s
+    |   pass0 120/204 pending=85 439s
+    |   pass0 140/204 pending=65 530s
+    |   pass0 160/204 pending=46 684s
+    |   pass0 180/204 pending=31 879s
+    |   pass0 200/204 pending=12 890s
+    |   [iter 0] cap 1000000 pending 10
+    | [iter 0] pending=8 retried_fixed=2 1193s
+    |   [rip-max] limited to 6: ['/B10_S06_ARGMAX/SCORE19', '/B10_S06_ARGMAX/UPDATE', 'DATA1', 'DATA4', 'DATA5', 'SCORE_DATA19']
+    |   [DATA3] ripping ['/B10_S06_ARGMAX/SCORE19', '/B10_S06_ARGMAX/UPDATE', 'DATA1', 'DATA4', 'DATA5', 'SCORE_DATA19']
+    |   [iter 1] cap 3000000 pending 8
+    | [iter 1] pending=4 retried_fixed=4 2005s
+    |   [rip-max] limited to 6: ['/B10_S06_ARGMAX/MAX22', '/B10_S06_ARGMAX/MAXD18', '/B10_S06_ARGMAX/SCORE26', '/B10_S06_ARGMAX/SCORE30', 'CLK', 'SCORE_DATA17']
+    |   [/B10_S06_ARGMAX/MAX26] ripping ['/B10_S06_ARGMAX/MAX22', '/B10_S06_ARGMAX/MAXD18', '/B10_S06_ARGMAX/SCORE26', '/B10_S06_ARGMAX/SCORE30', 'CLK', 'SCORE_DATA17']
+    |   [iter 2] cap 8000000 pending 5
+    | [iter 2] pending=3 retried_fixed=2 2452s
+    |   [rip-max] limited to 6: ['/B10_S06_ARGMAX/MAX23', '/B10_S06_ARGMAX/MAX25', '/B10_S06_ARGMAX/MAX31', '/B10_S06_ARGMAX/MAXD29', '/B10_S06_ARGMAX/SCORE27', '/B10_S06_ARGMAX/SCORE29']
+    |   [CLK] ripping ['/B10_S06_ARGMAX/MAX23', '/B10_S06_ARGMAX/MAX25', '/B10_S06_ARGMAX/MAX31', '/B10_S06_ARGMAX/MAXD29', '/B10_S06_ARGMAX/SCORE27', '/B10_S06_ARGMAX/SCORE29']
+    |   [iter 3] cap 8000000 pending 3
+    | [iter 3] pending=3 retried_fixed=0 2915s
+    |   [/B10_S06_ARGMAX/SCORE27] ripping ['/B10_S06_ARGMAX/MAX20', '/B10_S06_ARGMAX/SCORE18', '/B10_S06_ARGMAX/SCORE28', 'DATA1', 'SCORE_DATA18', 'SCORE_DATA19']
+    |   [iter 4] cap 8000000 pending 2
+    | [iter 4] pending=1 retried_fixed=1 3203s
+    |   [rip-max] limited to 6: ['/B10_S06_ARGMAX/MAX19', '/B10_S06_ARGMAX/MAX23', '/B10_S06_ARGMAX/SCORE17', '/B10_S06_ARGMAX/SCORE23', 'SCORE_DATA21', 'SCORE_DATA22']
+    |   [/B10_S06_ARGMAX/MAX22] ripping ['/B10_S06_ARGMAX/MAX19', '/B10_S06_ARGMAX/MAX23', '/B10_S06_ARGMAX/SCORE17', '/B10_S06_ARGMAX/SCORE23', 'SCORE_DATA21', 'SCORE_DATA22']
+    | {"routed": 139, "failed": 0, "lines": 1456, "vias": 212, "elapsed": 3340.0}
+    | failed: []
+[r1] rc=0 3341s failed: []
+[r1] verify errors=2 failed=0 
+    | [w] ASTAR_W=2.0
+    | [order] nets=139 edges=204
+    | [seed] failed nets=2 pending edges=2
+    |   [iter 0] cap 1000000 pending 2
+    | [iter 0] pending=0 retried_fixed=2 6s
+    | {"routed": 139, "failed": 0, "lines": 1428, "vias": 212, "elapsed": 5.8}
+    | failed: []
+[r2] reroute 2 nets rc=0 7s failed: []
+[r2] verify errors=0 failed=0
+{"errors": 0, "failed": 0, "nets": 139, "segs": 1428, "vias": 212}

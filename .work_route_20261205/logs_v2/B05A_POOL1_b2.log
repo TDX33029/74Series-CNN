@@ -1,0 +1,30 @@
+
+--- v2 launch 19:54:27
+    | [w] ASTAR_W=2.0
+    | [order] nets=126 edges=198
+    |   pass0 expand cap 250000 (mid 1000000 >600mil, full 8000000 >1800mil)
+    |   pass0 20/198 pending=178 2s
+    |   pass0 40/198 pending=158 30s
+    |   pass0 60/198 pending=138 98s
+    |   pass0 80/198 pending=118 147s
+    |   pass0 100/198 pending=98 193s
+    |   pass0 120/198 pending=78 245s
+    |   pass0 140/198 pending=58 281s
+    |   pass0 160/198 pending=39 311s
+    |   pass0 180/198 pending=19 325s
+    |   [iter 0] cap 1000000 pending 3
+    | [iter 0] pending=0 retried_fixed=3 347s
+    | {"routed": 126, "failed": 0, "lines": 1286, "vias": 200, "elapsed": 346.9}
+    | failed: []
+[r1] rc=0 347s failed: []
+[r1] verify errors=1 failed=0 
+    | [w] ASTAR_W=2.0
+    | [order] nets=126 edges=198
+    | [seed] failed nets=1 pending edges=1
+    |   [iter 0] cap 1000000 pending 1
+    | [iter 0] pending=0 retried_fixed=1 2s
+    | {"routed": 126, "failed": 0, "lines": 1262, "vias": 200, "elapsed": 1.7}
+    | failed: []
+[r2] reroute 1 nets rc=0 2s failed: []
+[r2] verify errors=0 failed=0
+{"errors": 0, "failed": 0, "nets": 126, "segs": 1262, "vias": 200}

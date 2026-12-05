@@ -1,0 +1,31 @@
+
+--- v2 launch 19:32:25
+    | [w] ASTAR_W=2.0
+    | [order] nets=126 edges=198
+    |   pass0 expand cap 250000 (mid 1000000 >600mil, full 8000000 >1800mil)
+    |   pass0 20/198 pending=178 3s
+    |   pass0 40/198 pending=158 61s
+    |   pass0 60/198 pending=139 142s
+    |   pass0 80/198 pending=120 187s
+    |   pass0 100/198 pending=100 231s
+    |   pass0 120/198 pending=81 293s
+    |   pass0 140/198 pending=63 337s
+    |   pass0 160/198 pending=43 368s
+    |   pass0 180/198 pending=24 389s
+    |   [iter 0] cap 1000000 pending 7
+    | [iter 0] pending=6 retried_fixed=1 435s
+    |   [rip-max] limited to 6: ['/B07_S05_POOL2/D_RUN', '/B07_S05_POOL2/D_WT', '/B07_S05_POOL2/OY_PE_N', 'AUTO_2N785', 'AUTO_2N788', 'RESET_N']
+    |   [MEM_ACK] ripping ['/B07_S05_POOL2/D_RUN', '/B07_S05_POOL2/D_WT', '/B07_S05_POOL2/OY_PE_N', 'AUTO_2N785', 'AUTO_2N788', 'RESET_N']
+    |   [iter 1] cap 3000000 pending 6
+    | [iter 1] pending=3 retried_fixed=3 454s
+    |   [rip-max] limited to 6: ['/B07_S05_POOL2/CLR_N', '/B07_S05_POOL2/D_WT', '/B07_S05_POOL2/OX_PE_N', 'AUTO_2N785', 'MEM_DONE', 'RESET_N']
+    |   [MEM_ACK] ripping ['/B07_S05_POOL2/CLR_N', '/B07_S05_POOL2/D_WT', '/B07_S05_POOL2/OX_PE_N', 'AUTO_2N785', 'MEM_DONE', 'RESET_N']
+    |   [iter 2] cap 8000000 pending 1
+    | [iter 2] pending=1 retried_fixed=0 488s
+    |   [rip-max] limited to 6: ['/B07_S05_POOL2/OY_LOAD', '/B07_S05_POOL2/STEP', '/B07_S05_POOL2/S_DONE', 'POOL2_IN_ADDR8', 'POOL2_IN_ADDR9', 'RESET_N']
+    |   [/B07_S05_POOL2/OY_PE_N] ripping ['/B07_S05_POOL2/OY_LOAD', '/B07_S05_POOL2/STEP', '/B07_S05_POOL2/S_DONE', 'POOL2_IN_ADDR8', 'POOL2_IN_ADDR9', 'RESET_N']
+    | {"routed": 126, "failed": 0, "lines": 1306, "vias": 220, "elapsed": 521.4}
+    | failed: []
+[r1] rc=0 522s failed: []
+[r1] verify errors=0 failed=0 
+{"errors": 0, "failed": 0, "nets": 126, "segs": 1289, "vias": 220}

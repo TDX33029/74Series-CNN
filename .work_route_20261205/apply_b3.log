@@ -1,0 +1,17 @@
+[07:34:49] 待写 1 块
+[07:34:49] == B05A_POOL1_b3 errors=0 failed=0 写板
+[07:34:50]      project open 失败(rc=1)，重试: OT blind-retry. Worst road(s): schematic.pages.list
+project.open failed: Official openProject returned false; inspect state before retrying.
+[07:34:55]      project open 失败(rc=1)，重试: OT blind-retry. Worst road(s): schematic.pages.list
+project.open failed: Official openProject returned false; inspect state before retrying.
+[07:35:01]      project open 失败(rc=1)，重试: OT blind-retry. Worst road(s): schematic.pages.list
+project.open failed: Official openProject returned false; inspect state before retrying.
+Traceback (most recent call last):
+  File "D:\Document\tempPrj\74Series-CNN\work\apply_all.py", line 110, in <module>
+    raise SystemExit(main())
+  File "D:\Document\tempPrj\74Series-CNN\work\apply_all.py", line 75, in main
+    G.ensure_project(proj)
+  File "D:\Document/tempPrj/74Series-CNN\work\groups.py", line 168, in ensure_project
+    raise RuntimeError('无法打开工程 %s: %s' % (proj, last.strip()[-200:]))
+RuntimeError: 无法打开工程 2a6c04d9a5634c1a9af943051daac1b3: (假失败定律): verify with a light read before resending, and do NOT blind-retry. Worst road(s): schematic.pages.list
+project.open failed: Official openProject returned false; inspect state before retrying.

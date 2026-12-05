@@ -1,0 +1,122 @@
+
+--- launch 07:52:01 budget=7200
+    | [w] ASTAR_W=2.0
+    | [order] nets=109 edges=153
+    |   pass0 expand cap 250000 (mid 1000000 >600mil, full 8000000 >1800mil)
+
+--- launch 08:52:00 budget=7200
+    | [w] ASTAR_W=2.0
+    | [order] nets=109 edges=153
+    |   pass0 expand cap 250000 (mid 1000000 >600mil, full 8000000 >1800mil)
+    |   pass0 20/153 pending=135 987s
+    |   pass0 40/153 pending=117 1108s
+    |   pass0 60/153 pending=106 1297s
+    |   pass0 80/153 pending=92 1309s
+    |   pass0 100/153 pending=72 1349s
+    |   pass0 120/153 pending=52 1388s
+    |   pass0 140/153 pending=32 1402s
+    |   [iter 0] cap 1000000 pending 19
+    | [iter 0] pending=18 retried_fixed=1 1615s
+    |   [FC2_ACC31] ripping ['/B09_S09_FC2/FC_INDEX399_LO_N', '/B09_S09_FC2/FC_NW7', '/B09_S17_FC2/FC_RQ_Q8_0', 'FC2_ACC16', 'FC2_ACC22', 'FC2_ACC9']
+    |   [iter 1] cap 3000000 pending 19
+    | [iter 1] pending=17 retried_fixed=2 2672s
+    |   [FC2_ACC22] ripping ['/B09_S09_FC2/FC_WA_C1']
+    |   [iter 2] cap 8000000 pending 17
+
+--- launch 09:58:30 budget=7200
+    | [w] ASTAR_W=2.0
+    | [order] nets=109 edges=153
+    |   pass0 expand cap 250000 (mid 1000000 >600mil, full 8000000 >1800mil)
+    |   pass0 20/153 pending=135 770s
+    |   pass0 40/153 pending=117 938s
+    |   pass0 60/153 pending=106 1106s
+    |   pass0 80/153 pending=92 1121s
+    |   pass0 100/153 pending=72 1159s
+    |   pass0 120/153 pending=52 1189s
+    |   pass0 140/153 pending=32 1204s
+    |   [iter 0] cap 1000000 pending 19
+    | [iter 0] pending=18 retried_fixed=1 1399s
+    |   [FC2_ACC31] ripping ['/B09_S09_FC2/FC_INDEX399_LO_N', '/B09_S09_FC2/FC_NW7', '/B09_S17_FC2/FC_RQ_Q8_0', 'FC2_ACC16', 'FC2_ACC22', 'FC2_ACC9']
+    |   [iter 1] cap 3000000 pending 19
+    | [iter 1] pending=17 retried_fixed=2 2078s
+    |   [FC2_ACC22] ripping ['/B09_S09_FC2/FC_WA_C1']
+    |   [iter 2] cap 8000000 pending 17
+    | [iter 2] pending=16 retried_fixed=1 3176s
+    |   [FC2_ACC22] ripping ['/B09_S09_FC2/FC_WA_C1']
+    |   [iter 3] cap 8000000 pending 16
+    | [iter 3] pending=16 retried_fixed=0 4176s
+    |   [FC2_ACC22] ripping ['/B09_S09_FC2/FC_WA_C1']
+    |   [iter 4] cap 8000000 pending 16
+    | [iter 4] pending=16 retried_fixed=0 5063s
+    |   [FC2_ACC22] ripping ['/B09_S09_FC2/FC_WA_C1']
+    |   [iter 5] cap 8000000 pending 16
+    | [iter 5] pending=16 retried_fixed=0 5880s
+    |   [FC2_ACC22] ripping ['/B09_S09_FC2/FC_WA_C1']
+    |   [iter 6] cap 8000000 pending 16
+    | [iter 6] pending=16 retried_fixed=0 6663s
+    |   [FC2_ACC22] ripping ['/B09_S09_FC2/FC_WA_C1']
+    |   [iter 7] cap 8000000 pending 16
+    | [iter 7] pending=16 retried_fixed=0 7365s
+    |   [FC2_ACC22] ripping ['/B09_S09_FC2/FC_WA_C1']
+    | {"routed": 93, "failed": 16, "lines": 721, "vias": 84, "elapsed": 7451.4}
+    | failed: ['FC2_ACC15', 'FC2_ACC22', '/B09_S09_FC2/FC_NEURON0', '/B09_S09_FC2/FC_NEURON2', '/B09_S17_FC2/FC_RQ_Q8_2', '/B09_S09_FC2/FC_NEU_STB', 'FC2_ACC11', '/B09_S17_FC2/FC_RQ_Q_LOAD', '/B09_S17_FC2/FC_RQ_Q8_4', '/B09_S09_FC2/FC_INDEX399_HI_N', '/B09_S09_FC2/FC_INDEX31_LO_N', '/B09_S09_FC2/FC_MEM_STAT_ACK', '/B09_S17_FC2/FC_RQ_Q8_7', '/B09_S17_FC2/FC_RQ_Q8_5', '/B09_S09_FC2/FC_NEURON_EN', '/B09_S09_FC2/FC_N400A_C1']
+[r1] rc=0 7452s failed: ['FC2_ACC15', 'FC2_ACC22', '/B09_S09_FC2/FC_NEURON0', '/B09_S09_FC2/FC_NEURON2', '/B09_S17_FC2/FC_RQ_Q8_2', '/B09_S09_FC2/FC_NEU_STB', 'FC2_ACC11', '/B09_S17_FC2/FC_RQ_Q_LOAD', '/B09_S17_FC2/FC_RQ_Q8_4', '/B09_S09_FC2/FC_INDEX399_HI_N', '/B09_S09_FC2/FC_INDEX31_LO_N', '/B09_S09_FC2/FC_MEM_STAT_ACK', '/B09_S17_FC2/FC_RQ_Q8_7', '/B09_S17_FC2/FC_RQ_Q8_5', '/B09_S09_FC2/FC_NEURON_EN', '/B09_S09_FC2/FC_N400A_C1']
+[r1] verify errors=1 failed=16 
+    | [w] ASTAR_W=2.0
+    | [order] nets=109 edges=153
+    | [seed] failed nets=17 pending edges=18
+    |   [iter 0] cap 1000000 pending 18
+    | [iter 0] pending=16 retried_fixed=2 96s
+    |   [FC2_ACC22] ripping ['/B09_S09_FC2/FC_WA_C1']
+    |   [iter 1] cap 3000000 pending 16
+    | [iter 1] pending=16 retried_fixed=0 422s
+    |   [FC2_ACC22] ripping ['/B09_S09_FC2/FC_WA_C1']
+    |   [iter 2] cap 8000000 pending 16
+    | [iter 2] pending=16 retried_fixed=0 1016s
+    |   [FC2_ACC22] ripping ['/B09_S09_FC2/FC_WA_C1']
+    |   [iter 3] cap 8000000 pending 16
+    | [iter 3] pending=16 retried_fixed=0 1598s
+    |   [FC2_ACC22] ripping ['/B09_S09_FC2/FC_WA_C1']
+    | {"routed": 93, "failed": 16, "lines": 713, "vias": 84, "elapsed": 1671.7}
+    | failed: ['FC2_ACC15', 'FC2_ACC22', '/B09_S09_FC2/FC_NEURON0', '/B09_S09_FC2/FC_NEURON2', '/B09_S17_FC2/FC_RQ_Q8_2', '/B09_S09_FC2/FC_NEU_STB', 'FC2_ACC11', '/B09_S17_FC2/FC_RQ_Q_LOAD', '/B09_S17_FC2/FC_RQ_Q8_4', '/B09_S09_FC2/FC_INDEX399_HI_N', '/B09_S09_FC2/FC_INDEX31_LO_N', '/B09_S09_FC2/FC_MEM_STAT_ACK', '/B09_S17_FC2/FC_RQ_Q8_7', '/B09_S17_FC2/FC_RQ_Q8_5', '/B09_S09_FC2/FC_NEURON_EN', '/B09_S09_FC2/FC_N400A_C1']
+[r2] reroute 17 nets rc=0 1672s failed: ['FC2_ACC15', 'FC2_ACC22', '/B09_S09_FC2/FC_NEURON0', '/B09_S09_FC2/FC_NEURON2', '/B09_S17_FC2/FC_RQ_Q8_2', '/B09_S09_FC2/FC_NEU_STB', 'FC2_ACC11', '/B09_S17_FC2/FC_RQ_Q_LOAD', '/B09_S17_FC2/FC_RQ_Q8_4', '/B09_S09_FC2/FC_INDEX399_HI_N', '/B09_S09_FC2/FC_INDEX31_LO_N', '/B09_S09_FC2/FC_MEM_STAT_ACK', '/B09_S17_FC2/FC_RQ_Q8_7', '/B09_S17_FC2/FC_RQ_Q8_5', '/B09_S09_FC2/FC_NEURON_EN', '/B09_S09_FC2/FC_N400A_C1']
+[r2] verify errors=0 failed=16
+    | [w] ASTAR_W=2.0
+    | [order] nets=109 edges=153
+    | [seed] failed nets=16 pending edges=17
+    |   [iter 0] cap 1000000 pending 17
+    | [iter 0] pending=16 retried_fixed=1 81s
+    |   [FC2_ACC22] ripping ['/B09_S09_FC2/FC_WA_C1']
+    |   [iter 1] cap 3000000 pending 16
+    | [iter 1] pending=16 retried_fixed=0 344s
+    |   [FC2_ACC22] ripping ['/B09_S09_FC2/FC_WA_C1']
+    |   [iter 2] cap 8000000 pending 16
+    | [iter 2] pending=16 retried_fixed=0 814s
+    |   [FC2_ACC22] ripping ['/B09_S09_FC2/FC_WA_C1']
+    |   [iter 3] cap 8000000 pending 16
+    | [iter 3] pending=16 retried_fixed=0 1313s
+    |   [FC2_ACC22] ripping ['/B09_S09_FC2/FC_WA_C1']
+    | {"routed": 93, "failed": 16, "lines": 713, "vias": 84, "elapsed": 1373.9}
+    | failed: ['FC2_ACC15', 'FC2_ACC22', '/B09_S09_FC2/FC_NEURON0', '/B09_S09_FC2/FC_NEURON2', '/B09_S17_FC2/FC_RQ_Q8_2', '/B09_S09_FC2/FC_NEU_STB', 'FC2_ACC11', '/B09_S17_FC2/FC_RQ_Q_LOAD', '/B09_S17_FC2/FC_RQ_Q8_4', '/B09_S09_FC2/FC_INDEX399_HI_N', '/B09_S09_FC2/FC_INDEX31_LO_N', '/B09_S09_FC2/FC_MEM_STAT_ACK', '/B09_S17_FC2/FC_RQ_Q8_7', '/B09_S17_FC2/FC_RQ_Q8_5', '/B09_S09_FC2/FC_NEURON_EN', '/B09_S09_FC2/FC_N400A_C1']
+[r3] reroute 16 nets rc=0 1374s failed: ['FC2_ACC15', 'FC2_ACC22', '/B09_S09_FC2/FC_NEURON0', '/B09_S09_FC2/FC_NEURON2', '/B09_S17_FC2/FC_RQ_Q8_2', '/B09_S09_FC2/FC_NEU_STB', 'FC2_ACC11', '/B09_S17_FC2/FC_RQ_Q_LOAD', '/B09_S17_FC2/FC_RQ_Q8_4', '/B09_S09_FC2/FC_INDEX399_HI_N', '/B09_S09_FC2/FC_INDEX31_LO_N', '/B09_S09_FC2/FC_MEM_STAT_ACK', '/B09_S17_FC2/FC_RQ_Q8_7', '/B09_S17_FC2/FC_RQ_Q8_5', '/B09_S09_FC2/FC_NEURON_EN', '/B09_S09_FC2/FC_N400A_C1']
+[r3] verify errors=0 failed=16
+    | [w] ASTAR_W=2.0
+    | [order] nets=109 edges=153
+    | [seed] failed nets=16 pending edges=17
+    |   [iter 0] cap 1000000 pending 17
+    | [iter 0] pending=16 retried_fixed=1 67s
+    |   [FC2_ACC22] ripping ['/B09_S09_FC2/FC_WA_C1']
+    |   [iter 1] cap 3000000 pending 16
+    | [iter 1] pending=16 retried_fixed=0 300s
+    |   [FC2_ACC22] ripping ['/B09_S09_FC2/FC_WA_C1']
+    |   [iter 2] cap 8000000 pending 16
+    | [iter 2] pending=16 retried_fixed=0 738s
+    |   [FC2_ACC22] ripping ['/B09_S09_FC2/FC_WA_C1']
+    |   [iter 3] cap 8000000 pending 16
+    | [iter 3] pending=16 retried_fixed=0 1213s
+    |   [FC2_ACC22] ripping ['/B09_S09_FC2/FC_WA_C1']
+    | {"routed": 93, "failed": 16, "lines": 713, "vias": 84, "elapsed": 1273.9}
+    | failed: ['FC2_ACC15', 'FC2_ACC22', '/B09_S09_FC2/FC_NEURON0', '/B09_S09_FC2/FC_NEURON2', '/B09_S17_FC2/FC_RQ_Q8_2', '/B09_S09_FC2/FC_NEU_STB', 'FC2_ACC11', '/B09_S17_FC2/FC_RQ_Q_LOAD', '/B09_S17_FC2/FC_RQ_Q8_4', '/B09_S09_FC2/FC_INDEX399_HI_N', '/B09_S09_FC2/FC_INDEX31_LO_N', '/B09_S09_FC2/FC_MEM_STAT_ACK', '/B09_S17_FC2/FC_RQ_Q8_7', '/B09_S17_FC2/FC_RQ_Q8_5', '/B09_S09_FC2/FC_NEURON_EN', '/B09_S09_FC2/FC_N400A_C1']
+[r4] reroute 16 nets rc=0 1274s failed: ['FC2_ACC15', 'FC2_ACC22', '/B09_S09_FC2/FC_NEURON0', '/B09_S09_FC2/FC_NEURON2', '/B09_S17_FC2/FC_RQ_Q8_2', '/B09_S09_FC2/FC_NEU_STB', 'FC2_ACC11', '/B09_S17_FC2/FC_RQ_Q_LOAD', '/B09_S17_FC2/FC_RQ_Q8_4', '/B09_S09_FC2/FC_INDEX399_HI_N', '/B09_S09_FC2/FC_INDEX31_LO_N', '/B09_S09_FC2/FC_MEM_STAT_ACK', '/B09_S17_FC2/FC_RQ_Q8_7', '/B09_S17_FC2/FC_RQ_Q8_5', '/B09_S09_FC2/FC_NEURON_EN', '/B09_S09_FC2/FC_N400A_C1']
+[r4] verify errors=0 failed=16
+{"errors": 0, "failed": 16, "nets": 93, "segs": 713, "vias": 84}

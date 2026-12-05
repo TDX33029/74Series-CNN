@@ -1,0 +1,32 @@
+[14:50:01] 待写 41 块
+[14:50:01] B05A_POOL1_b1 已写过（tracks=1413），跳过
+[14:50:01] B05A_POOL1_b3 已写过（tracks=176），跳过
+[14:50:01] B05A_POOL1_b4 已写过（tracks=1286），跳过
+[14:50:01] B06A_CONV2_b10 已写过（tracks=716），跳过
+[14:50:01] == B06A_CONV2_b1 errors=0 failed=1 写板
+[14:50:01]    rc=1 0s tracks=None vias=None drc={} 信号网未连=0 PASS
+[14:50:01] == B06A_CONV2_b2 errors=0 failed=70 写板
+[14:50:02]    rc=1 0s tracks=None vias=None drc={} 信号网未连=0 PASS
+[14:50:02] B06A_CONV2_b4 已写过（tracks=1181），跳过
+[14:50:02] == B06A_CONV2_b5 errors=0 failed=38 写板
+[14:50:02]    rc=1 0s tracks=None vias=None drc={} 信号网未连=0 PASS
+[14:50:02] B06A_CONV2_b6 已写过（tracks=1037），跳过
+[14:50:02] == B06A_CONV2_b7 errors=0 failed=10 写板
+[14:50:02]    rc=1 0s tracks=None vias=None drc={} 信号网未连=0 PASS
+[14:50:02] == B06A_CONV2_b8 errors=0 failed=13 写板
+[14:50:03]    rc=1 0s tracks=None vias=None drc={} 信号网未连=0 PASS
+[14:50:03] == B06A_CONV2_b9 errors=0 failed=8 写板
+[14:50:03]    rc=1 0s tracks=None vias=None drc={} 信号网未连=0 PASS
+[14:50:03] == B07A_POOL2_b1 errors=0 failed=0 写板
+[14:50:04]      project open 失败(rc=1)，重试: ed: a write/document transition is being verified on this window — wait for its readback; do not interleave another write or document switch
+[14:50:07]      project open 失败(rc=1)，重试: ed: a write/document transition is being verified on this window — wait for its readback; do not interleave another write or document switch
+[14:50:10]      project open 失败(rc=1)，重试: ed: a write/document transition is being verified on this window — wait for its readback; do not interleave another write or document switch
+Traceback (most recent call last):
+  File "D:\Document\tempPrj\74Series-CNN\work\apply_all.py", line 123, in <module>
+    raise SystemExit(main())
+  File "D:\Document\tempPrj\74Series-CNN\work\apply_all.py", line 88, in main
+    G.ensure_project(proj)
+  File "D:\Document/tempPrj/74Series-CNN\work\groups.py", line 178, in ensure_project
+    raise RuntimeError('无法打开工程 %s: %s' % (proj, last.strip()[-200:]))
+RuntimeError: 无法打开工程 78a055e2e4a14292a593ca57aec5a066: ontinues; this step cannot be rolled back)
+project.open failed: a write/document transition is being verified on this window — wait for its readback; do not interleave another write or document switch

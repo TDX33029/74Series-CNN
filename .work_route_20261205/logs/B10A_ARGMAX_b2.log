@@ -1,0 +1,117 @@
+
+--- launch 08:12:44 budget=7200
+    | [w] ASTAR_W=2.0
+    | [order] nets=126 edges=200
+    |   pass0 expand cap 250000 (mid 1000000 >600mil, full 8000000 >1800mil)
+    |   pass0 20/200 pending=182 102s
+    |   pass0 40/200 pending=167 129s
+    |   pass0 60/200 pending=161 200s
+    |   pass0 80/200 pending=159 202s
+    |   pass0 100/200 pending=141 240s
+    |   pass0 120/200 pending=121 365s
+    |   pass0 140/200 pending=101 466s
+    |   pass0 160/200 pending=81 560s
+    |   pass0 180/200 pending=61 601s
+    |   pass0 200/200 pending=41 624s
+    |   [iter 0] cap 1000000 pending 41
+    | [iter 0] pending=38 retried_fixed=3 797s
+    |   [rip-max] limited to 6: ['AUTO_5N3558', 'AUTO_5N3559', 'MEM_DONE', 'RESET_N', 'SCORE_ADDR0', 'SCORE_DATA29']
+    |   [MEM_ACK] ripping ['AUTO_5N3558', 'AUTO_5N3559', 'MEM_DONE', 'RESET_N', 'SCORE_ADDR0', 'SCORE_DATA29']
+    |   [iter 1] cap 3000000 pending 37
+    | [iter 1] pending=36 retried_fixed=1 1403s
+    |   [rip-max] limited to 6: ['/B10_S06_ARGMAX/GT', '/B10_S06_ARGMAX/S_INIT', 'ARGMAX_START', 'AUTO_5N3551', 'AUTO_5N3552', 'SCORE_ADDR0']
+    |   [RESET_N] ripping ['/B10_S06_ARGMAX/GT', '/B10_S06_ARGMAX/S_INIT', 'ARGMAX_START', 'AUTO_5N3551', 'AUTO_5N3552', 'SCORE_ADDR0']
+    |   [iter 2] cap 8000000 pending 36
+    | [iter 2] pending=36 retried_fixed=0 2206s
+    |   [rip-max] limited to 6: ['/B10_S06_ARGMAX/GT', '/B10_S06_ARGMAX/S_INIT', 'ARGMAX_START', 'AUTO_5N3551', 'AUTO_5N3552', 'SCORE_ADDR0']
+    |   [RESET_N] ripping ['/B10_S06_ARGMAX/GT', '/B10_S06_ARGMAX/S_INIT', 'ARGMAX_START', 'AUTO_5N3551', 'AUTO_5N3552', 'SCORE_ADDR0']
+    |   [iter 3] cap 8000000 pending 36
+    | [iter 3] pending=36 retried_fixed=0 3112s
+    |   [rip-max] limited to 6: ['/B10_S06_ARGMAX/GT', '/B10_S06_ARGMAX/S_INIT', 'ARGMAX_START', 'AUTO_5N3551', 'AUTO_5N3552', 'SCORE_ADDR0']
+    |   [RESET_N] ripping ['/B10_S06_ARGMAX/GT', '/B10_S06_ARGMAX/S_INIT', 'ARGMAX_START', 'AUTO_5N3551', 'AUTO_5N3552', 'SCORE_ADDR0']
+    |   [iter 4] cap 8000000 pending 36
+    | [iter 4] pending=36 retried_fixed=0 3779s
+    |   [rip-max] limited to 6: ['/B10_S06_ARGMAX/GT', '/B10_S06_ARGMAX/S_INIT', 'ARGMAX_START', 'AUTO_5N3551', 'AUTO_5N3552', 'SCORE_ADDR0']
+    |   [RESET_N] ripping ['/B10_S06_ARGMAX/GT', '/B10_S06_ARGMAX/S_INIT', 'ARGMAX_START', 'AUTO_5N3551', 'AUTO_5N3552', 'SCORE_ADDR0']
+    |   [iter 5] cap 8000000 pending 36
+    | [iter 5] pending=36 retried_fixed=0 4454s
+    |   [rip-max] limited to 6: ['/B10_S06_ARGMAX/GT', '/B10_S06_ARGMAX/S_INIT', 'ARGMAX_START', 'AUTO_5N3551', 'AUTO_5N3552', 'SCORE_ADDR0']
+    |   [RESET_N] ripping ['/B10_S06_ARGMAX/GT', '/B10_S06_ARGMAX/S_INIT', 'ARGMAX_START', 'AUTO_5N3551', 'AUTO_5N3552', 'SCORE_ADDR0']
+    |   [iter 6] cap 8000000 pending 36
+    | [iter 6] pending=36 retried_fixed=0 5213s
+    |   [rip-max] limited to 6: ['/B10_S06_ARGMAX/GT', '/B10_S06_ARGMAX/S_INIT', 'ARGMAX_START', 'AUTO_5N3551', 'AUTO_5N3552', 'SCORE_ADDR0']
+    |   [RESET_N] ripping ['/B10_S06_ARGMAX/GT', '/B10_S06_ARGMAX/S_INIT', 'ARGMAX_START', 'AUTO_5N3551', 'AUTO_5N3552', 'SCORE_ADDR0']
+    |   [iter 7] cap 8000000 pending 36
+    | [iter 7] pending=36 retried_fixed=0 5865s
+    |   [rip-max] limited to 6: ['/B10_S06_ARGMAX/GT', '/B10_S06_ARGMAX/S_INIT', 'ARGMAX_START', 'AUTO_5N3551', 'AUTO_5N3552', 'SCORE_ADDR0']
+    |   [RESET_N] ripping ['/B10_S06_ARGMAX/GT', '/B10_S06_ARGMAX/S_INIT', 'ARGMAX_START', 'AUTO_5N3551', 'AUTO_5N3552', 'SCORE_ADDR0']
+    | {"routed": 94, "failed": 32, "lines": 791, "vias": 107, "elapsed": 6003.2}
+    | failed: ['CLK', 'DATA3', 'DATA1', 'DATA7', 'DATA5', 'SCORE_ADDR1', 'RESET_N', 'RESULT_IN1', 'SCORE_DATA29', '/B10_S06_ARGMAX/GT3', '/B10_S06_ARGMAX/MAX31', '/B10_S06_ARGMAX/LT3', '/B10_S12B_SCORELATCH/SCORE_L1', '/B10_S06_ARGMAX/SCORE31', '/B10_S06_ARGMAX/CLASS0', '/B10_S06_ARGMAX/GT', '/B10_S06_ARGMAX/EQ1', '/B10_S06_ARGMAX/EQ3', '/B10_S06_ARGMAX/BYTE0', '/B10_S06_ARGMAX/UPDATE', '/B10_S06_ARGMAX/LT1', '/B10_S06_ARGMAX/M31_INV', '/B10_S06_ARGMAX/GT1', 'SCORE_DATA8', 'LEDPWR_A', 'RESULT_IN0', 'DATA4', 'DATA6', 'DATA0', 'DATA2', 'ARGMAX_START', 'AUTO_5N3660']
+[r1] rc=0 6005s failed: ['CLK', 'DATA3', 'DATA1', 'DATA7', 'DATA5', 'SCORE_ADDR1', 'RESET_N', 'RESULT_IN1', 'SCORE_DATA29', '/B10_S06_ARGMAX/GT3', '/B10_S06_ARGMAX/MAX31', '/B10_S06_ARGMAX/LT3', '/B10_S12B_SCORELATCH/SCORE_L1', '/B10_S06_ARGMAX/SCORE31', '/B10_S06_ARGMAX/CLASS0', '/B10_S06_ARGMAX/GT', '/B10_S06_ARGMAX/EQ1', '/B10_S06_ARGMAX/EQ3', '/B10_S06_ARGMAX/BYTE0', '/B10_S06_ARGMAX/UPDATE', '/B10_S06_ARGMAX/LT1', '/B10_S06_ARGMAX/M31_INV', '/B10_S06_ARGMAX/GT1', 'SCORE_DATA8', 'LEDPWR_A', 'RESULT_IN0', 'DATA4', 'DATA6', 'DATA0', 'DATA2', 'ARGMAX_START', 'AUTO_5N3660']
+[r1] verify errors=1 failed=32 
+    | [w] ASTAR_W=2.0
+    | [order] nets=126 edges=200
+    | [seed] failed nets=33 pending edges=57
+    |   [iter 0] cap 1000000 pending 57
+    | [iter 0] pending=31 retried_fixed=26 184s
+    |   [rip-max] limited to 8: ['/B10_S06_ARGMAX/D_WAIT', 'AUTO_5N3548', 'AUTO_5N3551', 'MEM_ACK', 'SCORE_ADDR0', 'SCORE_ADDR2', 'SCORE_ADDR5', 'SCORE_DATA2']
+    |   [RESET_N] ripping ['/B10_S06_ARGMAX/D_WAIT', 'AUTO_5N3548', 'AUTO_5N3551', 'MEM_ACK', 'SCORE_ADDR0', 'SCORE_ADDR2', 'SCORE_ADDR5', 'SCORE_DATA2']
+    |   [iter 1] cap 3000000 pending 33
+    | [iter 1] pending=31 retried_fixed=2 575s
+    |   [rip-max] limited to 8: ['/B10_S06_ARGMAX/S_DONE', 'AUTO_5N3548', 'AUTO_5N3551', 'AUTO_5N3552', 'SCORE_ADDR0', 'SCORE_ADDR2', 'SCORE_ADDR5', 'SCORE_DATA2']
+    |   [RESET_N] ripping ['/B10_S06_ARGMAX/S_DONE', 'AUTO_5N3548', 'AUTO_5N3551', 'AUTO_5N3552', 'SCORE_ADDR0', 'SCORE_ADDR2', 'SCORE_ADDR5', 'SCORE_DATA2']
+    |   [iter 2] cap 8000000 pending 31
+    | [iter 2] pending=31 retried_fixed=0 989s
+    |   [rip-max] limited to 8: ['/B10_S06_ARGMAX/S_DONE', 'ARGMAX_START', 'AUTO_5N3548', 'AUTO_5N3551', 'AUTO_5N3552', 'SCORE_ADDR0', 'SCORE_ADDR2', 'SCORE_DATA2']
+    |   [RESET_N] ripping ['/B10_S06_ARGMAX/S_DONE', 'ARGMAX_START', 'AUTO_5N3548', 'AUTO_5N3551', 'AUTO_5N3552', 'SCORE_ADDR0', 'SCORE_ADDR2', 'SCORE_DATA2']
+    |   [iter 3] cap 8000000 pending 31
+    | [iter 3] pending=31 retried_fixed=0 1310s
+    |   [rip-max] limited to 8: ['/B10_S06_ARGMAX/S_DONE', '/B10_S06_ARGMAX/S_INIT', 'AUTO_5N3548', 'AUTO_5N3551', 'AUTO_5N3552', 'SCORE_ADDR0', 'SCORE_ADDR2', 'SCORE_DATA2']
+    |   [RESET_N] ripping ['/B10_S06_ARGMAX/S_DONE', '/B10_S06_ARGMAX/S_INIT', 'AUTO_5N3548', 'AUTO_5N3551', 'AUTO_5N3552', 'SCORE_ADDR0', 'SCORE_ADDR2', 'SCORE_DATA2']
+    | {"routed": 100, "failed": 26, "lines": 838, "vias": 120, "elapsed": 1343.8}
+    | failed: ['CLK', 'DATA3', 'DATA1', 'DATA7', 'DATA5', 'SCORE_ADDR1', 'RESET_N', 'RESULT_IN1', 'MEM_ACK', 'SCORE_DATA29', '/B10_S06_ARGMAX/GT3', '/B10_S06_ARGMAX/MAX31', '/B10_S06_ARGMAX/LT3', '/B10_S12B_SCORELATCH/SCORE_L1', '/B10_S06_ARGMAX/SCORE31', '/B10_S06_ARGMAX/CLASS0', '/B10_S06_ARGMAX/GT', '/B10_S06_ARGMAX/EQ1', '/B10_S06_ARGMAX/BYTE0', '/B10_S06_ARGMAX/UPDATE', '/B10_S06_ARGMAX/M31_INV', '/B10_S06_ARGMAX/GT1', 'SCORE_DATA8', 'DATA4', 'DATA2', 'AUTO_5N3660']
+[r2] reroute 33 nets rc=0 1345s failed: ['CLK', 'DATA3', 'DATA1', 'DATA7', 'DATA5', 'SCORE_ADDR1', 'RESET_N', 'RESULT_IN1', 'MEM_ACK', 'SCORE_DATA29', '/B10_S06_ARGMAX/GT3', '/B10_S06_ARGMAX/MAX31', '/B10_S06_ARGMAX/LT3', '/B10_S12B_SCORELATCH/SCORE_L1', '/B10_S06_ARGMAX/SCORE31', '/B10_S06_ARGMAX/CLASS0', '/B10_S06_ARGMAX/GT', '/B10_S06_ARGMAX/EQ1', '/B10_S06_ARGMAX/BYTE0', '/B10_S06_ARGMAX/UPDATE', '/B10_S06_ARGMAX/M31_INV', '/B10_S06_ARGMAX/GT1', 'SCORE_DATA8', 'DATA4', 'DATA2', 'AUTO_5N3660']
+[r2] verify errors=0 failed=26
+    | [w] ASTAR_W=2.0
+    | [order] nets=126 edges=200
+    | [seed] failed nets=26 pending edges=50
+    |   [iter 0] cap 1000000 pending 50
+    | [iter 0] pending=31 retried_fixed=19 93s
+    |   [rip-max] limited to 8: ['/B10_S06_ARGMAX/S31_INV', '/B10_S06_ARGMAX/S_INIT', 'AUTO_5N3548', 'AUTO_5N3551', 'AUTO_5N3552', 'SCORE_ADDR2', 'SCORE_ADDR3', 'SCORE_DATA2']
+    |   [RESET_N] ripping ['/B10_S06_ARGMAX/S31_INV', '/B10_S06_ARGMAX/S_INIT', 'AUTO_5N3548', 'AUTO_5N3551', 'AUTO_5N3552', 'SCORE_ADDR2', 'SCORE_ADDR3', 'SCORE_DATA2']
+    |   [iter 1] cap 3000000 pending 30
+    | [iter 1] pending=29 retried_fixed=1 471s
+    |   [rip-max] limited to 8: ['ARGMAX_START', 'AUTO_5N3555', 'AUTO_5N3558', 'AUTO_5N3559', 'RESET_N', 'RESULT_IN0', 'SCORE_ADDR0', 'SCORE_ADDR2']
+    |   [MEM_ACK] ripping ['ARGMAX_START', 'AUTO_5N3555', 'AUTO_5N3558', 'AUTO_5N3559', 'RESET_N', 'RESULT_IN0', 'SCORE_ADDR0', 'SCORE_ADDR2']
+    |   [iter 2] cap 8000000 pending 28
+    | [iter 2] pending=27 retried_fixed=1 936s
+    |   [/B10_S06_ARGMAX/UPDATE] ripping ['/B10_S06_ARGMAX/LT1', '/B10_S06_ARGMAX/S31_INV', '/B10_S06_ARGMAX/S_INIT', 'ARGMAX_BUSY_N', 'ARGMAX_START', 'DATA0']
+    |   [iter 3] cap 8000000 pending 27
+    | [iter 3] pending=27 retried_fixed=0 1327s
+    |   [rip-max] limited to 8: ['/B10_S06_ARGMAX/BYTE1', '/B10_S06_ARGMAX/BYTE_CLR', '/B10_S06_ARGMAX/CLASS1', '/B10_S06_ARGMAX/CLASS2', '/B10_S06_ARGMAX/D_DONE', '/B10_S06_ARGMAX/D_NEXT', '/B10_S06_ARGMAX/S_DONE', 'ARGMAX_DONE']
+    |   [/B10_S06_ARGMAX/CLASS0] ripping ['/B10_S06_ARGMAX/BYTE1', '/B10_S06_ARGMAX/BYTE_CLR', '/B10_S06_ARGMAX/CLASS1', '/B10_S06_ARGMAX/CLASS2', '/B10_S06_ARGMAX/D_DONE', '/B10_S06_ARGMAX/D_NEXT', '/B10_S06_ARGMAX/S_DONE', 'ARGMAX_DONE']
+    | {"routed": 99, "failed": 27, "lines": 916, "vias": 134, "elapsed": 1386.4}
+    | failed: ['ARGMAX_DONE', 'CLK', 'DATA3', 'DATA1', 'DATA7', 'DATA5', 'SCORE_ADDR1', 'RESULT_IN1', 'SCORE_DATA29', '/B10_S06_ARGMAX/GT3', '/B10_S06_ARGMAX/MAX31', '/B10_S06_ARGMAX/LT3', '/B10_S12B_SCORELATCH/SCORE_L1', '/B10_S06_ARGMAX/SCORE31', '/B10_S06_ARGMAX/CLASS2', '/B10_S06_ARGMAX/GT', '/B10_S06_ARGMAX/EQ1', '/B10_S06_ARGMAX/BYTE0', '/B10_S06_ARGMAX/M31_INV', '/B10_S06_ARGMAX/GT1', 'SCORE_DATA8', 'RESULT_IN0', 'DATA4', 'DATA0', 'DATA2', 'ARGMAX_BUSY_N', 'AUTO_5N3660']
+[r3] reroute 26 nets rc=0 1387s failed: ['ARGMAX_DONE', 'CLK', 'DATA3', 'DATA1', 'DATA7', 'DATA5', 'SCORE_ADDR1', 'RESULT_IN1', 'SCORE_DATA29', '/B10_S06_ARGMAX/GT3', '/B10_S06_ARGMAX/MAX31', '/B10_S06_ARGMAX/LT3', '/B10_S12B_SCORELATCH/SCORE_L1', '/B10_S06_ARGMAX/SCORE31', '/B10_S06_ARGMAX/CLASS2', '/B10_S06_ARGMAX/GT', '/B10_S06_ARGMAX/EQ1', '/B10_S06_ARGMAX/BYTE0', '/B10_S06_ARGMAX/M31_INV', '/B10_S06_ARGMAX/GT1', 'SCORE_DATA8', 'RESULT_IN0', 'DATA4', 'DATA0', 'DATA2', 'ARGMAX_BUSY_N', 'AUTO_5N3660']
+[r3] verify errors=0 failed=27
+    | [w] ASTAR_W=2.0
+    | [order] nets=126 edges=200
+    | [seed] failed nets=27 pending edges=42
+    |   [iter 0] cap 1000000 pending 42
+    | [iter 0] pending=28 retried_fixed=14 70s
+    |   [SCORE_ADDR1] ripping ['LEDPWR_A', 'MEM_DONE', 'RESULT_IN1', 'SCORE_ADDR2', 'SCORE_ADDR3', 'SCORE_DATA6']
+    |   [iter 1] cap 3000000 pending 29
+    | [iter 1] pending=28 retried_fixed=1 390s
+    |   [rip-max] limited to 8: ['/B10_S06_ARGMAX/D_CMP', '/B10_S06_ARGMAX/LT1', '/B10_S06_ARGMAX/MAX31', '/B10_S06_ARGMAX/S31_INV', '/B10_S06_ARGMAX/S_INIT', '/B10_S06_ARGMAX/UPDATE', 'ARGMAX_BUSY', 'ARGMAX_START']
+    |   [/B10_S06_ARGMAX/M31_INV] ripping ['/B10_S06_ARGMAX/D_CMP', '/B10_S06_ARGMAX/LT1', '/B10_S06_ARGMAX/MAX31', '/B10_S06_ARGMAX/S31_INV', '/B10_S06_ARGMAX/S_INIT', '/B10_S06_ARGMAX/UPDATE', 'ARGMAX_BUSY', 'ARGMAX_START']
+    |   [iter 2] cap 8000000 pending 27
+    | [iter 2] pending=25 retried_fixed=2 865s
+    |   [/B10_S06_ARGMAX/CLASS2] ripping ['/B10_S06_ARGMAX/BYTE0', '/B10_S06_ARGMAX/CLASS1', '/B10_S06_ARGMAX/D_BYTE_DONE', '/B10_S06_ARGMAX/D_WT', '/B10_S06_ARGMAX/GT', '/B10_S06_ARGMAX/SCORE31', '/B10_S06_ARGMAX/S_INIT', '/B10_S06_ARGMAX/S_WAIT']
+    |   [iter 3] cap 8000000 pending 24
+    | [iter 3] pending=24 retried_fixed=0 1186s
+    |   [SCORE_DATA8] ripping ['SCORE_ADDR2', 'SCORE_ADDR3', 'SCORE_ADDR4', 'SCORE_DATA5']
+    | {"routed": 102, "failed": 24, "lines": 993, "vias": 148, "elapsed": 1383.3}
+    | failed: ['ARGMAX_DONE', 'CLK', 'DATA3', 'DATA1', 'DATA7', 'DATA5', 'RESULT_IN1', 'SCORE_DATA29', '/B10_S06_ARGMAX/GT3', '/B10_S06_ARGMAX/MAX31', '/B10_S06_ARGMAX/LT3', '/B10_S12B_SCORELATCH/SCORE_L1', '/B10_S06_ARGMAX/SCORE31', '/B10_S06_ARGMAX/CLASS2', '/B10_S06_ARGMAX/GT', '/B10_S06_ARGMAX/EQ1', '/B10_S06_ARGMAX/UPDATE', 'SCORE_DATA5', 'RESULT_IN0', 'MEM_DONE', 'DATA4', 'DATA2', 'ARGMAX_BUSY_N', 'AUTO_5N3660']
+[r4] reroute 27 nets rc=0 1384s failed: ['ARGMAX_DONE', 'CLK', 'DATA3', 'DATA1', 'DATA7', 'DATA5', 'RESULT_IN1', 'SCORE_DATA29', '/B10_S06_ARGMAX/GT3', '/B10_S06_ARGMAX/MAX31', '/B10_S06_ARGMAX/LT3', '/B10_S12B_SCORELATCH/SCORE_L1', '/B10_S06_ARGMAX/SCORE31', '/B10_S06_ARGMAX/CLASS2', '/B10_S06_ARGMAX/GT', '/B10_S06_ARGMAX/EQ1', '/B10_S06_ARGMAX/UPDATE', 'SCORE_DATA5', 'RESULT_IN0', 'MEM_DONE', 'DATA4', 'DATA2', 'ARGMAX_BUSY_N', 'AUTO_5N3660']
+[r4] verify errors=0 failed=24
+{"errors": 0, "failed": 24, "nets": 102, "segs": 986, "vias": 148}

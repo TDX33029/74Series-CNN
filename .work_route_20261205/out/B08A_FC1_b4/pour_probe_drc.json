@@ -1,0 +1,12 @@
+{
+  "id": "req_26445",
+  "type": "response",
+  "version": "v1",
+  "createdAt": "2026-12-05T14:27:04.8662091Z",
+  "ok": false,
+  "error": {
+    "code": "CONNECTOR_HEALTH_UNVERIFIED",
+    "message": "queued read unanswered after document.open (req_26441) — this action was NOT sent; do NOT re-issue the write. Bypass health is unverified; bring EasyEDA to the FOREGROUND and check document.current before continuing",
+    "detail": "The queued project.current probe has been unanswered for 2.5s, but no recent successful BYPASS document.current response is available. This does not distinguish a blocked FIFO from an unresponsive editor. If the bypass read remains unresponsive, restart EasyEDA, then read back earlier writes before retrying. Automatic queue waiting is not justified."
+  }
+}

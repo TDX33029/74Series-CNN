@@ -1,0 +1,16 @@
+[15:29:15] 待写 41 块
+[15:29:15] B05A_POOL1_b1 已写过（tracks=1413），跳过
+[15:29:15] B05A_POOL1_b3 已写过（tracks=176），跳过
+[15:29:15] B05A_POOL1_b4 已写过（tracks=1286），跳过
+[15:29:15] B06A_CONV2_b10 已写过（tracks=716），跳过
+[15:29:15] == B06A_CONV2_b1 errors=0 failed=1 写板
+[15:36:44]    rc=0 448s tracks=852 vias=125 drc={'Connection Error': 58, 'No Connection': 58} 信号网未连=1 CHECK
+[15:36:44]    非电源 Connection Error 网: ['/B06_S08_CONV2/C2_B2_1']
+[15:36:44] == B06A_CONV2_b2 errors=0 failed=70 写板
+[15:51:11]    rc=0 867s tracks=err no json in D:/Document/tempPrj/74Series-CNN\.work_route_20261205/out\B06A_CONV2_b2\apply_tracks.json vias=err no json in D:/Document/tempPrj/74Series-CNN\.work_route_20261205/out\B06A_CONV2_b2\apply_tracks.json drc=err no json in D:/Document/tempPrj/74Series-CNN\.work_route_20261205/out\B06A_CONV2_b2\apply_drc.json 信号网未连=0 PASS
+Traceback (most recent call last):
+  File "D:\Document\tempPrj\74Series-CNN\work\apply_all.py", line 146, in <module>
+    if os.path.exists(rp):
+  File "D:\Document\tempPrj\74Series-CNN\work\apply_all.py", line 116, in main
+    nets = d.get('drc_nets') or {}
+AttributeError: 'str' object has no attribute 'get'

@@ -1,0 +1,108 @@
+
+--- v2 launch 16:00:15
+    | [w] ASTAR_W=2.0
+    | [order] nets=202 edges=280
+    |   pass0 expand cap 250000 (mid 1000000 >600mil, full 8000000 >1800mil)
+    |   pass0 20/280 pending=260 2s
+    |   pass0 40/280 pending=240 6s
+    |   pass0 60/280 pending=222 49s
+    |   pass0 80/280 pending=202 92s
+    |   pass0 100/280 pending=184 152s
+    |   pass0 120/280 pending=165 271s
+    |   pass0 140/280 pending=148 410s
+    |   pass0 160/280 pending=134 808s
+    |   pass0 180/280 pending=115 866s
+    |   pass0 200/280 pending=96 957s
+    |   pass0 220/280 pending=84 1062s
+    |   pass0 240/280 pending=69 1158s
+    |   pass0 260/280 pending=50 1209s
+    |   pass0 280/280 pending=31 1214s
+    |   [iter 0] cap 1000000 pending 31
+    | [iter 0] pending=28 retried_fixed=3 1494s
+    |   [LEDPWR_A] ripping ['/B08_S09_FC1/FC_SUM10', '/B08_S09_FC1/FC_SUM8', 'FC1_ACC16', 'FC1_REQ_QSTB']
+    |   [iter 1] cap 3000000 pending 30
+    | [iter 1] pending=22 retried_fixed=8 2250s
+    |   [FC1_REQ_QSTB] ripping ['/B08_S09_FC1/FC_PSUM12', '/B08_S09_FC1/FC_SUM10', 'FC1_ACC22']
+    |   [iter 2] cap 8000000 pending 22
+    | [iter 2] pending=20 retried_fixed=2 2550s
+    |   [rip-max] limited to 6: ['/B08_S09_FC1/FC_BM2', '/B08_S09_FC1/FC_BM4', '/B08_S09_FC1/FC_PSUM14', '/B08_S17_FC1/FC_RQ_B01_2', 'FC1_ACC1', 'FC1_ACC3']
+    |   [FC1_ACC6] ripping ['/B08_S09_FC1/FC_BM2', '/B08_S09_FC1/FC_BM4', '/B08_S09_FC1/FC_PSUM14', '/B08_S17_FC1/FC_RQ_B01_2', 'FC1_ACC1', 'FC1_ACC3']
+    |   [iter 3] cap 8000000 pending 20
+    | [iter 3] pending=20 retried_fixed=0 2787s
+    |   [rip-max] limited to 6: ['/B08_S09_FC1/FC_BM10', '/B08_S09_FC1/FC_BM3', '/B08_S09_FC1/FC_BM4', 'FC1_ACC1', 'FC1_ACC12', 'FC1_ACC3']
+    |   [FC1_ACC5] ripping ['/B08_S09_FC1/FC_BM10', '/B08_S09_FC1/FC_BM3', '/B08_S09_FC1/FC_BM4', 'FC1_ACC1', 'FC1_ACC12', 'FC1_ACC3']
+    |   [iter 4] cap 8000000 pending 19
+    | [iter 4] pending=19 retried_fixed=0 2989s
+    |   [rip-max] limited to 6: ['/B08_S09_FC1/FC_BM17', 'DATA6', 'FC1_ACC16', 'FC1_ACC21', 'FC1_ACC23', 'FC1_REQ_QSTB']
+    |   [FC1_ACC22] ripping ['/B08_S09_FC1/FC_BM17', 'DATA6', 'FC1_ACC16', 'FC1_ACC21', 'FC1_ACC23', 'FC1_REQ_QSTB']
+    |   [iter 5] cap 8000000 pending 19
+    | [iter 5] pending=18 retried_fixed=1 3229s
+    |   [rip-max] limited to 6: ['/B08_S09_FC1/FC_S12_16', 'CLK', 'FC1_ACC18', 'FC1_ACC20', 'FC1_ACC22', 'FC1_ACC23']
+    |   [FC1_ACC21] ripping ['/B08_S09_FC1/FC_S12_16', 'CLK', 'FC1_ACC18', 'FC1_ACC20', 'FC1_ACC22', 'FC1_ACC23']
+    |   [iter 6] cap 8000000 pending 19
+    | [iter 6] pending=15 retried_fixed=4 3492s
+    |   [rip-max] limited to 6: ['DATA1', 'FC1_ACC20', 'FC1_ACC21', 'FC1_ACC22', 'FC1_ACC9', 'FC1_REQ_QSTB']
+    |   [FC1_ACC23] ripping ['DATA1', 'FC1_ACC20', 'FC1_ACC21', 'FC1_ACC22', 'FC1_ACC9', 'FC1_REQ_QSTB']
+    |   [iter 7] cap 8000000 pending 16
+    | [iter 7] pending=16 retried_fixed=0 3689s
+    |   [rip-max] limited to 6: ['/B08_S09_FC1/FC_S12_16', '/B08_S17_FC1/FC_RQ_B01_1', 'CLK', 'FC1_ACC20', 'FC1_ACC22', 'FC1_ACC23']
+    |   [FC1_ACC21] ripping ['/B08_S09_FC1/FC_S12_16', '/B08_S17_FC1/FC_RQ_B01_1', 'CLK', 'FC1_ACC20', 'FC1_ACC22', 'FC1_ACC23']
+    | {"routed": 186, "failed": 16, "lines": 2220, "vias": 346, "elapsed": 3749.4}
+    | failed: ['FC1_ACC17', 'FC1_ACC19', 'FC1_ACC23', 'DATA3', 'DATA1', '/B08_S17_FC1/FC_RQ_SAT2', '/B08_S17_FC1/FC_RQ_SAT0', 'DATA2', 'FC1_ACC18', '/B08_S09_FC1/FC_BM5', '/B08_S09_FC1/FC_BM7', '/B08_S09_FC1/FC_BM17', '/B08_S09_FC1/FC_PSUM_C3', '/B08_S09_FC1/FC_S34_16', '/B08_S09_FC1/FC_BM9', '/B08_S17_FC1/FC_RQ_B01_0']
+[r1] rc=0 3750s failed: ['FC1_ACC17', 'FC1_ACC19', 'FC1_ACC23', 'DATA3', 'DATA1', '/B08_S17_FC1/FC_RQ_SAT2', '/B08_S17_FC1/FC_RQ_SAT0', 'DATA2', 'FC1_ACC18', '/B08_S09_FC1/FC_BM5', '/B08_S09_FC1/FC_BM7', '/B08_S09_FC1/FC_BM17', '/B08_S09_FC1/FC_PSUM_C3', '/B08_S09_FC1/FC_S34_16', '/B08_S09_FC1/FC_BM9', '/B08_S17_FC1/FC_RQ_B01_0']
+[r1] verify errors=2 failed=16 
+    | [w] ASTAR_W=2.0
+    | [order] nets=202 edges=280
+    | [seed] failed nets=18 pending edges=32
+    |   [iter 0] cap 1000000 pending 32
+    | [iter 0] pending=17 retried_fixed=15 75s
+    |   [rip-max] limited to 8: ['/B08_S09_FC1/FC_BM4', '/B08_S09_FC1/FC_BM7', '/B08_S09_FC1/FC_OUT_DATA4', '/B08_S09_FC1/FC_PSUM12', '/B08_S09_FC1/FC_SUM6', '/B08_S17_FC1/FC_RQ_B01_2', 'DATA1', 'DATA5']
+    |   [DATA2] ripping ['/B08_S09_FC1/FC_BM4', '/B08_S09_FC1/FC_BM7', '/B08_S09_FC1/FC_OUT_DATA4', '/B08_S09_FC1/FC_PSUM12', '/B08_S09_FC1/FC_SUM6', '/B08_S17_FC1/FC_RQ_B01_2', 'DATA1', 'DATA5']
+    |   [iter 1] cap 3000000 pending 17
+    | [iter 1] pending=15 retried_fixed=2 243s
+    |   [FC1_ACC23] ripping ['/B08_S09_FC1/FC_SHIFT_EN', 'FC1_ACC20', 'FC1_ACC21', 'FC1_ACC22', 'FC1_REQ_QSTB']
+    |   [iter 2] cap 8000000 pending 16
+    | [iter 2] pending=15 retried_fixed=1 375s
+    |   [FC1_ACC21] ripping ['/B08_S09_FC1/FC_S12_16', '/B08_S09_FC1/FC_SHIFT_EN', '/B08_S17_FC1/FC_RQ_B01_0', '/B08_S17_FC1/FC_RQ_B01_1', 'CLK', 'FC1_ACC19', 'FC1_ACC22']
+    |   [iter 3] cap 8000000 pending 17
+    | [iter 3] pending=17 retried_fixed=0 518s
+    |   [rip-max] limited to 8: ['AUTO_3N383', 'AUTO_3N395', 'AUTO_3N396', 'FC1_ACC10', 'FC1_ACC19', 'FC1_ACC20', 'FC1_ACC21', 'FC1_ACC23']
+    |   [FC1_ACC22] ripping ['AUTO_3N383', 'AUTO_3N395', 'AUTO_3N396', 'FC1_ACC10', 'FC1_ACC19', 'FC1_ACC20', 'FC1_ACC21', 'FC1_ACC23']
+    | {"routed": 187, "failed": 15, "lines": 2278, "vias": 358, "elapsed": 623.6}
+    | failed: ['FC1_ACC17', 'CLK', 'DATA3', 'DATA5', '/B08_S17_FC1/FC_RQ_SAT2', '/B08_S17_FC1/FC_RQ_SAT0', 'DATA2', 'FC1_ACC18', 'FC1_ACC20', '/B08_S09_FC1/FC_BM5', '/B08_S09_FC1/FC_BM7', '/B08_S09_FC1/FC_BM17', '/B08_S09_FC1/FC_PSUM_C3', '/B08_S09_FC1/FC_S34_16', '/B08_S09_FC1/FC_BM9']
+[r2] reroute 18 nets rc=0 624s failed: ['FC1_ACC17', 'CLK', 'DATA3', 'DATA5', '/B08_S17_FC1/FC_RQ_SAT2', '/B08_S17_FC1/FC_RQ_SAT0', 'DATA2', 'FC1_ACC18', 'FC1_ACC20', '/B08_S09_FC1/FC_BM5', '/B08_S09_FC1/FC_BM7', '/B08_S09_FC1/FC_BM17', '/B08_S09_FC1/FC_PSUM_C3', '/B08_S09_FC1/FC_S34_16', '/B08_S09_FC1/FC_BM9']
+[r2] verify errors=0 failed=15
+    | [w] ASTAR_W=2.0
+    | [order] nets=202 edges=280
+    | [seed] failed nets=15 pending edges=31
+    |   [iter 0] cap 1000000 pending 31
+    | [iter 0] pending=15 retried_fixed=16 54s
+    |   [rip-max] limited to 8: ['/B08_S09_FC1/FC_PSUM12', '/B08_S09_FC1/FC_PSUM14', '/B08_S09_FC1/FC_PSUM15', '/B08_S09_FC1/FC_PSUM3', 'CLK', 'DATA1', 'DATA7', 'FC1_ACC19']
+    |   [FC1_ACC17] ripping ['/B08_S09_FC1/FC_PSUM12', '/B08_S09_FC1/FC_PSUM14', '/B08_S09_FC1/FC_PSUM15', '/B08_S09_FC1/FC_PSUM3', 'CLK', 'DATA1', 'DATA7', 'FC1_ACC19']
+    |   [iter 1] cap 3000000 pending 15
+    | [iter 1] pending=14 retried_fixed=1 248s
+    |   [rip-max] limited to 8: ['/B08_S09_FC1/FC_PSUM12', '/B08_S09_FC1/FC_PSUM14', '/B08_S17_FC1/FC_RQ_B01_1', 'AUTO_3N381', 'AUTO_3N383', 'FC1_ACC10', 'FC1_ACC21', 'FC1_ACC22']
+    |   [FC1_ACC20] ripping ['/B08_S09_FC1/FC_PSUM12', '/B08_S09_FC1/FC_PSUM14', '/B08_S17_FC1/FC_RQ_B01_1', 'AUTO_3N381', 'AUTO_3N383', 'FC1_ACC10', 'FC1_ACC21', 'FC1_ACC22']
+    |   [iter 2] cap 8000000 pending 14
+    | [iter 2] pending=14 retried_fixed=0 484s
+    |   [FC1_ACC20] ripping ['/B08_S09_FC1/FC_PSUM12', '/B08_S17_FC1/FC_RQ_B01_1', 'AUTO_3N359', 'AUTO_3N381', 'AUTO_3N383', 'AUTO_3N384', 'FC1_ACC22']
+    |   [iter 3] cap 8000000 pending 14
+    | [iter 3] pending=14 retried_fixed=0 696s
+    |   [FC1_ACC20] ripping ['/B08_S09_FC1/FC_PSUM12', '/B08_S17_FC1/FC_RQ_B01_1', 'AUTO_3N359', 'AUTO_3N381', 'AUTO_3N383', 'AUTO_3N384', 'FC1_ACC22']
+    | {"routed": 188, "failed": 14, "lines": 2319, "vias": 358, "elapsed": 749.1}
+    | failed: ['FC1_ACC19', 'CLK', 'DATA3', '/B08_S17_FC1/FC_RQ_SAT2', '/B08_S17_FC1/FC_RQ_SAT0', 'DATA2', 'FC1_ACC18', 'FC1_ACC20', '/B08_S09_FC1/FC_BM5', '/B08_S09_FC1/FC_BM7', '/B08_S09_FC1/FC_BM17', '/B08_S09_FC1/FC_PSUM_C3', '/B08_S09_FC1/FC_S34_16', '/B08_S09_FC1/FC_BM9']
+[r3] reroute 15 nets rc=0 750s failed: ['FC1_ACC19', 'CLK', 'DATA3', '/B08_S17_FC1/FC_RQ_SAT2', '/B08_S17_FC1/FC_RQ_SAT0', 'DATA2', 'FC1_ACC18', 'FC1_ACC20', '/B08_S09_FC1/FC_BM5', '/B08_S09_FC1/FC_BM7', '/B08_S09_FC1/FC_BM17', '/B08_S09_FC1/FC_PSUM_C3', '/B08_S09_FC1/FC_S34_16', '/B08_S09_FC1/FC_BM9']
+[r3] verify errors=0 failed=14
+    | [w] ASTAR_W=2.0
+    | [order] nets=202 edges=280
+    | [seed] failed nets=14 pending edges=29
+    |   [iter 0] cap 1000000 pending 29
+    | [iter 0] pending=5 retried_fixed=24 202s
+    |   [FC1_ACC19] ripping ['/B08_S09_FC1/FC_PSUM3', '/B08_S17_FC1/FC_RQ_B01_1', 'CLK', 'FC1_ACC17', 'FC1_ACC21']
+    |   [iter 1] cap 3000000 pending 7
+    | [iter 1] pending=0 retried_fixed=7 455s
+    | {"routed": 202, "failed": 0, "lines": 2772, "vias": 455, "elapsed": 455.3}
+    | failed: []
+[r4] reroute 14 nets rc=0 457s failed: []
+[r4] verify errors=6 failed=0
+{"errors": 0, "failed": 14, "nets": 188, "segs": 2303, "vias": 358}

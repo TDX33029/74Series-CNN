@@ -1,0 +1,63 @@
+
+--- v2 launch 18:52:35
+    | [w] ASTAR_W=2.0
+    | [order] nets=129 edges=208
+    |   pass0 expand cap 250000 (mid 1000000 >600mil, full 8000000 >1800mil)
+    |   pass0 20/208 pending=188 2s
+    |   pass0 40/208 pending=168 15s
+    |   pass0 60/208 pending=148 61s
+    |   pass0 80/208 pending=129 132s
+    |   pass0 100/208 pending=113 457s
+    |   pass0 120/208 pending=94 506s
+    |   pass0 140/208 pending=74 544s
+    |   pass0 160/208 pending=55 601s
+    |   pass0 180/208 pending=37 634s
+    |   pass0 200/208 pending=19 641s
+    |   [iter 0] cap 1000000 pending 11
+    | [iter 0] pending=8 retried_fixed=3 741s
+    |   [FC2_SAT_FLAG] ripping ['/B09_S17_FC2/FC_RQ_Q8_5', '/B09_S17_FC2/FC_RQ_Q8_6', '/B09_S17_FC2/FC_RQ_SAT_ANY', 'FC2_BYTE0']
+    |   [iter 1] cap 3000000 pending 9
+    | [iter 1] pending=6 retried_fixed=3 1029s
+    |   [FC2_SAT_FLAG] ripping ['/B09_S17_FC2/FC_RQ_Q8_5', '/B09_S17_FC2/FC_RQ_Q8_6', 'FC2_BYTE0']
+    |   [iter 2] cap 8000000 pending 6
+    | [iter 2] pending=4 retried_fixed=2 1471s
+    |   [FC2_ACC9] ripping ['/B09_S17_FC2/FC_RQ_Q8_3', 'FC2_ACC28', 'FC2_BYTE0', 'FC2_BYTE1']
+    |   [iter 3] cap 8000000 pending 3
+    | [iter 3] pending=3 retried_fixed=0 1801s
+    |   [rip-max] limited to 6: ['/B09_S09_FC2/FC_PSUM15', '/B09_S17_FC2/FC_RQ_B23_0', '/B09_S17_FC2/FC_RQ_Q8_5', '/B09_S17_FC2/FC_RQ_Q8_6', '/B09_S17_FC2/FC_RQ_SAT_POS', 'CLK']
+    |   [/B09_S17_FC2/FC_RQ_SAT_ANY] ripping ['/B09_S09_FC2/FC_PSUM15', '/B09_S17_FC2/FC_RQ_B23_0', '/B09_S17_FC2/FC_RQ_Q8_5', '/B09_S17_FC2/FC_RQ_Q8_6', '/B09_S17_FC2/FC_RQ_SAT_POS', 'CLK']
+    |   [iter 4] cap 8000000 pending 2
+    | [iter 4] pending=2 retried_fixed=0 1883s
+    |   [rip-max] limited to 6: ['/B09_S09_FC2/FC_PSUM13', '/B09_S09_FC2/FC_PSUM15', '/B09_S17_FC2/FC_RQ_B23_0', '/B09_S17_FC2/FC_RQ_Q8_0', '/B09_S17_FC2/FC_RQ_SAT_POS', 'FC2_BYTE1']
+    |   [/B09_S17_FC2/FC_RQ_Q8_7] ripping ['/B09_S09_FC2/FC_PSUM13', '/B09_S09_FC2/FC_PSUM15', '/B09_S17_FC2/FC_RQ_B23_0', '/B09_S17_FC2/FC_RQ_Q8_0', '/B09_S17_FC2/FC_RQ_SAT_POS', 'FC2_BYTE1']
+    |   [iter 5] cap 8000000 pending 1
+    | [iter 5] pending=1 retried_fixed=0 2003s
+    |   [/B09_S17_FC2/FC_RQ_HIGH] ripping ['/B09_S17_FC2/FC_RQ_B23_7', '/B09_S17_FC2/FC_RQ_Q8_4', 'FC2_ACC22']
+    | {"routed": 129, "failed": 0, "lines": 1171, "vias": 189, "elapsed": 2030.5}
+    | failed: []
+[r1] rc=0 2031s failed: []
+[r1] verify errors=5 failed=0 
+    | [w] ASTAR_W=2.0
+    | [order] nets=129 edges=208
+    | [seed] failed nets=2 pending edges=5
+    |   [iter 0] cap 1000000 pending 5
+    | [iter 0] pending=0 retried_fixed=5 8s
+    | {"routed": 129, "failed": 0, "lines": 1153, "vias": 190, "elapsed": 8.1}
+    | failed: []
+[r2] reroute 3 nets rc=0 8s failed: []
+[r2] verify errors=3 failed=0
+    | [w] ASTAR_W=2.0
+    | [order] nets=129 edges=208
+    | [seed] failed nets=0 pending edges=0
+    | {"routed": 129, "failed": 0, "lines": 1153, "vias": 190, "elapsed": 0.9}
+    | failed: []
+[r3] reroute 1 nets rc=0 1s failed: []
+[r3] verify errors=3 failed=0
+    | [w] ASTAR_W=2.0
+    | [order] nets=129 edges=208
+    | [seed] failed nets=0 pending edges=0
+    | {"routed": 129, "failed": 0, "lines": 1153, "vias": 190, "elapsed": 0.8}
+    | failed: []
+[r4] reroute 1 nets rc=0 1s failed: []
+[r4] verify errors=3 failed=0
+{"errors": 3, "failed": 0, "nets": 129, "segs": 1153, "vias": 190}
