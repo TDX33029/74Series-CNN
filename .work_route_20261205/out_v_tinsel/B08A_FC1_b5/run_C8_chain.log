@@ -1,0 +1,20 @@
+=== BM7_BM5  before=145
+  ripped ['FC_BM9']
+  target FC_BM7     OK 6 segs 1 vias 0s
+  target FC_BM5     FAIL 0s
+  sacrifice FC_BM9     NOT restored
+  RESULT 145 -> 145  targets 1/2  sacrifice back 0/1
+  [save] routed=145 failed=4 -> .work_route_20261205/out_v_tinsel/B08A_FC1_b5\run_C\plan_C8_BM7_BM5.json
+  no net gain -> rollback
+  restored routed=145
+=== DATA0  before=145
+  ripped ['FC_PSUM0']
+  target DATA0      OK 18 segs 3 vias 94s
+  sacrifice FC_PSUM0   NOT restored
+  RESULT 145 -> 145  targets 1/1  sacrifice back 0/1
+  [save] routed=145 failed=4 -> .work_route_20261205/out_v_tinsel/B08A_FC1_b5\run_C\plan_C8_DATA0.json
+  no net gain -> rollback
+  restored routed=145
+  [save] routed=145 failed=4 -> .work_route_20261205/out_v_tinsel/B08A_FC1_b5\run_C\plan_C8_final.json
+DONE routed=145 failed=4 181s
+still failing: ['DATA0', '/B08_S09_FC1/FC_BM7', '/B08_S09_FC1/FC_BM5', '/B08_S09_FC1/FC_SHIFT_EN']

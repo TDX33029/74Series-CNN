@@ -1,0 +1,4 @@
+
+⚠ connector looks DEGRADED under load (recent EFFECT failure rate 25%, 1 consecutive failures) — insert a light read + short pause before retrying; consider `easyeda doc reload` if this persists. Worst road(s): document.open
+hint: DRC did not return in time — EasyEDA is likely in the BACKGROUND; its canvas recompute never finishes there. Bring the EasyEDA window to the foreground and run `pcb drc` ONCE (do not retry in a loop: each retry piles another recompute onto the webview). For a heavy board, raise --timeout.
+--doc guard: open B06A-2_CONV2_PCB: document.open failed: connector did not respond — context deadline exceeded; target UUID not confirmed by readback (read error: document.current failed: No active document.)

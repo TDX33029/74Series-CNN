@@ -1,0 +1,13 @@
+baseline routed=145
+=== t_short  before=145  ripped=['FC_BM9', 'FC_PSUM0']
+  target FC_BM7     OK 6 segs 1 vias
+  target FC_BM5     FAIL
+  target DATA0      OK 18 segs 3 vias
+  sacrifice FC_BM9     NOT restored
+  sacrifice FC_PSUM0   NOT restored
+  RESULT 145 -> 145  targets 2/3  sacrifice 0/2  (222s)
+=== t_BM5first  before=145  ripped=['FC_BM9', 'FC_PSUM0']
+  target FC_BM5     OK 7 segs 1 vias
+  target FC_BM7     FAIL
+  target DATA0      OK 18 segs 3 vias
+  sacrifice FC_BM9     NOT restored

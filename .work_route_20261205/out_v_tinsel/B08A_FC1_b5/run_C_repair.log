@@ -1,0 +1,44 @@
+caps=[3000000, 8000000] w=2.0  starting routed=138
+[DATA2] OK free  15 segs 4 vias 23s  routed=139
+  [save] routed=139 failed=10 -> .work_route_20261205/out_v_tinsel/B08A_FC1_b5\run_C\plan_ck_DATA2.json
+[DATA6] OK free  13 segs 3 vias 25s  routed=140
+  [save] routed=140 failed=9 -> .work_route_20261205/out_v_tinsel/B08A_FC1_b5\run_C\plan_ck_DATA6.json
+[DATA4] OK free  11 segs 2 vias 33s  routed=141
+  [save] routed=141 failed=8 -> .work_route_20261205/out_v_tinsel/B08A_FC1_b5\run_C\plan_ck_DATA4.json
+[DATA5] OK free  16 segs 3 vias 40s  routed=142
+  [save] routed=142 failed=7 -> .work_route_20261205/out_v_tinsel/B08A_FC1_b5\run_C\plan_ck_DATA5.json
+[/B08_S09_FC1/FC_SUM8] OK free  20 segs 4 vias 26s  routed=143
+  [save] routed=143 failed=6 -> .work_route_20261205/out_v_tinsel/B08A_FC1_b5\run_C\plan_ck_FC_SUM8.json
+[/B08_S17_FC1/FC_RQ_QVAL2] OK free  13 segs 1 vias 20s  routed=144
+  [save] routed=144 failed=5 -> .work_route_20261205/out_v_tinsel/B08A_FC1_b5\run_C\plan_ck_FC_RQ_QVAL2.json
+[DATA0] FREE FAIL after 103s -> rip candidates ['/B08_S09_FC1/FC_PSUM14', '/B08_S09_FC1/FC_S12_16', '/B08_S09_FC1/FC_PSUM15']
+  rip['/B08_S09_FC1/FC_PSUM14', '/B08_S09_FC1/FC_S12_16', '/B08_S09_FC1/FC_PSUM15'] -> PARTIAL lost=['/B08_S09_FC1/FC_S12_16', '/B08_S09_FC1/FC_PSUM15', '/B08_S09_FC1/FC_PSUM14'] routed 144 -> 142 333s
+  rollback (no net gain) routed=144
+  rip['/B08_S09_FC1/FC_PSUM14', '/B08_S09_FC1/FC_S12_16'] -> PARTIAL lost=['/B08_S09_FC1/FC_S12_16', '/B08_S09_FC1/FC_PSUM14'] routed 144 -> 143 573s
+  rollback (no net gain) routed=144
+  rip['/B08_S09_FC1/FC_PSUM14'] -> PARTIAL lost=['/B08_S09_FC1/FC_PSUM14'] routed 144 -> 144 796s
+  rollback (no net gain) routed=144
+[DATA0] STILL FAILED  routed=144
+[/B08_S09_FC1/FC_BM9] FREE FAIL after 0s -> rip candidates ['/B08_S09_FC1/FC_BM13']
+  rip['/B08_S09_FC1/FC_BM13'] -> still no path
+  rip['/B08_S09_FC1/FC_BM13'] -> still no path
+  rip['/B08_S09_FC1/FC_BM13'] -> still no path
+[/B08_S09_FC1/FC_BM9] STILL FAILED  routed=144
+[/B08_S09_FC1/FC_BM7] FREE FAIL after 0s -> rip candidates ['/B08_S09_FC1/FC_BM11', '/B08_S09_FC1/FC_BM6', '/B08_S09_FC1/FC_PSUM13']
+  rip['/B08_S09_FC1/FC_BM11', '/B08_S09_FC1/FC_BM6', '/B08_S09_FC1/FC_PSUM13'] -> still no path
+  rip['/B08_S09_FC1/FC_BM11', '/B08_S09_FC1/FC_BM6'] -> still no path
+  rip['/B08_S09_FC1/FC_BM11'] -> still no path
+[/B08_S09_FC1/FC_BM7] STILL FAILED  routed=144
+[/B08_S09_FC1/FC_BM5] FREE FAIL after 0s -> rip candidates ['/B08_S09_FC1/FC_A_LOAD', '/B08_S09_FC1/FC_PSUM1']
+  rip['/B08_S09_FC1/FC_A_LOAD', '/B08_S09_FC1/FC_PSUM1'] -> still no path
+  rip['/B08_S09_FC1/FC_A_LOAD', '/B08_S09_FC1/FC_PSUM1'] -> still no path
+  rip['/B08_S09_FC1/FC_A_LOAD'] -> still no path
+[/B08_S09_FC1/FC_BM5] STILL FAILED  routed=144
+[/B08_S09_FC1/FC_SHIFT_EN] FREE FAIL after 0s -> rip candidates ['/B08_S09_FC1/FC_PSUM12', '/B08_S09_FC1/FC_PSUM15', '/B08_S09_FC1/FC_S12_16', 'DATA7']
+  rip['/B08_S09_FC1/FC_PSUM12', '/B08_S09_FC1/FC_PSUM15', '/B08_S09_FC1/FC_S12_16', 'DATA7'] -> still no path
+  rip['/B08_S09_FC1/FC_PSUM12', '/B08_S09_FC1/FC_PSUM15'] -> still no path
+  rip['/B08_S09_FC1/FC_PSUM12'] -> still no path
+[/B08_S09_FC1/FC_SHIFT_EN] STILL FAILED  routed=144
+  [save] routed=144 failed=5 -> .work_route_20261205/out_v_tinsel/B08A_FC1_b5\run_C\plan_C_raw.json
+DONE routed=144 failed=5 elapsed=1417s
+still failing: ['DATA0', '/B08_S09_FC1/FC_BM9', '/B08_S09_FC1/FC_BM7', '/B08_S09_FC1/FC_BM5', '/B08_S09_FC1/FC_SHIFT_EN']

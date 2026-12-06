@@ -1,0 +1,28 @@
+G1 boards: 72
+   PASS 72 boards, no B13
+G2 per-group device count vs authority model (connectors excluded):
+   SKIP B01   no authority model B01_model.json
+   SKIP B02   no authority model B02_model.json
+   SKIP B03   no authority model B03_model.json
+   B04R  INFO   652 non-header devices  (rebuilt 6->11 boards, delta -3)
+   B05   PASS   298 devices  conn model=2 merged=13
+   B06   PASS   772 devices  conn model=0 merged=37 [model kind=IC only]
+   B07   PASS   298 devices  conn model=2 merged=13
+   B08   PASS   650 devices  conn model=6 merged=45
+   B09   PASS   652 devices  conn model=6 merged=45
+   B10   PASS   334 devices  conn model=2 merged=13
+   B11   PASS   183 devices  conn model=2 merged=2
+   B12   PASS   319 devices  conn model=3 merged=3
+   TOTAL authority 4161 / merged 4158 (excl. connectors)
+   PASS every group matches its authority model
+G3 logic devices without parttype: 0
+   PASS
+G4 hard multi-driver nets: 1
+   G::C2_REQ_BUSY                           2 drivers: B06A_CONV2_b5|U15004.11(SN74HC32AN), B06A_CONV2_b5|U15013.3(SN74HC32AN)
+   PASS (<=1 benign parallel driver)
+G5 DUT instances: 850  duplicate names: 0
+   PASS no duplicate instance names
+G6 B13 references in DUT: 0
+   PASS none
+
+=== ALL GATES PASS ===

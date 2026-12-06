@@ -1,0 +1,16 @@
+[writer] C:\Users\Lenovo\AppData\Local\Programs\Python\Python310\python.exe D:/Document/tempPrj/74Series-CNN\work/apply_all.py --chunk 6 --only B08A_FC1_b7,B08A_FC1_b9
+[23:07:05] 待写 2 块
+[23:07:05] == B08A_FC1_b7 errors=0 failed=6 写板
+[23:13:27]    未连信号网 6 个全部是计划 failed 网（F2 允许）
+[23:13:27]    rc=0 382s tracks=907 vias=140 drc={'Connection Error': 120, 'No Connection': 120} 信号网未连=6 PASS
+[23:13:27]    非电源 Connection Error 网: ['DATA3', 'DATA1', '/B08_S09_FC1/FC_PSUM3', '/B08_S09_FC1/FC_PSUM1', 'CLK', 'AUTO_4N177']
+[23:13:27] == B08A_FC1_b9 errors=0 failed=0 写板
+[23:13:59]    写入未通过（rc=1, doc open: 
+document.open failed: connector did not respond — context deadline exceeded
+），重启 daemon 后整块重写
+[23:13:59]   !! 看门狗：EDA 无响应 apply failed
+[23:13:59]   !! 重启 CLI daemon（不动 EDA 应用）
+[23:14:16]      daemon 已恢复且文档可读（17s，窗口 1 个）
+[23:14:17]      前置窗口 B08R_FC1 -> ok=False
+[23:15:00]    rc=1 32s tracks=None vias=None drc=- 信号网未连=0 CHECK
+[23:15:00] APPLYDONE  37 块，PASS 35

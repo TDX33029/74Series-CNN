@@ -1,0 +1,18 @@
+start routed=144  order=short
+=== BM345 members=19 (targets 3, wall 16) before=144
+  FAIL FC_B_LOAD              (2s)
+  FAIL FC_PSUM1               (2s)
+  FAIL FC_BM7                 (89s)
+  FAIL FC_BM5                 (165s)
+  FAIL FC_PSUM12              (166s)
+  FAIL FC_BM14                (166s)
+  FAIL FC_BM17                (168s)
+  RESULT routed 144 -> 140  targets_ok=1/3  failed_in_group=['FC_B_LOAD', 'FC_PSUM1', 'FC_BM7', 'FC_BM5', 'FC_PSUM12', 'FC_BM14', 'FC_BM17']
+  [save] routed=140 failed=9 -> .work_route_20261205/out_v_tinsel/B08A_FC1_b5\run_C\plan_C4_BM345.json
+  -> no net gain, rollback to 144
+  restored routed=144
+=== SE_D0 members=21 (targets 2, wall 19) before=144
+  FAIL FC_PSUM14              (177s)
+  FAIL FC_PSUM2               (177s)
+  FAIL FC_PSUM_C3             (177s)
+  FAIL FC_S34_16              (177s)
