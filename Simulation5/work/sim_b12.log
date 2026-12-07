@@ -1,0 +1,41 @@
+Reading C:/intelFPGA/18.0/modelsim_ase/tcl/vsim/pref.tcl
+
+# 10.5b
+
+# vsim -c -do "run -all; quit -f" tb_b12_dut 
+# Start time: 04:52:21 on Dec 07,2026
+# Loading work_lib.tb_b12_dut
+# Loading work_lib.b12_dut
+# Loading work_lib.m_74xx_74HC04
+# Loading work_lib.m_74xx_74HC74
+# Loading work_lib.m_74xx_74HCT541
+# Loading work_lib.m_Osc_ACH
+# Loading work_lib.m_74xx_74HCT245
+# ** Warning: (vsim-3017) rtl/b12_dut.v(326): [TFMPC] - Too few port connections. Expected 12, found 10.
+#    Time: 0 ps  Iteration: 0  Instance: /tb_b12_dut/u/B12A_HOSTIO_b1_U10001 File: rtl/models_eda.v
+# ** Warning: (vsim-3722) rtl/b12_dut.v(326): [TFMPC] - Missing connection for port 'p8'.
+# ** Warning: (vsim-3722) rtl/b12_dut.v(326): [TFMPC] - Missing connection for port 'p12'.
+# ** Warning: (vsim-3017) rtl/b12_dut.v(327): [TFMPC] - Too few port connections. Expected 12, found 10.
+#    Time: 0 ps  Iteration: 0  Instance: /tb_b12_dut/u/B12A_HOSTIO_b1_U10002 File: rtl/models_eda.v
+# ** Warning: (vsim-3722) rtl/b12_dut.v(327): [TFMPC] - Missing connection for port 'p6'.
+# ** Warning: (vsim-3722) rtl/b12_dut.v(327): [TFMPC] - Missing connection for port 'p8'.
+# ** Warning: (vsim-3017) rtl/b12_dut.v(329): [TFMPC] - Too few port connections. Expected 18, found 17.
+#    Time: 0 ps  Iteration: 0  Instance: /tb_b12_dut/u/B12A_HOSTIO_b1_U10007 File: rtl/models_eda.v
+# ** Warning: (vsim-3722) rtl/b12_dut.v(329): [TFMPC] - Missing connection for port 'p11'.
+# ** Warning: (vsim-3017) rtl/b12_dut.v(330): [TFMPC] - Too few port connections. Expected 18, found 16.
+#    Time: 0 ps  Iteration: 0  Instance: /tb_b12_dut/u/B12A_HOSTIO_b1_U10009 File: rtl/models_eda.v
+# ** Warning: (vsim-3722) rtl/b12_dut.v(330): [TFMPC] - Missing connection for port 'p11'.
+# ** Warning: (vsim-3722) rtl/b12_dut.v(330): [TFMPC] - Missing connection for port 'p12'.
+# run -all
+# === b12_dut structural/liveness test ===
+#   INFO  X outputs after reset: 0 / 10
+#   PASS T3: outputs are live
+#   INFO  X outputs after stimulus: 7 / 10
+#   INFO  X grew 0 -> 7 (expected on a bare board: registers power up unknown)
+#   INFO  outputs stuck at X: 0 / 10
+#   PASS T4: no driver conflict detected (X census recorded)
+# === b12_dut RESULT: PASS ===
+# ** Note: $finish    : tb/tb_b12.v(519)
+#    Time: 2196 ns  Iteration: 0  Instance: /tb_b12_dut
+# End time: 04:52:22 on Dec 07,2026, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 11

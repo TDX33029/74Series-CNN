@@ -1,0 +1,51 @@
+[writer] C:\Users\Lenovo\AppData\Local\Programs\Python\Python310\python.exe D:/Document/tempPrj/74Series-CNN\work/apply_all.py --chunk 6 --only B09A_FC2_b3,B09A_FC2_b6,B09A_FC2_b7,B09A_FC2_b8,B09A_FC2_b9,B10A_ARGMAX_b1,B10A_ARGMAX_b3
+[02:56:04] 待写 7 块
+[02:56:04] == B09A_FC2_b3 errors=0 failed=6 写板
+[03:00:14]    未连信号网 6 个全部是计划 failed 网（F2 允许）
+[03:00:14]    rc=0 250s tracks=1587 vias=282 drc={'Connection Error': 123, 'No Connection': 123} 信号网未连=6 PASS
+[03:00:14]    非电源 Connection Error 网: ['/B09_S09_FC2/FC_PSUM16', '/B09_S09_FC2/FC_PSUM17', '/B09_S09_FC2/FC_PSUM9', '/B09_S09_FC2/FC_PSUM3', '/B09_S09_FC2/FC_PSUM1', '/B09_S09_FC2/FC_PSUM11']
+[03:00:14] == B09A_FC2_b6 errors=0 failed=3 写板
+[03:02:53]    未连信号网 3 个全部是计划 failed 网（F2 允许）
+[03:02:53]    rc=0 159s tracks=1251 vias=191 drc={'Connection Error': 110, 'No Connection': 110} 信号网未连=3 PASS
+[03:02:53]    非电源 Connection Error 网: ['/B09_S09_FC2/FC_BM15', '/B09_S09_FC2/FC_PSUM17', '/B09_S17_FC2/FC_RQ_B23_0']
+[03:02:53] == B09A_FC2_b7 errors=0 failed=2 写板
+[03:09:48]    收尾 reload 失败但每块已 save（铜已落盘），不重写
+[03:09:48]      没有 EDA 窗口，尝试恢复
+[03:09:48]   !! 看门狗：EDA 无响应 no window
+[03:09:48]   !! 重启 CLI daemon（不动 EDA 应用）
+[03:10:04]      daemon 已恢复且文档可读（16s，窗口 1 个）
+[03:10:05]      前置窗口 B09R_FC2 -> ok=False
+[03:10:46]    rc=1 31s tracks=None vias=None drc=- 信号网未连=0 CHECK
+[03:10:46] == B09A_FC2_b8 errors=0 failed=2 写板
+[03:11:23]    写入未通过（rc=1, doc open: 
+document.open failed: connector did not respond — context deadline exceeded
+），重启 daemon 后整块重写
+[03:12:04]    rc=1 31s tracks=None vias=None drc=- 信号网未连=0 CHECK
+[03:12:04] == B09A_FC2_b9 errors=0 failed=17 写板
+[03:12:04]      没有 EDA 窗口，尝试恢复
+[03:12:54]    写入未通过（rc=1, doc open: 
+document.open failed: connector did not respond — context deadline exceeded
+），重启 daemon 后整块重写
+[03:12:54]   !! 看门狗：EDA 无响应 apply failed
+[03:12:54]   !! 重启 CLI daemon（不动 EDA 应用）
+[03:13:11]      daemon 已恢复且文档可读（16s，窗口 1 个）
+[03:13:11]      前置窗口 B09R_FC2 -> ok=False
+[03:13:52]    rc=1 31s tracks=None vias=None drc=- 信号网未连=0 CHECK
+[03:13:52] == B10A_ARGMAX_b1 errors=0 failed=4 写板
+[03:13:52]      没有 EDA 窗口，尝试恢复
+[03:14:46]    写入未通过（rc=1, doc open: 
+document.open failed: connector did not respond — context deadline exceeded
+），重启 daemon 后整块重写
+[03:15:27]    rc=1 30s tracks=None vias=None drc=- 信号网未连=0 CHECK
+[03:15:27] == B10A_ARGMAX_b3 errors=0 failed=8 写板
+[03:16:01]    写入未通过（rc=1, doc open: 
+document.open failed: connector did not respond — context deadline exceeded
+），重启 daemon 后整块重写
+[03:16:01]   !! 看门狗：EDA 无响应 apply failed
+[03:16:01]   !! 重启 CLI daemon（不动 EDA 应用）
+[03:16:24]      daemon 已恢复且文档可读（23s，窗口 1 个）
+[03:16:25]      前置窗口 B10R_ARGMAX -> ok=False
+[03:18:10]    未连信号网 8 个全部是计划 failed 网（F2 允许）
+[03:18:10]    rc=0 94s tracks=1146 vias=195 drc={'Connection Error': 156, 'No Connection': 156} 信号网未连=8 PASS
+[03:18:10]    非电源 Connection Error 网: ['DATA7', '/B10_S06_ARGMAX/GT3', 'ARGMAX_START', '/B10_S06_ARGMAX/UPDATE', 'RESULT_IN1', 'LEDPWR_A', 'DATA4', 'DATA2']
+[03:18:10] APPLYDONE  37 块，PASS 32

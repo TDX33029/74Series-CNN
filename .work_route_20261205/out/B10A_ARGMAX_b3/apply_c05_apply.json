@@ -1,0 +1,35 @@
+{
+  "ok": false,
+  "dryRun": false,
+  "reconciled": false,
+  "replaceNets": [
+    "/B10_S12B_SCORELATCH/SCORE_L3",
+    "DATA6",
+    "MEM_DONE",
+    "RESULT_IN1",
+    "SCORE_DATA5",
+    "SCORE_DATA8"
+  ],
+  "passes": 2,
+  "linesDeleted": 24,
+  "viasDeleted": 0,
+  "linesCreated": 20,
+  "viasCreated": 0,
+  "leftoverSweeps": 0,
+  "otherNetsIntact": true,
+  "mismatches": [
+    {
+      "net": "RESULT_IN1",
+      "layer": 2,
+      "kind": "length",
+      "expectedMil": 2962,
+      "actualMil": 2005.7
+    }
+  ]
+}
+
+⚠ staleRisk: PCB was mutated by pcb.route.delete since the last reload — pcb.line.list (and DRC) may read stale engine state; authoritative workflows should save, run `easyeda doc reload`, then read back; if refresh fails, treat the data as unavailable
+⚠ staleRisk: PCB was mutated by pcb.route.delete since the last reload — pcb.via.list (and DRC) may read stale engine state; authoritative workflows should save, run `easyeda doc reload`, then read back; if refresh fails, treat the data as unavailable
+⚠ staleRisk: PCB was mutated by pcb.line.create since the last reload — pcb.line.list (and DRC) may read stale engine state; authoritative workflows should save, run `easyeda doc reload`, then read back; if refresh fails, treat the data as unavailable
+⚠ staleRisk: PCB was mutated by pcb.line.create since the last reload — pcb.via.list (and DRC) may read stale engine state; authoritative workflows should save, run `easyeda doc reload`, then read back; if refresh fails, treat the data as unavailable
+board does not match the plan after 2 pass(es): 1 mismatch(es), first: net RESULT_IN1 length

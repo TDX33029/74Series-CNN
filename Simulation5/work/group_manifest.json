@@ -1,0 +1,6558 @@
+[
+ {
+  "group": "B01",
+  "project": "74CNN-BRD",
+  "boards": [
+   "B01A_SUPERVISOR_b1"
+  ],
+  "instances": 26,
+  "boundary_nets": 40,
+  "internal_nets": 187,
+  "skipped": {
+   "led": 25,
+   "q": 24,
+   "conn": 1,
+   "other": 49
+  },
+  "ports": [
+   {
+    "name": "ARGMAX_DONE",
+    "dir": "input",
+    "net": "G::ARGMAX_DONE"
+   },
+   {
+    "name": "ARGMAX_START",
+    "dir": "input",
+    "net": "G::ARGMAX_START"
+   },
+   {
+    "name": "BUSY",
+    "dir": "input",
+    "net": "G::BUSY"
+   },
+   {
+    "name": "C1_DONE",
+    "dir": "input",
+    "net": "G::C1_DONE"
+   },
+   {
+    "name": "C1_START",
+    "dir": "input",
+    "net": "G::C1_START"
+   },
+   {
+    "name": "C2_DONE",
+    "dir": "input",
+    "net": "G::C2_DONE"
+   },
+   {
+    "name": "C2_START",
+    "dir": "input",
+    "net": "G::C2_START"
+   },
+   {
+    "name": "CLK",
+    "dir": "input",
+    "net": "G::CLK"
+   },
+   {
+    "name": "DONE",
+    "dir": "input",
+    "net": "G::DONE"
+   },
+   {
+    "name": "ERROR",
+    "dir": "input",
+    "net": "G::ERROR"
+   },
+   {
+    "name": "ERROR_CODE0",
+    "dir": "input",
+    "net": "G::ERROR_CODE0"
+   },
+   {
+    "name": "ERROR_CODE1",
+    "dir": "input",
+    "net": "G::ERROR_CODE1"
+   },
+   {
+    "name": "ERROR_CODE2",
+    "dir": "input",
+    "net": "G::ERROR_CODE2"
+   },
+   {
+    "name": "ERROR_CODE3",
+    "dir": "input",
+    "net": "G::ERROR_CODE3"
+   },
+   {
+    "name": "FC1_DONE",
+    "dir": "input",
+    "net": "G::FC1_DONE"
+   },
+   {
+    "name": "FC1_START",
+    "dir": "input",
+    "net": "G::FC1_START"
+   },
+   {
+    "name": "FC2_DONE",
+    "dir": "input",
+    "net": "G::FC2_DONE"
+   },
+   {
+    "name": "FC2_START",
+    "dir": "input",
+    "net": "G::FC2_START"
+   },
+   {
+    "name": "FC_SEL",
+    "dir": "input",
+    "net": "G::FC_SEL"
+   },
+   {
+    "name": "IMAGE_READY",
+    "dir": "input",
+    "net": "G::IMAGE_READY"
+   },
+   {
+    "name": "MODEL_READY",
+    "dir": "input",
+    "net": "G::MODEL_READY"
+   },
+   {
+    "name": "P1_DONE",
+    "dir": "input",
+    "net": "G::P1_DONE"
+   },
+   {
+    "name": "P1_START",
+    "dir": "input",
+    "net": "G::P1_START"
+   },
+   {
+    "name": "P2_DONE",
+    "dir": "input",
+    "net": "G::P2_DONE"
+   },
+   {
+    "name": "P2_START",
+    "dir": "input",
+    "net": "G::P2_START"
+   },
+   {
+    "name": "POOL_SEL",
+    "dir": "input",
+    "net": "G::POOL_SEL"
+   },
+   {
+    "name": "RESET_N",
+    "dir": "input",
+    "net": "G::RESET_N"
+   },
+   {
+    "name": "RESULT0",
+    "dir": "input",
+    "net": "G::RESULT0"
+   },
+   {
+    "name": "RESULT1",
+    "dir": "input",
+    "net": "G::RESULT1"
+   },
+   {
+    "name": "RESULT2",
+    "dir": "input",
+    "net": "G::RESULT2"
+   },
+   {
+    "name": "RESULT3",
+    "dir": "input",
+    "net": "G::RESULT3"
+   },
+   {
+    "name": "RESULT_IN0",
+    "dir": "input",
+    "net": "G::RESULT_IN0"
+   },
+   {
+    "name": "RESULT_IN1",
+    "dir": "input",
+    "net": "G::RESULT_IN1"
+   },
+   {
+    "name": "RESULT_IN2",
+    "dir": "input",
+    "net": "G::RESULT_IN2"
+   },
+   {
+    "name": "RESULT_IN3",
+    "dir": "input",
+    "net": "G::RESULT_IN3"
+   },
+   {
+    "name": "RESULT_VALID",
+    "dir": "input",
+    "net": "G::RESULT_VALID"
+   },
+   {
+    "name": "START",
+    "dir": "input",
+    "net": "G::START"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A0",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A0"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A1",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A1"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A2",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A2"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A3",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A3"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A4",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A4"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A5",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A5"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A6",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A6"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A7",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A7"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A8",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A8"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A9",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A9"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A10",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A10"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A11",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A11"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A12",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A12"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A13",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A13"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A14",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A14"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A15",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A15"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_D0",
+    "dir": "inout",
+    "net": "G::/B12_S10_TOP_IO/H_D0"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_D1",
+    "dir": "inout",
+    "net": "G::/B12_S10_TOP_IO/H_D1"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_D2",
+    "dir": "inout",
+    "net": "G::/B12_S10_TOP_IO/H_D2"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_D3",
+    "dir": "inout",
+    "net": "G::/B12_S10_TOP_IO/H_D3"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_D4",
+    "dir": "inout",
+    "net": "G::/B12_S10_TOP_IO/H_D4"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_D5",
+    "dir": "inout",
+    "net": "G::/B12_S10_TOP_IO/H_D5"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_D6",
+    "dir": "inout",
+    "net": "G::/B12_S10_TOP_IO/H_D6"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_D7",
+    "dir": "inout",
+    "net": "G::/B12_S10_TOP_IO/H_D7"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_MEM_SEL0",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_MEM_SEL0"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_MEM_SEL1",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_MEM_SEL1"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_MEM_SEL2",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_MEM_SEL2"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_MEM_SEL3",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_MEM_SEL3"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_MEM_SEL4",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_MEM_SEL4"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_LOAD_nOE",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_LOAD_NOE"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_LOAD_nWE",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_LOAD_NWE"
+   },
+   {
+    "name": "B12_S10_Top_IO_START_RAW",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/START_RAW"
+   },
+   {
+    "name": "B12_S10_Top_IO_RESET_RAW",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/RESET_RAW"
+   },
+   {
+    "name": "LOAD_EN",
+    "dir": "input",
+    "net": "G::LOAD_EN"
+   },
+   {
+    "name": "IMAGE_DONE_N",
+    "dir": "output",
+    "net": "G::IMAGE_DONE_N"
+   },
+   {
+    "name": "MODEL_DONE_N",
+    "dir": "output",
+    "net": "G::MODEL_DONE_N"
+   }
+  ]
+ },
+ {
+  "group": "B02",
+  "project": "74CNN-BRD",
+  "boards": [
+   "B02A_TIMING_b1"
+  ],
+  "instances": 11,
+  "boundary_nets": 13,
+  "internal_nets": 117,
+  "skipped": {
+   "led": 23,
+   "q": 22,
+   "conn": 1,
+   "other": 45
+  },
+  "ports": [
+   {
+    "name": "CLK",
+    "dir": "input",
+    "net": "G::CLK"
+   },
+   {
+    "name": "MEM_ACK",
+    "dir": "input",
+    "net": "G::MEM_ACK"
+   },
+   {
+    "name": "MEM_BUSY",
+    "dir": "input",
+    "net": "G::MEM_BUSY"
+   },
+   {
+    "name": "MEM_DONE",
+    "dir": "input",
+    "net": "G::MEM_DONE"
+   },
+   {
+    "name": "MEM_nCE",
+    "dir": "input",
+    "net": "G::MEM_NCE"
+   },
+   {
+    "name": "MEM_nOE",
+    "dir": "input",
+    "net": "G::MEM_NOE"
+   },
+   {
+    "name": "MEM_nWE",
+    "dir": "input",
+    "net": "G::MEM_NWE"
+   },
+   {
+    "name": "REQ",
+    "dir": "input",
+    "net": "G::REQ"
+   },
+   {
+    "name": "RESET_N",
+    "dir": "input",
+    "net": "G::RESET_N"
+   },
+   {
+    "name": "WE",
+    "dir": "input",
+    "net": "G::WE"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A0",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A0"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A1",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A1"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A2",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A2"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A3",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A3"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A4",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A4"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A5",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A5"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A6",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A6"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A7",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A7"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A8",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A8"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A9",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A9"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A10",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A10"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A11",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A11"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A12",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A12"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A13",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A13"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A14",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A14"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A15",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A15"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_D0",
+    "dir": "inout",
+    "net": "G::/B12_S10_TOP_IO/H_D0"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_D1",
+    "dir": "inout",
+    "net": "G::/B12_S10_TOP_IO/H_D1"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_D2",
+    "dir": "inout",
+    "net": "G::/B12_S10_TOP_IO/H_D2"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_D3",
+    "dir": "inout",
+    "net": "G::/B12_S10_TOP_IO/H_D3"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_D4",
+    "dir": "inout",
+    "net": "G::/B12_S10_TOP_IO/H_D4"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_D5",
+    "dir": "inout",
+    "net": "G::/B12_S10_TOP_IO/H_D5"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_D6",
+    "dir": "inout",
+    "net": "G::/B12_S10_TOP_IO/H_D6"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_D7",
+    "dir": "inout",
+    "net": "G::/B12_S10_TOP_IO/H_D7"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_MEM_SEL0",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_MEM_SEL0"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_MEM_SEL1",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_MEM_SEL1"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_MEM_SEL2",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_MEM_SEL2"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_MEM_SEL3",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_MEM_SEL3"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_MEM_SEL4",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_MEM_SEL4"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_LOAD_nOE",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_LOAD_NOE"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_LOAD_nWE",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_LOAD_NWE"
+   },
+   {
+    "name": "B12_S10_Top_IO_START_RAW",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/START_RAW"
+   },
+   {
+    "name": "B12_S10_Top_IO_RESET_RAW",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/RESET_RAW"
+   },
+   {
+    "name": "LOAD_EN",
+    "dir": "input",
+    "net": "G::LOAD_EN"
+   },
+   {
+    "name": "IMAGE_DONE_N",
+    "dir": "output",
+    "net": "G::IMAGE_DONE_N"
+   },
+   {
+    "name": "MODEL_DONE_N",
+    "dir": "output",
+    "net": "G::MODEL_DONE_N"
+   },
+   {
+    "name": "BUSY",
+    "dir": "output",
+    "net": "G::BUSY"
+   },
+   {
+    "name": "DONE",
+    "dir": "output",
+    "net": "G::DONE"
+   },
+   {
+    "name": "RESULT_VALID",
+    "dir": "output",
+    "net": "G::RESULT_VALID"
+   },
+   {
+    "name": "ERROR",
+    "dir": "output",
+    "net": "G::ERROR"
+   },
+   {
+    "name": "IMAGE_READY",
+    "dir": "output",
+    "net": "G::IMAGE_READY"
+   },
+   {
+    "name": "MODEL_READY",
+    "dir": "output",
+    "net": "G::MODEL_READY"
+   },
+   {
+    "name": "RESULT0",
+    "dir": "output",
+    "net": "G::RESULT0"
+   },
+   {
+    "name": "RESULT1",
+    "dir": "output",
+    "net": "G::RESULT1"
+   },
+   {
+    "name": "RESULT2",
+    "dir": "output",
+    "net": "G::RESULT2"
+   },
+   {
+    "name": "RESULT3",
+    "dir": "output",
+    "net": "G::RESULT3"
+   },
+   {
+    "name": "ERROR_CODE0",
+    "dir": "output",
+    "net": "G::ERROR_CODE0"
+   },
+   {
+    "name": "ERROR_CODE1",
+    "dir": "output",
+    "net": "G::ERROR_CODE1"
+   },
+   {
+    "name": "ERROR_CODE2",
+    "dir": "output",
+    "net": "G::ERROR_CODE2"
+   },
+   {
+    "name": "ERROR_CODE3",
+    "dir": "output",
+    "net": "G::ERROR_CODE3"
+   }
+  ]
+ },
+ {
+  "group": "B03",
+  "project": "74CNN-BRD",
+  "boards": [
+   "B03A_MEMORY_b1",
+   "B03A_MEMORY_b2",
+   "B03A_MEMORY_b3",
+   "B03A_MEMORY_b4",
+   "B03A_MEMORY_b5",
+   "B03A_MEMORY_b6",
+   "B03A_MEMORY_b7",
+   "B03A_MEMORY_b8"
+  ],
+  "instances": 56,
+  "boundary_nets": 207,
+  "internal_nets": 578,
+  "skipped": {
+   "led": 168,
+   "q": 160,
+   "conn": 8,
+   "other": 338
+  },
+  "ports": [
+   {
+    "name": "ADDR0",
+    "dir": "input",
+    "net": "G::ADDR0"
+   },
+   {
+    "name": "ADDR1",
+    "dir": "input",
+    "net": "G::ADDR1"
+   },
+   {
+    "name": "ADDR10",
+    "dir": "input",
+    "net": "G::ADDR10"
+   },
+   {
+    "name": "ADDR11",
+    "dir": "input",
+    "net": "G::ADDR11"
+   },
+   {
+    "name": "ADDR12",
+    "dir": "input",
+    "net": "G::ADDR12"
+   },
+   {
+    "name": "ADDR13",
+    "dir": "input",
+    "net": "G::ADDR13"
+   },
+   {
+    "name": "ADDR14",
+    "dir": "input",
+    "net": "G::ADDR14"
+   },
+   {
+    "name": "ADDR15",
+    "dir": "input",
+    "net": "G::ADDR15"
+   },
+   {
+    "name": "ADDR16",
+    "dir": "input",
+    "net": "G::ADDR16"
+   },
+   {
+    "name": "ADDR17",
+    "dir": "input",
+    "net": "G::ADDR17"
+   },
+   {
+    "name": "ADDR18",
+    "dir": "input",
+    "net": "G::ADDR18"
+   },
+   {
+    "name": "ADDR19",
+    "dir": "input",
+    "net": "G::ADDR19"
+   },
+   {
+    "name": "ADDR2",
+    "dir": "input",
+    "net": "G::ADDR2"
+   },
+   {
+    "name": "ADDR20",
+    "dir": "input",
+    "net": "G::ADDR20"
+   },
+   {
+    "name": "ADDR21",
+    "dir": "input",
+    "net": "G::ADDR21"
+   },
+   {
+    "name": "ADDR22",
+    "dir": "input",
+    "net": "G::ADDR22"
+   },
+   {
+    "name": "ADDR23",
+    "dir": "input",
+    "net": "G::ADDR23"
+   },
+   {
+    "name": "ADDR3",
+    "dir": "input",
+    "net": "G::ADDR3"
+   },
+   {
+    "name": "ADDR4",
+    "dir": "input",
+    "net": "G::ADDR4"
+   },
+   {
+    "name": "ADDR5",
+    "dir": "input",
+    "net": "G::ADDR5"
+   },
+   {
+    "name": "ADDR6",
+    "dir": "input",
+    "net": "G::ADDR6"
+   },
+   {
+    "name": "ADDR7",
+    "dir": "input",
+    "net": "G::ADDR7"
+   },
+   {
+    "name": "ADDR8",
+    "dir": "input",
+    "net": "G::ADDR8"
+   },
+   {
+    "name": "ADDR9",
+    "dir": "input",
+    "net": "G::ADDR9"
+   },
+   {
+    "name": "ARGMAX_BUSY_N",
+    "dir": "input",
+    "net": "G::ARGMAX_BUSY_N"
+   },
+   {
+    "name": "C1_ADDR0",
+    "dir": "input",
+    "net": "G::C1_ADDR0"
+   },
+   {
+    "name": "C1_ADDR1",
+    "dir": "input",
+    "net": "G::C1_ADDR1"
+   },
+   {
+    "name": "C1_ADDR10",
+    "dir": "input",
+    "net": "G::C1_ADDR10"
+   },
+   {
+    "name": "C1_ADDR11",
+    "dir": "input",
+    "net": "G::C1_ADDR11"
+   },
+   {
+    "name": "C1_ADDR12",
+    "dir": "input",
+    "net": "G::C1_ADDR12"
+   },
+   {
+    "name": "C1_ADDR13",
+    "dir": "input",
+    "net": "G::C1_ADDR13"
+   },
+   {
+    "name": "C1_ADDR14",
+    "dir": "input",
+    "net": "G::C1_ADDR14"
+   },
+   {
+    "name": "C1_ADDR15",
+    "dir": "input",
+    "net": "G::C1_ADDR15"
+   },
+   {
+    "name": "C1_ADDR2",
+    "dir": "input",
+    "net": "G::C1_ADDR2"
+   },
+   {
+    "name": "C1_ADDR3",
+    "dir": "input",
+    "net": "G::C1_ADDR3"
+   },
+   {
+    "name": "C1_ADDR4",
+    "dir": "input",
+    "net": "G::C1_ADDR4"
+   },
+   {
+    "name": "C1_ADDR5",
+    "dir": "input",
+    "net": "G::C1_ADDR5"
+   },
+   {
+    "name": "C1_ADDR6",
+    "dir": "input",
+    "net": "G::C1_ADDR6"
+   },
+   {
+    "name": "C1_ADDR7",
+    "dir": "input",
+    "net": "G::C1_ADDR7"
+   },
+   {
+    "name": "C1_ADDR8",
+    "dir": "input",
+    "net": "G::C1_ADDR8"
+   },
+   {
+    "name": "C1_ADDR9",
+    "dir": "input",
+    "net": "G::C1_ADDR9"
+   },
+   {
+    "name": "C1_BUSY_N",
+    "dir": "input",
+    "net": "G::C1_BUSY_N"
+   },
+   {
+    "name": "C2_ADDR0",
+    "dir": "input",
+    "net": "G::C2_ADDR0"
+   },
+   {
+    "name": "C2_ADDR1",
+    "dir": "input",
+    "net": "G::C2_ADDR1"
+   },
+   {
+    "name": "C2_ADDR10",
+    "dir": "input",
+    "net": "G::C2_ADDR10"
+   },
+   {
+    "name": "C2_ADDR11",
+    "dir": "input",
+    "net": "G::C2_ADDR11"
+   },
+   {
+    "name": "C2_ADDR12",
+    "dir": "input",
+    "net": "G::C2_ADDR12"
+   },
+   {
+    "name": "C2_ADDR13",
+    "dir": "input",
+    "net": "G::C2_ADDR13"
+   },
+   {
+    "name": "C2_ADDR14",
+    "dir": "input",
+    "net": "G::C2_ADDR14"
+   },
+   {
+    "name": "C2_ADDR15",
+    "dir": "input",
+    "net": "G::C2_ADDR15"
+   },
+   {
+    "name": "C2_ADDR2",
+    "dir": "input",
+    "net": "G::C2_ADDR2"
+   },
+   {
+    "name": "C2_ADDR3",
+    "dir": "input",
+    "net": "G::C2_ADDR3"
+   },
+   {
+    "name": "C2_ADDR4",
+    "dir": "input",
+    "net": "G::C2_ADDR4"
+   },
+   {
+    "name": "C2_ADDR5",
+    "dir": "input",
+    "net": "G::C2_ADDR5"
+   },
+   {
+    "name": "C2_ADDR6",
+    "dir": "input",
+    "net": "G::C2_ADDR6"
+   },
+   {
+    "name": "C2_ADDR7",
+    "dir": "input",
+    "net": "G::C2_ADDR7"
+   },
+   {
+    "name": "C2_ADDR8",
+    "dir": "input",
+    "net": "G::C2_ADDR8"
+   },
+   {
+    "name": "C2_ADDR9",
+    "dir": "input",
+    "net": "G::C2_ADDR9"
+   },
+   {
+    "name": "C2_BUSY_N",
+    "dir": "input",
+    "net": "G::C2_BUSY_N"
+   },
+   {
+    "name": "CLK",
+    "dir": "input",
+    "net": "G::CLK"
+   },
+   {
+    "name": "DATA0",
+    "dir": "input",
+    "net": "G::DATA0"
+   },
+   {
+    "name": "DATA1",
+    "dir": "input",
+    "net": "G::DATA1"
+   },
+   {
+    "name": "DATA2",
+    "dir": "input",
+    "net": "G::DATA2"
+   },
+   {
+    "name": "DATA3",
+    "dir": "input",
+    "net": "G::DATA3"
+   },
+   {
+    "name": "DATA4",
+    "dir": "input",
+    "net": "G::DATA4"
+   },
+   {
+    "name": "DATA5",
+    "dir": "input",
+    "net": "G::DATA5"
+   },
+   {
+    "name": "DATA6",
+    "dir": "input",
+    "net": "G::DATA6"
+   },
+   {
+    "name": "DATA7",
+    "dir": "input",
+    "net": "G::DATA7"
+   },
+   {
+    "name": "FC1_ADDR0",
+    "dir": "input",
+    "net": "G::FC1_ADDR0"
+   },
+   {
+    "name": "FC1_ADDR1",
+    "dir": "input",
+    "net": "G::FC1_ADDR1"
+   },
+   {
+    "name": "FC1_ADDR10",
+    "dir": "input",
+    "net": "G::FC1_ADDR10"
+   },
+   {
+    "name": "FC1_ADDR11",
+    "dir": "input",
+    "net": "G::FC1_ADDR11"
+   },
+   {
+    "name": "FC1_ADDR12",
+    "dir": "input",
+    "net": "G::FC1_ADDR12"
+   },
+   {
+    "name": "FC1_ADDR13",
+    "dir": "input",
+    "net": "G::FC1_ADDR13"
+   },
+   {
+    "name": "FC1_ADDR14",
+    "dir": "input",
+    "net": "G::FC1_ADDR14"
+   },
+   {
+    "name": "FC1_ADDR15",
+    "dir": "input",
+    "net": "G::FC1_ADDR15"
+   },
+   {
+    "name": "FC1_ADDR2",
+    "dir": "input",
+    "net": "G::FC1_ADDR2"
+   },
+   {
+    "name": "FC1_ADDR3",
+    "dir": "input",
+    "net": "G::FC1_ADDR3"
+   },
+   {
+    "name": "FC1_ADDR4",
+    "dir": "input",
+    "net": "G::FC1_ADDR4"
+   },
+   {
+    "name": "FC1_ADDR5",
+    "dir": "input",
+    "net": "G::FC1_ADDR5"
+   },
+   {
+    "name": "FC1_ADDR6",
+    "dir": "input",
+    "net": "G::FC1_ADDR6"
+   },
+   {
+    "name": "FC1_ADDR7",
+    "dir": "input",
+    "net": "G::FC1_ADDR7"
+   },
+   {
+    "name": "FC1_ADDR8",
+    "dir": "input",
+    "net": "G::FC1_ADDR8"
+   },
+   {
+    "name": "FC1_ADDR9",
+    "dir": "input",
+    "net": "G::FC1_ADDR9"
+   },
+   {
+    "name": "FC1_BUSY_N",
+    "dir": "input",
+    "net": "G::FC1_BUSY_N"
+   },
+   {
+    "name": "FC2_ADDR0",
+    "dir": "input",
+    "net": "G::FC2_ADDR0"
+   },
+   {
+    "name": "FC2_ADDR1",
+    "dir": "input",
+    "net": "G::FC2_ADDR1"
+   },
+   {
+    "name": "FC2_ADDR10",
+    "dir": "input",
+    "net": "G::FC2_ADDR10"
+   },
+   {
+    "name": "FC2_ADDR11",
+    "dir": "input",
+    "net": "G::FC2_ADDR11"
+   },
+   {
+    "name": "FC2_ADDR12",
+    "dir": "input",
+    "net": "G::FC2_ADDR12"
+   },
+   {
+    "name": "FC2_ADDR13",
+    "dir": "input",
+    "net": "G::FC2_ADDR13"
+   },
+   {
+    "name": "FC2_ADDR14",
+    "dir": "input",
+    "net": "G::FC2_ADDR14"
+   },
+   {
+    "name": "FC2_ADDR15",
+    "dir": "input",
+    "net": "G::FC2_ADDR15"
+   },
+   {
+    "name": "FC2_ADDR2",
+    "dir": "input",
+    "net": "G::FC2_ADDR2"
+   },
+   {
+    "name": "FC2_ADDR3",
+    "dir": "input",
+    "net": "G::FC2_ADDR3"
+   },
+   {
+    "name": "FC2_ADDR4",
+    "dir": "input",
+    "net": "G::FC2_ADDR4"
+   },
+   {
+    "name": "FC2_ADDR5",
+    "dir": "input",
+    "net": "G::FC2_ADDR5"
+   },
+   {
+    "name": "FC2_ADDR6",
+    "dir": "input",
+    "net": "G::FC2_ADDR6"
+   },
+   {
+    "name": "FC2_ADDR7",
+    "dir": "input",
+    "net": "G::FC2_ADDR7"
+   },
+   {
+    "name": "FC2_ADDR8",
+    "dir": "input",
+    "net": "G::FC2_ADDR8"
+   },
+   {
+    "name": "FC2_ADDR9",
+    "dir": "input",
+    "net": "G::FC2_ADDR9"
+   },
+   {
+    "name": "FC2_BUSY_N",
+    "dir": "input",
+    "net": "G::FC2_BUSY_N"
+   },
+   {
+    "name": "IMAGE_DONE_N",
+    "dir": "input",
+    "net": "G::IMAGE_DONE_N"
+   },
+   {
+    "name": "IMAGE_READY",
+    "dir": "output",
+    "net": "G::IMAGE_READY"
+   },
+   {
+    "name": "LOAD_DATA0",
+    "dir": "input",
+    "net": "G::LOAD_DATA0"
+   },
+   {
+    "name": "LOAD_DATA1",
+    "dir": "input",
+    "net": "G::LOAD_DATA1"
+   },
+   {
+    "name": "LOAD_DATA2",
+    "dir": "input",
+    "net": "G::LOAD_DATA2"
+   },
+   {
+    "name": "LOAD_DATA3",
+    "dir": "input",
+    "net": "G::LOAD_DATA3"
+   },
+   {
+    "name": "LOAD_DATA4",
+    "dir": "input",
+    "net": "G::LOAD_DATA4"
+   },
+   {
+    "name": "LOAD_DATA5",
+    "dir": "input",
+    "net": "G::LOAD_DATA5"
+   },
+   {
+    "name": "LOAD_DATA6",
+    "dir": "input",
+    "net": "G::LOAD_DATA6"
+   },
+   {
+    "name": "LOAD_DATA7",
+    "dir": "input",
+    "net": "G::LOAD_DATA7"
+   },
+   {
+    "name": "LOAD_EN",
+    "dir": "input",
+    "net": "G::LOAD_EN"
+   },
+   {
+    "name": "LOAD_nOE",
+    "dir": "input",
+    "net": "G::LOAD_NOE"
+   },
+   {
+    "name": "LOAD_nWE",
+    "dir": "input",
+    "net": "G::LOAD_NWE"
+   },
+   {
+    "name": "MEM_nCE",
+    "dir": "input",
+    "net": "G::MEM_NCE"
+   },
+   {
+    "name": "MEM_nOE",
+    "dir": "input",
+    "net": "G::MEM_NOE"
+   },
+   {
+    "name": "MEM_nWE",
+    "dir": "input",
+    "net": "G::MEM_NWE"
+   },
+   {
+    "name": "MEM_SEL0",
+    "dir": "input",
+    "net": "G::MEM_SEL0"
+   },
+   {
+    "name": "MEM_SEL1",
+    "dir": "input",
+    "net": "G::MEM_SEL1"
+   },
+   {
+    "name": "MEM_SEL2",
+    "dir": "input",
+    "net": "G::MEM_SEL2"
+   },
+   {
+    "name": "MEM_SEL3",
+    "dir": "input",
+    "net": "G::MEM_SEL3"
+   },
+   {
+    "name": "MEM_SEL4",
+    "dir": "input",
+    "net": "G::MEM_SEL4"
+   },
+   {
+    "name": "MODEL_DONE_N",
+    "dir": "input",
+    "net": "G::MODEL_DONE_N"
+   },
+   {
+    "name": "MODEL_READY",
+    "dir": "output",
+    "net": "G::MODEL_READY"
+   },
+   {
+    "name": "POOL1_BUSY_N",
+    "dir": "input",
+    "net": "G::POOL1_BUSY_N"
+   },
+   {
+    "name": "POOL1_IN_ADDR0",
+    "dir": "input",
+    "net": "G::POOL1_IN_ADDR0"
+   },
+   {
+    "name": "POOL1_IN_ADDR1",
+    "dir": "input",
+    "net": "G::POOL1_IN_ADDR1"
+   },
+   {
+    "name": "POOL1_IN_ADDR10",
+    "dir": "input",
+    "net": "G::POOL1_IN_ADDR10"
+   },
+   {
+    "name": "POOL1_IN_ADDR11",
+    "dir": "input",
+    "net": "G::POOL1_IN_ADDR11"
+   },
+   {
+    "name": "POOL1_IN_ADDR12",
+    "dir": "input",
+    "net": "G::POOL1_IN_ADDR12"
+   },
+   {
+    "name": "POOL1_IN_ADDR2",
+    "dir": "input",
+    "net": "G::POOL1_IN_ADDR2"
+   },
+   {
+    "name": "POOL1_IN_ADDR3",
+    "dir": "input",
+    "net": "G::POOL1_IN_ADDR3"
+   },
+   {
+    "name": "POOL1_IN_ADDR4",
+    "dir": "input",
+    "net": "G::POOL1_IN_ADDR4"
+   },
+   {
+    "name": "POOL1_IN_ADDR5",
+    "dir": "input",
+    "net": "G::POOL1_IN_ADDR5"
+   },
+   {
+    "name": "POOL1_IN_ADDR6",
+    "dir": "input",
+    "net": "G::POOL1_IN_ADDR6"
+   },
+   {
+    "name": "POOL1_IN_ADDR7",
+    "dir": "input",
+    "net": "G::POOL1_IN_ADDR7"
+   },
+   {
+    "name": "POOL1_IN_ADDR8",
+    "dir": "input",
+    "net": "G::POOL1_IN_ADDR8"
+   },
+   {
+    "name": "POOL1_IN_ADDR9",
+    "dir": "input",
+    "net": "G::POOL1_IN_ADDR9"
+   },
+   {
+    "name": "POOL1_MEM_nCE_OUT",
+    "dir": "input",
+    "net": "G::POOL1_MEM_NCE_OUT"
+   },
+   {
+    "name": "POOL1_MEM_WE",
+    "dir": "input",
+    "net": "G::POOL1_MEM_WE"
+   },
+   {
+    "name": "POOL1_OUT_ADDR0",
+    "dir": "input",
+    "net": "G::POOL1_OUT_ADDR0"
+   },
+   {
+    "name": "POOL1_OUT_ADDR1",
+    "dir": "input",
+    "net": "G::POOL1_OUT_ADDR1"
+   },
+   {
+    "name": "POOL1_OUT_ADDR10",
+    "dir": "input",
+    "net": "G::POOL1_OUT_ADDR10"
+   },
+   {
+    "name": "POOL1_OUT_ADDR11",
+    "dir": "input",
+    "net": "G::POOL1_OUT_ADDR11"
+   },
+   {
+    "name": "POOL1_OUT_ADDR2",
+    "dir": "input",
+    "net": "G::POOL1_OUT_ADDR2"
+   },
+   {
+    "name": "POOL1_OUT_ADDR3",
+    "dir": "input",
+    "net": "G::POOL1_OUT_ADDR3"
+   },
+   {
+    "name": "POOL1_OUT_ADDR4",
+    "dir": "input",
+    "net": "G::POOL1_OUT_ADDR4"
+   },
+   {
+    "name": "POOL1_OUT_ADDR5",
+    "dir": "input",
+    "net": "G::POOL1_OUT_ADDR5"
+   },
+   {
+    "name": "POOL1_OUT_ADDR6",
+    "dir": "input",
+    "net": "G::POOL1_OUT_ADDR6"
+   },
+   {
+    "name": "POOL1_OUT_ADDR7",
+    "dir": "input",
+    "net": "G::POOL1_OUT_ADDR7"
+   },
+   {
+    "name": "POOL1_OUT_ADDR8",
+    "dir": "input",
+    "net": "G::POOL1_OUT_ADDR8"
+   },
+   {
+    "name": "POOL1_OUT_ADDR9",
+    "dir": "input",
+    "net": "G::POOL1_OUT_ADDR9"
+   },
+   {
+    "name": "POOL1_OUT_DATA0",
+    "dir": "input",
+    "net": "G::POOL1_OUT_DATA0"
+   },
+   {
+    "name": "POOL1_OUT_DATA1",
+    "dir": "input",
+    "net": "G::POOL1_OUT_DATA1"
+   },
+   {
+    "name": "POOL1_OUT_DATA2",
+    "dir": "input",
+    "net": "G::POOL1_OUT_DATA2"
+   },
+   {
+    "name": "POOL1_OUT_DATA3",
+    "dir": "input",
+    "net": "G::POOL1_OUT_DATA3"
+   },
+   {
+    "name": "POOL1_OUT_DATA4",
+    "dir": "input",
+    "net": "G::POOL1_OUT_DATA4"
+   },
+   {
+    "name": "POOL1_OUT_DATA5",
+    "dir": "input",
+    "net": "G::POOL1_OUT_DATA5"
+   },
+   {
+    "name": "POOL1_OUT_DATA6",
+    "dir": "input",
+    "net": "G::POOL1_OUT_DATA6"
+   },
+   {
+    "name": "POOL1_OUT_DATA7",
+    "dir": "input",
+    "net": "G::POOL1_OUT_DATA7"
+   },
+   {
+    "name": "POOL2_BUSY_N",
+    "dir": "input",
+    "net": "G::POOL2_BUSY_N"
+   },
+   {
+    "name": "POOL2_IN_ADDR0",
+    "dir": "input",
+    "net": "G::POOL2_IN_ADDR0"
+   },
+   {
+    "name": "POOL2_IN_ADDR1",
+    "dir": "input",
+    "net": "G::POOL2_IN_ADDR1"
+   },
+   {
+    "name": "POOL2_IN_ADDR10",
+    "dir": "input",
+    "net": "G::POOL2_IN_ADDR10"
+   },
+   {
+    "name": "POOL2_IN_ADDR11",
+    "dir": "input",
+    "net": "G::POOL2_IN_ADDR11"
+   },
+   {
+    "name": "POOL2_IN_ADDR12",
+    "dir": "input",
+    "net": "G::POOL2_IN_ADDR12"
+   },
+   {
+    "name": "POOL2_IN_ADDR2",
+    "dir": "input",
+    "net": "G::POOL2_IN_ADDR2"
+   },
+   {
+    "name": "POOL2_IN_ADDR3",
+    "dir": "input",
+    "net": "G::POOL2_IN_ADDR3"
+   },
+   {
+    "name": "POOL2_IN_ADDR4",
+    "dir": "input",
+    "net": "G::POOL2_IN_ADDR4"
+   },
+   {
+    "name": "POOL2_IN_ADDR5",
+    "dir": "input",
+    "net": "G::POOL2_IN_ADDR5"
+   },
+   {
+    "name": "POOL2_IN_ADDR6",
+    "dir": "input",
+    "net": "G::POOL2_IN_ADDR6"
+   },
+   {
+    "name": "POOL2_IN_ADDR7",
+    "dir": "input",
+    "net": "G::POOL2_IN_ADDR7"
+   },
+   {
+    "name": "POOL2_IN_ADDR8",
+    "dir": "input",
+    "net": "G::POOL2_IN_ADDR8"
+   },
+   {
+    "name": "POOL2_IN_ADDR9",
+    "dir": "input",
+    "net": "G::POOL2_IN_ADDR9"
+   },
+   {
+    "name": "POOL2_MEM_nCE_OUT",
+    "dir": "input",
+    "net": "G::POOL2_MEM_NCE_OUT"
+   },
+   {
+    "name": "POOL2_MEM_WE",
+    "dir": "input",
+    "net": "G::POOL2_MEM_WE"
+   },
+   {
+    "name": "POOL2_OUT_ADDR0",
+    "dir": "input",
+    "net": "G::POOL2_OUT_ADDR0"
+   },
+   {
+    "name": "POOL2_OUT_ADDR1",
+    "dir": "input",
+    "net": "G::POOL2_OUT_ADDR1"
+   },
+   {
+    "name": "POOL2_OUT_ADDR10",
+    "dir": "input",
+    "net": "G::POOL2_OUT_ADDR10"
+   },
+   {
+    "name": "POOL2_OUT_ADDR11",
+    "dir": "input",
+    "net": "G::POOL2_OUT_ADDR11"
+   },
+   {
+    "name": "POOL2_OUT_ADDR2",
+    "dir": "input",
+    "net": "G::POOL2_OUT_ADDR2"
+   },
+   {
+    "name": "POOL2_OUT_ADDR3",
+    "dir": "input",
+    "net": "G::POOL2_OUT_ADDR3"
+   },
+   {
+    "name": "POOL2_OUT_ADDR4",
+    "dir": "input",
+    "net": "G::POOL2_OUT_ADDR4"
+   },
+   {
+    "name": "POOL2_OUT_ADDR5",
+    "dir": "input",
+    "net": "G::POOL2_OUT_ADDR5"
+   },
+   {
+    "name": "POOL2_OUT_ADDR6",
+    "dir": "input",
+    "net": "G::POOL2_OUT_ADDR6"
+   },
+   {
+    "name": "POOL2_OUT_ADDR7",
+    "dir": "input",
+    "net": "G::POOL2_OUT_ADDR7"
+   },
+   {
+    "name": "POOL2_OUT_ADDR8",
+    "dir": "input",
+    "net": "G::POOL2_OUT_ADDR8"
+   },
+   {
+    "name": "POOL2_OUT_ADDR9",
+    "dir": "input",
+    "net": "G::POOL2_OUT_ADDR9"
+   },
+   {
+    "name": "POOL2_OUT_DATA0",
+    "dir": "input",
+    "net": "G::POOL2_OUT_DATA0"
+   },
+   {
+    "name": "POOL2_OUT_DATA1",
+    "dir": "input",
+    "net": "G::POOL2_OUT_DATA1"
+   },
+   {
+    "name": "POOL2_OUT_DATA2",
+    "dir": "input",
+    "net": "G::POOL2_OUT_DATA2"
+   },
+   {
+    "name": "POOL2_OUT_DATA3",
+    "dir": "input",
+    "net": "G::POOL2_OUT_DATA3"
+   },
+   {
+    "name": "POOL2_OUT_DATA4",
+    "dir": "input",
+    "net": "G::POOL2_OUT_DATA4"
+   },
+   {
+    "name": "POOL2_OUT_DATA5",
+    "dir": "input",
+    "net": "G::POOL2_OUT_DATA5"
+   },
+   {
+    "name": "POOL2_OUT_DATA6",
+    "dir": "input",
+    "net": "G::POOL2_OUT_DATA6"
+   },
+   {
+    "name": "POOL2_OUT_DATA7",
+    "dir": "input",
+    "net": "G::POOL2_OUT_DATA7"
+   },
+   {
+    "name": "RESET_N",
+    "dir": "input",
+    "net": "G::RESET_N"
+   },
+   {
+    "name": "SCORE_ADDR0",
+    "dir": "input",
+    "net": "G::SCORE_ADDR0"
+   },
+   {
+    "name": "SCORE_ADDR1",
+    "dir": "input",
+    "net": "G::SCORE_ADDR1"
+   },
+   {
+    "name": "SCORE_ADDR2",
+    "dir": "input",
+    "net": "G::SCORE_ADDR2"
+   },
+   {
+    "name": "SCORE_ADDR3",
+    "dir": "input",
+    "net": "G::SCORE_ADDR3"
+   },
+   {
+    "name": "SCORE_ADDR4",
+    "dir": "input",
+    "net": "G::SCORE_ADDR4"
+   },
+   {
+    "name": "SCORE_ADDR5",
+    "dir": "input",
+    "net": "G::SCORE_ADDR5"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A0",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A0"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A1",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A1"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A2",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A2"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A3",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A3"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A4",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A4"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A5",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A5"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A6",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A6"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A7",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A7"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A8",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A8"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A9",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A9"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A10",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A10"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A11",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A11"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A12",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A12"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A13",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A13"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A14",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A14"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A15",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A15"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_D0",
+    "dir": "inout",
+    "net": "G::/B12_S10_TOP_IO/H_D0"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_D1",
+    "dir": "inout",
+    "net": "G::/B12_S10_TOP_IO/H_D1"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_D2",
+    "dir": "inout",
+    "net": "G::/B12_S10_TOP_IO/H_D2"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_D3",
+    "dir": "inout",
+    "net": "G::/B12_S10_TOP_IO/H_D3"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_D4",
+    "dir": "inout",
+    "net": "G::/B12_S10_TOP_IO/H_D4"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_D5",
+    "dir": "inout",
+    "net": "G::/B12_S10_TOP_IO/H_D5"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_D6",
+    "dir": "inout",
+    "net": "G::/B12_S10_TOP_IO/H_D6"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_D7",
+    "dir": "inout",
+    "net": "G::/B12_S10_TOP_IO/H_D7"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_MEM_SEL0",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_MEM_SEL0"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_MEM_SEL1",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_MEM_SEL1"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_MEM_SEL2",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_MEM_SEL2"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_MEM_SEL3",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_MEM_SEL3"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_MEM_SEL4",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_MEM_SEL4"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_LOAD_nOE",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_LOAD_NOE"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_LOAD_nWE",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_LOAD_NWE"
+   },
+   {
+    "name": "B12_S10_Top_IO_START_RAW",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/START_RAW"
+   },
+   {
+    "name": "B12_S10_Top_IO_RESET_RAW",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/RESET_RAW"
+   },
+   {
+    "name": "BUSY",
+    "dir": "output",
+    "net": "G::BUSY"
+   },
+   {
+    "name": "DONE",
+    "dir": "output",
+    "net": "G::DONE"
+   },
+   {
+    "name": "RESULT_VALID",
+    "dir": "output",
+    "net": "G::RESULT_VALID"
+   },
+   {
+    "name": "ERROR",
+    "dir": "output",
+    "net": "G::ERROR"
+   },
+   {
+    "name": "RESULT0",
+    "dir": "output",
+    "net": "G::RESULT0"
+   },
+   {
+    "name": "RESULT1",
+    "dir": "output",
+    "net": "G::RESULT1"
+   },
+   {
+    "name": "RESULT2",
+    "dir": "output",
+    "net": "G::RESULT2"
+   },
+   {
+    "name": "RESULT3",
+    "dir": "output",
+    "net": "G::RESULT3"
+   },
+   {
+    "name": "ERROR_CODE0",
+    "dir": "output",
+    "net": "G::ERROR_CODE0"
+   },
+   {
+    "name": "ERROR_CODE1",
+    "dir": "output",
+    "net": "G::ERROR_CODE1"
+   },
+   {
+    "name": "ERROR_CODE2",
+    "dir": "output",
+    "net": "G::ERROR_CODE2"
+   },
+   {
+    "name": "ERROR_CODE3",
+    "dir": "output",
+    "net": "G::ERROR_CODE3"
+   }
+  ]
+ },
+ {
+  "group": "B04",
+  "project": "74CNN-BRD-1129",
+  "boards": [
+   "B04R_CONV1-1",
+   "B04R_CONV1-10",
+   "B04R_CONV1-11",
+   "B04R_CONV1-2",
+   "B04R_CONV1-3",
+   "B04R_CONV1-4",
+   "B04R_CONV1-5",
+   "B04R_CONV1-6",
+   "B04R_CONV1-7",
+   "B04R_CONV1-8",
+   "B04R_CONV1-9"
+  ],
+  "instances": 161,
+  "boundary_nets": 47,
+  "internal_nets": 1134,
+  "skipped": {
+   "led": 126,
+   "q": 120,
+   "conn": 11,
+   "other": 245
+  },
+  "ports": [
+   {
+    "name": "C1_ADDR0",
+    "dir": "input",
+    "net": "G::C1_ADDR0"
+   },
+   {
+    "name": "C1_ADDR1",
+    "dir": "input",
+    "net": "G::C1_ADDR1"
+   },
+   {
+    "name": "C1_ADDR10",
+    "dir": "input",
+    "net": "G::C1_ADDR10"
+   },
+   {
+    "name": "C1_ADDR11",
+    "dir": "input",
+    "net": "G::C1_ADDR11"
+   },
+   {
+    "name": "C1_ADDR12",
+    "dir": "input",
+    "net": "G::C1_ADDR12"
+   },
+   {
+    "name": "C1_ADDR13",
+    "dir": "input",
+    "net": "G::C1_ADDR13"
+   },
+   {
+    "name": "C1_ADDR14",
+    "dir": "input",
+    "net": "G::C1_ADDR14"
+   },
+   {
+    "name": "C1_ADDR15",
+    "dir": "input",
+    "net": "G::C1_ADDR15"
+   },
+   {
+    "name": "C1_ADDR2",
+    "dir": "input",
+    "net": "G::C1_ADDR2"
+   },
+   {
+    "name": "C1_ADDR3",
+    "dir": "input",
+    "net": "G::C1_ADDR3"
+   },
+   {
+    "name": "C1_ADDR4",
+    "dir": "input",
+    "net": "G::C1_ADDR4"
+   },
+   {
+    "name": "C1_ADDR5",
+    "dir": "input",
+    "net": "G::C1_ADDR5"
+   },
+   {
+    "name": "C1_ADDR6",
+    "dir": "input",
+    "net": "G::C1_ADDR6"
+   },
+   {
+    "name": "C1_ADDR7",
+    "dir": "input",
+    "net": "G::C1_ADDR7"
+   },
+   {
+    "name": "C1_ADDR8",
+    "dir": "input",
+    "net": "G::C1_ADDR8"
+   },
+   {
+    "name": "C1_ADDR9",
+    "dir": "input",
+    "net": "G::C1_ADDR9"
+   },
+   {
+    "name": "C1_BUSY_N",
+    "dir": "output",
+    "net": "G::C1_BUSY_N"
+   },
+   {
+    "name": "C1_DONE",
+    "dir": "input",
+    "net": "G::C1_DONE"
+   },
+   {
+    "name": "C1_MEM_nCE_B",
+    "dir": "output",
+    "net": "G::C1_MEM_NCE_B"
+   },
+   {
+    "name": "C1_MEM_nCE_IN",
+    "dir": "output",
+    "net": "G::C1_MEM_NCE_IN"
+   },
+   {
+    "name": "C1_MEM_nCE_MC",
+    "dir": "output",
+    "net": "G::C1_MEM_NCE_MC"
+   },
+   {
+    "name": "C1_MEM_nCE_OUT",
+    "dir": "output",
+    "net": "G::C1_MEM_NCE_OUT"
+   },
+   {
+    "name": "C1_MEM_nCE_Q",
+    "dir": "output",
+    "net": "G::C1_MEM_NCE_Q"
+   },
+   {
+    "name": "C1_MEM_nCE_W",
+    "dir": "output",
+    "net": "G::C1_MEM_NCE_W"
+   },
+   {
+    "name": "C1_MEM_REQ",
+    "dir": "input",
+    "net": "G::C1_MEM_REQ"
+   },
+   {
+    "name": "C1_MEM_WE",
+    "dir": "input",
+    "net": "G::C1_MEM_WE"
+   },
+   {
+    "name": "C1_START",
+    "dir": "input",
+    "net": "G::C1_START"
+   },
+   {
+    "name": "CLK",
+    "dir": "input",
+    "net": "G::CLK"
+   },
+   {
+    "name": "DATA0",
+    "dir": "input",
+    "net": "G::DATA0"
+   },
+   {
+    "name": "DATA1",
+    "dir": "input",
+    "net": "G::DATA1"
+   },
+   {
+    "name": "DATA2",
+    "dir": "input",
+    "net": "G::DATA2"
+   },
+   {
+    "name": "DATA3",
+    "dir": "input",
+    "net": "G::DATA3"
+   },
+   {
+    "name": "DATA4",
+    "dir": "input",
+    "net": "G::DATA4"
+   },
+   {
+    "name": "DATA5",
+    "dir": "input",
+    "net": "G::DATA5"
+   },
+   {
+    "name": "DATA6",
+    "dir": "input",
+    "net": "G::DATA6"
+   },
+   {
+    "name": "DATA7",
+    "dir": "input",
+    "net": "G::DATA7"
+   },
+   {
+    "name": "LEDPWR_A",
+    "dir": "input",
+    "net": "G::LEDPWR_A"
+   },
+   {
+    "name": "MEM_ACK",
+    "dir": "input",
+    "net": "G::MEM_ACK"
+   },
+   {
+    "name": "MEM_BUSY",
+    "dir": "input",
+    "net": "G::MEM_BUSY"
+   },
+   {
+    "name": "MEM_DONE",
+    "dir": "input",
+    "net": "G::MEM_DONE"
+   },
+   {
+    "name": "MEM_nCE",
+    "dir": "input",
+    "net": "G::MEM_NCE"
+   },
+   {
+    "name": "MEM_nOE",
+    "dir": "input",
+    "net": "G::MEM_NOE"
+   },
+   {
+    "name": "MEM_nWE",
+    "dir": "input",
+    "net": "G::MEM_NWE"
+   },
+   {
+    "name": "RESET_N",
+    "dir": "input",
+    "net": "G::RESET_N"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A0",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A0"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A1",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A1"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A2",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A2"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A3",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A3"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A4",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A4"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A5",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A5"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A6",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A6"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A7",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A7"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A8",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A8"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A9",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A9"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A10",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A10"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A11",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A11"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A12",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A12"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A13",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A13"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A14",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A14"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A15",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A15"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_D0",
+    "dir": "inout",
+    "net": "G::/B12_S10_TOP_IO/H_D0"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_D1",
+    "dir": "inout",
+    "net": "G::/B12_S10_TOP_IO/H_D1"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_D2",
+    "dir": "inout",
+    "net": "G::/B12_S10_TOP_IO/H_D2"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_D3",
+    "dir": "inout",
+    "net": "G::/B12_S10_TOP_IO/H_D3"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_D4",
+    "dir": "inout",
+    "net": "G::/B12_S10_TOP_IO/H_D4"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_D5",
+    "dir": "inout",
+    "net": "G::/B12_S10_TOP_IO/H_D5"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_D6",
+    "dir": "inout",
+    "net": "G::/B12_S10_TOP_IO/H_D6"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_D7",
+    "dir": "inout",
+    "net": "G::/B12_S10_TOP_IO/H_D7"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_MEM_SEL0",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_MEM_SEL0"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_MEM_SEL1",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_MEM_SEL1"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_MEM_SEL2",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_MEM_SEL2"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_MEM_SEL3",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_MEM_SEL3"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_MEM_SEL4",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_MEM_SEL4"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_LOAD_nOE",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_LOAD_NOE"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_LOAD_nWE",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_LOAD_NWE"
+   },
+   {
+    "name": "B12_S10_Top_IO_START_RAW",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/START_RAW"
+   },
+   {
+    "name": "B12_S10_Top_IO_RESET_RAW",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/RESET_RAW"
+   },
+   {
+    "name": "LOAD_EN",
+    "dir": "input",
+    "net": "G::LOAD_EN"
+   },
+   {
+    "name": "IMAGE_DONE_N",
+    "dir": "output",
+    "net": "G::IMAGE_DONE_N"
+   },
+   {
+    "name": "MODEL_DONE_N",
+    "dir": "output",
+    "net": "G::MODEL_DONE_N"
+   },
+   {
+    "name": "BUSY",
+    "dir": "output",
+    "net": "G::BUSY"
+   },
+   {
+    "name": "DONE",
+    "dir": "output",
+    "net": "G::DONE"
+   },
+   {
+    "name": "RESULT_VALID",
+    "dir": "output",
+    "net": "G::RESULT_VALID"
+   },
+   {
+    "name": "ERROR",
+    "dir": "output",
+    "net": "G::ERROR"
+   },
+   {
+    "name": "IMAGE_READY",
+    "dir": "output",
+    "net": "G::IMAGE_READY"
+   },
+   {
+    "name": "MODEL_READY",
+    "dir": "output",
+    "net": "G::MODEL_READY"
+   },
+   {
+    "name": "RESULT0",
+    "dir": "output",
+    "net": "G::RESULT0"
+   },
+   {
+    "name": "RESULT1",
+    "dir": "output",
+    "net": "G::RESULT1"
+   },
+   {
+    "name": "RESULT2",
+    "dir": "output",
+    "net": "G::RESULT2"
+   },
+   {
+    "name": "RESULT3",
+    "dir": "output",
+    "net": "G::RESULT3"
+   },
+   {
+    "name": "ERROR_CODE0",
+    "dir": "output",
+    "net": "G::ERROR_CODE0"
+   },
+   {
+    "name": "ERROR_CODE1",
+    "dir": "output",
+    "net": "G::ERROR_CODE1"
+   },
+   {
+    "name": "ERROR_CODE2",
+    "dir": "output",
+    "net": "G::ERROR_CODE2"
+   },
+   {
+    "name": "ERROR_CODE3",
+    "dir": "output",
+    "net": "G::ERROR_CODE3"
+   }
+  ]
+ },
+ {
+  "group": "B05",
+  "project": "B05A_POOL1",
+  "boards": [
+   "B05A_POOL1_b1",
+   "B05A_POOL1_b2",
+   "B05A_POOL1_b3",
+   "B05A_POOL1_b4"
+  ],
+  "instances": 46,
+  "boundary_nets": 57,
+  "internal_nets": 368,
+  "skipped": {
+   "led": 64,
+   "q": 62,
+   "conn": 13,
+   "other": 126
+  },
+  "ports": [
+   {
+    "name": "CLK",
+    "dir": "input",
+    "net": "G::CLK"
+   },
+   {
+    "name": "DATA0",
+    "dir": "input",
+    "net": "G::DATA0"
+   },
+   {
+    "name": "DATA1",
+    "dir": "input",
+    "net": "G::DATA1"
+   },
+   {
+    "name": "DATA2",
+    "dir": "input",
+    "net": "G::DATA2"
+   },
+   {
+    "name": "DATA3",
+    "dir": "input",
+    "net": "G::DATA3"
+   },
+   {
+    "name": "DATA4",
+    "dir": "input",
+    "net": "G::DATA4"
+   },
+   {
+    "name": "DATA5",
+    "dir": "input",
+    "net": "G::DATA5"
+   },
+   {
+    "name": "DATA6",
+    "dir": "input",
+    "net": "G::DATA6"
+   },
+   {
+    "name": "DATA7",
+    "dir": "input",
+    "net": "G::DATA7"
+   },
+   {
+    "name": "LEDPWR_A",
+    "dir": "input",
+    "net": "G::LEDPWR_A"
+   },
+   {
+    "name": "MEM_ACK",
+    "dir": "input",
+    "net": "G::MEM_ACK"
+   },
+   {
+    "name": "MEM_DONE",
+    "dir": "input",
+    "net": "G::MEM_DONE"
+   },
+   {
+    "name": "P1_DONE",
+    "dir": "output",
+    "net": "G::P1_DONE"
+   },
+   {
+    "name": "P1_START",
+    "dir": "input",
+    "net": "G::P1_START"
+   },
+   {
+    "name": "POOL1_BUSY",
+    "dir": "input",
+    "net": "G::POOL1_BUSY"
+   },
+   {
+    "name": "POOL1_BUSY_N",
+    "dir": "input",
+    "net": "G::POOL1_BUSY_N"
+   },
+   {
+    "name": "POOL1_IN_ADDR0",
+    "dir": "output",
+    "net": "G::POOL1_IN_ADDR0"
+   },
+   {
+    "name": "POOL1_IN_ADDR1",
+    "dir": "output",
+    "net": "G::POOL1_IN_ADDR1"
+   },
+   {
+    "name": "POOL1_IN_ADDR10",
+    "dir": "output",
+    "net": "G::POOL1_IN_ADDR10"
+   },
+   {
+    "name": "POOL1_IN_ADDR11",
+    "dir": "output",
+    "net": "G::POOL1_IN_ADDR11"
+   },
+   {
+    "name": "POOL1_IN_ADDR12",
+    "dir": "output",
+    "net": "G::POOL1_IN_ADDR12"
+   },
+   {
+    "name": "POOL1_IN_ADDR2",
+    "dir": "output",
+    "net": "G::POOL1_IN_ADDR2"
+   },
+   {
+    "name": "POOL1_IN_ADDR3",
+    "dir": "output",
+    "net": "G::POOL1_IN_ADDR3"
+   },
+   {
+    "name": "POOL1_IN_ADDR4",
+    "dir": "output",
+    "net": "G::POOL1_IN_ADDR4"
+   },
+   {
+    "name": "POOL1_IN_ADDR5",
+    "dir": "output",
+    "net": "G::POOL1_IN_ADDR5"
+   },
+   {
+    "name": "POOL1_IN_ADDR6",
+    "dir": "output",
+    "net": "G::POOL1_IN_ADDR6"
+   },
+   {
+    "name": "POOL1_IN_ADDR7",
+    "dir": "output",
+    "net": "G::POOL1_IN_ADDR7"
+   },
+   {
+    "name": "POOL1_IN_ADDR8",
+    "dir": "output",
+    "net": "G::POOL1_IN_ADDR8"
+   },
+   {
+    "name": "POOL1_IN_ADDR9",
+    "dir": "output",
+    "net": "G::POOL1_IN_ADDR9"
+   },
+   {
+    "name": "POOL1_MEM_nCE_IN",
+    "dir": "input",
+    "net": "G::POOL1_MEM_NCE_IN"
+   },
+   {
+    "name": "POOL1_MEM_nCE_OUT",
+    "dir": "input",
+    "net": "G::POOL1_MEM_NCE_OUT"
+   },
+   {
+    "name": "POOL1_MEM_REQ",
+    "dir": "input",
+    "net": "G::POOL1_MEM_REQ"
+   },
+   {
+    "name": "POOL1_MEM_WE",
+    "dir": "input",
+    "net": "G::POOL1_MEM_WE"
+   },
+   {
+    "name": "POOL1_OUT_ADDR0",
+    "dir": "output",
+    "net": "G::POOL1_OUT_ADDR0"
+   },
+   {
+    "name": "POOL1_OUT_ADDR1",
+    "dir": "output",
+    "net": "G::POOL1_OUT_ADDR1"
+   },
+   {
+    "name": "POOL1_OUT_ADDR10",
+    "dir": "output",
+    "net": "G::POOL1_OUT_ADDR10"
+   },
+   {
+    "name": "POOL1_OUT_ADDR11",
+    "dir": "output",
+    "net": "G::POOL1_OUT_ADDR11"
+   },
+   {
+    "name": "POOL1_OUT_ADDR2",
+    "dir": "output",
+    "net": "G::POOL1_OUT_ADDR2"
+   },
+   {
+    "name": "POOL1_OUT_ADDR3",
+    "dir": "output",
+    "net": "G::POOL1_OUT_ADDR3"
+   },
+   {
+    "name": "POOL1_OUT_ADDR4",
+    "dir": "output",
+    "net": "G::POOL1_OUT_ADDR4"
+   },
+   {
+    "name": "POOL1_OUT_ADDR5",
+    "dir": "output",
+    "net": "G::POOL1_OUT_ADDR5"
+   },
+   {
+    "name": "POOL1_OUT_ADDR6",
+    "dir": "output",
+    "net": "G::POOL1_OUT_ADDR6"
+   },
+   {
+    "name": "POOL1_OUT_ADDR7",
+    "dir": "output",
+    "net": "G::POOL1_OUT_ADDR7"
+   },
+   {
+    "name": "POOL1_OUT_ADDR8",
+    "dir": "output",
+    "net": "G::POOL1_OUT_ADDR8"
+   },
+   {
+    "name": "POOL1_OUT_ADDR9",
+    "dir": "output",
+    "net": "G::POOL1_OUT_ADDR9"
+   },
+   {
+    "name": "POOL1_OUT_DATA0",
+    "dir": "input",
+    "net": "G::POOL1_OUT_DATA0"
+   },
+   {
+    "name": "POOL1_OUT_DATA1",
+    "dir": "input",
+    "net": "G::POOL1_OUT_DATA1"
+   },
+   {
+    "name": "POOL1_OUT_DATA2",
+    "dir": "input",
+    "net": "G::POOL1_OUT_DATA2"
+   },
+   {
+    "name": "POOL1_OUT_DATA3",
+    "dir": "input",
+    "net": "G::POOL1_OUT_DATA3"
+   },
+   {
+    "name": "POOL1_OUT_DATA4",
+    "dir": "input",
+    "net": "G::POOL1_OUT_DATA4"
+   },
+   {
+    "name": "POOL1_OUT_DATA5",
+    "dir": "input",
+    "net": "G::POOL1_OUT_DATA5"
+   },
+   {
+    "name": "POOL1_OUT_DATA6",
+    "dir": "input",
+    "net": "G::POOL1_OUT_DATA6"
+   },
+   {
+    "name": "POOL1_OUT_DATA7",
+    "dir": "input",
+    "net": "G::POOL1_OUT_DATA7"
+   },
+   {
+    "name": "RESET_N",
+    "dir": "input",
+    "net": "G::RESET_N"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A0",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A0"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A1",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A1"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A2",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A2"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A3",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A3"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A4",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A4"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A5",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A5"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A6",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A6"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A7",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A7"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A8",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A8"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A9",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A9"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A10",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A10"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A11",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A11"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A12",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A12"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A13",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A13"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A14",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A14"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A15",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A15"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_D0",
+    "dir": "inout",
+    "net": "G::/B12_S10_TOP_IO/H_D0"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_D1",
+    "dir": "inout",
+    "net": "G::/B12_S10_TOP_IO/H_D1"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_D2",
+    "dir": "inout",
+    "net": "G::/B12_S10_TOP_IO/H_D2"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_D3",
+    "dir": "inout",
+    "net": "G::/B12_S10_TOP_IO/H_D3"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_D4",
+    "dir": "inout",
+    "net": "G::/B12_S10_TOP_IO/H_D4"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_D5",
+    "dir": "inout",
+    "net": "G::/B12_S10_TOP_IO/H_D5"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_D6",
+    "dir": "inout",
+    "net": "G::/B12_S10_TOP_IO/H_D6"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_D7",
+    "dir": "inout",
+    "net": "G::/B12_S10_TOP_IO/H_D7"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_MEM_SEL0",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_MEM_SEL0"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_MEM_SEL1",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_MEM_SEL1"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_MEM_SEL2",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_MEM_SEL2"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_MEM_SEL3",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_MEM_SEL3"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_MEM_SEL4",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_MEM_SEL4"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_LOAD_nOE",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_LOAD_NOE"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_LOAD_nWE",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_LOAD_NWE"
+   },
+   {
+    "name": "B12_S10_Top_IO_START_RAW",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/START_RAW"
+   },
+   {
+    "name": "B12_S10_Top_IO_RESET_RAW",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/RESET_RAW"
+   },
+   {
+    "name": "LOAD_EN",
+    "dir": "input",
+    "net": "G::LOAD_EN"
+   },
+   {
+    "name": "IMAGE_DONE_N",
+    "dir": "output",
+    "net": "G::IMAGE_DONE_N"
+   },
+   {
+    "name": "MODEL_DONE_N",
+    "dir": "output",
+    "net": "G::MODEL_DONE_N"
+   },
+   {
+    "name": "BUSY",
+    "dir": "output",
+    "net": "G::BUSY"
+   },
+   {
+    "name": "DONE",
+    "dir": "output",
+    "net": "G::DONE"
+   },
+   {
+    "name": "RESULT_VALID",
+    "dir": "output",
+    "net": "G::RESULT_VALID"
+   },
+   {
+    "name": "ERROR",
+    "dir": "output",
+    "net": "G::ERROR"
+   },
+   {
+    "name": "IMAGE_READY",
+    "dir": "output",
+    "net": "G::IMAGE_READY"
+   },
+   {
+    "name": "MODEL_READY",
+    "dir": "output",
+    "net": "G::MODEL_READY"
+   },
+   {
+    "name": "RESULT0",
+    "dir": "output",
+    "net": "G::RESULT0"
+   },
+   {
+    "name": "RESULT1",
+    "dir": "output",
+    "net": "G::RESULT1"
+   },
+   {
+    "name": "RESULT2",
+    "dir": "output",
+    "net": "G::RESULT2"
+   },
+   {
+    "name": "RESULT3",
+    "dir": "output",
+    "net": "G::RESULT3"
+   },
+   {
+    "name": "ERROR_CODE0",
+    "dir": "output",
+    "net": "G::ERROR_CODE0"
+   },
+   {
+    "name": "ERROR_CODE1",
+    "dir": "output",
+    "net": "G::ERROR_CODE1"
+   },
+   {
+    "name": "ERROR_CODE2",
+    "dir": "output",
+    "net": "G::ERROR_CODE2"
+   },
+   {
+    "name": "ERROR_CODE3",
+    "dir": "output",
+    "net": "G::ERROR_CODE3"
+   }
+  ]
+ },
+ {
+  "group": "B06",
+  "project": "B06A_CONV2",
+  "boards": [
+   "B06A_CONV2_b1",
+   "B06A_CONV2_b10",
+   "B06A_CONV2_b2",
+   "B06A_CONV2_b3",
+   "B06A_CONV2_b4",
+   "B06A_CONV2_b5",
+   "B06A_CONV2_b6",
+   "B06A_CONV2_b7",
+   "B06A_CONV2_b8",
+   "B06A_CONV2_b9"
+  ],
+  "instances": 161,
+  "boundary_nets": 47,
+  "internal_nets": 1196,
+  "skipped": {
+   "led": 147,
+   "q": 140,
+   "conn": 37,
+   "other": 287
+  },
+  "ports": [
+   {
+    "name": "C2_ADDR0",
+    "dir": "input",
+    "net": "G::C2_ADDR0"
+   },
+   {
+    "name": "C2_ADDR1",
+    "dir": "input",
+    "net": "G::C2_ADDR1"
+   },
+   {
+    "name": "C2_ADDR10",
+    "dir": "input",
+    "net": "G::C2_ADDR10"
+   },
+   {
+    "name": "C2_ADDR11",
+    "dir": "input",
+    "net": "G::C2_ADDR11"
+   },
+   {
+    "name": "C2_ADDR12",
+    "dir": "input",
+    "net": "G::C2_ADDR12"
+   },
+   {
+    "name": "C2_ADDR13",
+    "dir": "input",
+    "net": "G::C2_ADDR13"
+   },
+   {
+    "name": "C2_ADDR14",
+    "dir": "input",
+    "net": "G::C2_ADDR14"
+   },
+   {
+    "name": "C2_ADDR15",
+    "dir": "input",
+    "net": "G::C2_ADDR15"
+   },
+   {
+    "name": "C2_ADDR2",
+    "dir": "input",
+    "net": "G::C2_ADDR2"
+   },
+   {
+    "name": "C2_ADDR3",
+    "dir": "input",
+    "net": "G::C2_ADDR3"
+   },
+   {
+    "name": "C2_ADDR4",
+    "dir": "input",
+    "net": "G::C2_ADDR4"
+   },
+   {
+    "name": "C2_ADDR5",
+    "dir": "input",
+    "net": "G::C2_ADDR5"
+   },
+   {
+    "name": "C2_ADDR6",
+    "dir": "input",
+    "net": "G::C2_ADDR6"
+   },
+   {
+    "name": "C2_ADDR7",
+    "dir": "input",
+    "net": "G::C2_ADDR7"
+   },
+   {
+    "name": "C2_ADDR8",
+    "dir": "input",
+    "net": "G::C2_ADDR8"
+   },
+   {
+    "name": "C2_ADDR9",
+    "dir": "input",
+    "net": "G::C2_ADDR9"
+   },
+   {
+    "name": "C2_BUSY_N",
+    "dir": "output",
+    "net": "G::C2_BUSY_N"
+   },
+   {
+    "name": "C2_DONE",
+    "dir": "input",
+    "net": "G::C2_DONE"
+   },
+   {
+    "name": "C2_MEM_nCE_B",
+    "dir": "output",
+    "net": "G::C2_MEM_NCE_B"
+   },
+   {
+    "name": "C2_MEM_nCE_IN",
+    "dir": "output",
+    "net": "G::C2_MEM_NCE_IN"
+   },
+   {
+    "name": "C2_MEM_nCE_MC",
+    "dir": "output",
+    "net": "G::C2_MEM_NCE_MC"
+   },
+   {
+    "name": "C2_MEM_nCE_OUT",
+    "dir": "output",
+    "net": "G::C2_MEM_NCE_OUT"
+   },
+   {
+    "name": "C2_MEM_nCE_Q",
+    "dir": "output",
+    "net": "G::C2_MEM_NCE_Q"
+   },
+   {
+    "name": "C2_MEM_nCE_W",
+    "dir": "output",
+    "net": "G::C2_MEM_NCE_W"
+   },
+   {
+    "name": "C2_MEM_REQ",
+    "dir": "input",
+    "net": "G::C2_MEM_REQ"
+   },
+   {
+    "name": "C2_MEM_WE",
+    "dir": "input",
+    "net": "G::C2_MEM_WE"
+   },
+   {
+    "name": "C2_START",
+    "dir": "input",
+    "net": "G::C2_START"
+   },
+   {
+    "name": "CLK",
+    "dir": "input",
+    "net": "G::CLK"
+   },
+   {
+    "name": "DATA0",
+    "dir": "input",
+    "net": "G::DATA0"
+   },
+   {
+    "name": "DATA1",
+    "dir": "input",
+    "net": "G::DATA1"
+   },
+   {
+    "name": "DATA2",
+    "dir": "input",
+    "net": "G::DATA2"
+   },
+   {
+    "name": "DATA3",
+    "dir": "input",
+    "net": "G::DATA3"
+   },
+   {
+    "name": "DATA4",
+    "dir": "input",
+    "net": "G::DATA4"
+   },
+   {
+    "name": "DATA5",
+    "dir": "input",
+    "net": "G::DATA5"
+   },
+   {
+    "name": "DATA6",
+    "dir": "input",
+    "net": "G::DATA6"
+   },
+   {
+    "name": "DATA7",
+    "dir": "input",
+    "net": "G::DATA7"
+   },
+   {
+    "name": "LEDPWR_A",
+    "dir": "input",
+    "net": "G::LEDPWR_A"
+   },
+   {
+    "name": "MEM_ACK",
+    "dir": "input",
+    "net": "G::MEM_ACK"
+   },
+   {
+    "name": "MEM_BUSY",
+    "dir": "input",
+    "net": "G::MEM_BUSY"
+   },
+   {
+    "name": "MEM_DONE",
+    "dir": "input",
+    "net": "G::MEM_DONE"
+   },
+   {
+    "name": "MEM_nCE",
+    "dir": "input",
+    "net": "G::MEM_NCE"
+   },
+   {
+    "name": "MEM_nOE",
+    "dir": "input",
+    "net": "G::MEM_NOE"
+   },
+   {
+    "name": "MEM_nWE",
+    "dir": "input",
+    "net": "G::MEM_NWE"
+   },
+   {
+    "name": "RESET_N",
+    "dir": "input",
+    "net": "G::RESET_N"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A0",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A0"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A1",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A1"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A2",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A2"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A3",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A3"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A4",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A4"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A5",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A5"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A6",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A6"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A7",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A7"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A8",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A8"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A9",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A9"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A10",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A10"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A11",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A11"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A12",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A12"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A13",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A13"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A14",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A14"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A15",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A15"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_D0",
+    "dir": "inout",
+    "net": "G::/B12_S10_TOP_IO/H_D0"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_D1",
+    "dir": "inout",
+    "net": "G::/B12_S10_TOP_IO/H_D1"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_D2",
+    "dir": "inout",
+    "net": "G::/B12_S10_TOP_IO/H_D2"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_D3",
+    "dir": "inout",
+    "net": "G::/B12_S10_TOP_IO/H_D3"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_D4",
+    "dir": "inout",
+    "net": "G::/B12_S10_TOP_IO/H_D4"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_D5",
+    "dir": "inout",
+    "net": "G::/B12_S10_TOP_IO/H_D5"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_D6",
+    "dir": "inout",
+    "net": "G::/B12_S10_TOP_IO/H_D6"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_D7",
+    "dir": "inout",
+    "net": "G::/B12_S10_TOP_IO/H_D7"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_MEM_SEL0",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_MEM_SEL0"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_MEM_SEL1",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_MEM_SEL1"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_MEM_SEL2",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_MEM_SEL2"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_MEM_SEL3",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_MEM_SEL3"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_MEM_SEL4",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_MEM_SEL4"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_LOAD_nOE",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_LOAD_NOE"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_LOAD_nWE",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_LOAD_NWE"
+   },
+   {
+    "name": "B12_S10_Top_IO_START_RAW",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/START_RAW"
+   },
+   {
+    "name": "B12_S10_Top_IO_RESET_RAW",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/RESET_RAW"
+   },
+   {
+    "name": "LOAD_EN",
+    "dir": "input",
+    "net": "G::LOAD_EN"
+   },
+   {
+    "name": "IMAGE_DONE_N",
+    "dir": "output",
+    "net": "G::IMAGE_DONE_N"
+   },
+   {
+    "name": "MODEL_DONE_N",
+    "dir": "output",
+    "net": "G::MODEL_DONE_N"
+   },
+   {
+    "name": "BUSY",
+    "dir": "output",
+    "net": "G::BUSY"
+   },
+   {
+    "name": "DONE",
+    "dir": "output",
+    "net": "G::DONE"
+   },
+   {
+    "name": "RESULT_VALID",
+    "dir": "output",
+    "net": "G::RESULT_VALID"
+   },
+   {
+    "name": "ERROR",
+    "dir": "output",
+    "net": "G::ERROR"
+   },
+   {
+    "name": "IMAGE_READY",
+    "dir": "output",
+    "net": "G::IMAGE_READY"
+   },
+   {
+    "name": "MODEL_READY",
+    "dir": "output",
+    "net": "G::MODEL_READY"
+   },
+   {
+    "name": "RESULT0",
+    "dir": "output",
+    "net": "G::RESULT0"
+   },
+   {
+    "name": "RESULT1",
+    "dir": "output",
+    "net": "G::RESULT1"
+   },
+   {
+    "name": "RESULT2",
+    "dir": "output",
+    "net": "G::RESULT2"
+   },
+   {
+    "name": "RESULT3",
+    "dir": "output",
+    "net": "G::RESULT3"
+   },
+   {
+    "name": "ERROR_CODE0",
+    "dir": "output",
+    "net": "G::ERROR_CODE0"
+   },
+   {
+    "name": "ERROR_CODE1",
+    "dir": "output",
+    "net": "G::ERROR_CODE1"
+   },
+   {
+    "name": "ERROR_CODE2",
+    "dir": "output",
+    "net": "G::ERROR_CODE2"
+   },
+   {
+    "name": "ERROR_CODE3",
+    "dir": "output",
+    "net": "G::ERROR_CODE3"
+   }
+  ]
+ },
+ {
+  "group": "B07",
+  "project": "B07A_POOL2",
+  "boards": [
+   "B07A_POOL2_b1",
+   "B07A_POOL2_b2",
+   "B07A_POOL2_b3",
+   "B07A_POOL2_b4"
+  ],
+  "instances": 46,
+  "boundary_nets": 57,
+  "internal_nets": 368,
+  "skipped": {
+   "led": 64,
+   "q": 62,
+   "conn": 13,
+   "other": 126
+  },
+  "ports": [
+   {
+    "name": "CLK",
+    "dir": "input",
+    "net": "G::CLK"
+   },
+   {
+    "name": "DATA0",
+    "dir": "input",
+    "net": "G::DATA0"
+   },
+   {
+    "name": "DATA1",
+    "dir": "input",
+    "net": "G::DATA1"
+   },
+   {
+    "name": "DATA2",
+    "dir": "input",
+    "net": "G::DATA2"
+   },
+   {
+    "name": "DATA3",
+    "dir": "input",
+    "net": "G::DATA3"
+   },
+   {
+    "name": "DATA4",
+    "dir": "input",
+    "net": "G::DATA4"
+   },
+   {
+    "name": "DATA5",
+    "dir": "input",
+    "net": "G::DATA5"
+   },
+   {
+    "name": "DATA6",
+    "dir": "input",
+    "net": "G::DATA6"
+   },
+   {
+    "name": "DATA7",
+    "dir": "input",
+    "net": "G::DATA7"
+   },
+   {
+    "name": "LEDPWR_A",
+    "dir": "input",
+    "net": "G::LEDPWR_A"
+   },
+   {
+    "name": "MEM_ACK",
+    "dir": "input",
+    "net": "G::MEM_ACK"
+   },
+   {
+    "name": "MEM_DONE",
+    "dir": "input",
+    "net": "G::MEM_DONE"
+   },
+   {
+    "name": "P2_DONE",
+    "dir": "output",
+    "net": "G::P2_DONE"
+   },
+   {
+    "name": "P2_START",
+    "dir": "input",
+    "net": "G::P2_START"
+   },
+   {
+    "name": "POOL2_BUSY",
+    "dir": "input",
+    "net": "G::POOL2_BUSY"
+   },
+   {
+    "name": "POOL2_BUSY_N",
+    "dir": "input",
+    "net": "G::POOL2_BUSY_N"
+   },
+   {
+    "name": "POOL2_IN_ADDR0",
+    "dir": "output",
+    "net": "G::POOL2_IN_ADDR0"
+   },
+   {
+    "name": "POOL2_IN_ADDR1",
+    "dir": "output",
+    "net": "G::POOL2_IN_ADDR1"
+   },
+   {
+    "name": "POOL2_IN_ADDR10",
+    "dir": "output",
+    "net": "G::POOL2_IN_ADDR10"
+   },
+   {
+    "name": "POOL2_IN_ADDR11",
+    "dir": "output",
+    "net": "G::POOL2_IN_ADDR11"
+   },
+   {
+    "name": "POOL2_IN_ADDR12",
+    "dir": "output",
+    "net": "G::POOL2_IN_ADDR12"
+   },
+   {
+    "name": "POOL2_IN_ADDR2",
+    "dir": "output",
+    "net": "G::POOL2_IN_ADDR2"
+   },
+   {
+    "name": "POOL2_IN_ADDR3",
+    "dir": "output",
+    "net": "G::POOL2_IN_ADDR3"
+   },
+   {
+    "name": "POOL2_IN_ADDR4",
+    "dir": "output",
+    "net": "G::POOL2_IN_ADDR4"
+   },
+   {
+    "name": "POOL2_IN_ADDR5",
+    "dir": "output",
+    "net": "G::POOL2_IN_ADDR5"
+   },
+   {
+    "name": "POOL2_IN_ADDR6",
+    "dir": "output",
+    "net": "G::POOL2_IN_ADDR6"
+   },
+   {
+    "name": "POOL2_IN_ADDR7",
+    "dir": "output",
+    "net": "G::POOL2_IN_ADDR7"
+   },
+   {
+    "name": "POOL2_IN_ADDR8",
+    "dir": "output",
+    "net": "G::POOL2_IN_ADDR8"
+   },
+   {
+    "name": "POOL2_IN_ADDR9",
+    "dir": "output",
+    "net": "G::POOL2_IN_ADDR9"
+   },
+   {
+    "name": "POOL2_MEM_nCE_IN",
+    "dir": "input",
+    "net": "G::POOL2_MEM_NCE_IN"
+   },
+   {
+    "name": "POOL2_MEM_nCE_OUT",
+    "dir": "input",
+    "net": "G::POOL2_MEM_NCE_OUT"
+   },
+   {
+    "name": "POOL2_MEM_REQ",
+    "dir": "input",
+    "net": "G::POOL2_MEM_REQ"
+   },
+   {
+    "name": "POOL2_MEM_WE",
+    "dir": "input",
+    "net": "G::POOL2_MEM_WE"
+   },
+   {
+    "name": "POOL2_OUT_ADDR0",
+    "dir": "output",
+    "net": "G::POOL2_OUT_ADDR0"
+   },
+   {
+    "name": "POOL2_OUT_ADDR1",
+    "dir": "output",
+    "net": "G::POOL2_OUT_ADDR1"
+   },
+   {
+    "name": "POOL2_OUT_ADDR10",
+    "dir": "output",
+    "net": "G::POOL2_OUT_ADDR10"
+   },
+   {
+    "name": "POOL2_OUT_ADDR11",
+    "dir": "output",
+    "net": "G::POOL2_OUT_ADDR11"
+   },
+   {
+    "name": "POOL2_OUT_ADDR2",
+    "dir": "output",
+    "net": "G::POOL2_OUT_ADDR2"
+   },
+   {
+    "name": "POOL2_OUT_ADDR3",
+    "dir": "output",
+    "net": "G::POOL2_OUT_ADDR3"
+   },
+   {
+    "name": "POOL2_OUT_ADDR4",
+    "dir": "output",
+    "net": "G::POOL2_OUT_ADDR4"
+   },
+   {
+    "name": "POOL2_OUT_ADDR5",
+    "dir": "output",
+    "net": "G::POOL2_OUT_ADDR5"
+   },
+   {
+    "name": "POOL2_OUT_ADDR6",
+    "dir": "output",
+    "net": "G::POOL2_OUT_ADDR6"
+   },
+   {
+    "name": "POOL2_OUT_ADDR7",
+    "dir": "output",
+    "net": "G::POOL2_OUT_ADDR7"
+   },
+   {
+    "name": "POOL2_OUT_ADDR8",
+    "dir": "output",
+    "net": "G::POOL2_OUT_ADDR8"
+   },
+   {
+    "name": "POOL2_OUT_ADDR9",
+    "dir": "output",
+    "net": "G::POOL2_OUT_ADDR9"
+   },
+   {
+    "name": "POOL2_OUT_DATA0",
+    "dir": "input",
+    "net": "G::POOL2_OUT_DATA0"
+   },
+   {
+    "name": "POOL2_OUT_DATA1",
+    "dir": "input",
+    "net": "G::POOL2_OUT_DATA1"
+   },
+   {
+    "name": "POOL2_OUT_DATA2",
+    "dir": "input",
+    "net": "G::POOL2_OUT_DATA2"
+   },
+   {
+    "name": "POOL2_OUT_DATA3",
+    "dir": "input",
+    "net": "G::POOL2_OUT_DATA3"
+   },
+   {
+    "name": "POOL2_OUT_DATA4",
+    "dir": "input",
+    "net": "G::POOL2_OUT_DATA4"
+   },
+   {
+    "name": "POOL2_OUT_DATA5",
+    "dir": "input",
+    "net": "G::POOL2_OUT_DATA5"
+   },
+   {
+    "name": "POOL2_OUT_DATA6",
+    "dir": "input",
+    "net": "G::POOL2_OUT_DATA6"
+   },
+   {
+    "name": "POOL2_OUT_DATA7",
+    "dir": "input",
+    "net": "G::POOL2_OUT_DATA7"
+   },
+   {
+    "name": "RESET_N",
+    "dir": "input",
+    "net": "G::RESET_N"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A0",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A0"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A1",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A1"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A2",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A2"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A3",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A3"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A4",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A4"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A5",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A5"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A6",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A6"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A7",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A7"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A8",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A8"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A9",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A9"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A10",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A10"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A11",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A11"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A12",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A12"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A13",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A13"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A14",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A14"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A15",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A15"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_D0",
+    "dir": "inout",
+    "net": "G::/B12_S10_TOP_IO/H_D0"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_D1",
+    "dir": "inout",
+    "net": "G::/B12_S10_TOP_IO/H_D1"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_D2",
+    "dir": "inout",
+    "net": "G::/B12_S10_TOP_IO/H_D2"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_D3",
+    "dir": "inout",
+    "net": "G::/B12_S10_TOP_IO/H_D3"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_D4",
+    "dir": "inout",
+    "net": "G::/B12_S10_TOP_IO/H_D4"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_D5",
+    "dir": "inout",
+    "net": "G::/B12_S10_TOP_IO/H_D5"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_D6",
+    "dir": "inout",
+    "net": "G::/B12_S10_TOP_IO/H_D6"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_D7",
+    "dir": "inout",
+    "net": "G::/B12_S10_TOP_IO/H_D7"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_MEM_SEL0",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_MEM_SEL0"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_MEM_SEL1",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_MEM_SEL1"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_MEM_SEL2",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_MEM_SEL2"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_MEM_SEL3",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_MEM_SEL3"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_MEM_SEL4",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_MEM_SEL4"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_LOAD_nOE",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_LOAD_NOE"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_LOAD_nWE",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_LOAD_NWE"
+   },
+   {
+    "name": "B12_S10_Top_IO_START_RAW",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/START_RAW"
+   },
+   {
+    "name": "B12_S10_Top_IO_RESET_RAW",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/RESET_RAW"
+   },
+   {
+    "name": "LOAD_EN",
+    "dir": "input",
+    "net": "G::LOAD_EN"
+   },
+   {
+    "name": "IMAGE_DONE_N",
+    "dir": "output",
+    "net": "G::IMAGE_DONE_N"
+   },
+   {
+    "name": "MODEL_DONE_N",
+    "dir": "output",
+    "net": "G::MODEL_DONE_N"
+   },
+   {
+    "name": "BUSY",
+    "dir": "output",
+    "net": "G::BUSY"
+   },
+   {
+    "name": "DONE",
+    "dir": "output",
+    "net": "G::DONE"
+   },
+   {
+    "name": "RESULT_VALID",
+    "dir": "output",
+    "net": "G::RESULT_VALID"
+   },
+   {
+    "name": "ERROR",
+    "dir": "output",
+    "net": "G::ERROR"
+   },
+   {
+    "name": "IMAGE_READY",
+    "dir": "output",
+    "net": "G::IMAGE_READY"
+   },
+   {
+    "name": "MODEL_READY",
+    "dir": "output",
+    "net": "G::MODEL_READY"
+   },
+   {
+    "name": "RESULT0",
+    "dir": "output",
+    "net": "G::RESULT0"
+   },
+   {
+    "name": "RESULT1",
+    "dir": "output",
+    "net": "G::RESULT1"
+   },
+   {
+    "name": "RESULT2",
+    "dir": "output",
+    "net": "G::RESULT2"
+   },
+   {
+    "name": "RESULT3",
+    "dir": "output",
+    "net": "G::RESULT3"
+   },
+   {
+    "name": "ERROR_CODE0",
+    "dir": "output",
+    "net": "G::ERROR_CODE0"
+   },
+   {
+    "name": "ERROR_CODE1",
+    "dir": "output",
+    "net": "G::ERROR_CODE1"
+   },
+   {
+    "name": "ERROR_CODE2",
+    "dir": "output",
+    "net": "G::ERROR_CODE2"
+   },
+   {
+    "name": "ERROR_CODE3",
+    "dir": "output",
+    "net": "G::ERROR_CODE3"
+   }
+  ]
+ },
+ {
+  "group": "B08",
+  "project": "B08A_FC1",
+  "boards": [
+   "B08A_FC1_b1",
+   "B08A_FC1_b10",
+   "B08A_FC1_b11",
+   "B08A_FC1_b12",
+   "B08A_FC1_b2",
+   "B08A_FC1_b3",
+   "B08A_FC1_b4",
+   "B08A_FC1_b5",
+   "B08A_FC1_b6",
+   "B08A_FC1_b7",
+   "B08A_FC1_b8",
+   "B08A_FC1_b9"
+  ],
+  "instances": 158,
+  "boundary_nets": 47,
+  "internal_nets": 1107,
+  "skipped": {
+   "led": 126,
+   "q": 120,
+   "conn": 45,
+   "other": 246
+  },
+  "ports": [
+   {
+    "name": "CLK",
+    "dir": "input",
+    "net": "G::CLK"
+   },
+   {
+    "name": "DATA0",
+    "dir": "input",
+    "net": "G::DATA0"
+   },
+   {
+    "name": "DATA1",
+    "dir": "input",
+    "net": "G::DATA1"
+   },
+   {
+    "name": "DATA2",
+    "dir": "input",
+    "net": "G::DATA2"
+   },
+   {
+    "name": "DATA3",
+    "dir": "input",
+    "net": "G::DATA3"
+   },
+   {
+    "name": "DATA4",
+    "dir": "input",
+    "net": "G::DATA4"
+   },
+   {
+    "name": "DATA5",
+    "dir": "input",
+    "net": "G::DATA5"
+   },
+   {
+    "name": "DATA6",
+    "dir": "input",
+    "net": "G::DATA6"
+   },
+   {
+    "name": "DATA7",
+    "dir": "input",
+    "net": "G::DATA7"
+   },
+   {
+    "name": "FC1_ADDR0",
+    "dir": "input",
+    "net": "G::FC1_ADDR0"
+   },
+   {
+    "name": "FC1_ADDR1",
+    "dir": "input",
+    "net": "G::FC1_ADDR1"
+   },
+   {
+    "name": "FC1_ADDR10",
+    "dir": "input",
+    "net": "G::FC1_ADDR10"
+   },
+   {
+    "name": "FC1_ADDR11",
+    "dir": "input",
+    "net": "G::FC1_ADDR11"
+   },
+   {
+    "name": "FC1_ADDR12",
+    "dir": "input",
+    "net": "G::FC1_ADDR12"
+   },
+   {
+    "name": "FC1_ADDR13",
+    "dir": "input",
+    "net": "G::FC1_ADDR13"
+   },
+   {
+    "name": "FC1_ADDR14",
+    "dir": "input",
+    "net": "G::FC1_ADDR14"
+   },
+   {
+    "name": "FC1_ADDR15",
+    "dir": "input",
+    "net": "G::FC1_ADDR15"
+   },
+   {
+    "name": "FC1_ADDR2",
+    "dir": "input",
+    "net": "G::FC1_ADDR2"
+   },
+   {
+    "name": "FC1_ADDR3",
+    "dir": "input",
+    "net": "G::FC1_ADDR3"
+   },
+   {
+    "name": "FC1_ADDR4",
+    "dir": "input",
+    "net": "G::FC1_ADDR4"
+   },
+   {
+    "name": "FC1_ADDR5",
+    "dir": "input",
+    "net": "G::FC1_ADDR5"
+   },
+   {
+    "name": "FC1_ADDR6",
+    "dir": "input",
+    "net": "G::FC1_ADDR6"
+   },
+   {
+    "name": "FC1_ADDR7",
+    "dir": "input",
+    "net": "G::FC1_ADDR7"
+   },
+   {
+    "name": "FC1_ADDR8",
+    "dir": "input",
+    "net": "G::FC1_ADDR8"
+   },
+   {
+    "name": "FC1_ADDR9",
+    "dir": "input",
+    "net": "G::FC1_ADDR9"
+   },
+   {
+    "name": "FC1_BUSY_N",
+    "dir": "output",
+    "net": "G::FC1_BUSY_N"
+   },
+   {
+    "name": "FC1_DONE",
+    "dir": "output",
+    "net": "G::FC1_DONE"
+   },
+   {
+    "name": "FC1_MEM_nCE_B",
+    "dir": "output",
+    "net": "G::FC1_MEM_NCE_B"
+   },
+   {
+    "name": "FC1_MEM_nCE_IN",
+    "dir": "output",
+    "net": "G::FC1_MEM_NCE_IN"
+   },
+   {
+    "name": "FC1_MEM_nCE_MC",
+    "dir": "output",
+    "net": "G::FC1_MEM_NCE_MC"
+   },
+   {
+    "name": "FC1_MEM_nCE_OUT",
+    "dir": "output",
+    "net": "G::FC1_MEM_NCE_OUT"
+   },
+   {
+    "name": "FC1_MEM_nCE_Q",
+    "dir": "output",
+    "net": "G::FC1_MEM_NCE_Q"
+   },
+   {
+    "name": "FC1_MEM_nCE_W",
+    "dir": "output",
+    "net": "G::FC1_MEM_NCE_W"
+   },
+   {
+    "name": "FC1_MEM_REQ",
+    "dir": "input",
+    "net": "G::FC1_MEM_REQ"
+   },
+   {
+    "name": "FC1_MEM_WE",
+    "dir": "input",
+    "net": "G::FC1_MEM_WE"
+   },
+   {
+    "name": "FC1_START",
+    "dir": "input",
+    "net": "G::FC1_START"
+   },
+   {
+    "name": "LEDPWR_A",
+    "dir": "input",
+    "net": "G::LEDPWR_A"
+   },
+   {
+    "name": "MEM_ACK",
+    "dir": "input",
+    "net": "G::MEM_ACK"
+   },
+   {
+    "name": "MEM_BUSY",
+    "dir": "input",
+    "net": "G::MEM_BUSY"
+   },
+   {
+    "name": "MEM_DONE",
+    "dir": "input",
+    "net": "G::MEM_DONE"
+   },
+   {
+    "name": "MEM_nCE",
+    "dir": "input",
+    "net": "G::MEM_NCE"
+   },
+   {
+    "name": "MEM_nOE",
+    "dir": "input",
+    "net": "G::MEM_NOE"
+   },
+   {
+    "name": "MEM_nWE",
+    "dir": "input",
+    "net": "G::MEM_NWE"
+   },
+   {
+    "name": "RESET_N",
+    "dir": "input",
+    "net": "G::RESET_N"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A0",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A0"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A1",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A1"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A2",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A2"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A3",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A3"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A4",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A4"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A5",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A5"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A6",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A6"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A7",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A7"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A8",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A8"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A9",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A9"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A10",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A10"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A11",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A11"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A12",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A12"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A13",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A13"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A14",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A14"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A15",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A15"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_D0",
+    "dir": "inout",
+    "net": "G::/B12_S10_TOP_IO/H_D0"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_D1",
+    "dir": "inout",
+    "net": "G::/B12_S10_TOP_IO/H_D1"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_D2",
+    "dir": "inout",
+    "net": "G::/B12_S10_TOP_IO/H_D2"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_D3",
+    "dir": "inout",
+    "net": "G::/B12_S10_TOP_IO/H_D3"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_D4",
+    "dir": "inout",
+    "net": "G::/B12_S10_TOP_IO/H_D4"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_D5",
+    "dir": "inout",
+    "net": "G::/B12_S10_TOP_IO/H_D5"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_D6",
+    "dir": "inout",
+    "net": "G::/B12_S10_TOP_IO/H_D6"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_D7",
+    "dir": "inout",
+    "net": "G::/B12_S10_TOP_IO/H_D7"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_MEM_SEL0",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_MEM_SEL0"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_MEM_SEL1",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_MEM_SEL1"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_MEM_SEL2",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_MEM_SEL2"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_MEM_SEL3",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_MEM_SEL3"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_MEM_SEL4",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_MEM_SEL4"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_LOAD_nOE",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_LOAD_NOE"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_LOAD_nWE",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_LOAD_NWE"
+   },
+   {
+    "name": "B12_S10_Top_IO_START_RAW",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/START_RAW"
+   },
+   {
+    "name": "B12_S10_Top_IO_RESET_RAW",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/RESET_RAW"
+   },
+   {
+    "name": "LOAD_EN",
+    "dir": "input",
+    "net": "G::LOAD_EN"
+   },
+   {
+    "name": "IMAGE_DONE_N",
+    "dir": "output",
+    "net": "G::IMAGE_DONE_N"
+   },
+   {
+    "name": "MODEL_DONE_N",
+    "dir": "output",
+    "net": "G::MODEL_DONE_N"
+   },
+   {
+    "name": "BUSY",
+    "dir": "output",
+    "net": "G::BUSY"
+   },
+   {
+    "name": "DONE",
+    "dir": "output",
+    "net": "G::DONE"
+   },
+   {
+    "name": "RESULT_VALID",
+    "dir": "output",
+    "net": "G::RESULT_VALID"
+   },
+   {
+    "name": "ERROR",
+    "dir": "output",
+    "net": "G::ERROR"
+   },
+   {
+    "name": "IMAGE_READY",
+    "dir": "output",
+    "net": "G::IMAGE_READY"
+   },
+   {
+    "name": "MODEL_READY",
+    "dir": "output",
+    "net": "G::MODEL_READY"
+   },
+   {
+    "name": "RESULT0",
+    "dir": "output",
+    "net": "G::RESULT0"
+   },
+   {
+    "name": "RESULT1",
+    "dir": "output",
+    "net": "G::RESULT1"
+   },
+   {
+    "name": "RESULT2",
+    "dir": "output",
+    "net": "G::RESULT2"
+   },
+   {
+    "name": "RESULT3",
+    "dir": "output",
+    "net": "G::RESULT3"
+   },
+   {
+    "name": "ERROR_CODE0",
+    "dir": "output",
+    "net": "G::ERROR_CODE0"
+   },
+   {
+    "name": "ERROR_CODE1",
+    "dir": "output",
+    "net": "G::ERROR_CODE1"
+   },
+   {
+    "name": "ERROR_CODE2",
+    "dir": "output",
+    "net": "G::ERROR_CODE2"
+   },
+   {
+    "name": "ERROR_CODE3",
+    "dir": "output",
+    "net": "G::ERROR_CODE3"
+   }
+  ]
+ },
+ {
+  "group": "B09",
+  "project": "B09A_FC2",
+  "boards": [
+   "B09A_FC2_b1",
+   "B09A_FC2_b10",
+   "B09A_FC2_b11",
+   "B09A_FC2_b12",
+   "B09A_FC2_b2",
+   "B09A_FC2_b3",
+   "B09A_FC2_b4",
+   "B09A_FC2_b5",
+   "B09A_FC2_b6",
+   "B09A_FC2_b7",
+   "B09A_FC2_b8",
+   "B09A_FC2_b9"
+  ],
+  "instances": 158,
+  "boundary_nets": 48,
+  "internal_nets": 1104,
+  "skipped": {
+   "led": 127,
+   "q": 120,
+   "conn": 45,
+   "other": 247
+  },
+  "ports": [
+   {
+    "name": "CLK",
+    "dir": "input",
+    "net": "G::CLK"
+   },
+   {
+    "name": "DATA0",
+    "dir": "input",
+    "net": "G::DATA0"
+   },
+   {
+    "name": "DATA1",
+    "dir": "input",
+    "net": "G::DATA1"
+   },
+   {
+    "name": "DATA2",
+    "dir": "input",
+    "net": "G::DATA2"
+   },
+   {
+    "name": "DATA3",
+    "dir": "input",
+    "net": "G::DATA3"
+   },
+   {
+    "name": "DATA4",
+    "dir": "input",
+    "net": "G::DATA4"
+   },
+   {
+    "name": "DATA5",
+    "dir": "input",
+    "net": "G::DATA5"
+   },
+   {
+    "name": "DATA6",
+    "dir": "input",
+    "net": "G::DATA6"
+   },
+   {
+    "name": "DATA7",
+    "dir": "input",
+    "net": "G::DATA7"
+   },
+   {
+    "name": "FC2_ADDR0",
+    "dir": "input",
+    "net": "G::FC2_ADDR0"
+   },
+   {
+    "name": "FC2_ADDR1",
+    "dir": "input",
+    "net": "G::FC2_ADDR1"
+   },
+   {
+    "name": "FC2_ADDR10",
+    "dir": "input",
+    "net": "G::FC2_ADDR10"
+   },
+   {
+    "name": "FC2_ADDR11",
+    "dir": "input",
+    "net": "G::FC2_ADDR11"
+   },
+   {
+    "name": "FC2_ADDR12",
+    "dir": "input",
+    "net": "G::FC2_ADDR12"
+   },
+   {
+    "name": "FC2_ADDR13",
+    "dir": "input",
+    "net": "G::FC2_ADDR13"
+   },
+   {
+    "name": "FC2_ADDR14",
+    "dir": "input",
+    "net": "G::FC2_ADDR14"
+   },
+   {
+    "name": "FC2_ADDR15",
+    "dir": "input",
+    "net": "G::FC2_ADDR15"
+   },
+   {
+    "name": "FC2_ADDR2",
+    "dir": "input",
+    "net": "G::FC2_ADDR2"
+   },
+   {
+    "name": "FC2_ADDR3",
+    "dir": "input",
+    "net": "G::FC2_ADDR3"
+   },
+   {
+    "name": "FC2_ADDR4",
+    "dir": "input",
+    "net": "G::FC2_ADDR4"
+   },
+   {
+    "name": "FC2_ADDR5",
+    "dir": "input",
+    "net": "G::FC2_ADDR5"
+   },
+   {
+    "name": "FC2_ADDR6",
+    "dir": "input",
+    "net": "G::FC2_ADDR6"
+   },
+   {
+    "name": "FC2_ADDR7",
+    "dir": "input",
+    "net": "G::FC2_ADDR7"
+   },
+   {
+    "name": "FC2_ADDR8",
+    "dir": "input",
+    "net": "G::FC2_ADDR8"
+   },
+   {
+    "name": "FC2_ADDR9",
+    "dir": "input",
+    "net": "G::FC2_ADDR9"
+   },
+   {
+    "name": "FC2_BUSY",
+    "dir": "input",
+    "net": "G::FC2_BUSY"
+   },
+   {
+    "name": "FC2_BUSY_N",
+    "dir": "output",
+    "net": "G::FC2_BUSY_N"
+   },
+   {
+    "name": "FC2_DONE",
+    "dir": "output",
+    "net": "G::FC2_DONE"
+   },
+   {
+    "name": "FC2_MEM_nCE_B",
+    "dir": "output",
+    "net": "G::FC2_MEM_NCE_B"
+   },
+   {
+    "name": "FC2_MEM_nCE_IN",
+    "dir": "output",
+    "net": "G::FC2_MEM_NCE_IN"
+   },
+   {
+    "name": "FC2_MEM_nCE_MC",
+    "dir": "output",
+    "net": "G::FC2_MEM_NCE_MC"
+   },
+   {
+    "name": "FC2_MEM_nCE_OUT",
+    "dir": "output",
+    "net": "G::FC2_MEM_NCE_OUT"
+   },
+   {
+    "name": "FC2_MEM_nCE_Q",
+    "dir": "output",
+    "net": "G::FC2_MEM_NCE_Q"
+   },
+   {
+    "name": "FC2_MEM_nCE_W",
+    "dir": "output",
+    "net": "G::FC2_MEM_NCE_W"
+   },
+   {
+    "name": "FC2_MEM_REQ",
+    "dir": "input",
+    "net": "G::FC2_MEM_REQ"
+   },
+   {
+    "name": "FC2_MEM_WE",
+    "dir": "input",
+    "net": "G::FC2_MEM_WE"
+   },
+   {
+    "name": "FC2_START",
+    "dir": "input",
+    "net": "G::FC2_START"
+   },
+   {
+    "name": "LEDPWR_A",
+    "dir": "input",
+    "net": "G::LEDPWR_A"
+   },
+   {
+    "name": "MEM_ACK",
+    "dir": "input",
+    "net": "G::MEM_ACK"
+   },
+   {
+    "name": "MEM_BUSY",
+    "dir": "input",
+    "net": "G::MEM_BUSY"
+   },
+   {
+    "name": "MEM_DONE",
+    "dir": "input",
+    "net": "G::MEM_DONE"
+   },
+   {
+    "name": "MEM_nCE",
+    "dir": "input",
+    "net": "G::MEM_NCE"
+   },
+   {
+    "name": "MEM_nOE",
+    "dir": "input",
+    "net": "G::MEM_NOE"
+   },
+   {
+    "name": "MEM_nWE",
+    "dir": "input",
+    "net": "G::MEM_NWE"
+   },
+   {
+    "name": "RESET_N",
+    "dir": "input",
+    "net": "G::RESET_N"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A0",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A0"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A1",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A1"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A2",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A2"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A3",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A3"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A4",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A4"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A5",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A5"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A6",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A6"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A7",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A7"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A8",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A8"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A9",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A9"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A10",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A10"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A11",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A11"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A12",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A12"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A13",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A13"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A14",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A14"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A15",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A15"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_D0",
+    "dir": "inout",
+    "net": "G::/B12_S10_TOP_IO/H_D0"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_D1",
+    "dir": "inout",
+    "net": "G::/B12_S10_TOP_IO/H_D1"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_D2",
+    "dir": "inout",
+    "net": "G::/B12_S10_TOP_IO/H_D2"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_D3",
+    "dir": "inout",
+    "net": "G::/B12_S10_TOP_IO/H_D3"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_D4",
+    "dir": "inout",
+    "net": "G::/B12_S10_TOP_IO/H_D4"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_D5",
+    "dir": "inout",
+    "net": "G::/B12_S10_TOP_IO/H_D5"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_D6",
+    "dir": "inout",
+    "net": "G::/B12_S10_TOP_IO/H_D6"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_D7",
+    "dir": "inout",
+    "net": "G::/B12_S10_TOP_IO/H_D7"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_MEM_SEL0",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_MEM_SEL0"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_MEM_SEL1",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_MEM_SEL1"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_MEM_SEL2",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_MEM_SEL2"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_MEM_SEL3",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_MEM_SEL3"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_MEM_SEL4",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_MEM_SEL4"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_LOAD_nOE",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_LOAD_NOE"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_LOAD_nWE",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_LOAD_NWE"
+   },
+   {
+    "name": "B12_S10_Top_IO_START_RAW",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/START_RAW"
+   },
+   {
+    "name": "B12_S10_Top_IO_RESET_RAW",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/RESET_RAW"
+   },
+   {
+    "name": "LOAD_EN",
+    "dir": "input",
+    "net": "G::LOAD_EN"
+   },
+   {
+    "name": "IMAGE_DONE_N",
+    "dir": "output",
+    "net": "G::IMAGE_DONE_N"
+   },
+   {
+    "name": "MODEL_DONE_N",
+    "dir": "output",
+    "net": "G::MODEL_DONE_N"
+   },
+   {
+    "name": "BUSY",
+    "dir": "output",
+    "net": "G::BUSY"
+   },
+   {
+    "name": "DONE",
+    "dir": "output",
+    "net": "G::DONE"
+   },
+   {
+    "name": "RESULT_VALID",
+    "dir": "output",
+    "net": "G::RESULT_VALID"
+   },
+   {
+    "name": "ERROR",
+    "dir": "output",
+    "net": "G::ERROR"
+   },
+   {
+    "name": "IMAGE_READY",
+    "dir": "output",
+    "net": "G::IMAGE_READY"
+   },
+   {
+    "name": "MODEL_READY",
+    "dir": "output",
+    "net": "G::MODEL_READY"
+   },
+   {
+    "name": "RESULT0",
+    "dir": "output",
+    "net": "G::RESULT0"
+   },
+   {
+    "name": "RESULT1",
+    "dir": "output",
+    "net": "G::RESULT1"
+   },
+   {
+    "name": "RESULT2",
+    "dir": "output",
+    "net": "G::RESULT2"
+   },
+   {
+    "name": "RESULT3",
+    "dir": "output",
+    "net": "G::RESULT3"
+   },
+   {
+    "name": "ERROR_CODE0",
+    "dir": "output",
+    "net": "G::ERROR_CODE0"
+   },
+   {
+    "name": "ERROR_CODE1",
+    "dir": "output",
+    "net": "G::ERROR_CODE1"
+   },
+   {
+    "name": "ERROR_CODE2",
+    "dir": "output",
+    "net": "G::ERROR_CODE2"
+   },
+   {
+    "name": "ERROR_CODE3",
+    "dir": "output",
+    "net": "G::ERROR_CODE3"
+   }
+  ]
+ },
+ {
+  "group": "B10",
+  "project": "B10A_ARGMAX",
+  "boards": [
+   "B10A_ARGMAX_b1",
+   "B10A_ARGMAX_b2",
+   "B10A_ARGMAX_b3",
+   "B10A_ARGMAX_b4"
+  ],
+  "instances": 50,
+  "boundary_nets": 30,
+  "internal_nets": 462,
+  "skipped": {
+   "led": 72,
+   "q": 70,
+   "conn": 13,
+   "other": 142
+  },
+  "ports": [
+   {
+    "name": "ARGMAX_BUSY_N",
+    "dir": "output",
+    "net": "G::ARGMAX_BUSY_N"
+   },
+   {
+    "name": "ARGMAX_DONE",
+    "dir": "input",
+    "net": "G::ARGMAX_DONE"
+   },
+   {
+    "name": "ARGMAX_START",
+    "dir": "input",
+    "net": "G::ARGMAX_START"
+   },
+   {
+    "name": "CLK",
+    "dir": "input",
+    "net": "G::CLK"
+   },
+   {
+    "name": "DATA0",
+    "dir": "input",
+    "net": "G::DATA0"
+   },
+   {
+    "name": "DATA1",
+    "dir": "input",
+    "net": "G::DATA1"
+   },
+   {
+    "name": "DATA2",
+    "dir": "input",
+    "net": "G::DATA2"
+   },
+   {
+    "name": "DATA3",
+    "dir": "input",
+    "net": "G::DATA3"
+   },
+   {
+    "name": "DATA4",
+    "dir": "input",
+    "net": "G::DATA4"
+   },
+   {
+    "name": "DATA5",
+    "dir": "input",
+    "net": "G::DATA5"
+   },
+   {
+    "name": "DATA6",
+    "dir": "input",
+    "net": "G::DATA6"
+   },
+   {
+    "name": "DATA7",
+    "dir": "input",
+    "net": "G::DATA7"
+   },
+   {
+    "name": "LEDPWR_A",
+    "dir": "input",
+    "net": "G::LEDPWR_A"
+   },
+   {
+    "name": "MEM_ACK",
+    "dir": "input",
+    "net": "G::MEM_ACK"
+   },
+   {
+    "name": "MEM_DONE",
+    "dir": "input",
+    "net": "G::MEM_DONE"
+   },
+   {
+    "name": "RESET_N",
+    "dir": "input",
+    "net": "G::RESET_N"
+   },
+   {
+    "name": "RESULT_IN0",
+    "dir": "input",
+    "net": "G::RESULT_IN0"
+   },
+   {
+    "name": "RESULT_IN1",
+    "dir": "input",
+    "net": "G::RESULT_IN1"
+   },
+   {
+    "name": "RESULT_IN2",
+    "dir": "input",
+    "net": "G::RESULT_IN2"
+   },
+   {
+    "name": "RESULT_IN3",
+    "dir": "input",
+    "net": "G::RESULT_IN3"
+   },
+   {
+    "name": "SCORE_ADDR0",
+    "dir": "input",
+    "net": "G::SCORE_ADDR0"
+   },
+   {
+    "name": "SCORE_ADDR1",
+    "dir": "input",
+    "net": "G::SCORE_ADDR1"
+   },
+   {
+    "name": "SCORE_ADDR2",
+    "dir": "input",
+    "net": "G::SCORE_ADDR2"
+   },
+   {
+    "name": "SCORE_ADDR3",
+    "dir": "input",
+    "net": "G::SCORE_ADDR3"
+   },
+   {
+    "name": "SCORE_ADDR4",
+    "dir": "input",
+    "net": "G::SCORE_ADDR4"
+   },
+   {
+    "name": "SCORE_ADDR5",
+    "dir": "input",
+    "net": "G::SCORE_ADDR5"
+   },
+   {
+    "name": "SCORE_RD",
+    "dir": "output",
+    "net": "G::SCORE_RD"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A0",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A0"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A1",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A1"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A2",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A2"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A3",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A3"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A4",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A4"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A5",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A5"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A6",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A6"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A7",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A7"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A8",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A8"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A9",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A9"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A10",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A10"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A11",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A11"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A12",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A12"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A13",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A13"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A14",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A14"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A15",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A15"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_D0",
+    "dir": "inout",
+    "net": "G::/B12_S10_TOP_IO/H_D0"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_D1",
+    "dir": "inout",
+    "net": "G::/B12_S10_TOP_IO/H_D1"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_D2",
+    "dir": "inout",
+    "net": "G::/B12_S10_TOP_IO/H_D2"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_D3",
+    "dir": "inout",
+    "net": "G::/B12_S10_TOP_IO/H_D3"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_D4",
+    "dir": "inout",
+    "net": "G::/B12_S10_TOP_IO/H_D4"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_D5",
+    "dir": "inout",
+    "net": "G::/B12_S10_TOP_IO/H_D5"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_D6",
+    "dir": "inout",
+    "net": "G::/B12_S10_TOP_IO/H_D6"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_D7",
+    "dir": "inout",
+    "net": "G::/B12_S10_TOP_IO/H_D7"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_MEM_SEL0",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_MEM_SEL0"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_MEM_SEL1",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_MEM_SEL1"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_MEM_SEL2",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_MEM_SEL2"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_MEM_SEL3",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_MEM_SEL3"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_MEM_SEL4",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_MEM_SEL4"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_LOAD_nOE",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_LOAD_NOE"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_LOAD_nWE",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_LOAD_NWE"
+   },
+   {
+    "name": "B12_S10_Top_IO_START_RAW",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/START_RAW"
+   },
+   {
+    "name": "B12_S10_Top_IO_RESET_RAW",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/RESET_RAW"
+   },
+   {
+    "name": "LOAD_EN",
+    "dir": "input",
+    "net": "G::LOAD_EN"
+   },
+   {
+    "name": "IMAGE_DONE_N",
+    "dir": "output",
+    "net": "G::IMAGE_DONE_N"
+   },
+   {
+    "name": "MODEL_DONE_N",
+    "dir": "output",
+    "net": "G::MODEL_DONE_N"
+   },
+   {
+    "name": "BUSY",
+    "dir": "output",
+    "net": "G::BUSY"
+   },
+   {
+    "name": "DONE",
+    "dir": "output",
+    "net": "G::DONE"
+   },
+   {
+    "name": "RESULT_VALID",
+    "dir": "output",
+    "net": "G::RESULT_VALID"
+   },
+   {
+    "name": "ERROR",
+    "dir": "output",
+    "net": "G::ERROR"
+   },
+   {
+    "name": "IMAGE_READY",
+    "dir": "output",
+    "net": "G::IMAGE_READY"
+   },
+   {
+    "name": "MODEL_READY",
+    "dir": "output",
+    "net": "G::MODEL_READY"
+   },
+   {
+    "name": "RESULT0",
+    "dir": "output",
+    "net": "G::RESULT0"
+   },
+   {
+    "name": "RESULT1",
+    "dir": "output",
+    "net": "G::RESULT1"
+   },
+   {
+    "name": "RESULT2",
+    "dir": "output",
+    "net": "G::RESULT2"
+   },
+   {
+    "name": "RESULT3",
+    "dir": "output",
+    "net": "G::RESULT3"
+   },
+   {
+    "name": "ERROR_CODE0",
+    "dir": "output",
+    "net": "G::ERROR_CODE0"
+   },
+   {
+    "name": "ERROR_CODE1",
+    "dir": "output",
+    "net": "G::ERROR_CODE1"
+   },
+   {
+    "name": "ERROR_CODE2",
+    "dir": "output",
+    "net": "G::ERROR_CODE2"
+   },
+   {
+    "name": "ERROR_CODE3",
+    "dir": "output",
+    "net": "G::ERROR_CODE3"
+   }
+  ]
+ },
+ {
+  "group": "B11",
+  "project": "74CNN-BRD",
+  "boards": [
+   "B11A_BUSFAB_b1",
+   "B11A_BUSFAB_b2"
+  ],
+  "instances": 19,
+  "boundary_nets": 73,
+  "internal_nets": 198,
+  "skipped": {
+   "led": 42,
+   "q": 40,
+   "conn": 2,
+   "other": 82
+  },
+  "ports": [
+   {
+    "name": "ADDR16",
+    "dir": "input",
+    "net": "G::ADDR16"
+   },
+   {
+    "name": "ADDR17",
+    "dir": "input",
+    "net": "G::ADDR17"
+   },
+   {
+    "name": "ADDR18",
+    "dir": "input",
+    "net": "G::ADDR18"
+   },
+   {
+    "name": "ADDR19",
+    "dir": "input",
+    "net": "G::ADDR19"
+   },
+   {
+    "name": "ADDR20",
+    "dir": "input",
+    "net": "G::ADDR20"
+   },
+   {
+    "name": "ADDR21",
+    "dir": "input",
+    "net": "G::ADDR21"
+   },
+   {
+    "name": "ADDR22",
+    "dir": "input",
+    "net": "G::ADDR22"
+   },
+   {
+    "name": "ADDR23",
+    "dir": "input",
+    "net": "G::ADDR23"
+   },
+   {
+    "name": "ARGMAX_BUSY_N",
+    "dir": "input",
+    "net": "G::ARGMAX_BUSY_N"
+   },
+   {
+    "name": "C1_BUSY_N",
+    "dir": "input",
+    "net": "G::C1_BUSY_N"
+   },
+   {
+    "name": "C1_MEM_nCE_B",
+    "dir": "input",
+    "net": "G::C1_MEM_NCE_B"
+   },
+   {
+    "name": "C1_MEM_nCE_IN",
+    "dir": "input",
+    "net": "G::C1_MEM_NCE_IN"
+   },
+   {
+    "name": "C1_MEM_nCE_MC",
+    "dir": "input",
+    "net": "G::C1_MEM_NCE_MC"
+   },
+   {
+    "name": "C1_MEM_nCE_OUT",
+    "dir": "input",
+    "net": "G::C1_MEM_NCE_OUT"
+   },
+   {
+    "name": "C1_MEM_nCE_Q",
+    "dir": "input",
+    "net": "G::C1_MEM_NCE_Q"
+   },
+   {
+    "name": "C1_MEM_nCE_W",
+    "dir": "input",
+    "net": "G::C1_MEM_NCE_W"
+   },
+   {
+    "name": "C1_MEM_REQ",
+    "dir": "input",
+    "net": "G::C1_MEM_REQ"
+   },
+   {
+    "name": "C1_MEM_WE",
+    "dir": "input",
+    "net": "G::C1_MEM_WE"
+   },
+   {
+    "name": "C2_BUSY_N",
+    "dir": "input",
+    "net": "G::C2_BUSY_N"
+   },
+   {
+    "name": "C2_MEM_nCE_B",
+    "dir": "input",
+    "net": "G::C2_MEM_NCE_B"
+   },
+   {
+    "name": "C2_MEM_nCE_IN",
+    "dir": "input",
+    "net": "G::C2_MEM_NCE_IN"
+   },
+   {
+    "name": "C2_MEM_nCE_MC",
+    "dir": "input",
+    "net": "G::C2_MEM_NCE_MC"
+   },
+   {
+    "name": "C2_MEM_nCE_OUT",
+    "dir": "input",
+    "net": "G::C2_MEM_NCE_OUT"
+   },
+   {
+    "name": "C2_MEM_nCE_Q",
+    "dir": "input",
+    "net": "G::C2_MEM_NCE_Q"
+   },
+   {
+    "name": "C2_MEM_nCE_W",
+    "dir": "input",
+    "net": "G::C2_MEM_NCE_W"
+   },
+   {
+    "name": "C2_MEM_REQ",
+    "dir": "input",
+    "net": "G::C2_MEM_REQ"
+   },
+   {
+    "name": "C2_MEM_WE",
+    "dir": "input",
+    "net": "G::C2_MEM_WE"
+   },
+   {
+    "name": "FC1_BUSY_N",
+    "dir": "input",
+    "net": "G::FC1_BUSY_N"
+   },
+   {
+    "name": "FC1_MEM_nCE_B",
+    "dir": "input",
+    "net": "G::FC1_MEM_NCE_B"
+   },
+   {
+    "name": "FC1_MEM_nCE_IN",
+    "dir": "input",
+    "net": "G::FC1_MEM_NCE_IN"
+   },
+   {
+    "name": "FC1_MEM_nCE_MC",
+    "dir": "input",
+    "net": "G::FC1_MEM_NCE_MC"
+   },
+   {
+    "name": "FC1_MEM_nCE_OUT",
+    "dir": "input",
+    "net": "G::FC1_MEM_NCE_OUT"
+   },
+   {
+    "name": "FC1_MEM_nCE_Q",
+    "dir": "input",
+    "net": "G::FC1_MEM_NCE_Q"
+   },
+   {
+    "name": "FC1_MEM_nCE_W",
+    "dir": "input",
+    "net": "G::FC1_MEM_NCE_W"
+   },
+   {
+    "name": "FC1_MEM_REQ",
+    "dir": "input",
+    "net": "G::FC1_MEM_REQ"
+   },
+   {
+    "name": "FC1_MEM_WE",
+    "dir": "input",
+    "net": "G::FC1_MEM_WE"
+   },
+   {
+    "name": "FC2_BUSY",
+    "dir": "input",
+    "net": "G::FC2_BUSY"
+   },
+   {
+    "name": "FC2_BUSY_N",
+    "dir": "input",
+    "net": "G::FC2_BUSY_N"
+   },
+   {
+    "name": "FC2_MEM_nCE_B",
+    "dir": "input",
+    "net": "G::FC2_MEM_NCE_B"
+   },
+   {
+    "name": "FC2_MEM_nCE_IN",
+    "dir": "input",
+    "net": "G::FC2_MEM_NCE_IN"
+   },
+   {
+    "name": "FC2_MEM_nCE_MC",
+    "dir": "input",
+    "net": "G::FC2_MEM_NCE_MC"
+   },
+   {
+    "name": "FC2_MEM_nCE_OUT",
+    "dir": "input",
+    "net": "G::FC2_MEM_NCE_OUT"
+   },
+   {
+    "name": "FC2_MEM_nCE_Q",
+    "dir": "input",
+    "net": "G::FC2_MEM_NCE_Q"
+   },
+   {
+    "name": "FC2_MEM_nCE_W",
+    "dir": "input",
+    "net": "G::FC2_MEM_NCE_W"
+   },
+   {
+    "name": "FC2_MEM_REQ",
+    "dir": "input",
+    "net": "G::FC2_MEM_REQ"
+   },
+   {
+    "name": "FC2_MEM_WE",
+    "dir": "input",
+    "net": "G::FC2_MEM_WE"
+   },
+   {
+    "name": "FC_SEL",
+    "dir": "input",
+    "net": "G::FC_SEL"
+   },
+   {
+    "name": "LEDPWR_A",
+    "dir": "input",
+    "net": "G::LEDPWR_A"
+   },
+   {
+    "name": "LOAD_EN",
+    "dir": "input",
+    "net": "G::LOAD_EN"
+   },
+   {
+    "name": "MEM_SEL0",
+    "dir": "input",
+    "net": "G::MEM_SEL0"
+   },
+   {
+    "name": "MEM_SEL1",
+    "dir": "input",
+    "net": "G::MEM_SEL1"
+   },
+   {
+    "name": "MEM_SEL2",
+    "dir": "input",
+    "net": "G::MEM_SEL2"
+   },
+   {
+    "name": "MEM_SEL3",
+    "dir": "input",
+    "net": "G::MEM_SEL3"
+   },
+   {
+    "name": "MEM_SEL4",
+    "dir": "input",
+    "net": "G::MEM_SEL4"
+   },
+   {
+    "name": "POOL1_BUSY",
+    "dir": "input",
+    "net": "G::POOL1_BUSY"
+   },
+   {
+    "name": "POOL1_BUSY_N",
+    "dir": "input",
+    "net": "G::POOL1_BUSY_N"
+   },
+   {
+    "name": "POOL1_MEM_nCE_IN",
+    "dir": "input",
+    "net": "G::POOL1_MEM_NCE_IN"
+   },
+   {
+    "name": "POOL1_MEM_nCE_OUT",
+    "dir": "input",
+    "net": "G::POOL1_MEM_NCE_OUT"
+   },
+   {
+    "name": "POOL1_MEM_REQ",
+    "dir": "input",
+    "net": "G::POOL1_MEM_REQ"
+   },
+   {
+    "name": "POOL1_MEM_WE",
+    "dir": "input",
+    "net": "G::POOL1_MEM_WE"
+   },
+   {
+    "name": "POOL2_BUSY",
+    "dir": "input",
+    "net": "G::POOL2_BUSY"
+   },
+   {
+    "name": "POOL2_BUSY_N",
+    "dir": "input",
+    "net": "G::POOL2_BUSY_N"
+   },
+   {
+    "name": "POOL2_MEM_nCE_IN",
+    "dir": "input",
+    "net": "G::POOL2_MEM_NCE_IN"
+   },
+   {
+    "name": "POOL2_MEM_nCE_OUT",
+    "dir": "input",
+    "net": "G::POOL2_MEM_NCE_OUT"
+   },
+   {
+    "name": "POOL2_MEM_REQ",
+    "dir": "input",
+    "net": "G::POOL2_MEM_REQ"
+   },
+   {
+    "name": "POOL2_MEM_WE",
+    "dir": "input",
+    "net": "G::POOL2_MEM_WE"
+   },
+   {
+    "name": "POOL_SEL",
+    "dir": "input",
+    "net": "G::POOL_SEL"
+   },
+   {
+    "name": "REQ",
+    "dir": "output",
+    "net": "G::REQ"
+   },
+   {
+    "name": "SCORE_RD",
+    "dir": "input",
+    "net": "G::SCORE_RD"
+   },
+   {
+    "name": "WE",
+    "dir": "output",
+    "net": "G::WE"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A0",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A0"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A1",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A1"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A2",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A2"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A3",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A3"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A4",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A4"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A5",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A5"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A6",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A6"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A7",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A7"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A8",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A8"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A9",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A9"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A10",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A10"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A11",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A11"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A12",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A12"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A13",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A13"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A14",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A14"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A15",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A15"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_D0",
+    "dir": "inout",
+    "net": "G::/B12_S10_TOP_IO/H_D0"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_D1",
+    "dir": "inout",
+    "net": "G::/B12_S10_TOP_IO/H_D1"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_D2",
+    "dir": "inout",
+    "net": "G::/B12_S10_TOP_IO/H_D2"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_D3",
+    "dir": "inout",
+    "net": "G::/B12_S10_TOP_IO/H_D3"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_D4",
+    "dir": "inout",
+    "net": "G::/B12_S10_TOP_IO/H_D4"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_D5",
+    "dir": "inout",
+    "net": "G::/B12_S10_TOP_IO/H_D5"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_D6",
+    "dir": "inout",
+    "net": "G::/B12_S10_TOP_IO/H_D6"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_D7",
+    "dir": "inout",
+    "net": "G::/B12_S10_TOP_IO/H_D7"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_MEM_SEL0",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_MEM_SEL0"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_MEM_SEL1",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_MEM_SEL1"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_MEM_SEL2",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_MEM_SEL2"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_MEM_SEL3",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_MEM_SEL3"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_MEM_SEL4",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_MEM_SEL4"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_LOAD_nOE",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_LOAD_NOE"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_LOAD_nWE",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_LOAD_NWE"
+   },
+   {
+    "name": "B12_S10_Top_IO_START_RAW",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/START_RAW"
+   },
+   {
+    "name": "B12_S10_Top_IO_RESET_RAW",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/RESET_RAW"
+   },
+   {
+    "name": "IMAGE_DONE_N",
+    "dir": "output",
+    "net": "G::IMAGE_DONE_N"
+   },
+   {
+    "name": "MODEL_DONE_N",
+    "dir": "output",
+    "net": "G::MODEL_DONE_N"
+   },
+   {
+    "name": "BUSY",
+    "dir": "output",
+    "net": "G::BUSY"
+   },
+   {
+    "name": "DONE",
+    "dir": "output",
+    "net": "G::DONE"
+   },
+   {
+    "name": "RESULT_VALID",
+    "dir": "output",
+    "net": "G::RESULT_VALID"
+   },
+   {
+    "name": "ERROR",
+    "dir": "output",
+    "net": "G::ERROR"
+   },
+   {
+    "name": "IMAGE_READY",
+    "dir": "output",
+    "net": "G::IMAGE_READY"
+   },
+   {
+    "name": "MODEL_READY",
+    "dir": "output",
+    "net": "G::MODEL_READY"
+   },
+   {
+    "name": "RESULT0",
+    "dir": "output",
+    "net": "G::RESULT0"
+   },
+   {
+    "name": "RESULT1",
+    "dir": "output",
+    "net": "G::RESULT1"
+   },
+   {
+    "name": "RESULT2",
+    "dir": "output",
+    "net": "G::RESULT2"
+   },
+   {
+    "name": "RESULT3",
+    "dir": "output",
+    "net": "G::RESULT3"
+   },
+   {
+    "name": "ERROR_CODE0",
+    "dir": "output",
+    "net": "G::ERROR_CODE0"
+   },
+   {
+    "name": "ERROR_CODE1",
+    "dir": "output",
+    "net": "G::ERROR_CODE1"
+   },
+   {
+    "name": "ERROR_CODE2",
+    "dir": "output",
+    "net": "G::ERROR_CODE2"
+   },
+   {
+    "name": "ERROR_CODE3",
+    "dir": "output",
+    "net": "G::ERROR_CODE3"
+   }
+  ]
+ },
+ {
+  "group": "B12",
+  "project": "74CNN-BRD",
+  "boards": [
+   "B12A_HOSTIO_b1",
+   "B12A_HOSTIO_b2",
+   "B12A_HOSTIO_b3"
+  ],
+  "instances": 10,
+  "boundary_nets": 63,
+  "internal_nets": 248,
+  "skipped": {
+   "led": 71,
+   "q": 61,
+   "conn": 3,
+   "other": 174
+  },
+  "ports": [
+   {
+    "name": "ADDR0",
+    "dir": "input",
+    "net": "G::ADDR0"
+   },
+   {
+    "name": "ADDR1",
+    "dir": "input",
+    "net": "G::ADDR1"
+   },
+   {
+    "name": "ADDR10",
+    "dir": "input",
+    "net": "G::ADDR10"
+   },
+   {
+    "name": "ADDR11",
+    "dir": "input",
+    "net": "G::ADDR11"
+   },
+   {
+    "name": "ADDR12",
+    "dir": "input",
+    "net": "G::ADDR12"
+   },
+   {
+    "name": "ADDR13",
+    "dir": "input",
+    "net": "G::ADDR13"
+   },
+   {
+    "name": "ADDR14",
+    "dir": "input",
+    "net": "G::ADDR14"
+   },
+   {
+    "name": "ADDR15",
+    "dir": "input",
+    "net": "G::ADDR15"
+   },
+   {
+    "name": "ADDR16",
+    "dir": "input",
+    "net": "G::ADDR16"
+   },
+   {
+    "name": "ADDR17",
+    "dir": "input",
+    "net": "G::ADDR17"
+   },
+   {
+    "name": "ADDR18",
+    "dir": "input",
+    "net": "G::ADDR18"
+   },
+   {
+    "name": "ADDR19",
+    "dir": "input",
+    "net": "G::ADDR19"
+   },
+   {
+    "name": "ADDR2",
+    "dir": "input",
+    "net": "G::ADDR2"
+   },
+   {
+    "name": "ADDR20",
+    "dir": "input",
+    "net": "G::ADDR20"
+   },
+   {
+    "name": "ADDR21",
+    "dir": "input",
+    "net": "G::ADDR21"
+   },
+   {
+    "name": "ADDR22",
+    "dir": "input",
+    "net": "G::ADDR22"
+   },
+   {
+    "name": "ADDR23",
+    "dir": "input",
+    "net": "G::ADDR23"
+   },
+   {
+    "name": "ADDR3",
+    "dir": "input",
+    "net": "G::ADDR3"
+   },
+   {
+    "name": "ADDR4",
+    "dir": "input",
+    "net": "G::ADDR4"
+   },
+   {
+    "name": "ADDR5",
+    "dir": "input",
+    "net": "G::ADDR5"
+   },
+   {
+    "name": "ADDR6",
+    "dir": "input",
+    "net": "G::ADDR6"
+   },
+   {
+    "name": "ADDR7",
+    "dir": "input",
+    "net": "G::ADDR7"
+   },
+   {
+    "name": "ADDR8",
+    "dir": "input",
+    "net": "G::ADDR8"
+   },
+   {
+    "name": "ADDR9",
+    "dir": "input",
+    "net": "G::ADDR9"
+   },
+   {
+    "name": "BUSY",
+    "dir": "input",
+    "net": "G::BUSY"
+   },
+   {
+    "name": "CLK",
+    "dir": "input",
+    "net": "G::CLK"
+   },
+   {
+    "name": "DONE",
+    "dir": "input",
+    "net": "G::DONE"
+   },
+   {
+    "name": "ERROR",
+    "dir": "input",
+    "net": "G::ERROR"
+   },
+   {
+    "name": "ERROR_CODE0",
+    "dir": "input",
+    "net": "G::ERROR_CODE0"
+   },
+   {
+    "name": "ERROR_CODE1",
+    "dir": "input",
+    "net": "G::ERROR_CODE1"
+   },
+   {
+    "name": "ERROR_CODE2",
+    "dir": "input",
+    "net": "G::ERROR_CODE2"
+   },
+   {
+    "name": "ERROR_CODE3",
+    "dir": "input",
+    "net": "G::ERROR_CODE3"
+   },
+   {
+    "name": "IMAGE_DONE_N",
+    "dir": "input",
+    "net": "G::IMAGE_DONE_N"
+   },
+   {
+    "name": "IMAGE_READY",
+    "dir": "input",
+    "net": "G::IMAGE_READY"
+   },
+   {
+    "name": "LEDPWR_A",
+    "dir": "input",
+    "net": "G::LEDPWR_A"
+   },
+   {
+    "name": "LOAD_DATA0",
+    "dir": "input",
+    "net": "G::LOAD_DATA0"
+   },
+   {
+    "name": "LOAD_DATA1",
+    "dir": "input",
+    "net": "G::LOAD_DATA1"
+   },
+   {
+    "name": "LOAD_DATA2",
+    "dir": "input",
+    "net": "G::LOAD_DATA2"
+   },
+   {
+    "name": "LOAD_DATA3",
+    "dir": "input",
+    "net": "G::LOAD_DATA3"
+   },
+   {
+    "name": "LOAD_DATA4",
+    "dir": "input",
+    "net": "G::LOAD_DATA4"
+   },
+   {
+    "name": "LOAD_DATA5",
+    "dir": "input",
+    "net": "G::LOAD_DATA5"
+   },
+   {
+    "name": "LOAD_DATA6",
+    "dir": "input",
+    "net": "G::LOAD_DATA6"
+   },
+   {
+    "name": "LOAD_DATA7",
+    "dir": "input",
+    "net": "G::LOAD_DATA7"
+   },
+   {
+    "name": "LOAD_EN",
+    "dir": "input",
+    "net": "G::LOAD_EN"
+   },
+   {
+    "name": "LOAD_nOE",
+    "dir": "input",
+    "net": "G::LOAD_NOE"
+   },
+   {
+    "name": "LOAD_nWE",
+    "dir": "input",
+    "net": "G::LOAD_NWE"
+   },
+   {
+    "name": "MEM_SEL0",
+    "dir": "input",
+    "net": "G::MEM_SEL0"
+   },
+   {
+    "name": "MEM_SEL1",
+    "dir": "input",
+    "net": "G::MEM_SEL1"
+   },
+   {
+    "name": "MEM_SEL2",
+    "dir": "input",
+    "net": "G::MEM_SEL2"
+   },
+   {
+    "name": "MEM_SEL3",
+    "dir": "input",
+    "net": "G::MEM_SEL3"
+   },
+   {
+    "name": "MEM_SEL4",
+    "dir": "input",
+    "net": "G::MEM_SEL4"
+   },
+   {
+    "name": "MODEL_DONE_N",
+    "dir": "input",
+    "net": "G::MODEL_DONE_N"
+   },
+   {
+    "name": "MODEL_READY",
+    "dir": "input",
+    "net": "G::MODEL_READY"
+   },
+   {
+    "name": "RESET_N",
+    "dir": "output",
+    "net": "G::RESET_N"
+   },
+   {
+    "name": "RESULT0",
+    "dir": "input",
+    "net": "G::RESULT0"
+   },
+   {
+    "name": "RESULT1",
+    "dir": "input",
+    "net": "G::RESULT1"
+   },
+   {
+    "name": "RESULT2",
+    "dir": "input",
+    "net": "G::RESULT2"
+   },
+   {
+    "name": "RESULT3",
+    "dir": "input",
+    "net": "G::RESULT3"
+   },
+   {
+    "name": "RESULT_VALID",
+    "dir": "input",
+    "net": "G::RESULT_VALID"
+   },
+   {
+    "name": "START",
+    "dir": "output",
+    "net": "G::START"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A0",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A0"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A1",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A1"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A2",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A2"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A3",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A3"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A4",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A4"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A5",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A5"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A6",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A6"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A7",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A7"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A8",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A8"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A9",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A9"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A10",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A10"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A11",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A11"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A12",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A12"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A13",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A13"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A14",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A14"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_A15",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_A15"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_D0",
+    "dir": "inout",
+    "net": "G::/B12_S10_TOP_IO/H_D0"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_D1",
+    "dir": "inout",
+    "net": "G::/B12_S10_TOP_IO/H_D1"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_D2",
+    "dir": "inout",
+    "net": "G::/B12_S10_TOP_IO/H_D2"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_D3",
+    "dir": "inout",
+    "net": "G::/B12_S10_TOP_IO/H_D3"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_D4",
+    "dir": "inout",
+    "net": "G::/B12_S10_TOP_IO/H_D4"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_D5",
+    "dir": "inout",
+    "net": "G::/B12_S10_TOP_IO/H_D5"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_D6",
+    "dir": "inout",
+    "net": "G::/B12_S10_TOP_IO/H_D6"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_D7",
+    "dir": "inout",
+    "net": "G::/B12_S10_TOP_IO/H_D7"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_MEM_SEL0",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_MEM_SEL0"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_MEM_SEL1",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_MEM_SEL1"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_MEM_SEL2",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_MEM_SEL2"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_MEM_SEL3",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_MEM_SEL3"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_MEM_SEL4",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_MEM_SEL4"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_LOAD_nOE",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_LOAD_NOE"
+   },
+   {
+    "name": "B12_S10_Top_IO_H_LOAD_nWE",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/H_LOAD_NWE"
+   },
+   {
+    "name": "B12_S10_Top_IO_START_RAW",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/START_RAW"
+   },
+   {
+    "name": "B12_S10_Top_IO_RESET_RAW",
+    "dir": "input",
+    "net": "G::/B12_S10_TOP_IO/RESET_RAW"
+   }
+  ]
+ }
+]

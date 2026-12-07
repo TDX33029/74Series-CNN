@@ -1,0 +1,17 @@
+[writer] C:\Users\Lenovo\AppData\Local\Programs\Python\Python310\python.exe D:/Document/tempPrj/74Series-CNN\work/apply_all.py --only B09A_FC2_b4,B09A_FC2_b5 --chunk 6
+[14:54:51] 待写 2 块
+[14:54:51] == B09A_FC2_b4 errors=0 failed=0 写板
+[15:10:22]    rc=0 931s tracks=1715 vias=333 drc={'Connection Error': 56, 'No Connection': 56} 信号网未连=0 PASS
+[15:10:22] == B09A_FC2_b5 errors=0 failed=20 写板
+[15:10:54]    写入未通过（rc=1, doc open: 
+document.open failed: connector did not respond — context deadline exceeded
+），重启 daemon 后整块重写
+[15:10:54]   !! 看门狗：EDA 无响应 apply failed
+[15:10:54]   !! 重启 CLI daemon（不动 EDA 应用）
+[15:11:07]      daemon 已恢复且文档可读（13s，窗口 1 个）
+[15:11:07]      前置窗口 B09R_FC2 -> ok=True
+[15:53:18]    未连信号网 20 个全部是计划 failed 网（F2 允许）
+[15:53:18]    rc=0 2518s tracks=2640 vias=475 drc={'Connection Error': 147, 'No Connection': 147, 'Netlist Error': 1} 信号网未连=20 PASS
+[15:53:18]    ⚠ Netlist Error=1（Import Changes 差异项；原理图/PCB 逐脚网名已单独比对过，仅登记不判 FAIL）
+[15:53:18]    非电源 Connection Error 网: ['/B09_S09_FC2/FC_PSUM8', 'FC2_ACC10', '/B09_S17_FC2/FC_RQ_Q8_5', '/B09_S17_FC2/FC_RQ_Q8_3', 'FC2_REQ_Q2', '/B09_S09_FC2/FC_SUM2', 'FC2_ACC3', '/B09_S09_FC2/FC_SUM3']
+[15:53:18] APPLYDONE  42 块，PASS 40

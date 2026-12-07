@@ -1,0 +1,37 @@
+{
+  "ok": false,
+  "dryRun": false,
+  "reconciled": false,
+  "replaceNets": [
+    "/B09_S17_FC2/FC_RQ_Q8_0",
+    "/B09_S17_FC2/FC_RQ_Q8_4",
+    "/B09_S17_FC2/FC_RQ_Q8_6",
+    "/B09_S17_FC2/FC_RQ_SAT_ANY",
+    "FC2_ACC11",
+    "FC2_ACC24"
+  ],
+  "passes": 2,
+  "linesDeleted": 12,
+  "viasDeleted": 0,
+  "linesCreated": 141,
+  "viasCreated": 25,
+  "leftoverSweeps": 0,
+  "otherNetsIntact": true,
+  "mismatches": [
+    {
+      "net": "/B09_S17_FC2/FC_RQ_Q8_0",
+      "layer": 18,
+      "kind": "length",
+      "expectedMil": 2693.7,
+      "actualMil": 2631.5
+    }
+  ]
+}
+
+⚠ staleRisk: PCB was mutated by pcb.line.create since the last reload — pcb.line.list (and DRC) may read stale engine state; authoritative workflows should save, run `easyeda doc reload`, then read back; if refresh fails, treat the data as unavailable
+⚠ staleRisk: PCB was mutated by pcb.line.create since the last reload — pcb.via.list (and DRC) may read stale engine state; authoritative workflows should save, run `easyeda doc reload`, then read back; if refresh fails, treat the data as unavailable
+⚠ staleRisk: PCB was mutated by pcb.via.create since the last reload — pcb.line.list (and DRC) may read stale engine state; authoritative workflows should save, run `easyeda doc reload`, then read back; if refresh fails, treat the data as unavailable
+⚠ staleRisk: PCB was mutated by pcb.via.create since the last reload — pcb.via.list (and DRC) may read stale engine state; authoritative workflows should save, run `easyeda doc reload`, then read back; if refresh fails, treat the data as unavailable
+⚠ staleRisk: PCB was mutated by pcb.route.delete since the last reload — pcb.line.list (and DRC) may read stale engine state; authoritative workflows should save, run `easyeda doc reload`, then read back; if refresh fails, treat the data as unavailable
+⚠ staleRisk: PCB was mutated by pcb.route.delete since the last reload — pcb.via.list (and DRC) may read stale engine state; authoritative workflows should save, run `easyeda doc reload`, then read back; if refresh fails, treat the data as unavailable
+board does not match the plan after 2 pass(es): 1 mismatch(es), first: net /B09_S17_FC2/FC_RQ_Q8_0 length

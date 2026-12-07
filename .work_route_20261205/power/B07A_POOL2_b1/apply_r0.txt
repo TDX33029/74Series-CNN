@@ -1,0 +1,59 @@
+{
+  "ok": false,
+  "dryRun": false,
+  "reconciled": false,
+  "replaceNets": [
+    "+5V",
+    "+VLED",
+    "GND"
+  ],
+  "passes": 3,
+  "linesDeleted": 324,
+  "viasDeleted": 0,
+  "linesCreated": 387,
+  "viasCreated": 0,
+  "leftoverSweeps": 3,
+  "otherNetsIntact": true,
+  "mismatches": [
+    {
+      "net": "+5V",
+      "layer": 1,
+      "kind": "length",
+      "expectedMil": 490.7,
+      "actualMil": 467.7
+    },
+    {
+      "net": "+5V",
+      "layer": 2,
+      "kind": "length",
+      "expectedMil": 222.2,
+      "actualMil": 170.1
+    },
+    {
+      "net": "+VLED",
+      "layer": 1,
+      "kind": "length",
+      "expectedMil": 170,
+      "actualMil": 151
+    },
+    {
+      "net": "+VLED",
+      "layer": 2,
+      "kind": "length",
+      "expectedMil": 1812.2,
+      "actualMil": 1433.2
+    },
+    {
+      "net": "GND",
+      "layer": 2,
+      "kind": "length",
+      "expectedMil": 1655.8,
+      "actualMil": 1275.1
+    }
+  ]
+}
+⚠ staleRisk: PCB was mutated by pcb.line.create since the last reload — pcb.line.list (and DRC) may read stale engine state; authoritative workflows should save, run `easyeda doc reload`, then read back; if refresh fails, treat the data as unavailable
+⚠ staleRisk: PCB was mutated by pcb.line.create since the last reload — pcb.via.list (and DRC) may read stale engine state; authoritative workflows should save, run `easyeda doc reload`, then read back; if refresh fails, treat the data as unavailable
+⚠ staleRisk: PCB was mutated by pcb.route.delete since the last reload — pcb.line.list (and DRC) may read stale engine state; authoritative workflows should save, run `easyeda doc reload`, then read back; if refresh fails, treat the data as unavailable
+⚠ staleRisk: PCB was mutated by pcb.route.delete since the last reload — pcb.via.list (and DRC) may read stale engine state; authoritative workflows should save, run `easyeda doc reload`, then read back; if refresh fails, treat the data as unavailable
+board does not match the plan after 3 pass(es): 5 mismatch(es), first: net +5V length

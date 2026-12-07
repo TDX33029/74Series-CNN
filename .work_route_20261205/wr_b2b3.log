@@ -1,0 +1,17 @@
+[writer] C:\Users\Lenovo\AppData\Local\Programs\Python\Python310\python.exe D:/Document/tempPrj/74Series-CNN\work/apply_all.py --chunk 6 --only B06A_CONV2_b2,B08A_FC1_b3 --skip-done
+[04:31:55] 待写 2 块
+[04:31:55] == B06A_CONV2_b2 errors=0 failed=7 写板
+[04:56:25]    未连信号网 7 个全部是计划 failed 网（F2 允许）
+[04:56:25]    rc=0 1447s tracks=2915 vias=458 drc={'Connection Error': 164, 'No Connection': 164, 'Netlist Error': 1} 信号网未连=7 PASS
+[04:56:25]    ⚠ Netlist Error=1（Import Changes 差异项；原理图/PCB 逐脚网名已单独比对过，仅登记不判 FAIL）
+[04:56:25]    非电源 Connection Error 网: ['/B06_S08_CONV2/C2_P4_2', '/B06_S08_CONV2/C2_P4_6', '/B06_S08_CONV2/C2_B1_4', '/B06_S08_CONV2/C2_B1_2', '/B06_S08_CONV2/C2_B1_7', '/B06_S08_CONV2/C2_PSUM9', '/B06_S08_CONV2/C2_PSUM11']
+[04:56:25] == B08A_FC1_b3 errors=0 failed=10 写板
+[04:57:10]    写入未通过（rc=1, doc open: 
+document.open failed: connector did not respond — context deadline exceeded
+），重启 daemon 后整块重写
+[04:57:10]   !! 看门狗：EDA 无响应 apply failed
+[04:57:10]   !! 重启 CLI daemon（不动 EDA 应用）
+[04:57:27]      daemon 已恢复且文档可读（17s，窗口 1 个）
+[04:57:27]      前置窗口 B08R_FC1 -> ok=False
+[04:58:09]    rc=1 31s tracks=None vias=None drc=- 信号网未连=0 CHECK
+[04:58:09] APPLYDONE  39 块，PASS 36

@@ -1,0 +1,49 @@
+{
+  "ok": false,
+  "dryRun": false,
+  "reconciled": false,
+  "replaceNets": [
+    "/B09_S09_FC2/FC_ACC_MR_N",
+    "/B09_S09_FC2/FC_BM4",
+    "/B09_S09_FC2/FC_PSUM14",
+    "/B09_S09_FC2/FC_PSUM16",
+    "/B09_S09_FC2/FC_SHIFT_EN",
+    "/B09_S17_FC2/FC_RQ_B23_6"
+  ],
+  "passes": 2,
+  "linesDeleted": 34,
+  "viasDeleted": 0,
+  "linesCreated": 36,
+  "viasCreated": 0,
+  "leftoverSweeps": 0,
+  "otherNetsIntact": true,
+  "mismatches": [
+    {
+      "net": "/B09_S09_FC2/FC_PSUM14",
+      "layer": 1,
+      "kind": "length",
+      "expectedMil": 2471.1,
+      "actualMil": 2439.1
+    },
+    {
+      "net": "/B09_S09_FC2/FC_PSUM14",
+      "layer": 2,
+      "kind": "length",
+      "expectedMil": 251.1,
+      "actualMil": 141.5
+    },
+    {
+      "net": "/B09_S09_FC2/FC_PSUM16",
+      "layer": 2,
+      "kind": "length",
+      "expectedMil": 247.8,
+      "actualMil": 139.9
+    }
+  ]
+}
+
+⚠ staleRisk: PCB was mutated by pcb.route.delete since the last reload — pcb.line.list (and DRC) may read stale engine state; authoritative workflows should save, run `easyeda doc reload`, then read back; if refresh fails, treat the data as unavailable
+⚠ staleRisk: PCB was mutated by pcb.route.delete since the last reload — pcb.via.list (and DRC) may read stale engine state; authoritative workflows should save, run `easyeda doc reload`, then read back; if refresh fails, treat the data as unavailable
+⚠ staleRisk: PCB was mutated by pcb.line.create since the last reload — pcb.line.list (and DRC) may read stale engine state; authoritative workflows should save, run `easyeda doc reload`, then read back; if refresh fails, treat the data as unavailable
+⚠ staleRisk: PCB was mutated by pcb.line.create since the last reload — pcb.via.list (and DRC) may read stale engine state; authoritative workflows should save, run `easyeda doc reload`, then read back; if refresh fails, treat the data as unavailable
+board does not match the plan after 2 pass(es): 3 mismatch(es), first: net /B09_S09_FC2/FC_PSUM14 length

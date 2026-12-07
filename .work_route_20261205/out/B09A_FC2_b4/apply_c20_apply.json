@@ -1,0 +1,44 @@
+{
+  "ok": false,
+  "dryRun": false,
+  "reconciled": false,
+  "replaceNets": [
+    "/B09_S09_FC2/FC_A0_6",
+    "/B09_S09_FC2/FC_A0_7",
+    "/B09_S09_FC2/FC_A0_D6",
+    "/B09_S09_FC2/FC_A0_D7",
+    "/B09_S09_FC2/FC_B0_0",
+    "/B09_S09_FC2/FC_B0_D0"
+  ],
+  "passes": 2,
+  "linesDeleted": 29,
+  "viasDeleted": 0,
+  "linesCreated": 151,
+  "viasCreated": 19,
+  "leftoverSweeps": 0,
+  "otherNetsIntact": true,
+  "mismatches": [
+    {
+      "net": "/B09_S09_FC2/FC_A0_7",
+      "layer": 15,
+      "kind": "length",
+      "expectedMil": 2704.7,
+      "actualMil": 2580.3
+    },
+    {
+      "net": "/B09_S09_FC2/FC_B0_0",
+      "layer": 16,
+      "kind": "length",
+      "expectedMil": 3280.6,
+      "actualMil": 3104.6
+    }
+  ]
+}
+
+⚠ staleRisk: PCB was mutated by pcb.via.create since the last reload — pcb.line.list (and DRC) may read stale engine state; authoritative workflows should save, run `easyeda doc reload`, then read back; if refresh fails, treat the data as unavailable
+⚠ staleRisk: PCB was mutated by pcb.via.create since the last reload — pcb.via.list (and DRC) may read stale engine state; authoritative workflows should save, run `easyeda doc reload`, then read back; if refresh fails, treat the data as unavailable
+⚠ staleRisk: PCB was mutated by pcb.route.delete since the last reload — pcb.line.list (and DRC) may read stale engine state; authoritative workflows should save, run `easyeda doc reload`, then read back; if refresh fails, treat the data as unavailable
+⚠ staleRisk: PCB was mutated by pcb.route.delete since the last reload — pcb.via.list (and DRC) may read stale engine state; authoritative workflows should save, run `easyeda doc reload`, then read back; if refresh fails, treat the data as unavailable
+⚠ staleRisk: PCB was mutated by pcb.line.create since the last reload — pcb.line.list (and DRC) may read stale engine state; authoritative workflows should save, run `easyeda doc reload`, then read back; if refresh fails, treat the data as unavailable
+⚠ staleRisk: PCB was mutated by pcb.line.create since the last reload — pcb.via.list (and DRC) may read stale engine state; authoritative workflows should save, run `easyeda doc reload`, then read back; if refresh fails, treat the data as unavailable
+board does not match the plan after 2 pass(es): 2 mismatch(es), first: net /B09_S09_FC2/FC_A0_7 length
