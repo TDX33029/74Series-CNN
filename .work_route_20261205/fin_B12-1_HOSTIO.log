@@ -1,0 +1,23 @@
+[23:54:52] B12-1_HOSTIO 就绪（125 个器件）
+[23:54:56] B12-1_HOSTIO 过孔规则 viaSize minOuter=0.4000mm → 用 15.75/11.81
+[23:54:57] B12-1_HOSTIO 补铺铜 [(1, 'GND'), (2, '+5V'), (15, 'GND'), (16, '+5V'), (17, 'GND'), (18, '+VLED')]
+[23:54:59]    L1 GND rc=0
+[23:55:01]    L2 +5V rc=0
+[23:55:04]    L15 GND rc=0
+[23:55:06]    L16 +5V rc=0
+[23:55:08]    L17 GND rc=0
+[23:55:10]    L18 +VLED rc=0
+[23:55:28] 板框范围 x[0.0..3937.0] y[-3228.3..0.0]
+[23:55:33] B12-1_HOSTIO r0 未连 {'+5V': 4, '+VLED': 21, 'GND': 40} / 电源脚 65
+[23:55:33] B12-1_HOSTIO r0 本轮只处理 10/65 个脚（分轮写，避免宿主写死）
+[23:55:33] B12-1_HOSTIO r0 方案 内孔10 逃逸0 直连0 失败0 []
+[23:55:43] B12-1_HOSTIO r0 写入 线0 孔10
+[23:56:02] B12-1_HOSTIO r0 复验 {'Connection Error': 73} 电源未连 {'+VLED': 16, 'GND': 40}（其中**焊盘** {'GND': 40, '+5V': 0, '+VLED': 15}）
+[23:56:05] 板框范围 x[0.0..3937.0] y[-3228.3..0.0]
+[23:56:09] B12-1_HOSTIO r1 未连 {'+VLED': 16, 'GND': 40} / 电源脚 55
+[23:56:09] B12-1_HOSTIO r1 本轮只处理 10/55 个脚（分轮写，避免宿主写死）
+[23:56:10] B12-1_HOSTIO r1 方案 内孔9 逃逸1 直连0 失败0 []
+[23:56:20] B12-1_HOSTIO r1 写入 线1 孔10
+[23:56:39] B12-1_HOSTIO r1 复验 {'Connection Error': 65} 电源未连 {'+VLED': 8, 'GND': 40}（其中**焊盘** {'GND': 40, '+5V': 0, '+VLED': 6}）
+[23:56:39] 汇总 -> D:/Document/tempPrj/74Series-CNN\.work_route_20261205/finish\_summary_235639.json
+[23:56:39]   {"board": "B12-1_HOSTIO", "rounds": [{"pads": 10, "lines": 0, "vias": 10, "conn": {"+VLED": 16, "/B12_S10_TOP_IO/H_MEM_SEL4": 4, "GND": 40, "LOAD_EN": 2, "MEM_SEL3": 11}, "counts": {"Connection Error": 73}, "fail": [], "left_pads": {"GND": 

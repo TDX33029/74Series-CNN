@@ -1,0 +1,23 @@
+[23:50:06] B03-4_MEMORY 就绪（91 个器件）
+[23:50:09] B03-4_MEMORY 过孔规则 viaSize minOuter=0.4000mm → 用 15.75/11.81
+[23:50:10] B03-4_MEMORY 补铺铜 [(1, 'GND'), (2, '+5V'), (15, 'GND'), (16, '+5V'), (17, 'GND'), (18, '+VLED')]
+[23:50:12]    L1 GND rc=0
+[23:50:14]    L2 +5V rc=0
+[23:50:16]    L15 GND rc=0
+[23:50:18]    L16 +5V rc=0
+[23:50:21]    L17 GND rc=0
+[23:50:23]    L18 +VLED rc=0
+[23:50:40] 板框范围 x[0.0..3937.0] y[-3228.3..0.0]
+[23:50:45] B03-4_MEMORY r0 未连 {'+VLED': 21, 'GND': 21} / 电源脚 42
+[23:50:45] B03-4_MEMORY r0 本轮只处理 10/42 个脚（分轮写，避免宿主写死）
+[23:50:45] B03-4_MEMORY r0 方案 内孔10 逃逸0 直连0 失败0 []
+[23:50:54] B03-4_MEMORY r0 写入 线0 孔10
+[23:51:13] B03-4_MEMORY r0 复验 {'Connection Error': 34, 'Netlist Error': 1} 电源未连 {'+VLED': 13, 'GND': 21}（其中**焊盘** {'GND': 21, '+5V': 0, '+VLED': 13}）
+[23:51:17] 板框范围 x[0.0..3937.0] y[-3228.3..0.0]
+[23:51:22] B03-4_MEMORY r1 未连 {'+VLED': 13, 'GND': 21} / 电源脚 34
+[23:51:22] B03-4_MEMORY r1 本轮只处理 10/34 个脚（分轮写，避免宿主写死）
+[23:51:23] B03-4_MEMORY r1 方案 内孔7 逃逸1 直连0 失败2 ['R4_1', 'R4032_1']
+[23:51:31] B03-4_MEMORY r1 写入 线1 孔8
+[23:51:52] B03-4_MEMORY r1 复验 {'Connection Error': 26, 'Netlist Error': 1} 电源未连 {'+VLED': 5, 'GND': 21}（其中**焊盘** {'GND': 21, '+5V': 0, '+VLED': 5}）
+[23:51:52] 汇总 -> D:/Document/tempPrj/74Series-CNN\.work_route_20261205/finish\_summary_235152.json
+[23:51:52]   {"board": "B03-4_MEMORY", "rounds": [{"pads": 10, "lines": 0, "vias": 10, "conn": {"+VLED": 13, "GND": 21}, "counts": {"Connection Error": 34, "Netlist Error": 1}, "fail": [], "left_pads": {"GND": 21, "+5V": 0, "+VLED": 13}}, {"pads": 10, "

@@ -1,0 +1,11 @@
+  project open rc=0 1s
+  L1 GND    rc=0 ok=True 2s
+  L2 +5V    rc=0 ok=True 2s
+  L15 GND    rc=0 ok=True 2s
+  L16 +5V    rc=0 ok=True 2s
+  L17 GND    rc=0 ok=True 2s
+  L18 +VLED  rc=0 ok=True 2s
+  rebuild rc=0 3s
+  save rc=0 2s
+  drc {'Connection Error': 8}
+  connection nets [('GND', 4), ('+5V', 2), ('+VLED', 2)]

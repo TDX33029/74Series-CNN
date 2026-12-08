@@ -1,0 +1,78 @@
+{
+ "updated": "2026-12-08",
+ "rule": "<5 用户手动；>=5 重布；全部铺铜",
+ "signal_rework": {
+  "B01_SUPERVISOR": {
+   "proj": "86c1d8c59be2462ebb49fab075a5c297",
+   "pcb": "564310954c577de3",
+   "nets": 5
+  },
+  "B03-2_MEMORY": {
+   "proj": "86c1d8c59be2462ebb49fab075a5c297",
+   "pcb": "7f08bbdec72478d8",
+   "nets": 5
+  },
+  "B03-3_MEMORY": {
+   "proj": "86c1d8c59be2462ebb49fab075a5c297",
+   "pcb": "7ce97899ea288f46",
+   "nets": 5
+  },
+  "B04R_CONV1-2": {
+   "proj": "f915e75a7ef6476a9362d994bfcd2727",
+   "pcb": "f074cb0a973e01e5",
+   "nets": 24
+  },
+  "B04R_CONV1-5": {
+   "proj": "f915e75a7ef6476a9362d994bfcd2727",
+   "pcb": "74ba51a0ef8bbd25",
+   "nets": 7
+  },
+  "B04R_CONV1-8": {
+   "proj": "f915e75a7ef6476a9362d994bfcd2727",
+   "pcb": "a0a645d6475e0d45",
+   "nets": 12
+  },
+  "B06A_CONV2_b8": {
+   "proj": "e454e80a3103434389e53635d4a89db0",
+   "pcb": "e7043881cedd9ec8",
+   "nets": 5
+  },
+  "B08A_FC1_b5": {
+   "proj": "197637d5cdfa4d5cbfd230d61ead03b7",
+   "pcb": "35b643778f59da31",
+   "nets": 5
+  },
+  "B08A_FC1_b6": {
+   "proj": "197637d5cdfa4d5cbfd230d61ead03b7",
+   "pcb": "3a980c983ea4a364",
+   "nets": 5
+  },
+  "B09A_FC2_b5": {
+   "proj": "dd45b3642e5d47e3ac763f4cfff3b711",
+   "pcb": "9d902d2bdd48f1e3",
+   "nets": 12
+  }
+ },
+ "user_manual": {
+  "B03-4_MEMORY": [
+   "MADDR16",
+   "MADDR17",
+   "POOL2_MEM_NCE_OUT"
+  ],
+  "B03-8_MEMORY": [
+   "POOL2_OUT_ADDR7"
+  ],
+  "B12-1_HOSTIO": [
+   "H_MEM_SEL4",
+   "LOAD_EN",
+   "MEM_SEL3"
+  ]
+ },
+ "cloud": {
+  "host": "xc7a75t@cancon.hpccube.com",
+  "port": 65023,
+  "remote": "/public/home/xc7a75t/pcbroute",
+  "signal": "bash cloud/push_jobs_after_reboot.sh signal",
+  "power": "bash cloud/push_jobs_after_reboot.sh power"
+ }
+}

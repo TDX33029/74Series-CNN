@@ -1,0 +1,163 @@
+{
+  "context": {
+    "projectUuid": "dd45b3642e5d47e3ac763f4cfff3b711",
+    "projectName": "B09R_FC2",
+    "documentUuid": "53b9e12875a52b19",
+    "documentType": "pcb",
+    "tabId": "53b9e12875a52b19@dd45b3642e5d47e3ac763f4cfff3b711"
+  },
+  "windowId": "21d0683a-6bcc-457f-9efe-1af52e56c5e2",
+  "createdAt": "2026-12-07T16:11:33.0155739Z",
+  "passed": false,
+  "total": 2,
+  "counts": {
+    "Connection Error": 2
+  },
+  "netCounts": {
+    "Connection Error": 1
+  },
+  "violations": [
+    {
+      "rule": "Connection Error",
+      "objType": "SMD Pad",
+      "ruleName": "Common",
+      "net": "+VLED",
+      "x": 918,
+      "y": 315.7,
+      "objs": [
+        "2c785e96eea3fe14e24"
+      ],
+      "message": "(+VLED): J3_10 is disconnected from other objects of the same network",
+      "globalIndex": "err124"
+    },
+    {
+      "rule": "Connection Error",
+      "objType": "SMD Pad",
+      "ruleName": "Common",
+      "net": "+VLED",
+      "x": 918,
+      "y": 315.7,
+      "objs": [
+        "e5ccc7463fd2afcde41"
+      ],
+      "message": "(+VLED): J4_9 is disconnected from other objects of the same network",
+      "globalIndex": "err125"
+    }
+  ],
+  "nativeResult": {
+    "passed": false,
+    "violations": [
+      {
+        "count": 2,
+        "list": [
+          {
+            "count": 2,
+            "doNotTranslate": true,
+            "list": [
+              {
+                "errorObjType": "SMD Pad",
+                "errorType": "Connection Error",
+                "explanation": {
+                  "errData": {
+                    "errorType": "No Connection",
+                    "globalIndex": "err124",
+                    "isFree": false,
+                    "layerIds": [
+                      1
+                    ],
+                    "name": "Common",
+                    "net": "+VLED",
+                    "obj1": "2c785e96eea3fe14e24",
+                    "obj1Suffix": "(+VLED): J3_10",
+                    "obj1Type": "SMD Pad",
+                    "position": {
+                      "x": 91.80000000000001,
+                      "y": 31.570050000000002
+                    }
+                  },
+                  "param": {
+                    "obj1": "Object 1",
+                    "type": "ConnectError"
+                  },
+                  "str": "{obj1} is disconnected from other objects of the same network"
+                },
+                "globalIndex": "err124",
+                "isFree": false,
+                "net": "+VLED",
+                "obj1": {
+                  "suffix": "(+VLED): J3_10",
+                  "typeName": "SMD Pad"
+                },
+                "objs": [
+                  "2c785e96eea3fe14e24"
+                ],
+                "parentId": "DRCTab|_|Errors|_|Connection Error|_|+VLED",
+                "pos": {
+                  "x": 91.80000000000001,
+                  "y": 31.570050000000002
+                },
+                "ruleName": "Common",
+                "visible": true
+              },
+              {
+                "errorObjType": "SMD Pad",
+                "errorType": "Connection Error",
+                "explanation": {
+                  "errData": {
+                    "errorType": "No Connection",
+                    "globalIndex": "err125",
+                    "isFree": false,
+                    "layerIds": [
+                      2
+                    ],
+                    "name": "Common",
+                    "net": "+VLED",
+                    "obj1": "e5ccc7463fd2afcde41",
+                    "obj1Suffix": "(+VLED): J4_9",
+                    "obj1Type": "SMD Pad",
+                    "position": {
+                      "x": 91.80000000000001,
+                      "y": 31.570049999999988
+                    }
+                  },
+                  "param": {
+                    "obj1": "Object 1",
+                    "type": "ConnectError"
+                  },
+                  "str": "{obj1} is disconnected from other objects of the same network"
+                },
+                "globalIndex": "err125",
+                "isFree": false,
+                "net": "+VLED",
+                "obj1": {
+                  "suffix": "(+VLED): J4_9",
+                  "typeName": "SMD Pad"
+                },
+                "objs": [
+                  "e5ccc7463fd2afcde41"
+                ],
+                "parentId": "DRCTab|_|Errors|_|Connection Error|_|+VLED",
+                "pos": {
+                  "x": 91.80000000000001,
+                  "y": 31.570049999999988
+                },
+                "ruleName": "Common",
+                "visible": true
+              }
+            ],
+            "name": "+VLED",
+            "title": "+VLED (2)",
+            "visible": true
+          }
+        ],
+        "name": "Connection Error",
+        "title": [
+          "Connection Error",
+          "(2)"
+        ],
+        "visible": true
+      }
+    ]
+  }
+}
+pcb drc: native verdict failed (Connection Error 2 row(s) across 1 net(s)); inspect the returned violations

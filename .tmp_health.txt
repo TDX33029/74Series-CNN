@@ -1,0 +1,113 @@
+{
+  "status": "found",
+  "host": "127.0.0.1",
+  "ports": "60832-60841",
+  "found": {
+    "port": 60832,
+    "service": "easyeda-agent",
+    "raw": {
+      "pid": 15224,
+      "service": "easyeda-agent",
+      "version": "v1.24.0",
+      "status": "ok",
+      "port": 60832,
+      "windows": [
+        {
+          "windowId": "886b63f1-d4b5-4e07-9cfa-c8e918c37aa2",
+          "connectorVersion": "1.24.0",
+          "easyedaVersion": "4.1.126",
+          "capabilities": [
+            "schematic.v1",
+            "pcb.v1"
+          ],
+          "host": {
+            "kind": "electron",
+            "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) JLCEDAPro/4.1.126.e878aa07 Chrome/146.0.7680.188 Electron/41.2.1-jlc-sa-win-x64.6 Safari/537.36"
+          },
+          "context": {
+            "projectUuid": "e454e80a3103434389e53635d4a89db0",
+            "projectName": "B06R_CONV2",
+            "pageVisibility": "visible"
+          },
+          "connectedAt": "2026-12-08T06:30:36.0275987Z",
+          "lastSeen": "2026-12-08T06:30:38.3179005Z",
+          "connectorVersionOk": true
+        }
+      ]
+    }
+  },
+  "versionGate": {
+    "cli": "v1.24.0",
+    "daemon": "v1.24.0",
+    "connectors": [
+      "1.24.0"
+    ],
+    "verdict": "ok",
+    "findings": [
+      {
+        "component": "daemon",
+        "version": "v1.24.0",
+        "severity": "ok",
+        "reason": "与 CLI 同版 v1.24.0"
+      },
+      {
+        "component": "connector",
+        "version": "1.24.0",
+        "severity": "ok",
+        "reason": "与 CLI 同版 v1.24.0"
+      }
+    ]
+  },
+  "hostCompatibility": {
+    "baseline": "4.0.0",
+    "recommended": "4.1.60",
+    "verdict": "ok",
+    "findings": [
+      {
+        "windowId": "886b63f1-d4b5-4e07-9cfa-c8e918c37aa2",
+        "version": "4.1.126",
+        "severity": "ok",
+        "reason": "EasyEDA Pro 4.1.126 满足 V4 主线基线"
+      }
+    ]
+  },
+  "checks": [
+    {
+      "name": "daemon",
+      "status": "ok",
+      "detail": "v1.24.0 运行在端口 60832"
+    },
+    {
+      "name": "connector",
+      "status": "ok",
+      "detail": "1 个窗口已连接（连接器 v1.24.0）"
+    },
+    {
+      "name": "versions",
+      "status": "ok",
+      "detail": "版本一致性:CLI / daemon 同版,connector major.minor 兼容 v1.24.0"
+    },
+    {
+      "name": "easyeda",
+      "status": "ok",
+      "detail": "EasyEDA 宿主:V4 主线（推荐基线 4.1.60）"
+    },
+    {
+      "name": "project",
+      "status": "ok",
+      "detail": "B06R_CONV2（当前 (unknown)）"
+    }
+  ],
+  "checked": [
+    {
+      "port": 60832,
+      "status": "ok"
+    }
+  ]
+}
+✓ daemon    v1.24.0 运行在端口 60832
+✓ connector 1 个窗口已连接（连接器 v1.24.0）
+✓ versions  版本一致性:CLI / daemon 同版,connector major.minor 兼容 v1.24.0
+✓ easyeda   EasyEDA 宿主:V4 主线（推荐基线 4.1.60）
+✓ project   B06R_CONV2（当前 (unknown)）
+就绪：可以开始操作 EasyEDA。

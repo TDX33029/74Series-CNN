@@ -1,0 +1,37 @@
+[16:42:51]      project open 返回 false，但工程确实已打开，继续
+B04R_CONV1-5       NO_DRC {} pads=None vias=None Nones
+B05A_POOL1_b1      PASS  {"Connection Error": 25, "Netlist Error": 1} pads=4 vias=4 24s
+B05A_POOL1_b4      PASS  {"Connection Error": 17, "Netlist Error": 1} pads=7 vias=4 26s
+B06A_CONV2_b2      PASS  {"Connection Error": 51, "Netlist Error": 1} pads=23 vias=27 34s
+B06A_CONV2_b3      PASS  {"Connection Error": 30} pads=2 vias=23 32s
+B07A_POOL2_b1      PASS  {"Connection Error": 21, "Netlist Error": 1} pads=4 vias=14 27s
+B07A_POOL2_b4      PASS  {"Connection Error": 12} pads=2 vias=2 23s
+B08A_FC1_b1        PASS  {"Connection Error": 13} pads=1 vias=12 28s
+B08A_FC1_b10       PASS  {"Connection Error": 8} pads=0 vias=2 32s
+B08A_FC1_b2        PASS  {"Connection Error": 8} pads=1 vias=5 28s
+B08A_FC1_b3        PASS  {"Connection Error": 17} pads=1 vias=15 29s
+B08A_FC1_b6        PASS  {"Connection Error": 49, "Netlist Error": 1} pads=4 vias=25 32s
+B09A_FC2_b2        PASS  {"Connection Error": 23} pads=3 vias=17 29s
+B09A_FC2_b4        PASS  {"Connection Error": 11} pads=2 vias=9 28s
+B09A_FC2_b5        PASS  {"Connection Error": 100, "Netlist Error": 1} pads=13 vias=51 33s
+B10A_ARGMAX_b1     PASS  {"Connection Error": 29} pads=6 vias=15 22s
+
+board                 焊盘     孔    间距  其它
+B06A_CONV2_b2         23    27     0  {"Netlist Error": 1}
+B09A_FC2_b5           13    51     0  {"Netlist Error": 1}
+B05A_POOL1_b4          7     4     0  {"Netlist Error": 1}
+B10A_ARGMAX_b1         6    15     0  {}
+B05A_POOL1_b1          4     4     0  {"Netlist Error": 1}
+B07A_POOL2_b1          4    14     0  {"Netlist Error": 1}
+B08A_FC1_b6            4    25     0  {"Netlist Error": 1}
+B09A_FC2_b2            3    17     0  {}
+B06A_CONV2_b3          2    23     0  {}
+B07A_POOL2_b4          2     2     0  {}
+B09A_FC2_b4            2     9     0  {}
+B08A_FC1_b1            1    12     0  {}
+B08A_FC1_b2            1     5     0  {}
+B08A_FC1_b3            1    15     0  {}
+B09A_FC2_b9            1     1     0  {}
+
+合计 未连电源焊盘 74；孤立电源孔 224（不影响电气）
+Clearance!=0 的板：0

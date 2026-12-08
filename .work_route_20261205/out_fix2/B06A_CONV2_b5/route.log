@@ -1,0 +1,18 @@
+[w] ASTAR_W=2.0
+[order] nets=165 edges=201
+[only] 2 nets restricted
+[seed] failed nets=2 pending edges=3
+  [iter 0] cap 1000000 pending 3
+[iter 0] pending=2 retried_fixed=1 12s
+  [LEDPWR_A] no rip-able blockers -> stuck
+  [iter 1] cap 3000000 pending 2
+[iter 1] pending=1 retried_fixed=1 35s
+  [DATA1] no rip-able blockers -> stuck
+  [iter 2] cap 8000000 pending 1
+[iter 2] pending=1 retried_fixed=0 36s
+  [DATA1] no rip-able blockers -> stuck
+  [iter 3] cap 8000000 pending 1
+[iter 3] pending=1 retried_fixed=0 36s
+  [DATA1] no rip-able blockers -> stuck
+{"routed": 164, "failed": 1, "lines": 1243, "vias": 177, "elapsed": 36.1}
+failed: ['DATA1']

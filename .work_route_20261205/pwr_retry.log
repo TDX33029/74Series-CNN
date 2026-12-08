@@ -1,0 +1,62 @@
+B10A_ARGMAX_b3     PASS  {"Connection Error": 24} pads=0 vias=8 21s
+B10A_ARGMAX_b4     PASS  {"Connection Error": 14} pads=0 vias=14 21s
+
+board                 焊盘     孔    间距  其它
+B06A_CONV2_b2         74    16     0  {"Netlist Error": 1}
+B10A_ARGMAX_b1        62     8     0  {}
+B09A_FC2_b5           14    50     0  {"Netlist Error": 1}
+B05A_POOL1_b4          7     4     0  {"Netlist Error": 1}
+B05A_POOL1_b1          6     2     0  {"Netlist Error": 1}
+B08A_FC1_b6            6    24     0  {"Netlist Error": 1}
+B07A_POOL2_b1          4    14     0  {"Netlist Error": 1}
+B09A_FC2_b2            3    17     0  {}
+B04R_CONV1-5           2     3     0  {}
+B06A_CONV2_b3          2    22     0  {}
+B07A_POOL2_b4          2     2     0  {}
+B08A_FC1_b1            2    10     0  {}
+B09A_FC2_b4            2     9     0  {}
+B08A_FC1_b10           1     1     0  {}
+B08A_FC1_b2            1     5     0  {}
+B08A_FC1_b3            1    15     0  {}
+B09A_FC2_b9            1     1     0  {}
+
+合计 未连电源焊盘 190；孤立电源孔 203（不影响电气）
+Clearance!=0 的板：0
+[16:14:41] B06A_CONV2_b2 就绪（103 个器件）
+[16:14:44] B06A_CONV2_b2 过孔规则 viaSize minOuter=0.4000mm → 用 15.75/11.81
+[16:14:54] B06A_CONV2_b2 r0 未连 {'+5V': 22, '+VLED': 30, 'GND': 38} / 电源脚 74
+[16:15:09] B06A_CONV2_b2 r0 方案 内孔68 逃逸3 直连2 失败1 ['Q205_2']
+[16:16:43] B06A_CONV2_b2 r0 写入 线5 孔71
+[16:17:33] B06A_CONV2_b2 r0 复验 {} 电源未连 {}（其中**焊盘** {'GND': 0, '+5V': 0, '+VLED': 0}）
+[16:17:33] B10A_ARGMAX_b1 FAIL 无窗口
+[16:17:33] B09A_FC2_b5 FAIL 无窗口
+[16:17:34] B05A_POOL1_b4 FAIL 无窗口
+[16:17:34] B05A_POOL1_b1 FAIL 无窗口
+[16:17:34] B08A_FC1_b6 FAIL 无窗口
+[16:17:34] B07A_POOL2_b1 FAIL 无窗口
+[16:17:34] B09A_FC2_b2 FAIL 无窗口
+[16:17:34] B04R_CONV1-5 FAIL 无窗口
+[16:17:34] B06A_CONV2_b3 FAIL 无窗口
+[16:17:34] B07A_POOL2_b4 FAIL 无窗口
+[16:17:34] B08A_FC1_b1 FAIL 无窗口
+[16:17:34] B09A_FC2_b4 FAIL 无窗口
+[16:17:34] B08A_FC1_b10 FAIL 无窗口
+[16:17:34] B08A_FC1_b2 FAIL 无窗口
+[16:17:34] B08A_FC1_b3 FAIL 无窗口
+[16:17:34] 汇总 -> D:/Document/tempPrj/74Series-CNN\.work_route_20261205/finish\_summary_161734.json
+[16:17:34]   {"board": "B06A_CONV2_b2", "rounds": [{"pads": 74, "lines": 5, "vias": 71, "conn": {}, "counts": {}, "fail": ["Q205_2"], "left_pads": {"GND": 0, "+5V": 0, "+VLED": 0}}]}
+[16:17:34]   {"board": "B10A_ARGMAX_b1", "error": "无窗口"}
+[16:17:34]   {"board": "B09A_FC2_b5", "error": "无窗口"}
+[16:17:34]   {"board": "B05A_POOL1_b4", "error": "无窗口"}
+[16:17:34]   {"board": "B05A_POOL1_b1", "error": "无窗口"}
+[16:17:34]   {"board": "B08A_FC1_b6", "error": "无窗口"}
+[16:17:34]   {"board": "B07A_POOL2_b1", "error": "无窗口"}
+[16:17:34]   {"board": "B09A_FC2_b2", "error": "无窗口"}
+[16:17:34]   {"board": "B04R_CONV1-5", "error": "无窗口"}
+[16:17:34]   {"board": "B06A_CONV2_b3", "error": "无窗口"}
+[16:17:34]   {"board": "B07A_POOL2_b4", "error": "无窗口"}
+[16:17:34]   {"board": "B08A_FC1_b1", "error": "无窗口"}
+[16:17:34]   {"board": "B09A_FC2_b4", "error": "无窗口"}
+[16:17:34]   {"board": "B08A_FC1_b10", "error": "无窗口"}
+[16:17:34]   {"board": "B08A_FC1_b2", "error": "无窗口"}
+[16:17:34]   {"board": "B08A_FC1_b3", "error": "无窗口"}

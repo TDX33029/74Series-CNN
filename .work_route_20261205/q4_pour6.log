@@ -1,0 +1,182 @@
+=== 04:34:00 B11-1_BUSFAB start mem=3824MB
+  project open rc=0 1s
+  L1 GND    rc=0 ok=True 11s
+  L2 +5V    rc=0 ok=True 3s
+  L15 GND    rc=0 ok=True 3s
+  L16 +5V    rc=0 ok=True 3s
+  L17 GND    rc=0 ok=True 2s
+  L18 +VLED  rc=0 ok=True 3s
+  rebuild rc=0 3s
+  save rc=0 2s
+  drc {'Connection Error': 42}
+  connection nets [('+VLED', 21), ('GND', 21)]
+=== 04:34:47 B11-1_BUSFAB end   mem=5308MB windows=1
+#### 内存 5041MB 偏高，先重启
+#### 04:34:50 重启 EDA (windows=1)
+#### EDA 恢复 windows=1 mem=2548MB
+=== 04:36:10 B11-2_BUSFAB start mem=2548MB
+  project open rc=0 1s
+  L1 GND    rc=0 ok=True 10s
+  L2 +5V    rc=0 ok=True 3s
+  L15 GND    rc=0 ok=True 3s
+  L16 +5V    rc=0 ok=True 3s
+  L17 GND    rc=0 ok=True 2s
+  L18 +VLED  rc=0 ok=True 3s
+  rebuild rc=0 3s
+  save rc=0 2s
+  drc {'Connection Error': 42}
+  connection nets [('+VLED', 21), ('GND', 21)]
+=== 04:36:54 B11-2_BUSFAB end   mem=4373MB windows=1
+=== 04:36:57 B12-2_HOSTIO start mem=4210MB
+  project open rc=0 2s
+  L1 GND    rc=0 ok=True 11s
+  L2 +5V    rc=0 ok=True 3s
+  L15 GND    rc=0 ok=True 3s
+  L16 +5V    rc=0 ok=True 3s
+  L17 GND    rc=0 ok=True 2s
+  L18 +VLED  rc=0 ok=True 2s
+  rebuild rc=0 3s
+  save rc=0 2s
+  drc {'Connection Error': 42}
+  connection nets [('+VLED', 21), ('GND', 21)]
+=== 04:37:43 B12-2_HOSTIO end   mem=5295MB windows=1
+#### 内存 5245MB 偏高，先重启
+#### 04:37:46 重启 EDA (windows=1)
+#### EDA 恢复 windows=1 mem=3169MB
+=== 04:39:06 B12-3_HOSTIO start mem=3169MB
+  project open rc=0 1s
+  L1 GND    rc=0 ok=True 11s
+  L2 +5V    rc=0 ok=True 3s
+  L15 GND    rc=0 ok=True 2s
+  L16 +5V    rc=0 ok=True 3s
+  L17 GND    rc=0 ok=True 2s
+  L18 +VLED  rc=0 ok=True 3s
+  rebuild rc=0 3s
+  save rc=0 2s
+  drc {'Connection Error': 58}
+  connection nets [('GND', 37), ('+VLED', 21)]
+=== 04:39:50 B12-3_HOSTIO end   mem=4871MB windows=1
+=== 04:39:53 B01_SUPERVISOR start mem=4819MB
+  project open rc=0 1s
+  L1 GND    rc=0 ok=True 11s
+  L2 +5V    rc=0 ok=True 3s
+  L15 GND    rc=0 ok=True 3s
+  L16 +5V    rc=0 ok=True 3s
+  L17 GND    rc=0 ok=True 3s
+  L18 +VLED  rc=0 ok=True 3s
+  rebuild rc=0 6s
+  save rc=0 2s
+  drc {'Connection Error': 54}
+  connection nets [('+5V', 32), ('+VLED', 20), ('GND', 2)]
+=== 04:40:45 B01_SUPERVISOR end   mem=5587MB windows=1
+#### 内存 5291MB 偏高，先重启
+#### 04:40:48 重启 EDA (windows=1)
+#### EDA 恢复 windows=1 mem=2648MB
+=== 04:42:12 B04R_CONV1-1 start mem=2652MB
+  project open rc=0 21s
+  L1 GND    rc=0 ok=True 10s
+  L2 +5V    rc=0 ok=True 3s
+  L15 GND    rc=0 ok=True 3s
+  L16 +5V    rc=0 ok=True 3s
+  L17 GND    rc=0 ok=True 3s
+  L18 +VLED  rc=0 ok=True 2s
+  rebuild rc=0 3s
+  save rc=0 1s
+  drc {}
+  connection nets []
+=== 04:43:13 B04R_CONV1-1 end   mem=2399MB windows=1
+=== 04:43:16 B04R_CONV1-3 start mem=2401MB
+  project open rc=0 1s
+  L1 GND    rc=0 ok=True 9s
+  L2 +5V    rc=0 ok=True 3s
+  L15 GND    rc=0 ok=True 4s
+  L16 +5V    rc=0 ok=True 4s
+  L17 GND    rc=0 ok=True 3s
+  L18 +VLED  rc=0 ok=True 3s
+  rebuild rc=0 4s
+  save rc=0 2s
+  drc {'Connection Error': 14}
+  connection nets [('+VLED', 12), ('+5V', 2)]
+=== 04:44:03 B04R_CONV1-3 end   mem=3086MB windows=1
+=== 04:44:06 B04R_CONV1-4 start mem=2960MB
+  project open rc=0 1s
+  L1 GND    rc=0 ok=True 10s
+  L2 +5V    rc=0 ok=True 2s
+  L15 GND    rc=0 ok=True 2s
+  L16 +5V    rc=0 ok=True 2s
+  L17 GND    rc=0 ok=True 2s
+  L18 +VLED  rc=0 ok=True 2s
+  rebuild rc=0 3s
+  save rc=0 2s
+  drc {'Connection Error': 10}
+  connection nets [('+VLED', 4), ('GND', 4), ('+5V', 2)]
+=== 04:44:49 B04R_CONV1-4 end   mem=4066MB windows=1
+=== 04:44:52 B04R_CONV1-6 start mem=3989MB
+  project open rc=0 1s
+  L1 GND    rc=0 ok=True 14s
+  L2 +5V    rc=0 ok=True 2s
+  L15 GND    rc=0 ok=True 2s
+  L16 +5V    rc=0 ok=True 4s
+  L17 GND    rc=0 ok=True 4s
+  L18 +VLED  rc=0 ok=True 7s
+  rebuild rc=0 5s
+  save rc=0 1s
+  drc {'Connection Error': 23}
+  connection nets [('GND', 12), ('+VLED', 11)]
+=== 04:45:59 B04R_CONV1-6 end   mem=4405MB windows=1
+=== 04:46:02 B04R_CONV1-7 start mem=4402MB
+  project open rc=0 1s
+  L1 GND    rc=0 ok=True 14s
+  L2 +5V    rc=0 ok=True 4s
+  L15 GND    rc=0 ok=True 4s
+  L16 +5V    rc=0 ok=True 4s
+  L17 GND    rc=0 ok=True 7s
+  L18 +VLED  rc=0 ok=True 4s
+  rebuild rc=0 6s
+  save rc=0 1s
+  drc {'Connection Error': 6}
+  connection nets [('GND', 4), ('+5V', 2)]
+=== 04:47:15 B04R_CONV1-7 end   mem=5247MB windows=1
+#### 内存 5247MB 偏高，先重启
+#### 04:47:17 重启 EDA (windows=1)
+#### EDA 恢复 windows=1 mem=3091MB
+=== 04:48:37 B04R_CONV1-9 start mem=3094MB
+  project open rc=0 13s
+  L1 GND    rc=0 ok=True 7s
+  L2 +5V    rc=0 ok=True 1s
+  L15 GND    rc=0 ok=True 1s
+  L16 +5V    rc=0 ok=True 1s
+  L17 GND    rc=0 ok=True 1s
+  L18 +VLED  rc=0 ok=True 1s
+  rebuild rc=0 2s
+  save rc=0 1s
+  drc {'Connection Error': 21}
+  connection nets [('GND', 14), ('+VLED', 7)]
+=== 04:49:16 B04R_CONV1-9 end   mem=2245MB windows=1
+=== 04:49:18 B04R_CONV1-10 start mem=2188MB
+  project open rc=0 0s
+  L1 GND    rc=0 ok=True 7s
+  L2 +5V    rc=0 ok=True 1s
+  L15 GND    rc=0 ok=True 1s
+  L16 +5V    rc=0 ok=True 1s
+  L17 GND    rc=0 ok=True 1s
+  L18 +VLED  rc=0 ok=True 1s
+  rebuild rc=0 2s
+  save rc=0 1s
+  drc {'Connection Error': 22}
+  connection nets [('GND', 12), ('+VLED', 10)]
+=== 04:49:44 B04R_CONV1-10 end   mem=2941MB windows=1
+=== 04:49:47 B04R_CONV1-11 start mem=2942MB
+  project open rc=0 0s
+  L1 GND    rc=0 ok=True 7s
+  L2 +5V    rc=0 ok=True 1s
+  L15 GND    rc=0 ok=True 1s
+  L16 +5V    rc=0 ok=True 1s
+  L17 GND    rc=0 ok=True 1s
+  L18 +VLED  rc=0 ok=True 1s
+  rebuild rc=0 3s
+  save rc=0 1s
+  drc {'Connection Error': 16, 'Netlist Error': 1}
+  connection nets [('GND', 16)]
+=== 04:50:16 B04R_CONV1-11 end   mem=3935MB windows=1
+=== ALL DONE 04:50:19
