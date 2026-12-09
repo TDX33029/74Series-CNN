@@ -1,0 +1,403 @@
+{
+ "board": "B01_SUPERVISOR",
+ "backup": ".work_route_20261205/bridge/B01_SUPERVISOR_predeleteA_20261209_203408.json",
+ "deleted": [
+  {
+   "designator": "LED_RESULT_VALID_CLEAR_N",
+   "pid": "3a7924aa46a7279e",
+   "rc": 0
+  },
+  {
+   "designator": "R1039",
+   "pid": "0688984d3bc7418f",
+   "rc": 0
+  },
+  {
+   "designator": "Q1020",
+   "pid": "9520edab92a36be8",
+   "rc": 0
+  },
+  {
+   "designator": "LED_READY_I",
+   "pid": "2d79782696562310",
+   "rc": 0
+  },
+  {
+   "designator": "R1037",
+   "pid": "501eb93d6319c523",
+   "rc": 0
+  },
+  {
+   "designator": "Q1019",
+   "pid": "1e9a0288f5abf870",
+   "rc": 0
+  },
+  {
+   "designator": "LED_RESULT_VALID_SET",
+   "pid": "7301215e5b6d759f",
+   "rc": 0
+  },
+  {
+   "designator": "R1043",
+   "pid": "44b4a33df073b7c4",
+   "rc": 0
+  },
+  {
+   "designator": "Q1022",
+   "pid": "a19044868f00de3a",
+   "rc": 0
+  },
+  {
+   "designator": "LED_DONE",
+   "pid": "1b67963f0b8abe1d",
+   "rc": 0
+  },
+  {
+   "designator": "R1009",
+   "pid": "85e3b488001d3a7d",
+   "rc": 0
+  },
+  {
+   "designator": "Q1005",
+   "pid": "86fdfee6b42b9a60",
+   "rc": 0
+  },
+  {
+   "designator": "LED_BUSY_I",
+   "pid": "590632debfef8c98",
+   "rc": 0
+  },
+  {
+   "designator": "R1015",
+   "pid": "f0f584accf0cd669",
+   "rc": 0
+  },
+  {
+   "designator": "Q1008",
+   "pid": "e73d5192b2068992",
+   "rc": 0
+  },
+  {
+   "designator": "LED_BUSY",
+   "pid": "c263fb893959eda7",
+   "rc": 0
+  },
+  {
+   "designator": "R1007",
+   "pid": "3753ee3ee333ff2f",
+   "rc": 0
+  },
+  {
+   "designator": "Q1004",
+   "pid": "1d1800c2130ac1d3",
+   "rc": 0
+  }
+ ],
+ "failed": [],
+ "before_counts": {
+  "Connection Error": 23
+ },
+ "after_counts": {
+  "Connection Error": 21,
+  "Netlist Error": 1
+ },
+ "after_passed": false,
+ "conn_nets": {
+  "$1N2167": 1,
+  "$1N2174": 1,
+  "$1N2310": 1,
+  "$1N2387": 1,
+  "$1N2394": 1,
+  "$1N2408": 1,
+  "+5V": 4,
+  "+VLED": 7,
+  "GND": 4
+ },
+ "violations": [
+  {
+   "rule": "Connection Error",
+   "objType": "Track",
+   "ruleName": "Common",
+   "net": "$1N2167",
+   "x": 3655.25,
+   "y": -1856.18,
+   "objs": [
+    "bd56211c0a7d0935"
+   ],
+   "message": "($1N2167): e3160 is a free track",
+   "globalIndex": "err645"
+  },
+  {
+   "rule": "Connection Error",
+   "objType": "Track",
+   "ruleName": "Common",
+   "net": "$1N2174",
+   "x": 3655.25,
+   "y": -1606.18,
+   "objs": [
+    "eacd4940773c5b58"
+   ],
+   "message": "($1N2174): e3104 is a free track",
+   "globalIndex": "err644"
+  },
+  {
+   "rule": "Connection Error",
+   "objType": "Track",
+   "ruleName": "Common",
+   "net": "$1N2310",
+   "x": 3655.25,
+   "y": -1731.18,
+   "objs": [
+    "a97b3f2072aaed7c"
+   ],
+   "message": "($1N2310): e3846 is a free track",
+   "globalIndex": "err646"
+  },
+  {
+   "rule": "Connection Error",
+   "objType": "Track",
+   "ruleName": "Common",
+   "net": "$1N2387",
+   "x": 3655.25,
+   "y": -1970.36,
+   "objs": [
+    "a3501730531254d6"
+   ],
+   "message": "($1N2387): e4916 is a free track",
+   "globalIndex": "err647"
+  },
+  {
+   "rule": "Connection Error",
+   "objType": "Track",
+   "ruleName": "Common",
+   "net": "$1N2394",
+   "x": 3655.25,
+   "y": -861.46,
+   "objs": [
+    "7df084b90b1a2d85"
+   ],
+   "message": "($1N2394): e4929 is a free track",
+   "globalIndex": "err648"
+  },
+  {
+   "rule": "Connection Error",
+   "objType": "Track",
+   "ruleName": "Common",
+   "net": "$1N2408",
+   "x": 3655.25,
+   "y": -1356.18,
+   "objs": [
+    "0d1f32edba61be23"
+   ],
+   "message": "($1N2408): e4940 is a free track",
+   "globalIndex": "err649"
+  },
+  {
+   "rule": "Connection Error",
+   "objType": "Track",
+   "ruleName": "Common",
+   "net": "+5V",
+   "x": 3495,
+   "y": -1978.35,
+   "objs": [
+    "90d3b0f2d70a0b51"
+   ],
+   "message": "(+5V): e6355 is disconnected from other objects of the same network",
+   "globalIndex": "err661"
+  },
+  {
+   "rule": "Connection Error",
+   "objType": "Track",
+   "ruleName": "Common",
+   "net": "+5V",
+   "x": 3424.55,
+   "y": -1980.45,
+   "objs": [
+    "becced2d83806ef7"
+   ],
+   "message": "(+5V): e6648 is disconnected from other objects of the same network",
+   "globalIndex": "err662"
+  },
+  {
+   "rule": "Connection Error",
+   "objType": "TH Pad",
+   "ruleName": "Common",
+   "net": "+5V",
+   "x": 3359.09,
+   "y": -447,
+   "objs": [
+    "0e14587d1ac5394be62"
+   ],
+   "message": "(+5V): U1024_15 is disconnected from other objects of the same network",
+   "globalIndex": "err663"
+  },
+  {
+   "rule": "Connection Error",
+   "objType": "TH Pad",
+   "ruleName": "Common",
+   "net": "+5V",
+   "x": 3359.09,
+   "y": -247,
+   "objs": [
+    "0e14587d1ac5394be66"
+   ],
+   "message": "(+5V): U1024_13 is disconnected from other objects of the same network",
+   "globalIndex": "err664"
+  },
+  {
+   "rule": "Connection Error",
+   "objType": "Track",
+   "ruleName": "Common",
+   "net": "+VLED",
+   "x": 3145,
+   "y": -1968.35,
+   "objs": [
+    "259084b3eb852424"
+   ],
+   "message": "(+VLED): e6189 is disconnected from other objects of the same network",
+   "globalIndex": "err654"
+  },
+  {
+   "rule": "Connection Error",
+   "objType": "Track",
+   "ruleName": "Common",
+   "net": "+VLED",
+   "x": 3150,
+   "y": -1953.35,
+   "objs": [
+    "1058c3aef541f756"
+   ],
+   "message": "(+VLED): e6187 is disconnected from other objects of the same network",
+   "globalIndex": "err655"
+  },
+  {
+   "rule": "Connection Error",
+   "objType": "Track",
+   "ruleName": "Common",
+   "net": "+VLED",
+   "x": 3150,
+   "y": -2355,
+   "objs": [
+    "ecc55e09b0912916"
+   ],
+   "message": "(+VLED): e6359 is disconnected from other objects of the same network",
+   "globalIndex": "err656"
+  },
+  {
+   "rule": "Connection Error",
+   "objType": "SMD Pad",
+   "ruleName": "Common",
+   "net": "+VLED",
+   "x": 3142.96,
+   "y": -2336.5,
+   "objs": [
+    "12a287f3b871d5aae13"
+   ],
+   "message": "(+VLED): R1033_1 is disconnected from other objects of the same network",
+   "globalIndex": "err657"
+  },
+  {
+   "rule": "Connection Error",
+   "objType": "Track",
+   "ruleName": "Common",
+   "net": "+VLED",
+   "x": 3170,
+   "y": -1695,
+   "objs": [
+    "6cd11e211f5dfdad"
+   ],
+   "message": "(+VLED): e6417 is disconnected from other objects of the same network",
+   "globalIndex": "err658"
+  },
+  {
+   "rule": "Connection Error",
+   "objType": "Track",
+   "ruleName": "Common",
+   "net": "+VLED",
+   "x": 3120,
+   "y": -1714.93,
+   "objs": [
+    "cb74b00181139d10"
+   ],
+   "message": "(+VLED): e6584 is disconnected from other objects of the same network",
+   "globalIndex": "err659"
+  },
+  {
+   "rule": "Connection Error",
+   "objType": "Track",
+   "ruleName": "Common",
+   "net": "+VLED",
+   "x": 3135,
+   "y": -1565,
+   "objs": [
+    "e2c53695770244da"
+   ],
+   "message": "(+VLED): e6400 is disconnected from other objects of the same network",
+   "globalIndex": "err660"
+  },
+  {
+   "rule": "Connection Error",
+   "objType": "SMD Pad",
+   "ruleName": "Common",
+   "net": "GND",
+   "x": 3552.4,
+   "y": -422.13,
+   "objs": [
+    "a738930a9400848de10"
+   ],
+   "message": "(GND): Q1010_2 is disconnected from other objects of the same network",
+   "globalIndex": "err650"
+  },
+  {
+   "rule": "Connection Error",
+   "objType": "Track",
+   "ruleName": "Common",
+   "net": "GND",
+   "x": 3552.35,
+   "y": -422.12,
+   "objs": [
+    "fb3b4025086aa1b7"
+   ],
+   "message": "(GND): e6650 is disconnected from other objects of the same network",
+   "globalIndex": "err651"
+  },
+  {
+   "rule": "Connection Error",
+   "objType": "TH Pad",
+   "ruleName": "Common",
+   "net": "GND",
+   "x": 3267.8,
+   "y": -1758.35,
+   "objs": [
+    "b4bab79cfdf7acb0e59"
+   ],
+   "message": "(GND): U1013_7 is disconnected from other objects of the same network",
+   "globalIndex": "err652"
+  },
+  {
+   "rule": "Connection Error",
+   "objType": "Via",
+   "ruleName": "Common",
+   "net": "GND",
+   "x": 3522.4,
+   "y": -1672.1,
+   "objs": [
+    "7435465896354244"
+   ],
+   "message": "(GND): e267 is disconnected from other objects of the same network",
+   "globalIndex": "err653"
+  },
+  {
+   "rule": "Netlist Error",
+   "objType": "Netlist Error",
+   "ruleName": "Import Changes",
+   "objs": [
+    "err643"
+   ],
+   "message": "PCB and schematic netlist does not match. You can click on the rule name \"Import Changes\" to view the difference.",
+   "globalIndex": "err643"
+  }
+ ],
+ "dump_updated": true,
+ "ncomp_after": 107
+}

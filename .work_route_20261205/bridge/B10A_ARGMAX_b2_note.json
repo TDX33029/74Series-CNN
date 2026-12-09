@@ -1,0 +1,40 @@
+{
+ "board": "B10A_ARGMAX_b2",
+ "status": "baseline restored (2 disc vias remain)",
+ "date": "2026-12-09",
+ "disc_vias": [
+  {
+   "id": "8d0034df977e1fd1",
+   "at": [
+    749.7,
+    1537.4
+   ]
+  },
+  {
+   "id": "0b4278c245d11835",
+   "at": [
+    791.9,
+    1424.7
+   ]
+  }
+ ],
+ "tried_and_failed": [
+  "center-to-center track to connected small via (749.7,1585.4) / to U6030.10 pad center",
+  "overshoot 4.4mil past disc via center",
+  "through-line crossing disc via center ending in annulus",
+  "fill-directed tracks ending inside L1 fill band",
+  "annulus-endpoint tracks (start dist 6.9 from disc via center)",
+  "anchor via at (745,1520) in L1 fill (Hole-to-Hole 6.2<11.8 vs disc via; also fill band is island)",
+  "anchor via at (810,1424.7) (Hole-to-Hole vs discVia2)"
+ ],
+ "diagnosis": [
+  "both disc vias have NO same-net track touching them on any layer in baseline",
+  "L1 GND fill near them is split into island bands by signal tracks (FIL.inside bands (1508,1522),(1601,1622) at x=749.7)",
+  "lane x=791.9 L1 fill band (1350,1472) contains discVia2+U6030.10 pad but is itself not merged to main (track still disc when drawn fully inside it)",
+  "connVia (749.7,1585.4) not in any fill either; connected via U6003.7 pad copper overlap only",
+  "hole-hole rule (>=11.8 edge) forbids new via within (11.8+11.81)/... center dist <23.6 of these vias, i.e. no adjacent anchor via possible"
+ ],
+ "next": [
+  "BFS track on L15/L17 from disc via annulus to a MAIN-fill via/pad (not L1 band) with per-segment exact check; or via-in-pad on U6030.10/U6003.7 annulus then track."
+ ]
+}

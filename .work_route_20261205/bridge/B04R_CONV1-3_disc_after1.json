@@ -1,0 +1,718 @@
+{
+ "context": {
+  "projectUuid": "f915e75a7ef6476a9362d994bfcd2727",
+  "projectName": "74CNN-BRD-1129",
+  "documentUuid": "6fe8357523c65649",
+  "documentType": "pcb",
+  "tabId": "6fe8357523c65649@f915e75a7ef6476a9362d994bfcd2727"
+ },
+ "windowId": "7c62455f-abd0-47f0-8e33-eecdf42e87fb",
+ "createdAt": "2026-12-09T03:52:57.8924779Z",
+ "passed": false,
+ "total": 9,
+ "counts": {
+  "Clearance Error": 7,
+  "Connection Error": 2
+ },
+ "netCounts": {
+  "Clearance Error": 3,
+  "Connection Error": 1
+ },
+ "violations": [
+  {
+   "rule": "Clearance Error",
+   "objType": "TH Pad to Track",
+   "ruleName": "copperThickness1oz",
+   "net": "+5V",
+   "x": 1513.88,
+   "y": 437.21,
+   "layer": "Inner2",
+   "objs": [
+    "3180df585c5c78d7",
+    "9fcd4f03734450cde54"
+   ],
+   "message": "(+5V): e834 to (/B04_S07_CONV1/C1_B_LAT0): U60_19 distance is 4.3mil, should be >= 6mil",
+   "globalIndex": "err4"
+  },
+  {
+   "rule": "Clearance Error",
+   "objType": "TH Pad to Track",
+   "ruleName": "copperThickness1oz",
+   "net": "+5V",
+   "x": 1513.88,
+   "y": 437.21,
+   "layer": "Inner2",
+   "objs": [
+    "7a775815734b2837",
+    "9fcd4f03734450cde54"
+   ],
+   "message": "(+5V): e835 to (/B04_S07_CONV1/C1_B_LAT0): U60_19 distance is 4.3mil, should be >= 6mil",
+   "globalIndex": "err5"
+  },
+  {
+   "rule": "Clearance Error",
+   "objType": "TH Pad to Track",
+   "ruleName": "copperThickness1oz",
+   "net": "+5V",
+   "x": 1535.53,
+   "y": 428.54,
+   "layer": "Inner2",
+   "objs": [
+    "d8237509e492e720",
+    "9fcd4f03734450cde54"
+   ],
+   "message": "(+5V): e836 to (/B04_S07_CONV1/C1_B_LAT0): U60_19 distance is 5.1mil, should be >= 6mil",
+   "globalIndex": "err6"
+  },
+  {
+   "rule": "Clearance Error",
+   "objType": "Board Outline to Track",
+   "ruleName": "copperThickness1oz",
+   "net": "+VLED",
+   "x": 2.5,
+   "y": 464.17,
+   "layer": "Inner4",
+   "objs": [
+    "ecbf8d5996ca5f28",
+    "57cc4bbde92b0aea"
+   ],
+   "message": ": e0 to (+VLED): e839 distance is 2mil, should be >= 11.8mil",
+   "globalIndex": "err1"
+  },
+  {
+   "rule": "Clearance Error",
+   "objType": "Board Outline to Track",
+   "ruleName": "copperThickness1oz",
+   "net": "+VLED",
+   "x": 2.5,
+   "y": 1474.17,
+   "layer": "Inner4",
+   "objs": [
+    "ecbf8d5996ca5f28",
+    "e42c10a726a1aa73"
+   ],
+   "message": ": e0 to (+VLED): e840 distance is 2mil, should be >= 11.8mil",
+   "globalIndex": "err2"
+  },
+  {
+   "rule": "Clearance Error",
+   "objType": "Board Outline to Track",
+   "ruleName": "copperThickness1oz",
+   "net": "+VLED",
+   "x": 2.5,
+   "y": 464.17,
+   "layer": "Inner4",
+   "objs": [
+    "ecbf8d5996ca5f28",
+    "bef7c36276abf5a4"
+   ],
+   "message": ": e0 to (+VLED): e838 distance is 2mil, should be >= 11.8mil",
+   "globalIndex": "err3"
+  },
+  {
+   "rule": "Clearance Error",
+   "objType": "Track to Track",
+   "ruleName": "copperThickness1oz",
+   "net": "/B04_S07_CONV1/C1_A0_1",
+   "x": 110,
+   "y": 464.17,
+   "layer": "Inner4",
+   "objs": [
+    "0cf98046224a14b7",
+    "036ed31d11794d0b"
+   ],
+   "message": "(/B04_S07_CONV1/C1_A0_1): e154 to (+VLED): e844 distance is 0mil, should be >= 4mil",
+   "globalIndex": "err0"
+  },
+  {
+   "rule": "Connection Error",
+   "objType": "Track",
+   "ruleName": "Common",
+   "net": "+VLED",
+   "x": 3494.38,
+   "y": 188.79,
+   "objs": [
+    "eee97fc17b148c89"
+   ],
+   "message": "(+VLED): e828 is disconnected from other objects of the same network",
+   "globalIndex": "err7"
+  },
+  {
+   "rule": "Connection Error",
+   "objType": "Via",
+   "ruleName": "Common",
+   "net": "+VLED",
+   "x": 3486.1,
+   "y": 333,
+   "objs": [
+    "3a3c3f66dccd94b4"
+   ],
+   "message": "(+VLED): e133 is disconnected from other objects of the same network",
+   "globalIndex": "err8"
+  }
+ ],
+ "nativeResult": {
+  "passed": false,
+  "violations": [
+   {
+    "count": 7,
+    "list": [
+     {
+      "count": 1,
+      "list": [
+       {
+        "errorObjType": "Track to Track",
+        "errorType": "Clearance Error",
+        "explanation": {
+         "errData": {
+          "clearance": 0.40157,
+          "errorType": "Safe Spacing",
+          "globalIndex": "err0",
+          "isInSameComponent": false,
+          "layerIds": [
+           18
+          ],
+          "minDistance": 0,
+          "name": "copperThickness1oz",
+          "obj1": "0cf98046224a14b7",
+          "obj1Suffix": "(/B04_S07_CONV1/C1_A0_1): e154",
+          "obj1Type": "Track",
+          "obj2": "036ed31d11794d0b",
+          "obj2Suffix": "(+VLED): e844",
+          "obj2Type": "Track",
+          "position": {
+           "x": 11,
+           "y": 46.417
+          }
+         },
+         "param": {
+          "minDistance": "0mil",
+          "obj1": "Object 1",
+          "obj2": "object 2",
+          "shouldBe": ">= 4mil",
+          "type": "ClearanceError"
+         },
+         "str": "{obj1} to {obj2} distance is {minDistance}, should be {shouldBe}"
+        },
+        "globalIndex": "err0",
+        "layer": "Inner4",
+        "obj1": {
+         "suffix": "(/B04_S07_CONV1/C1_A0_1): e154",
+         "typeName": "Track"
+        },
+        "obj2": {
+         "suffix": "(+VLED): e844",
+         "typeName": "Track"
+        },
+        "objs": [
+         "0cf98046224a14b7",
+         "036ed31d11794d0b"
+        ],
+        "parentId": "DRCTab|_|Errors|_|Clearance Error|_|Track to Track",
+        "pos": {
+         "x": 11,
+         "y": 46.417
+        },
+        "ruleName": "copperThickness1oz",
+        "ruleTypeName": "Safe Spacing",
+        "visible": true
+       }
+      ],
+      "name": "Track to Track",
+      "title": [
+       "Track",
+       "to",
+       "Track",
+       "(1)"
+      ],
+      "visible": true
+     },
+     {
+      "count": 3,
+      "list": [
+       {
+        "errorObjType": "Board Outline to Track",
+        "errorType": "Clearance Error",
+        "explanation": {
+         "errData": {
+          "clearance": 1.1800000000000002,
+          "errorType": "Safe Spacing",
+          "globalIndex": "err1",
+          "isInSameComponent": false,
+          "layerIds": [
+           18
+          ],
+          "minDistance": 0.2,
+          "name": "copperThickness1oz",
+          "obj1": "ecbf8d5996ca5f28",
+          "obj1Suffix": ": e0",
+          "obj1Type": "Board Outline",
+          "obj2": "57cc4bbde92b0aea",
+          "obj2Suffix": "(+VLED): e839",
+          "obj2Type": "Track",
+          "position": {
+           "x": 0.25,
+           "y": 46.417
+          }
+         },
+         "param": {
+          "minDistance": "2mil",
+          "obj1": "Object 1",
+          "obj2": "object 2",
+          "shouldBe": ">= 11.8mil",
+          "type": "ClearanceError"
+         },
+         "str": "{obj1} to {obj2} distance is {minDistance}, should be {shouldBe}"
+        },
+        "globalIndex": "err1",
+        "layer": "Inner4",
+        "obj1": {
+         "suffix": ": e0",
+         "typeName": "Board Outline"
+        },
+        "obj2": {
+         "suffix": "(+VLED): e839",
+         "typeName": "Track"
+        },
+        "objs": [
+         "ecbf8d5996ca5f28",
+         "57cc4bbde92b0aea"
+        ],
+        "parentId": "DRCTab|_|Errors|_|Clearance Error|_|Board Outline to Track",
+        "pos": {
+         "x": 0.25,
+         "y": 46.417
+        },
+        "ruleName": "copperThickness1oz",
+        "ruleTypeName": "Safe Spacing",
+        "visible": true
+       },
+       {
+        "errorObjType": "Board Outline to Track",
+        "errorType": "Clearance Error",
+        "explanation": {
+         "errData": {
+          "clearance": 1.1800000000000002,
+          "errorType": "Safe Spacing",
+          "globalIndex": "err2",
+          "isInSameComponent": false,
+          "layerIds": [
+           18
+          ],
+          "minDistance": 0.2,
+          "name": "copperThickness1oz",
+          "obj1": "ecbf8d5996ca5f28",
+          "obj1Suffix": ": e0",
+          "obj1Type": "Board Outline",
+          "obj2": "e42c10a726a1aa73",
+          "obj2Suffix": "(+VLED): e840",
+          "obj2Type": "Track",
+          "position": {
+           "x": 0.25,
+           "y": 147.417
+          }
+         },
+         "param": {
+          "minDistance": "2mil",
+          "obj1": "Object 1",
+          "obj2": "object 2",
+          "shouldBe": ">= 11.8mil",
+          "type": "ClearanceError"
+         },
+         "str": "{obj1} to {obj2} distance is {minDistance}, should be {shouldBe}"
+        },
+        "globalIndex": "err2",
+        "layer": "Inner4",
+        "obj1": {
+         "suffix": ": e0",
+         "typeName": "Board Outline"
+        },
+        "obj2": {
+         "suffix": "(+VLED): e840",
+         "typeName": "Track"
+        },
+        "objs": [
+         "ecbf8d5996ca5f28",
+         "e42c10a726a1aa73"
+        ],
+        "parentId": "DRCTab|_|Errors|_|Clearance Error|_|Board Outline to Track",
+        "pos": {
+         "x": 0.25,
+         "y": 147.417
+        },
+        "ruleName": "copperThickness1oz",
+        "ruleTypeName": "Safe Spacing",
+        "visible": true
+       },
+       {
+        "errorObjType": "Board Outline to Track",
+        "errorType": "Clearance Error",
+        "explanation": {
+         "errData": {
+          "clearance": 1.1800000000000002,
+          "errorType": "Safe Spacing",
+          "globalIndex": "err3",
+          "isInSameComponent": false,
+          "layerIds": [
+           18
+          ],
+          "minDistance": 0.2,
+          "name": "copperThickness1oz",
+          "obj1": "ecbf8d5996ca5f28",
+          "obj1Suffix": ": e0",
+          "obj1Type": "Board Outline",
+          "obj2": "bef7c36276abf5a4",
+          "obj2Suffix": "(+VLED): e838",
+          "obj2Type": "Track",
+          "position": {
+           "x": 0.25,
+           "y": 46.417
+          }
+         },
+         "param": {
+          "minDistance": "2mil",
+          "obj1": "Object 1",
+          "obj2": "object 2",
+          "shouldBe": ">= 11.8mil",
+          "type": "ClearanceError"
+         },
+         "str": "{obj1} to {obj2} distance is {minDistance}, should be {shouldBe}"
+        },
+        "globalIndex": "err3",
+        "layer": "Inner4",
+        "obj1": {
+         "suffix": ": e0",
+         "typeName": "Board Outline"
+        },
+        "obj2": {
+         "suffix": "(+VLED): e838",
+         "typeName": "Track"
+        },
+        "objs": [
+         "ecbf8d5996ca5f28",
+         "bef7c36276abf5a4"
+        ],
+        "parentId": "DRCTab|_|Errors|_|Clearance Error|_|Board Outline to Track",
+        "pos": {
+         "x": 0.25,
+         "y": 46.417
+        },
+        "ruleName": "copperThickness1oz",
+        "ruleTypeName": "Safe Spacing",
+        "visible": true
+       }
+      ],
+      "name": "Board Outline to Track",
+      "title": [
+       "Board Outline",
+       "to",
+       "Track",
+       "(3)"
+      ],
+      "visible": true
+     },
+     {
+      "count": 3,
+      "list": [
+       {
+        "errorObjType": "TH Pad to Track",
+        "errorType": "Clearance Error",
+        "explanation": {
+         "errData": {
+          "clearance": 0.59843,
+          "errorType": "Safe Spacing",
+          "globalIndex": "err4",
+          "isInSameComponent": false,
+          "layerIds": [
+           16
+          ],
+          "minDistance": 0.4326875133070384,
+          "name": "copperThickness1oz",
+          "obj1": "3180df585c5c78d7",
+          "obj1Suffix": "(+5V): e834",
+          "obj1Type": "Track",
+          "obj2": "9fcd4f03734450cde54",
+          "obj2Suffix": "(/B04_S07_CONV1/C1_B_LAT0): U60_19",
+          "obj2Type": "TH Pad",
+          "position": {
+           "x": 151.38837206300775,
+           "y": 43.72092864060107
+          }
+         },
+         "param": {
+          "minDistance": "4.3mil",
+          "obj1": "Object 1",
+          "obj2": "object 2",
+          "shouldBe": ">= 6mil",
+          "type": "ClearanceError"
+         },
+         "str": "{obj1} to {obj2} distance is {minDistance}, should be {shouldBe}"
+        },
+        "globalIndex": "err4",
+        "layer": "Inner2",
+        "obj1": {
+         "suffix": "(+5V): e834",
+         "typeName": "Track"
+        },
+        "obj2": {
+         "suffix": "(/B04_S07_CONV1/C1_B_LAT0): U60_19",
+         "typeName": "TH Pad"
+        },
+        "objs": [
+         "3180df585c5c78d7",
+         "9fcd4f03734450cde54"
+        ],
+        "parentId": "DRCTab|_|Errors|_|Clearance Error|_|TH Pad to Track",
+        "pos": {
+         "x": 151.38837206300775,
+         "y": 43.72092864060107
+        },
+        "ruleName": "copperThickness1oz",
+        "ruleTypeName": "Safe Spacing",
+        "visible": true
+       },
+       {
+        "errorObjType": "TH Pad to Track",
+        "errorType": "Clearance Error",
+        "explanation": {
+         "errData": {
+          "clearance": 0.59843,
+          "errorType": "Safe Spacing",
+          "globalIndex": "err5",
+          "isInSameComponent": false,
+          "layerIds": [
+           16
+          ],
+          "minDistance": 0.4326875133070384,
+          "name": "copperThickness1oz",
+          "obj1": "7a775815734b2837",
+          "obj1Suffix": "(+5V): e835",
+          "obj1Type": "Track",
+          "obj2": "9fcd4f03734450cde54",
+          "obj2Suffix": "(/B04_S07_CONV1/C1_B_LAT0): U60_19",
+          "obj2Type": "TH Pad",
+          "position": {
+           "x": 151.38837206300775,
+           "y": 43.72092864060107
+          }
+         },
+         "param": {
+          "minDistance": "4.3mil",
+          "obj1": "Object 1",
+          "obj2": "object 2",
+          "shouldBe": ">= 6mil",
+          "type": "ClearanceError"
+         },
+         "str": "{obj1} to {obj2} distance is {minDistance}, should be {shouldBe}"
+        },
+        "globalIndex": "err5",
+        "layer": "Inner2",
+        "obj1": {
+         "suffix": "(+5V): e835",
+         "typeName": "Track"
+        },
+        "obj2": {
+         "suffix": "(/B04_S07_CONV1/C1_B_LAT0): U60_19",
+         "typeName": "TH Pad"
+        },
+        "objs": [
+         "7a775815734b2837",
+         "9fcd4f03734450cde54"
+        ],
+        "parentId": "DRCTab|_|Errors|_|Clearance Error|_|TH Pad to Track",
+        "pos": {
+         "x": 151.38837206300775,
+         "y": 43.72092864060107
+        },
+        "ruleName": "copperThickness1oz",
+        "ruleTypeName": "Safe Spacing",
+        "visible": true
+       },
+       {
+        "errorObjType": "TH Pad to Track",
+        "errorType": "Clearance Error",
+        "explanation": {
+         "errData": {
+          "clearance": 0.59843,
+          "errorType": "Safe Spacing",
+          "globalIndex": "err6",
+          "isInSameComponent": false,
+          "layerIds": [
+           16
+          ],
+          "minDistance": 0.5120000000000047,
+          "name": "copperThickness1oz",
+          "obj1": "d8237509e492e720",
+          "obj1Suffix": "(+5V): e836",
+          "obj1Type": "Track",
+          "obj2": "9fcd4f03734450cde54",
+          "obj2Suffix": "(/B04_S07_CONV1/C1_B_LAT0): U60_19",
+          "obj2Type": "TH Pad",
+          "position": {
+           "x": 153.5525,
+           "y": 42.854
+          }
+         },
+         "param": {
+          "minDistance": "5.1mil",
+          "obj1": "Object 1",
+          "obj2": "object 2",
+          "shouldBe": ">= 6mil",
+          "type": "ClearanceError"
+         },
+         "str": "{obj1} to {obj2} distance is {minDistance}, should be {shouldBe}"
+        },
+        "globalIndex": "err6",
+        "layer": "Inner2",
+        "obj1": {
+         "suffix": "(+5V): e836",
+         "typeName": "Track"
+        },
+        "obj2": {
+         "suffix": "(/B04_S07_CONV1/C1_B_LAT0): U60_19",
+         "typeName": "TH Pad"
+        },
+        "objs": [
+         "d8237509e492e720",
+         "9fcd4f03734450cde54"
+        ],
+        "parentId": "DRCTab|_|Errors|_|Clearance Error|_|TH Pad to Track",
+        "pos": {
+         "x": 153.5525,
+         "y": 42.854
+        },
+        "ruleName": "copperThickness1oz",
+        "ruleTypeName": "Safe Spacing",
+        "visible": true
+       }
+      ],
+      "name": "TH Pad to Track",
+      "title": [
+       "TH Pad",
+       "to",
+       "Track",
+       "(3)"
+      ],
+      "visible": true
+     }
+    ],
+    "name": "Clearance Error",
+    "title": [
+     "Clearance Error",
+     "(7)"
+    ],
+    "visible": true
+   },
+   {
+    "count": 2,
+    "list": [
+     {
+      "count": 2,
+      "doNotTranslate": true,
+      "list": [
+       {
+        "errorObjType": "Track",
+        "errorType": "Connection Error",
+        "explanation": {
+         "errData": {
+          "errorType": "No Connection",
+          "globalIndex": "err7",
+          "isFree": false,
+          "layerIds": [
+           2
+          ],
+          "name": "Common",
+          "net": "+VLED",
+          "obj1": "eee97fc17b148c89",
+          "obj1Suffix": "(+VLED): e828",
+          "obj1Type": "Track",
+          "position": {
+           "x": 349.4375,
+           "y": 18.878500000000003
+          }
+         },
+         "param": {
+          "obj1": "Object 1",
+          "type": "ConnectError"
+         },
+         "str": "{obj1} is disconnected from other objects of the same network"
+        },
+        "globalIndex": "err7",
+        "isFree": false,
+        "net": "+VLED",
+        "obj1": {
+         "suffix": "(+VLED): e828",
+         "typeName": "Track"
+        },
+        "objs": [
+         "eee97fc17b148c89"
+        ],
+        "parentId": "DRCTab|_|Errors|_|Connection Error|_|+VLED",
+        "pos": {
+         "x": 349.4375,
+         "y": 18.878500000000003
+        },
+        "ruleName": "Common",
+        "visible": true
+       },
+       {
+        "errorObjType": "Via",
+        "errorType": "Connection Error",
+        "explanation": {
+         "errData": {
+          "errorType": "No Connection",
+          "globalIndex": "err8",
+          "isFree": false,
+          "layerIds": [
+           12
+          ],
+          "name": "Common",
+          "net": "+VLED",
+          "obj1": "3a3c3f66dccd94b4",
+          "obj1Suffix": "(+VLED): e133",
+          "obj1Type": "Via",
+          "position": {
+           "x": 348.61,
+           "y": 33.3
+          }
+         },
+         "param": {
+          "obj1": "Object 1",
+          "type": "ConnectError"
+         },
+         "str": "{obj1} is disconnected from other objects of the same network"
+        },
+        "globalIndex": "err8",
+        "isFree": false,
+        "net": "+VLED",
+        "obj1": {
+         "suffix": "(+VLED): e133",
+         "typeName": "Via"
+        },
+        "objs": [
+         "3a3c3f66dccd94b4"
+        ],
+        "parentId": "DRCTab|_|Errors|_|Connection Error|_|+VLED",
+        "pos": {
+         "x": 348.61,
+         "y": 33.3
+        },
+        "ruleName": "Common",
+        "visible": true
+       }
+      ],
+      "name": "+VLED",
+      "title": "+VLED (2)",
+      "visible": true
+     }
+    ],
+    "name": "Connection Error",
+    "title": [
+     "Connection Error",
+     "(2)"
+    ],
+    "visible": true
+   }
+  ]
+ }
+}

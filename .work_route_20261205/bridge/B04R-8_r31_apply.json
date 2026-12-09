@@ -1,0 +1,310 @@
+{
+ "board": "B04R_CONV1-8",
+ "deleted": [
+  {
+   "id": "8901ef4683c01809",
+   "rc": 0
+  },
+  {
+   "id": "a9f2bcc9548134fa",
+   "rc": 0
+  },
+  {
+   "id": "ade02568ed7c9e96",
+   "rc": 0
+  },
+  {
+   "id": "8e3f04903d306746",
+   "rc": 0
+  },
+  {
+   "id": "ad62b5bfa6846c85",
+   "rc": 0
+  },
+  {
+   "id": "b2403fe0818237d4",
+   "rc": 0
+  },
+  {
+   "id": "ec9f748260cca998",
+   "rc": 0
+  },
+  {
+   "id": "7e6bf4e5be9ceca1",
+   "rc": 0
+  },
+  {
+   "id": "fd7b40c068f3d172",
+   "rc": 0
+  },
+  {
+   "id": "12d08d606fd9414a",
+   "rc": 0
+  }
+ ],
+ "written_segs": [
+  [
+   "GND",
+   2,
+   3166.5,
+   744.2,
+   3166.5,
+   728.2,
+   20.0
+  ],
+  [
+   "GND",
+   2,
+   3166.5,
+   1404.2,
+   3166.5,
+   1424.2,
+   20.0
+  ],
+  [
+   "GND",
+   2,
+   3166.5,
+   348.2,
+   3166.5,
+   328.2,
+   20.0
+  ],
+  [
+   "GND",
+   2,
+   2930.5,
+   480.2,
+   2926.5,
+   480.2,
+   20.0
+  ],
+  [
+   "GND",
+   2,
+   3166.5,
+   1140.2,
+   3186.5,
+   1140.2,
+   20.0
+  ],
+  [
+   "GND",
+   2,
+   3166.5,
+   480.2,
+   3166.5,
+   460.2,
+   20.0
+  ],
+  [
+   "GND",
+   2,
+   3166.5,
+   612.2,
+   3166.5,
+   628.2,
+   20.0
+  ],
+  [
+   "GND",
+   2,
+   3166.5,
+   1858.2,
+   3166.5,
+   1838.2,
+   20.0
+  ],
+  [
+   "GND",
+   2,
+   3166.5,
+   1668.2,
+   3166.5,
+   1692.2,
+   20.0
+  ],
+  [
+   "GND",
+   2,
+   3166.5,
+   1008.2,
+   3166.5,
+   988.2,
+   20.0
+  ],
+  [
+   "+VLED",
+   2,
+   2985.3,
+   559.0,
+   2989.3,
+   539.0,
+   20.0
+  ]
+ ],
+ "written_vias": [
+  [
+   "GND",
+   3166.5,
+   728.2
+  ],
+  [
+   "GND",
+   3166.5,
+   1424.2
+  ],
+  [
+   "GND",
+   3166.5,
+   328.2
+  ],
+  [
+   "GND",
+   2926.5,
+   480.2
+  ],
+  [
+   "GND",
+   3186.5,
+   1140.2
+  ],
+  [
+   "GND",
+   3166.5,
+   460.2
+  ],
+  [
+   "GND",
+   3166.5,
+   628.2
+  ],
+  [
+   "GND",
+   3166.5,
+   1838.2
+  ],
+  [
+   "GND",
+   3166.5,
+   1692.2
+  ],
+  [
+   "GND",
+   3166.5,
+   988.2
+  ],
+  [
+   "+VLED",
+   2989.3,
+   539.0
+  ]
+ ],
+ "failed": [],
+ "clusters": [
+  {
+   "label": "Q103",
+   "ok": true
+  },
+  {
+   "label": "Q110",
+   "ok": true
+  },
+  {
+   "label": "Q106",
+   "ok": true
+  },
+  {
+   "label": "Q99",
+   "ok": true
+  },
+  {
+   "label": "Q108",
+   "ok": true
+  },
+  {
+   "label": "Q105",
+   "ok": true
+  },
+  {
+   "label": "Q113",
+   "ok": true
+  },
+  {
+   "label": "Q90",
+   "ok": true
+  },
+  {
+   "label": "Q101",
+   "ok": true
+  },
+  {
+   "label": "Q107",
+   "ok": true
+  },
+  {
+   "label": "R202",
+   "ok": true
+  }
+ ],
+ "skipped": [
+  "R175 +VLED pad (3221.3,1483) no same-layer exit / no legal new hole"
+ ],
+ "before_counts": {
+  "Connection Error": 24
+ },
+ "after_counts": {
+  "Clearance Error": 1,
+  "Connection Error": 2
+ },
+ "after_passed": false,
+ "conn_nets": {
+  "+VLED": 2
+ },
+ "violations": [
+  {
+   "rule": "Clearance Error",
+   "objType": "Hole to Hole",
+   "ruleName": "otherClearance",
+   "net": "GND",
+   "x": 3163.25,
+   "y": 1696.1,
+   "layer": "Multi-Layer",
+   "objs": [
+    "ade8f53ec966451e",
+    "3fbdcef5dd84da67"
+   ],
+   "message": "(GND): e251 to (GND): e235 distance is 0mil, should be >= 11.8mil",
+   "globalIndex": "err24"
+  },
+  {
+   "rule": "Connection Error",
+   "objType": "Track",
+   "ruleName": "Common",
+   "net": "+VLED",
+   "x": 3220.65,
+   "y": 1482.96,
+   "objs": [
+    "cf81ccb43a5370b4"
+   ],
+   "message": "(+VLED): e1442 is disconnected from other objects of the same network",
+   "globalIndex": "err25"
+  },
+  {
+   "rule": "Connection Error",
+   "objType": "SMD Pad",
+   "ruleName": "Common",
+   "net": "+VLED",
+   "x": 3221.3,
+   "y": 1482.96,
+   "objs": [
+    "1d460f49a294044ae13"
+   ],
+   "message": "(+VLED): R175_1 is disconnected from other objects of the same network",
+   "globalIndex": "err26"
+  }
+ ],
+ "dump_updated": true,
+ "nlines": 1177,
+ "nvias": 219
+}

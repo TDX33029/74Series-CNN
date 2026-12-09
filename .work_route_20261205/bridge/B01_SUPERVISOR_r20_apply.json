@@ -1,0 +1,146 @@
+{
+ "board": "B01_SUPERVISOR",
+ "written_segs": [
+  [
+   "+VLED",
+   1,
+   3150.0,
+   -1840.0,
+   3180.0,
+   -1850.0,
+   6.0
+  ],
+  [
+   "+VLED",
+   1,
+   3180.0,
+   -1850.0,
+   3180.0,
+   -1880.0,
+   6.0
+  ],
+  [
+   "+VLED",
+   1,
+   3180.0,
+   -1880.0,
+   3170.0,
+   -1890.0,
+   6.0
+  ],
+  [
+   "+VLED",
+   1,
+   3170.0,
+   -1890.0,
+   3140.0,
+   -1890.0,
+   6.0
+  ],
+  [
+   "+VLED",
+   1,
+   3140.0,
+   -1890.0,
+   3130.0,
+   -1900.0,
+   6.0
+  ],
+  [
+   "+VLED",
+   1,
+   3130.0,
+   -1900.0,
+   3090.0,
+   -2250.0,
+   6.0
+  ]
+ ],
+ "written_vias": [
+  [
+   "+VLED",
+   3090.0,
+   -2250.0
+  ]
+ ],
+ "failed": [],
+ "before_counts": {
+  "Connection Error": 4,
+  "Netlist Error": 1
+ },
+ "after_counts": {
+  "Connection Error": 4,
+  "Netlist Error": 1
+ },
+ "after_passed": false,
+ "conn_nets": {
+  "+VLED": 4
+ },
+ "violations": [
+  {
+   "rule": "Connection Error",
+   "objType": "Track",
+   "ruleName": "Common",
+   "net": "+VLED",
+   "x": 3165,
+   "y": -1845,
+   "objs": [
+    "f74f3a62ad1477ee"
+   ],
+   "message": "(+VLED): e7657 is disconnected from other objects of the same network",
+   "globalIndex": "err24"
+  },
+  {
+   "rule": "Connection Error",
+   "objType": "Track",
+   "ruleName": "Common",
+   "net": "+VLED",
+   "x": 3141.48,
+   "y": -1836.5,
+   "objs": [
+    "8a7a92b335425486"
+   ],
+   "message": "(+VLED): e6182 is disconnected from other objects of the same network",
+   "globalIndex": "err25"
+  },
+  {
+   "rule": "Connection Error",
+   "objType": "Track",
+   "ruleName": "Common",
+   "net": "+VLED",
+   "x": 3195,
+   "y": -1685,
+   "objs": [
+    "c8abe8686304cb7a"
+   ],
+   "message": "(+VLED): e6817 is disconnected from other objects of the same network",
+   "globalIndex": "err26"
+  },
+  {
+   "rule": "Connection Error",
+   "objType": "Track",
+   "ruleName": "Common",
+   "net": "+VLED",
+   "x": 3133.68,
+   "y": -1553.16,
+   "objs": [
+    "53d67c01249471ff"
+   ],
+   "message": "(+VLED): e7415 is disconnected from other objects of the same network",
+   "globalIndex": "err27"
+  },
+  {
+   "rule": "Netlist Error",
+   "objType": "Netlist Error",
+   "ruleName": "Import Changes",
+   "objs": [
+    "err23"
+   ],
+   "message": "PCB and schematic netlist does not match. You can click on the rule name \"Import Changes\" to view the difference.",
+   "globalIndex": "err23"
+  }
+ ],
+ "dump_updated": true,
+ "nlines": 2697,
+ "nvias": 210
+}

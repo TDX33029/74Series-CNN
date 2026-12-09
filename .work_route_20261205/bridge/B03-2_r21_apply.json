@@ -1,0 +1,73 @@
+{
+ "board": "B03-2_MEMORY",
+ "written_segs": [
+  [
+   "+VLED",
+   18,
+   3480.0,
+   -1091.04,
+   3475.0,
+   -969.0,
+   10.0
+  ]
+ ],
+ "failed": [],
+ "before_counts": {
+  "Clearance Error": 1,
+  "Connection Error": 2
+ },
+ "after_counts": {
+  "Clearance Error": 1,
+  "Connection Error": 2
+ },
+ "after_passed": false,
+ "conn_nets": {
+  "+VLED": 2
+ },
+ "violations": [
+  {
+   "rule": "Clearance Error",
+   "objType": "Track to Via",
+   "ruleName": "copperThickness1oz",
+   "net": "$2N1368",
+   "x": 3590,
+   "y": -775.39,
+   "layer": "Inner2",
+   "objs": [
+    "1a26d4e35a09f231",
+    "f10ee2b86bab236e"
+   ],
+   "message": "($2N1368): e54 to (GND): e110 distance is 0.129mm, should be >= 0.152mm",
+   "globalIndex": "err6"
+  },
+  {
+   "rule": "Connection Error",
+   "objType": "Track",
+   "ruleName": "Common",
+   "net": "+VLED",
+   "x": 3477.5,
+   "y": -1091.04,
+   "objs": [
+    "3ebf2054861183e5"
+   ],
+   "message": "(+VLED): e1593 is disconnected from other objects of the same network",
+   "globalIndex": "err7"
+  },
+  {
+   "rule": "Connection Error",
+   "objType": "SMD Pad",
+   "ruleName": "Common",
+   "net": "+VLED",
+   "x": 3475,
+   "y": -1091.04,
+   "objs": [
+    "7ba721b72e7a764fe13"
+   ],
+   "message": "(+VLED): R3027_1 is disconnected from other objects of the same network",
+   "globalIndex": "err8"
+  }
+ ],
+ "dump_updated": true,
+ "nlines": 1555,
+ "nvias": 115
+}

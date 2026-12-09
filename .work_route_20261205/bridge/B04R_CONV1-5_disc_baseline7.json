@@ -1,0 +1,162 @@
+{
+ "context": {
+  "projectUuid": "f915e75a7ef6476a9362d994bfcd2727",
+  "projectName": "74CNN-BRD-1129",
+  "documentUuid": "74ba51a0ef8bbd25",
+  "documentType": "pcb",
+  "tabId": "74ba51a0ef8bbd25@f915e75a7ef6476a9362d994bfcd2727"
+ },
+ "windowId": "7c62455f-abd0-47f0-8e33-eecdf42e87fb",
+ "createdAt": "2026-12-09T03:24:52.3889845Z",
+ "passed": false,
+ "total": 2,
+ "counts": {
+  "Connection Error": 2
+ },
+ "netCounts": {
+  "Connection Error": 1
+ },
+ "violations": [
+  {
+   "rule": "Connection Error",
+   "objType": "Via",
+   "ruleName": "Common",
+   "net": "+5V",
+   "x": 1446.4,
+   "y": 2247.5,
+   "objs": [
+    "0fdc412cc6a7790b"
+   ],
+   "message": "(+5V): e478 is disconnected from other objects of the same network",
+   "globalIndex": "err22"
+  },
+  {
+   "rule": "Connection Error",
+   "objType": "Via",
+   "ruleName": "Common",
+   "net": "+5V",
+   "x": 1407.5,
+   "y": 1902.7,
+   "objs": [
+    "7623717e7f217949"
+   ],
+   "message": "(+5V): e479 is disconnected from other objects of the same network",
+   "globalIndex": "err23"
+  }
+ ],
+ "nativeResult": {
+  "passed": false,
+  "violations": [
+   {
+    "count": 2,
+    "list": [
+     {
+      "count": 2,
+      "doNotTranslate": true,
+      "list": [
+       {
+        "errorObjType": "Via",
+        "errorType": "Connection Error",
+        "explanation": {
+         "errData": {
+          "errorType": "No Connection",
+          "globalIndex": "err22",
+          "isFree": false,
+          "layerIds": [
+           12
+          ],
+          "name": "Common",
+          "net": "+5V",
+          "obj1": "0fdc412cc6a7790b",
+          "obj1Suffix": "(+5V): e478",
+          "obj1Type": "Via",
+          "position": {
+           "x": 144.64000000000001,
+           "y": 224.75
+          }
+         },
+         "param": {
+          "obj1": "Object 1",
+          "type": "ConnectError"
+         },
+         "str": "{obj1} is disconnected from other objects of the same network"
+        },
+        "globalIndex": "err22",
+        "isFree": false,
+        "net": "+5V",
+        "obj1": {
+         "suffix": "(+5V): e478",
+         "typeName": "Via"
+        },
+        "objs": [
+         "0fdc412cc6a7790b"
+        ],
+        "parentId": "DRCTab|_|Errors|_|Connection Error|_|+5V",
+        "pos": {
+         "x": 144.64000000000001,
+         "y": 224.75
+        },
+        "ruleName": "Common",
+        "visible": true
+       },
+       {
+        "errorObjType": "Via",
+        "errorType": "Connection Error",
+        "explanation": {
+         "errData": {
+          "errorType": "No Connection",
+          "globalIndex": "err23",
+          "isFree": false,
+          "layerIds": [
+           12
+          ],
+          "name": "Common",
+          "net": "+5V",
+          "obj1": "7623717e7f217949",
+          "obj1Suffix": "(+5V): e479",
+          "obj1Type": "Via",
+          "position": {
+           "x": 140.75,
+           "y": 190.27
+          }
+         },
+         "param": {
+          "obj1": "Object 1",
+          "type": "ConnectError"
+         },
+         "str": "{obj1} is disconnected from other objects of the same network"
+        },
+        "globalIndex": "err23",
+        "isFree": false,
+        "net": "+5V",
+        "obj1": {
+         "suffix": "(+5V): e479",
+         "typeName": "Via"
+        },
+        "objs": [
+         "7623717e7f217949"
+        ],
+        "parentId": "DRCTab|_|Errors|_|Connection Error|_|+5V",
+        "pos": {
+         "x": 140.75,
+         "y": 190.27
+        },
+        "ruleName": "Common",
+        "visible": true
+       }
+      ],
+      "name": "+5V",
+      "title": "+5V (2)",
+      "visible": true
+     }
+    ],
+    "name": "Connection Error",
+    "title": [
+     "Connection Error",
+     "(2)"
+    ],
+    "visible": true
+   }
+  ]
+ }
+}

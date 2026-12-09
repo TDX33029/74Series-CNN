@@ -1,0 +1,157 @@
+{
+ "board": "B08A_FC1_b3",
+ "deleted_lines": [
+  {
+   "id": "b48b6a79bae1c896",
+   "rc": 0
+  }
+ ],
+ "deleted_vias": [
+  {
+   "id": "d1c6ce4809fae9b1",
+   "rc": 0
+  }
+ ],
+ "written": [
+  {
+   "net": "+5V",
+   "layer": 15,
+   "x1": 880.0,
+   "y1": 290.0,
+   "x2": 880.0,
+   "y2": 440.0
+  },
+  {
+   "net": "+5V",
+   "layer": 15,
+   "x1": 880.0,
+   "y1": 440.0,
+   "x2": 600.0,
+   "y2": 440.0
+  },
+  {
+   "net": "+5V",
+   "layer": 2,
+   "x1": 870.0,
+   "y1": 110.0,
+   "x2": 870.0,
+   "y2": 150.0
+  },
+  {
+   "via": [
+    "+5V",
+    880.0,
+    280.0
+   ]
+  },
+  {
+   "via": [
+    "+5V",
+    880.0,
+    440.0
+   ]
+  }
+ ],
+ "failed": [],
+ "before_counts": {
+  "Clearance Error": 3,
+  "Connection Error": 2
+ },
+ "after_counts": {
+  "Clearance Error": 4,
+  "Connection Error": 2
+ },
+ "after_passed": false,
+ "conn_nets": {
+  "+5V": 2
+ },
+ "violations": [
+  {
+   "rule": "Clearance Error",
+   "objType": "SMD Pad to Via",
+   "ruleName": "copperThickness1oz",
+   "net": "+VLED",
+   "x": 890.44,
+   "y": 280,
+   "layer": "Top Layer",
+   "objs": [
+    "6ff640aafac1f4b6e24",
+    "9db8f7f10c055130"
+   ],
+   "message": "(+VLED): J3_10 to (+5V): e1768 distance is 5.1mil, should be >= 6mil",
+   "globalIndex": "err166"
+  },
+  {
+   "rule": "Clearance Error",
+   "objType": "SMD Pad to Via",
+   "ruleName": "copperThickness1oz",
+   "net": "+VLED",
+   "x": 890.44,
+   "y": 280,
+   "layer": "Bottom Layer",
+   "objs": [
+    "18853c21d3c90cfbe41",
+    "9db8f7f10c055130"
+   ],
+   "message": "(+VLED): J4_9 to (+5V): e1768 distance is 5.1mil, should be >= 6mil",
+   "globalIndex": "err167"
+  },
+  {
+   "rule": "Clearance Error",
+   "objType": "Track to Via",
+   "ruleName": "copperThickness1oz",
+   "net": "/B08_S09_FC1/FC_SHIFT_EN",
+   "x": 880,
+   "y": 440,
+   "layer": "Bottom Layer",
+   "objs": [
+    "bba31e5c7ecbbca9",
+    "f2f96d4967a7e4f6"
+   ],
+   "message": "(/B08_S09_FC1/FC_SHIFT_EN): e8028 to (+5V): e1769 distance is 0mil, should be >= 6mil",
+   "globalIndex": "err164"
+  },
+  {
+   "rule": "Clearance Error",
+   "objType": "Hole to Track",
+   "ruleName": "copperThickness1oz",
+   "net": "/B08_S09_FC1/FC_SHIFT_EN",
+   "x": 880,
+   "y": 440,
+   "layer": "Bottom Layer",
+   "objs": [
+    "bba31e5c7ecbbca9",
+    "f2f96d4967a7e4f6"
+   ],
+   "message": "(/B08_S09_FC1/FC_SHIFT_EN): e8028 to (+5V): e1769 distance is 0mil, should be >= 6.9mil",
+   "globalIndex": "err165"
+  },
+  {
+   "rule": "Connection Error",
+   "objType": "Track",
+   "ruleName": "Common",
+   "net": "+5V",
+   "x": 870,
+   "y": 130,
+   "objs": [
+    "a0c3a05e72b10ee1"
+   ],
+   "message": "(+5V): e10242 is disconnected from other objects of the same network",
+   "globalIndex": "err168"
+  },
+  {
+   "rule": "Connection Error",
+   "objType": "Via",
+   "ruleName": "Common",
+   "net": "+5V",
+   "x": 880,
+   "y": 280,
+   "objs": [
+    "9db8f7f10c055130"
+   ],
+   "message": "(+5V): e1768 is disconnected from other objects of the same network",
+   "globalIndex": "err169"
+  }
+ ],
+ "dump_updated": true
+}

@@ -1,0 +1,68 @@
+{
+  "status": "not_found",
+  "host": "127.0.0.1",
+  "ports": "60832-60841",
+  "checks": [
+    {
+      "name": "daemon",
+      "status": "fail",
+      "detail": "127.0.0.1 端口 60832-60841 上没有 easyeda daemon",
+      "fix": "运行 `easyeda daemon start`（或任意 easyeda 命令会自动在后台启动它）"
+    }
+  ],
+  "checked": [
+    {
+      "port": 60832,
+      "status": "unreachable",
+      "error": "Get \"http://127.0.0.1:60832/health\": dial tcp 127.0.0.1:60832: connectex: No connection could be made because the target machine actively refused it."
+    },
+    {
+      "port": 60833,
+      "status": "unreachable",
+      "error": "Get \"http://127.0.0.1:60833/health\": dial tcp 127.0.0.1:60833: connectex: No connection could be made because the target machine actively refused it."
+    },
+    {
+      "port": 60834,
+      "status": "unreachable",
+      "error": "Get \"http://127.0.0.1:60834/health\": dial tcp 127.0.0.1:60834: connectex: No connection could be made because the target machine actively refused it."
+    },
+    {
+      "port": 60835,
+      "status": "unreachable",
+      "error": "Get \"http://127.0.0.1:60835/health\": dial tcp 127.0.0.1:60835: connectex: No connection could be made because the target machine actively refused it."
+    },
+    {
+      "port": 60836,
+      "status": "unreachable",
+      "error": "Get \"http://127.0.0.1:60836/health\": dial tcp 127.0.0.1:60836: connectex: No connection could be made because the target machine actively refused it."
+    },
+    {
+      "port": 60837,
+      "status": "unreachable",
+      "error": "Get \"http://127.0.0.1:60837/health\": dial tcp 127.0.0.1:60837: connectex: No connection could be made because the target machine actively refused it."
+    },
+    {
+      "port": 60838,
+      "status": "unreachable",
+      "error": "Get \"http://127.0.0.1:60838/health\": dial tcp 127.0.0.1:60838: connectex: No connection could be made because the target machine actively refused it."
+    },
+    {
+      "port": 60839,
+      "status": "unreachable",
+      "error": "Get \"http://127.0.0.1:60839/health\": dial tcp 127.0.0.1:60839: connectex: No connection could be made because the target machine actively refused it."
+    },
+    {
+      "port": 60840,
+      "status": "unreachable",
+      "error": "Get \"http://127.0.0.1:60840/health\": dial tcp 127.0.0.1:60840: connectex: No connection could be made because the target machine actively refused it."
+    },
+    {
+      "port": 60841,
+      "status": "unreachable",
+      "error": "Get \"http://127.0.0.1:60841/health\": dial tcp 127.0.0.1:60841: connectex: No connection could be made because the target machine actively refused it."
+    }
+  ]
+}
+✗ daemon    127.0.0.1 端口 60832-60841 上没有 easyeda daemon
+            → 运行 `easyeda daemon start`（或任意 easyeda 命令会自动在后台启动它）
+未就绪：按 → 的步骤处理后重跑 `easyeda health`。

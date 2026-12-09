@@ -1,0 +1,467 @@
+{
+ "B03-2_MEMORY": {
+  "board": "B03-2_MEMORY",
+  "win": "21376b77-0f98-425f-8069-d6103c36ce47",
+  "proj": "86c1d8c59be2462ebb49fab075a5c297",
+  "pcb": "7f08bbdec72478d8",
+  "open_rc": 0,
+  "ready": 92,
+  "counts": {
+   "Clearance Error": 1,
+   "Connection Error": 2
+  },
+  "passed": false,
+  "conn_nets": {
+   "+VLED": 2
+  },
+  "violations": [
+   {
+    "rule": "Clearance Error",
+    "objType": "Track to Via",
+    "ruleName": "copperThickness1oz",
+    "net": "$2N1368",
+    "x": 3590,
+    "y": -775.39,
+    "layer": "Inner2",
+    "objs": [
+     "1a26d4e35a09f231",
+     "f10ee2b86bab236e"
+    ],
+    "message": "($2N1368): e54 to (GND): e110 distance is 0.129mm, should be >= 0.152mm",
+    "globalIndex": "err0"
+   },
+   {
+    "rule": "Connection Error",
+    "objType": "Track",
+    "ruleName": "Common",
+    "net": "+VLED",
+    "x": 3477.5,
+    "y": -1091.04,
+    "objs": [
+     "3ebf2054861183e5"
+    ],
+    "message": "(+VLED): e1593 is disconnected from other objects of the same network",
+    "globalIndex": "err1"
+   },
+   {
+    "rule": "Connection Error",
+    "objType": "SMD Pad",
+    "ruleName": "Common",
+    "net": "+VLED",
+    "x": 3475,
+    "y": -1091.04,
+    "objs": [
+     "7ba721b72e7a764fe13"
+    ],
+    "message": "(+VLED): R3027_1 is disconnected from other objects of the same network",
+    "globalIndex": "err2"
+   }
+  ],
+  "snap_lines": 1554,
+  "snap_vias": 115,
+  "snap_comps": 92,
+  "poured": [
+   [
+    "GND",
+    1,
+    59
+   ],
+   [
+    "+5V",
+    2,
+    48
+   ],
+   [
+    "GND",
+    15,
+    63
+   ],
+   [
+    "+5V",
+    16,
+    39
+   ],
+   [
+    "GND",
+    17,
+    64
+   ],
+   [
+    "+VLED",
+    18,
+    8
+   ]
+  ]
+ },
+ "B03-3_MEMORY": {
+  "board": "B03-3_MEMORY",
+  "win": "21376b77-0f98-425f-8069-d6103c36ce47",
+  "proj": "86c1d8c59be2462ebb49fab075a5c297",
+  "pcb": "7ce97899ea288f46",
+  "open_rc": 0,
+  "ready": 92,
+  "counts": {
+   "Clearance Error": 2,
+   "Connection Error": 2
+  },
+  "passed": false,
+  "conn_nets": {
+   "GND": 2
+  },
+  "violations": [
+   {
+    "rule": "Clearance Error",
+    "objType": "Track to Via",
+    "ruleName": "copperThickness1oz",
+    "net": "$3N343",
+    "x": 3600,
+    "y": -1650.78,
+    "layer": "Bottom Layer",
+    "objs": [
+     "dec1f754e114ac2e",
+     "bd452fd7fec6b2e3"
+    ],
+    "message": "($3N343): e145 to (GND): e120 distance is 0.107mm, should be >= 0.152mm",
+    "globalIndex": "err0"
+   },
+   {
+    "rule": "Clearance Error",
+    "objType": "Hole to Track",
+    "ruleName": "copperThickness1oz",
+    "net": "$3N343",
+    "x": 3600,
+    "y": -1649.8,
+    "layer": "Bottom Layer",
+    "objs": [
+     "dec1f754e114ac2e",
+     "bd452fd7fec6b2e3"
+    ],
+    "message": "($3N343): e145 to (GND): e120 distance is 0.157mm, should be >= 0.176mm",
+    "globalIndex": "err1"
+   },
+   {
+    "rule": "Connection Error",
+    "objType": "Track",
+    "ruleName": "Common",
+    "net": "GND",
+    "x": 3601.2,
+    "y": -770.63,
+    "objs": [
+     "5d9d60d71e36e7e5"
+    ],
+    "message": "(GND): e1979 is disconnected from other objects of the same network",
+    "globalIndex": "err2"
+   },
+   {
+    "rule": "Connection Error",
+    "objType": "SMD Pad",
+    "ruleName": "Common",
+    "net": "GND",
+    "x": 3602.4,
+    "y": -770.63,
+    "objs": [
+     "ddb26f21e669d831e10"
+    ],
+    "message": "(GND): Q3009_2 is disconnected from other objects of the same network",
+    "globalIndex": "err3"
+   }
+  ],
+  "snap_lines": 1453,
+  "snap_vias": 101,
+  "snap_comps": 92,
+  "poured": [
+   [
+    "GND",
+    1,
+    56
+   ],
+   [
+    "+5V",
+    2,
+    53
+   ],
+   [
+    "GND",
+    15,
+    62
+   ],
+   [
+    "+5V",
+    16,
+    50
+   ],
+   [
+    "GND",
+    17,
+    54
+   ],
+   [
+    "+VLED",
+    18,
+    8
+   ]
+  ]
+ },
+ "B03-5_MEMORY": {
+  "board": "B03-5_MEMORY",
+  "win": "21376b77-0f98-425f-8069-d6103c36ce47",
+  "proj": "86c1d8c59be2462ebb49fab075a5c297",
+  "pcb": "42f9160329b94bb4",
+  "open_rc": 0,
+  "ready": 91,
+  "counts": {
+   "Connection Error": 6
+  },
+  "passed": false,
+  "conn_nets": {
+   "+VLED": 2,
+   "GND": 4
+  },
+  "violations": [
+   {
+    "rule": "Connection Error",
+    "objType": "Track",
+    "ruleName": "Common",
+    "net": "+VLED",
+    "x": 3458.98,
+    "y": -880,
+    "objs": [
+     "284b9212f022dcaf"
+    ],
+    "message": "(+VLED): e1036 is disconnected from other objects of the same network",
+    "globalIndex": "err4"
+   },
+   {
+    "rule": "Connection Error",
+    "objType": "SMD Pad",
+    "ruleName": "Common",
+    "net": "+VLED",
+    "x": 3457.96,
+    "y": -880,
+    "objs": [
+     "75f3af4f99996340e13"
+    ],
+    "message": "(+VLED): R3008_1 is disconnected from other objects of the same network",
+    "globalIndex": "err5"
+   },
+   {
+    "rule": "Connection Error",
+    "objType": "Track",
+    "ruleName": "Common",
+    "net": "GND",
+    "x": 3601.2,
+    "y": -2670.63,
+    "objs": [
+     "c95dfb08711b69b8"
+    ],
+    "message": "(GND): e1040 is disconnected from other objects of the same network",
+    "globalIndex": "err0"
+   },
+   {
+    "rule": "Connection Error",
+    "objType": "SMD Pad",
+    "ruleName": "Common",
+    "net": "GND",
+    "x": 3602.4,
+    "y": -2670.63,
+    "objs": [
+     "2c22f3521d7e8bc7e10"
+    ],
+    "message": "(GND): Q3007_2 is disconnected from other objects of the same network",
+    "globalIndex": "err1"
+   },
+   {
+    "rule": "Connection Error",
+    "objType": "Track",
+    "ruleName": "Common",
+    "net": "GND",
+    "x": 3596.2,
+    "y": -840.63,
+    "objs": [
+     "a3bc7f9dfdcf161d"
+    ],
+    "message": "(GND): e1041 is disconnected from other objects of the same network",
+    "globalIndex": "err2"
+   },
+   {
+    "rule": "Connection Error",
+    "objType": "SMD Pad",
+    "ruleName": "Common",
+    "net": "GND",
+    "x": 3602.4,
+    "y": -840.63,
+    "objs": [
+     "79501d469faa22ffe10"
+    ],
+    "message": "(GND): Q3005_2 is disconnected from other objects of the same network",
+    "globalIndex": "err3"
+   }
+  ],
+  "snap_lines": 903,
+  "snap_vias": 87,
+  "snap_comps": 91,
+  "poured": [
+   [
+    "GND",
+    1,
+    43
+   ],
+   [
+    "+5V",
+    2,
+    46
+   ],
+   [
+    "GND",
+    15,
+    40
+   ],
+   [
+    "+5V",
+    16,
+    36
+   ],
+   [
+    "GND",
+    17,
+    36
+   ],
+   [
+    "+VLED",
+    18,
+    8
+   ]
+  ]
+ },
+ "B12-2_HOSTIO": {
+  "board": "B12-2_HOSTIO",
+  "win": "21376b77-0f98-425f-8069-d6103c36ce47",
+  "proj": "86c1d8c59be2462ebb49fab075a5c297",
+  "pcb": "0a492c0aa955e7cc",
+  "open_rc": 0,
+  "ready": 93,
+  "counts": {
+   "Connection Error": 6
+  },
+  "passed": false,
+  "conn_nets": {
+   "+VLED": 2,
+   "GND": 4
+  },
+  "violations": [
+   {
+    "rule": "Connection Error",
+    "objType": "SMD Pad",
+    "ruleName": "Common",
+    "net": "+VLED",
+    "x": 3603,
+    "y": -1431.04,
+    "objs": [
+     "693a5ba61244b4c5e13"
+    ],
+    "message": "(+VLED): R30113_1 is disconnected from other objects of the same network",
+    "globalIndex": "err4"
+   },
+   {
+    "rule": "Connection Error",
+    "objType": "Track",
+    "ruleName": "Common",
+    "net": "+VLED",
+    "x": 3601.5,
+    "y": -1431.04,
+    "objs": [
+     "75d6548a821abf94"
+    ],
+    "message": "(+VLED): e649 is disconnected from other objects of the same network",
+    "globalIndex": "err5"
+   },
+   {
+    "rule": "Connection Error",
+    "objType": "Track",
+    "ruleName": "Common",
+    "net": "GND",
+    "x": 3576.2,
+    "y": -2786.63,
+    "objs": [
+     "24b7bb35635db897"
+    ],
+    "message": "(GND): e655 is disconnected from other objects of the same network",
+    "globalIndex": "err0"
+   },
+   {
+    "rule": "Connection Error",
+    "objType": "SMD Pad",
+    "ruleName": "Common",
+    "net": "GND",
+    "x": 3572.4,
+    "y": -2786.63,
+    "objs": [
+     "f3d253f403d52448e10"
+    ],
+    "message": "(GND): Q20076_2 is disconnected from other objects of the same network",
+    "globalIndex": "err1"
+   },
+   {
+    "rule": "Connection Error",
+    "objType": "Track",
+    "ruleName": "Common",
+    "net": "GND",
+    "x": 3571.2,
+    "y": -520.63,
+    "objs": [
+     "fec3fcb1abbea5d1"
+    ],
+    "message": "(GND): e659 is disconnected from other objects of the same network",
+    "globalIndex": "err2"
+   },
+   {
+    "rule": "Connection Error",
+    "objType": "SMD Pad",
+    "ruleName": "Common",
+    "net": "GND",
+    "x": 3572.4,
+    "y": -520.63,
+    "objs": [
+     "d228a6c3d69e18cee10"
+    ],
+    "message": "(GND): Q12010_2 is disconnected from other objects of the same network",
+    "globalIndex": "err3"
+   }
+  ],
+  "snap_lines": 610,
+  "snap_vias": 71,
+  "snap_comps": 93,
+  "poured": [
+   [
+    "GND",
+    1,
+    119
+   ],
+   [
+    "+5V",
+    2,
+    27
+   ],
+   [
+    "GND",
+    15,
+    115
+   ],
+   [
+    "+5V",
+    16,
+    23
+   ],
+   [
+    "GND",
+    17,
+    114
+   ],
+   [
+    "+VLED",
+    18,
+    9
+   ]
+  ]
+ }
+}

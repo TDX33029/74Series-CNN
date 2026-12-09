@@ -1,0 +1,105 @@
+{
+ "board": "B04R_CONV1-8",
+ "deleted_lines": [
+  {
+   "id": "8c0ab788aab3c6fc",
+   "rc": 0
+  },
+  {
+   "id": "cf81ccb43a5370b4",
+   "rc": 0
+  }
+ ],
+ "deleted_vias": [
+  {
+   "id": "ade8f53ec966451e",
+   "rc": 0
+  }
+ ],
+ "written_segs": [
+  [
+   "GND",
+   2,
+   3166.5,
+   1668.2,
+   3162.5,
+   1668.2,
+   20.0
+  ],
+  [
+   "GND",
+   2,
+   3162.5,
+   1668.2,
+   3162.5,
+   1692.2,
+   20.0
+  ]
+ ],
+ "written_vias": [
+  [
+   "GND",
+   3162.5,
+   1692.2
+  ]
+ ],
+ "failed": [],
+ "before_counts": {
+  "Clearance Error": 1,
+  "Connection Error": 2
+ },
+ "after_counts": {
+  "Clearance Error": 1,
+  "Connection Error": 2
+ },
+ "after_passed": false,
+ "conn_nets": {
+  "+VLED": 2
+ },
+ "violations": [
+  {
+   "rule": "Clearance Error",
+   "objType": "Hole to Hole",
+   "ruleName": "otherClearance",
+   "net": "GND",
+   "x": 3161.25,
+   "y": 1696.1,
+   "layer": "Multi-Layer",
+   "objs": [
+    "e3b2c9aec1e2f670",
+    "3fbdcef5dd84da67"
+   ],
+   "message": "(GND): e254 to (GND): e235 distance is 0mil, should be >= 11.8mil",
+   "globalIndex": "err30"
+  },
+  {
+   "rule": "Connection Error",
+   "objType": "Track",
+   "ruleName": "Common",
+   "net": "+VLED",
+   "x": 3235,
+   "y": 1490,
+   "objs": [
+    "7520813963223bc6"
+   ],
+   "message": "(+VLED): e1440 is disconnected from other objects of the same network",
+   "globalIndex": "err31"
+  },
+  {
+   "rule": "Connection Error",
+   "objType": "SMD Pad",
+   "ruleName": "Common",
+   "net": "+VLED",
+   "x": 3221.3,
+   "y": 1482.96,
+   "objs": [
+    "1d460f49a294044ae13"
+   ],
+   "message": "(+VLED): R175_1 is disconnected from other objects of the same network",
+   "globalIndex": "err32"
+  }
+ ],
+ "dump_updated": true,
+ "nlines": 1177,
+ "nvias": 219
+}

@@ -1,0 +1,223 @@
+{
+ "board": "B01_SUPERVISOR",
+ "written_segs": [
+  [
+   "+5V",
+   16,
+   3359.1,
+   -247.0,
+   3409.1,
+   -247.0
+  ],
+  [
+   "+5V",
+   16,
+   3359.1,
+   -447.0,
+   3409.1,
+   -447.0
+  ],
+  [
+   "GND",
+   2,
+   3552.4,
+   -422.1,
+   3587.8,
+   -457.5
+  ]
+ ],
+ "written_vias": [
+  [
+   "+5V",
+   3409.1,
+   -247.0
+  ],
+  [
+   "+5V",
+   3409.1,
+   -447.0
+  ],
+  [
+   "GND",
+   3587.8,
+   -457.5
+  ]
+ ],
+ "failed": [],
+ "before_counts": {
+  "Connection Error": 12,
+  "Netlist Error": 1
+ },
+ "after_counts": {
+  "Clearance Error": 2,
+  "Connection Error": 9,
+  "Netlist Error": 1
+ },
+ "after_passed": false,
+ "conn_nets": {
+  "+5V": 4,
+  "+VLED": 5
+ },
+ "violations": [
+  {
+   "rule": "Clearance Error",
+   "objType": "Via to Via",
+   "ruleName": "copperThickness1oz",
+   "net": "+5V",
+   "x": 3407.11,
+   "y": -433.83,
+   "layer": "Top Layer",
+   "objs": [
+    "767075b43c1d50f2",
+    "337a9869bd032bd0"
+   ],
+   "message": "(+5V): e386 to ($1N2325): e196 distance is 2.6mil, should be >= 6mil",
+   "globalIndex": "err40"
+  },
+  {
+   "rule": "Clearance Error",
+   "objType": "Track to Via",
+   "ruleName": "copperThickness1oz",
+   "net": "/B01_S01_SUPERVISOR/TC18",
+   "x": 3570.9,
+   "y": -457.5,
+   "layer": "Inner3",
+   "objs": [
+    "6d135589d2880325",
+    "01a2ab8e91038cc5"
+   ],
+   "message": "(/B01_S01_SUPERVISOR/TC18): e4883 to (GND): e387 distance is 4.8mil, should be >= 6mil",
+   "globalIndex": "err39"
+  },
+  {
+   "rule": "Connection Error",
+   "objType": "Track",
+   "ruleName": "Common",
+   "net": "+5V",
+   "x": 3495,
+   "y": -1978.35,
+   "objs": [
+    "90d3b0f2d70a0b51"
+   ],
+   "message": "(+5V): e6355 is disconnected from other objects of the same network",
+   "globalIndex": "err47"
+  },
+  {
+   "rule": "Connection Error",
+   "objType": "Track",
+   "ruleName": "Common",
+   "net": "+5V",
+   "x": 3424.55,
+   "y": -1980.45,
+   "objs": [
+    "becced2d83806ef7"
+   ],
+   "message": "(+5V): e6648 is disconnected from other objects of the same network",
+   "globalIndex": "err48"
+  },
+  {
+   "rule": "Connection Error",
+   "objType": "TH Pad",
+   "ruleName": "Common",
+   "net": "+5V",
+   "x": 3359.09,
+   "y": -447,
+   "objs": [
+    "0e14587d1ac5394be62"
+   ],
+   "message": "(+5V): U1024_15 is disconnected from other objects of the same network",
+   "globalIndex": "err49"
+  },
+  {
+   "rule": "Connection Error",
+   "objType": "TH Pad",
+   "ruleName": "Common",
+   "net": "+5V",
+   "x": 3359.09,
+   "y": -247,
+   "objs": [
+    "0e14587d1ac5394be66"
+   ],
+   "message": "(+5V): U1024_13 is disconnected from other objects of the same network",
+   "globalIndex": "err50"
+  },
+  {
+   "rule": "Connection Error",
+   "objType": "Track",
+   "ruleName": "Common",
+   "net": "+VLED",
+   "x": 3170,
+   "y": -1695,
+   "objs": [
+    "6cd11e211f5dfdad"
+   ],
+   "message": "(+VLED): e6417 is disconnected from other objects of the same network",
+   "globalIndex": "err42"
+  },
+  {
+   "rule": "Connection Error",
+   "objType": "Track",
+   "ruleName": "Common",
+   "net": "+VLED",
+   "x": 3138.38,
+   "y": -1710.45,
+   "objs": [
+    "3c010f8285abfe5f"
+   ],
+   "message": "(+VLED): e7407 is disconnected from other objects of the same network",
+   "globalIndex": "err43"
+  },
+  {
+   "rule": "Connection Error",
+   "objType": "Track",
+   "ruleName": "Common",
+   "net": "+VLED",
+   "x": 3139.93,
+   "y": -1942.01,
+   "objs": [
+    "0abb9c444766c3ec"
+   ],
+   "message": "(+VLED): e7421 is disconnected from other objects of the same network",
+   "globalIndex": "err44"
+  },
+  {
+   "rule": "Connection Error",
+   "objType": "Track",
+   "ruleName": "Common",
+   "net": "+VLED",
+   "x": 3145,
+   "y": -1938.35,
+   "objs": [
+    "7f2f085024a81577"
+   ],
+   "message": "(+VLED): e6859 is disconnected from other objects of the same network",
+   "globalIndex": "err45"
+  },
+  {
+   "rule": "Connection Error",
+   "objType": "Track",
+   "ruleName": "Common",
+   "net": "+VLED",
+   "x": 3158.68,
+   "y": -1557.34,
+   "objs": [
+    "6d8ea41cbf676da2"
+   ],
+   "message": "(+VLED): e7413 is disconnected from other objects of the same network",
+   "globalIndex": "err46"
+  },
+  {
+   "rule": "Netlist Error",
+   "objType": "Netlist Error",
+   "ruleName": "Import Changes",
+   "objs": [
+    "err41"
+   ],
+   "message": "PCB and schematic netlist does not match. You can click on the rule name \"Import Changes\" to view the difference.",
+   "globalIndex": "err41"
+  }
+ ],
+ "dump_updated": true,
+ "nlines": 2655,
+ "nvias": 202
+}

@@ -1,0 +1,18 @@
+[w] ASTAR_W=2.0
+[order] nets=163 edges=227
+[only] 3 nets restricted
+[seed] failed nets=0 pending edges=4
+  [iter 0] cap 1000000 pending 4
+[iter 0] pending=4 retried_fixed=0 12s
+  [POOL1_IN_ADDR7] ripping ['/B05_S05_POOL1/ADC0', '/B05_S05_POOL1/WBN4', 'AUTO_2N1046', 'AUTO_2N851', 'AUTO_2N853', 'AUTO_2N854', 'LEDPWR_A', 'POOL1_IN_ADDR5']
+  [iter 1] cap 3000000 pending 4
+[iter 1] pending=3 retried_fixed=1 96s
+  [AUTO_2N851] ripping ['AUTO_2N1046', 'AUTO_2N853', 'AUTO_2N854', 'LEDPWR_A', 'POOL1_IN_ADDR5', 'POOL1_IN_ADDR7', 'POOL1_OUT_DATA7']
+  [iter 2] cap 8000000 pending 3
+[iter 2] pending=3 retried_fixed=0 130s
+  [POOL1_IN_ADDR7] ripping ['/B05_S05_POOL1/ADC0', 'AUTO_2N1046', 'AUTO_2N851', 'AUTO_2N853', 'AUTO_2N854', 'LEDPWR_A', 'POOL1_IN_ADDR5']
+  [iter 3] cap 8000000 pending 3
+[iter 3] pending=3 retried_fixed=0 182s
+  [AUTO_2N851] ripping ['AUTO_2N1046', 'AUTO_2N853', 'AUTO_2N854', 'LEDPWR_A', 'POOL1_IN_ADDR5', 'POOL1_IN_ADDR7', 'POOL1_OUT_DATA7']
+{"routed": 160, "failed": 3, "lines": 1526, "vias": 232, "elapsed": 210.1}
+failed: ['AUTO_2N821', 'AUTO_2N1043', 'POOL1_IN_ADDR7']

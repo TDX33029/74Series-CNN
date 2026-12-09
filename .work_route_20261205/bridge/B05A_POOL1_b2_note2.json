@@ -1,0 +1,16 @@
+{
+ "board": "B05A_POOL1_b2",
+ "status": "2 remaining: discVia1143(4fdfe4) cluster + newVia1383(86e943) via",
+ "tried": [
+  "center/annulus/thru tracks on L2/L16",
+  "entry-fill stubs",
+  "diameter 24/12 (caused 2 clearance, reverted)",
+  "doc reload + pour-rebuild x2 each round"
+ ],
+ "diag": [
+  "discVia1143: L1 orig track ends at via center; L2 thru-seg (1143,743.5)->(1143,735) still disc (92d6). Via params identical to connected small vias (15.8/11.8/vt0). Suspicion: via spans only layers where no copper? Needs layer-span inspection via API dump or delete+recreate via at same XY with CLI."
+ ],
+ "nexttested": [
+  "delete disc via + recreate via (1143,743.5) CLI 15.75/11.81 then tracks already present should connect; same for 1383."
+ ]
+}

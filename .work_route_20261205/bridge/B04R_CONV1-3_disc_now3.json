@@ -1,0 +1,394 @@
+{
+ "context": {
+  "projectUuid": "f915e75a7ef6476a9362d994bfcd2727",
+  "projectName": "74CNN-BRD-1129",
+  "documentUuid": "6fe8357523c65649",
+  "documentType": "pcb",
+  "tabId": "6fe8357523c65649@f915e75a7ef6476a9362d994bfcd2727"
+ },
+ "windowId": "7c62455f-abd0-47f0-8e33-eecdf42e87fb",
+ "createdAt": "2026-12-09T03:59:56.8970967Z",
+ "passed": false,
+ "total": 6,
+ "counts": {
+  "Connection Error": 6
+ },
+ "netCounts": {
+  "Connection Error": 1
+ },
+ "violations": [
+  {
+   "rule": "Connection Error",
+   "objType": "Track",
+   "ruleName": "Common",
+   "net": "+VLED",
+   "x": 160.87,
+   "y": 485.91,
+   "objs": [
+    "8c687c945a34ac07"
+   ],
+   "message": "(+VLED): e824 is disconnected from other objects of the same network",
+   "globalIndex": "err10"
+  },
+  {
+   "rule": "Connection Error",
+   "objType": "Track",
+   "ruleName": "Common",
+   "net": "+VLED",
+   "x": 3494.38,
+   "y": 638.79,
+   "objs": [
+    "9138bb3a94d59066"
+   ],
+   "message": "(+VLED): e830 is disconnected from other objects of the same network",
+   "globalIndex": "err11"
+  },
+  {
+   "rule": "Connection Error",
+   "objType": "Track",
+   "ruleName": "Common",
+   "net": "+VLED",
+   "x": 3494.35,
+   "y": 183,
+   "objs": [
+    "f5bf5d3b459c7b31"
+   ],
+   "message": "(+VLED): e845 is disconnected from other objects of the same network",
+   "globalIndex": "err6"
+  },
+  {
+   "rule": "Connection Error",
+   "objType": "SMD Pad",
+   "ruleName": "Common",
+   "net": "+VLED",
+   "x": 3516.11,
+   "y": 182.96,
+   "objs": [
+    "6067841ef960232ae13"
+   ],
+   "message": "(+VLED): R55_1 is disconnected from other objects of the same network",
+   "globalIndex": "err7"
+  },
+  {
+   "rule": "Connection Error",
+   "objType": "Track",
+   "ruleName": "Common",
+   "net": "+VLED",
+   "x": 60.79,
+   "y": 485.97,
+   "objs": [
+    "dcda30817ffe0da2"
+   ],
+   "message": "(+VLED): e823 is disconnected from other objects of the same network",
+   "globalIndex": "err8"
+  },
+  {
+   "rule": "Connection Error",
+   "objType": "TH Pad",
+   "ruleName": "Common",
+   "net": "+VLED",
+   "x": 155.04,
+   "y": 464.17,
+   "objs": [
+    "ea4d1e340831de26e125"
+   ],
+   "message": "(+VLED): J1_9 is disconnected from other objects of the same network",
+   "globalIndex": "err9"
+  }
+ ],
+ "nativeResult": {
+  "passed": false,
+  "violations": [
+   {
+    "count": 6,
+    "list": [
+     {
+      "count": 6,
+      "doNotTranslate": true,
+      "list": [
+       {
+        "errorObjType": "Track",
+        "errorType": "Connection Error",
+        "explanation": {
+         "errData": {
+          "errorType": "No Connection",
+          "globalIndex": "err6",
+          "isFree": false,
+          "layerIds": [
+           18
+          ],
+          "name": "Common",
+          "net": "+VLED",
+          "obj1": "f5bf5d3b459c7b31",
+          "obj1Suffix": "(+VLED): e845",
+          "obj1Type": "Track",
+          "position": {
+           "x": 349.435,
+           "y": 18.3
+          }
+         },
+         "param": {
+          "obj1": "Object 1",
+          "type": "ConnectError"
+         },
+         "str": "{obj1} is disconnected from other objects of the same network"
+        },
+        "globalIndex": "err6",
+        "isFree": false,
+        "net": "+VLED",
+        "obj1": {
+         "suffix": "(+VLED): e845",
+         "typeName": "Track"
+        },
+        "objs": [
+         "f5bf5d3b459c7b31"
+        ],
+        "parentId": "DRCTab|_|Errors|_|Connection Error|_|+VLED",
+        "pos": {
+         "x": 349.435,
+         "y": 18.3
+        },
+        "ruleName": "Common",
+        "visible": true
+       },
+       {
+        "errorObjType": "SMD Pad",
+        "errorType": "Connection Error",
+        "explanation": {
+         "errData": {
+          "errorType": "No Connection",
+          "globalIndex": "err7",
+          "isFree": false,
+          "layerIds": [
+           2
+          ],
+          "name": "Common",
+          "net": "+VLED",
+          "obj1": "6067841ef960232ae13",
+          "obj1Suffix": "(+VLED): R55_1",
+          "obj1Type": "SMD Pad",
+          "position": {
+           "x": 351.611,
+           "y": 18.295999999999992
+          }
+         },
+         "param": {
+          "obj1": "Object 1",
+          "type": "ConnectError"
+         },
+         "str": "{obj1} is disconnected from other objects of the same network"
+        },
+        "globalIndex": "err7",
+        "isFree": false,
+        "net": "+VLED",
+        "obj1": {
+         "suffix": "(+VLED): R55_1",
+         "typeName": "SMD Pad"
+        },
+        "objs": [
+         "6067841ef960232ae13"
+        ],
+        "parentId": "DRCTab|_|Errors|_|Connection Error|_|+VLED",
+        "pos": {
+         "x": 351.611,
+         "y": 18.295999999999992
+        },
+        "ruleName": "Common",
+        "visible": true
+       },
+       {
+        "errorObjType": "Track",
+        "errorType": "Connection Error",
+        "explanation": {
+         "errData": {
+          "errorType": "No Connection",
+          "globalIndex": "err8",
+          "isFree": false,
+          "layerIds": [
+           1
+          ],
+          "name": "Common",
+          "net": "+VLED",
+          "obj1": "dcda30817ffe0da2",
+          "obj1Suffix": "(+VLED): e823",
+          "obj1Type": "Track",
+          "position": {
+           "x": 6.0785,
+           "y": 48.5965
+          }
+         },
+         "param": {
+          "obj1": "Object 1",
+          "type": "ConnectError"
+         },
+         "str": "{obj1} is disconnected from other objects of the same network"
+        },
+        "globalIndex": "err8",
+        "isFree": false,
+        "net": "+VLED",
+        "obj1": {
+         "suffix": "(+VLED): e823",
+         "typeName": "Track"
+        },
+        "objs": [
+         "dcda30817ffe0da2"
+        ],
+        "parentId": "DRCTab|_|Errors|_|Connection Error|_|+VLED",
+        "pos": {
+         "x": 6.0785,
+         "y": 48.5965
+        },
+        "ruleName": "Common",
+        "visible": true
+       },
+       {
+        "errorObjType": "TH Pad",
+        "errorType": "Connection Error",
+        "explanation": {
+         "errData": {
+          "errorType": "No Connection",
+          "globalIndex": "err9",
+          "isFree": false,
+          "layerIds": [
+           12
+          ],
+          "name": "Common",
+          "net": "+VLED",
+          "obj1": "ea4d1e340831de26e125",
+          "obj1Suffix": "(+VLED): J1_9",
+          "obj1Type": "TH Pad",
+          "position": {
+           "x": 15.503899999999994,
+           "y": 46.41730000000001
+          }
+         },
+         "param": {
+          "obj1": "Object 1",
+          "type": "ConnectError"
+         },
+         "str": "{obj1} is disconnected from other objects of the same network"
+        },
+        "globalIndex": "err9",
+        "isFree": false,
+        "net": "+VLED",
+        "obj1": {
+         "suffix": "(+VLED): J1_9",
+         "typeName": "TH Pad"
+        },
+        "objs": [
+         "ea4d1e340831de26e125"
+        ],
+        "parentId": "DRCTab|_|Errors|_|Connection Error|_|+VLED",
+        "pos": {
+         "x": 15.503899999999994,
+         "y": 46.41730000000001
+        },
+        "ruleName": "Common",
+        "visible": true
+       },
+       {
+        "errorObjType": "Track",
+        "errorType": "Connection Error",
+        "explanation": {
+         "errData": {
+          "errorType": "No Connection",
+          "globalIndex": "err10",
+          "isFree": false,
+          "layerIds": [
+           1
+          ],
+          "name": "Common",
+          "net": "+VLED",
+          "obj1": "8c687c945a34ac07",
+          "obj1Suffix": "(+VLED): e824",
+          "obj1Type": "Track",
+          "position": {
+           "x": 16.0865,
+           "y": 48.5905
+          }
+         },
+         "param": {
+          "obj1": "Object 1",
+          "type": "ConnectError"
+         },
+         "str": "{obj1} is disconnected from other objects of the same network"
+        },
+        "globalIndex": "err10",
+        "isFree": false,
+        "net": "+VLED",
+        "obj1": {
+         "suffix": "(+VLED): e824",
+         "typeName": "Track"
+        },
+        "objs": [
+         "8c687c945a34ac07"
+        ],
+        "parentId": "DRCTab|_|Errors|_|Connection Error|_|+VLED",
+        "pos": {
+         "x": 16.0865,
+         "y": 48.5905
+        },
+        "ruleName": "Common",
+        "visible": true
+       },
+       {
+        "errorObjType": "Track",
+        "errorType": "Connection Error",
+        "explanation": {
+         "errData": {
+          "errorType": "No Connection",
+          "globalIndex": "err11",
+          "isFree": false,
+          "layerIds": [
+           2
+          ],
+          "name": "Common",
+          "net": "+VLED",
+          "obj1": "9138bb3a94d59066",
+          "obj1Suffix": "(+VLED): e830",
+          "obj1Type": "Track",
+          "position": {
+           "x": 349.4375,
+           "y": 63.8785
+          }
+         },
+         "param": {
+          "obj1": "Object 1",
+          "type": "ConnectError"
+         },
+         "str": "{obj1} is disconnected from other objects of the same network"
+        },
+        "globalIndex": "err11",
+        "isFree": false,
+        "net": "+VLED",
+        "obj1": {
+         "suffix": "(+VLED): e830",
+         "typeName": "Track"
+        },
+        "objs": [
+         "9138bb3a94d59066"
+        ],
+        "parentId": "DRCTab|_|Errors|_|Connection Error|_|+VLED",
+        "pos": {
+         "x": 349.4375,
+         "y": 63.8785
+        },
+        "ruleName": "Common",
+        "visible": true
+       }
+      ],
+      "name": "+VLED",
+      "title": "+VLED (6)",
+      "visible": true
+     }
+    ],
+    "name": "Connection Error",
+    "title": [
+     "Connection Error",
+     "(6)"
+    ],
+    "visible": true
+   }
+  ]
+ }
+}

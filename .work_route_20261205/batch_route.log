@@ -1,0 +1,58 @@
+[01:39:44] 待布线 17 块：B09A_FC2_b2,B09A_FC2_b9,B08A_FC1_b7,B09A_FC2_b7,B09A_FC2_b8,B06A_CONV2_b3,B06A_CONV2_b5,B06A_CONV2_b6,B05A_POOL1_b4,B09A_FC2_b6,B05A_POOL1_b1,B10A_ARGMAX_b1,B10A_ARGMAX_b3,B07A_POOL2_b4,B09A_FC2_b10,B08A_FC1_b5,B08A_FC1_b6
+Traceback (most recent call last):
+  File "D:\Document\tempPrj\74Series-CNN\work\res_queue.py", line 165, in <module>
+    raise SystemExit(main())
+  File "D:\Document\tempPrj\74Series-CNN\work\res_queue.py", line 157, in main
+    return do_route(jobs, tmax, only)
+  File "D:\Document\tempPrj\74Series-CNN\work\res_queue.py", line 101, in do_route
+    for b, rc in ex.map(lambda x: route_one(x, tmax), todo):
+  File "C:\Users\Lenovo\AppData\Local\Programs\Python\Python310\lib\concurrent\futures\_base.py", line 621, in result_iterator
+    yield _result_or_cancel(fs.pop())
+  File "C:\Users\Lenovo\AppData\Local\Programs\Python\Python310\lib\concurrent\futures\_base.py", line 319, in _result_or_cancel
+    return fut.result(timeout)
+  File "C:\Users\Lenovo\AppData\Local\Programs\Python\Python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "C:\Users\Lenovo\AppData\Local\Programs\Python\Python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "C:\Users\Lenovo\AppData\Local\Programs\Python\Python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "D:\Document\tempPrj\74Series-CNN\work\res_queue.py", line 101, in <lambda>
+    for b, rc in ex.map(lambda x: route_one(x, tmax), todo):
+  File "D:\Document\tempPrj\74Series-CNN\work\res_queue.py", line 86, in route_one
+    rc, dt = run([sys.executable, 'work/res_all.py', 'route', b,
+  File "D:\Document\tempPrj\74Series-CNN\work\res_queue.py", line 76, in run
+    with open(logp, 'a', encoding='utf-8') as f:
+FileNotFoundError: [Errno 2] No such file or directory: '.work_route_20261205/out_all\\B09A_FC2_b2\\route.log'
+[01:39:44] 待布线 3 块：B09A_FC2_b5,B04R_CONV1-8,B04R_CONV1-2
+Traceback (most recent call last):
+  File "D:\Document\tempPrj\74Series-CNN\work\res_queue.py", line 165, in <module>
+    raise SystemExit(main())
+  File "D:\Document\tempPrj\74Series-CNN\work\res_queue.py", line 157, in main
+    return do_route(jobs, tmax, only)
+  File "D:\Document\tempPrj\74Series-CNN\work\res_queue.py", line 101, in do_route
+    for b, rc in ex.map(lambda x: route_one(x, tmax), todo):
+  File "C:\Users\Lenovo\AppData\Local\Programs\Python\Python310\lib\concurrent\futures\_base.py", line 621, in result_iterator
+    yield _result_or_cancel(fs.pop())
+  File "C:\Users\Lenovo\AppData\Local\Programs\Python\Python310\lib\concurrent\futures\_base.py", line 319, in _result_or_cancel
+    return fut.result(timeout)
+  File "C:\Users\Lenovo\AppData\Local\Programs\Python\Python310\lib\concurrent\futures\_base.py", line 451, in result
+    return self.__get_result()
+  File "C:\Users\Lenovo\AppData\Local\Programs\Python\Python310\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "C:\Users\Lenovo\AppData\Local\Programs\Python\Python310\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "D:\Document\tempPrj\74Series-CNN\work\res_queue.py", line 101, in <lambda>
+    for b, rc in ex.map(lambda x: route_one(x, tmax), todo):
+  File "D:\Document\tempPrj\74Series-CNN\work\res_queue.py", line 86, in route_one
+    rc, dt = run([sys.executable, 'work/res_all.py', 'route', b,
+  File "D:\Document\tempPrj\74Series-CNN\work\res_queue.py", line 76, in run
+    with open(logp, 'a', encoding='utf-8') as f:
+FileNotFoundError: [Errno 2] No such file or directory: '.work_route_20261205/out_all\\B09A_FC2_b5\\route.log'
+ROUTE_ALL_DONE
+[01:42:19] 待布线 17 块：B09A_FC2_b2,B09A_FC2_b9,B08A_FC1_b7,B09A_FC2_b7,B09A_FC2_b8,B06A_CONV2_b3,B06A_CONV2_b5,B06A_CONV2_b6,B05A_POOL1_b4,B09A_FC2_b6,B05A_POOL1_b1,B10A_ARGMAX_b1,B10A_ARGMAX_b3,B07A_POOL2_b4,B09A_FC2_b10,B08A_FC1_b5,B08A_FC1_b6
+[01:42:59]   route B09A_FC2_b9        rc=0 40s 新增间距=0
+[01:44:06]   route B09A_FC2_b2        rc=0 107s 新增间距=0
+[01:44:59]   route B08A_FC1_b7        rc=0 160s 新增间距=101
+[01:45:40]   route B09A_FC2_b8        rc=0 94s 新增间距=31
+[01:47:27]   route B06A_CONV2_b5      rc=0 107s 新增间距=12
+[01:50:50]   route B09A_FC2_b7        rc=0 471s 新增间距=40

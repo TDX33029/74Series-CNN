@@ -1,0 +1,713 @@
+{
+ "plan": ".work_route_20261205/out_all\\B12-1_HOSTIO\\seed.json",
+ "routed_nets": 113,
+ "failed": [],
+ "total_segments": 863,
+ "min_pad_clearance": 5.153,
+ "min_track_clearance": 4.12,
+ "min_edge_clearance": 15.0,
+ "vias": 89,
+ "min_via_pad": 7.109,
+ "min_via_track": 2.683,
+ "min_via_via": 10.98,
+ "min_via_edge": 83.04,
+ "errors": [
+  "$2N377: 45-degree bend at (3478.581,263.304) L2",
+  "/B12_S10_TOP_IO/H_MEM_SEL1: 45-degree bend at (2577.843,1315.351) L16",
+  "/B12_S10_TOP_IO/H_MEM_SEL1: 45-degree bend at (2931.713,1128.152) L2",
+  "/B12_S10_TOP_IO/H_MEM_SEL3: 45-degree bend at (2873.563,873.293) L16",
+  "ADDR19: 45-degree bend at (652.918,1951.35) L18",
+  "ADDR19: 45-degree bend at (628.918,1975.35) L18",
+  "/B12_S10_TOP_IO/ST_MODEL_READY: 45-degree bend at (1037.517,1808.52) L16",
+  "/B12_S10_TOP_IO/ST_MODEL_READY: 45-degree bend at (1084.167,1855.17) L16",
+  "ERROR_CODE1: 45-degree bend at (95.04,1908.35) L17",
+  "CLK: 45-degree bend at (3068.032,408.264) L2",
+  "CLK: 45-degree bend at (3161.982,359.774) L2",
+  "MEM_SEL2: 45-degree bend at (952.938,1798.41) L17",
+  "MEM_SEL2: 45-degree bend at (1149.997,1551.721) L18",
+  "LOAD_NWE: 45-degree bend at (1016.627,2101.349) L17",
+  "MODEL_READY: 45-degree bend at (603.869,1892.65) L17",
+  "MODEL_READY: 45-degree bend at (1085.637,2056.64) L16",
+  "MODEL_READY: 45-degree bend at (1039.637,2010.64) L16",
+  "ERROR_CODE2: 45-degree bend at (100.56,2375.449) L18",
+  "ERROR_CODE2: 45-degree bend at (176.94,2403.409) L18",
+  "ERROR_CODE2: 45-degree bend at (196.06,2384.289) L18",
+  "+VLED: pads not reached: ['J21101.10', 'J21101.9', 'R12011.1', 'R12013.1', 'R30121.1', 'R30123.1', 'R30141.1']",
+  "+5V: empty but not failed",
+  "/B12_S10_TOP_IO/RESET_RAW: track-pad clearance 5.153 < 5.98 vs J21101.19",
+  "+VLED: via inside pad R12007.1",
+  "+VLED: via-track clearance 5.364 < 5.98 on L2",
+  "+VLED: via inside pad R12005.1",
+  "+VLED: via-track clearance 5.364 < 5.98 on L2",
+  "+VLED: via inside pad R12003.1",
+  "+VLED: via-track clearance 5.365 < 5.98 on L2",
+  "+VLED: via inside pad R12001.1",
+  "+VLED: via-track clearance 5.365 < 5.98 on L2",
+  "+VLED: via inside pad R30115.1",
+  "+VLED: via-track clearance 5.363 < 5.98 on L2",
+  "+VLED: via inside pad R12009.1",
+  "+VLED: via-track clearance 5.364 < 5.98 on L2",
+  "+VLED: via inside pad R12017.1",
+  "+VLED: via-track clearance 5.357 < 5.98 on L2",
+  "+VLED: via inside pad R12015.1",
+  "+VLED: via-track clearance 5.358 < 5.98 on L2",
+  "+VLED: via inside pad R30139.1",
+  "+VLED: via-track clearance 5.355 < 5.98 on L2",
+  "+VLED: via inside pad R30135.1",
+  "+VLED: via-track clearance 5.356 < 5.98 on L2",
+  "+VLED: via inside pad R30133.1",
+  "+VLED: via-track clearance 5.363 < 5.98 on L2",
+  "+VLED: via-track clearance 5.363 < 5.98 on L2",
+  "+VLED: via inside pad R30131.1",
+  "+VLED: via-track clearance 5.356 < 5.98 on L2",
+  "+VLED: via inside pad R30143.1",
+  "+VLED: via-track clearance 5.356 < 5.98 on L2",
+  "+VLED: via inside pad R30119.1",
+  "+VLED: via-track clearance 5.362 < 5.98 on L2",
+  "+VLED: via inside pad R30117.1",
+  "+VLED: via-track clearance 5.363 < 5.98 on L2",
+  "MEM_SEL3: via-track clearance 5.748 < 5.98 on L2",
+  "LOAD_EN: via-track clearance 5.345 < 5.98 on L2",
+  "+5V: via inside pad R10008.1",
+  "+5V: via inside pad R6.1",
+  "+5V: via-track clearance 2.683 < 5.98 on L15",
+  "+5V: via inside pad R10010.1",
+  "+5V: via inside pad R10009.1",
+  "+VLED: via (3603.0,873.3465000000001) touches layers []",
+  "+VLED: via (3603.0,995.3465000000001) touches layers []",
+  "+VLED: via (3603.0,1117.3465) touches layers []",
+  "+VLED: via (3603.0,1239.3465) touches layers []",
+  "+VLED: via (3603.0,629.3465000000001) touches layers [1]",
+  "+VLED: via (3603.0,751.3465000000001) touches layers []",
+  "+VLED: via (3603.0,2285.3465) touches layers []",
+  "+VLED: via (3603.0,2407.3465) touches layers []",
+  "+VLED: via (3603.0,1431.3465) touches layers []",
+  "+VLED: via (3603.0,1553.3465) touches layers []",
+  "+VLED: via (3603.0,507.3465000000001) touches layers []",
+  "+VLED: via (3643.0,629.3465000000001) touches layers [1]",
+  "+VLED: via (3603.0,1675.3465) touches layers []",
+  "+VLED: via (3603.0,1797.3465) touches layers []",
+  "+VLED: via (3603.0,263.3465000000001) touches layers []",
+  "+VLED: via (3603.0,385.3465000000001) touches layers []",
+  "+5V: via (2910.0,507.3465000000001) touches layers []",
+  "+5V: via (2906.0,629.3465000000001) touches layers []",
+  "+5V: via (2850.0,1553.3465) touches layers []",
+  "+5V: via (2850.0,1675.3465) touches layers []"
+ ],
+ "warnings": [
+  "/B12_S10_TOP_IO/H_MEM_SEL0: plan has 1 vias",
+  "/B12_S10_TOP_IO/EXT_CLK_IN: plan has 1 vias",
+  "/B12_S10_TOP_IO/CLK_SEL: plan has 1 vias",
+  "/B12_S10_TOP_IO/LED_MODEL_READY: plan has 1 vias",
+  "/B12_S10_TOP_IO/H_MEM_SEL1: plan has 1 vias",
+  "/B12_S10_TOP_IO/H_MEM_SEL3: plan has 3 vias",
+  "/B12_S10_TOP_IO/H_MEM_SEL2: plan has 4 vias",
+  "/B12_S10_TOP_IO/START_RAW: plan has 1 vias",
+  "/B12_S10_TOP_IO/ST_IMAGE_READY: plan has 1 vias",
+  "/B12_S10_TOP_IO/ST_ERROR_CODE1: plan has 1 vias",
+  "/B12_S10_TOP_IO/ST_ERROR_CODE2: plan has 1 vias",
+  "/B12_S10_TOP_IO/ST_MODEL_READY: plan has 1 vias",
+  "ERROR_CODE1: plan has 1 vias",
+  "CLK: plan has 2 vias",
+  "MEM_SEL0: plan has 1 vias",
+  "MEM_SEL4: plan has 2 vias",
+  "MEM_SEL1: plan has 1 vias",
+  "MEM_SEL2: plan has 2 vias",
+  "LOAD_NWE: plan has 1 vias",
+  "MODEL_READY: plan has 4 vias",
+  "MODEL_DONE_N: plan has 1 vias",
+  "START: plan has 2 vias",
+  "ERROR_CODE2: plan has 1 vias",
+  "IMAGE_READY: plan has 4 vias",
+  "LOAD_NOE: plan has 3 vias",
+  "+VLED: plan has 16 vias",
+  "RESET_N: plan has 2 vias",
+  "MEM_SEL3: plan has 1 vias",
+  "LOAD_EN: plan has 8 vias",
+  "IMAGE_DONE_N: plan has 3 vias",
+  "ERROR_CODE3: plan has 2 vias",
+  "ERROR_CODE0: plan has 3 vias",
+  "/B12_S10_TOP_IO/RESET_RAW: plan has 1 vias",
+  "/B12_S10_TOP_IO/H_MEM_SEL4: plan has 1 vias",
+  "/B12_S10_TOP_IO/H_LOAD_NWE: plan has 1 vias",
+  "/B12_S10_TOP_IO/H_LOAD_NOE: plan has 2 vias",
+  "/B12_S10_TOP_IO/LED_PWR: plan has 2 vias",
+  "/B12_S10_TOP_IO/CLK_BUF: plan has 1 vias",
+  "+5V: plan has 4 vias"
+ ],
+ "per_net": {
+  "$2N277": {
+   "pads": 2,
+   "segs": 2,
+   "missing": []
+  },
+  "$2N278": {
+   "pads": 2,
+   "segs": 3,
+   "missing": []
+  },
+  "$2N281": {
+   "pads": 2,
+   "segs": 3,
+   "missing": []
+  },
+  "$2N275": {
+   "pads": 2,
+   "segs": 3,
+   "missing": []
+  },
+  "$2N284": {
+   "pads": 2,
+   "segs": 3,
+   "missing": []
+  },
+  "$2N283": {
+   "pads": 2,
+   "segs": 2,
+   "missing": []
+  },
+  "$2N296": {
+   "pads": 2,
+   "segs": 3,
+   "missing": []
+  },
+  "$2N289": {
+   "pads": 2,
+   "segs": 2,
+   "missing": []
+  },
+  "$2N287": {
+   "pads": 2,
+   "segs": 3,
+   "missing": []
+  },
+  "$2N295": {
+   "pads": 2,
+   "segs": 2,
+   "missing": []
+  },
+  "$2N290": {
+   "pads": 2,
+   "segs": 3,
+   "missing": []
+  },
+  "$2N293": {
+   "pads": 2,
+   "segs": 3,
+   "missing": []
+  },
+  "$2N299": {
+   "pads": 2,
+   "segs": 3,
+   "missing": []
+  },
+  "$2N305": {
+   "pads": 2,
+   "segs": 3,
+   "missing": []
+  },
+  "$2N302": {
+   "pads": 2,
+   "segs": 3,
+   "missing": []
+  },
+  "$2N301": {
+   "pads": 2,
+   "segs": 2,
+   "missing": []
+  },
+  "$2N307": {
+   "pads": 2,
+   "segs": 2,
+   "missing": []
+  },
+  "$2N308": {
+   "pads": 2,
+   "segs": 3,
+   "missing": []
+  },
+  "$2N314": {
+   "pads": 2,
+   "segs": 3,
+   "missing": []
+  },
+  "$2N319": {
+   "pads": 2,
+   "segs": 2,
+   "missing": []
+  },
+  "$2N320": {
+   "pads": 2,
+   "segs": 3,
+   "missing": []
+  },
+  "$2N313": {
+   "pads": 2,
+   "segs": 2,
+   "missing": []
+  },
+  "$2N317": {
+   "pads": 2,
+   "segs": 3,
+   "missing": []
+  },
+  "$2N311": {
+   "pads": 2,
+   "segs": 3,
+   "missing": []
+  },
+  "$2N365": {
+   "pads": 2,
+   "segs": 3,
+   "missing": []
+  },
+  "$2N323": {
+   "pads": 2,
+   "segs": 3,
+   "missing": []
+  },
+  "$2N326": {
+   "pads": 2,
+   "segs": 3,
+   "missing": []
+  },
+  "$2N367": {
+   "pads": 2,
+   "segs": 2,
+   "missing": []
+  },
+  "$2N325": {
+   "pads": 2,
+   "segs": 2,
+   "missing": []
+  },
+  "$2N368": {
+   "pads": 2,
+   "segs": 3,
+   "missing": []
+  },
+  "$2N374": {
+   "pads": 2,
+   "segs": 3,
+   "missing": []
+  },
+  "$2N380": {
+   "pads": 2,
+   "segs": 3,
+   "missing": []
+  },
+  "$2N379": {
+   "pads": 2,
+   "segs": 2,
+   "missing": []
+  },
+  "$2N371": {
+   "pads": 2,
+   "segs": 3,
+   "missing": []
+  },
+  "$2N377": {
+   "pads": 2,
+   "segs": 3,
+   "missing": []
+  },
+  "$2N373": {
+   "pads": 2,
+   "segs": 2,
+   "missing": []
+  },
+  "$2N389": {
+   "pads": 2,
+   "segs": 3,
+   "missing": []
+  },
+  "$2N391": {
+   "pads": 2,
+   "segs": 2,
+   "missing": []
+  },
+  "$2N383": {
+   "pads": 2,
+   "segs": 3,
+   "missing": []
+  },
+  "$2N386": {
+   "pads": 2,
+   "segs": 3,
+   "missing": []
+  },
+  "$2N385": {
+   "pads": 2,
+   "segs": 2,
+   "missing": []
+  },
+  "$2N392": {
+   "pads": 2,
+   "segs": 3,
+   "missing": []
+  },
+  "$2N422": {
+   "pads": 2,
+   "segs": 3,
+   "missing": []
+  },
+  "$2N415": {
+   "pads": 2,
+   "segs": 2,
+   "missing": []
+  },
+  "$2N419": {
+   "pads": 2,
+   "segs": 3,
+   "missing": []
+  },
+  "$2N416": {
+   "pads": 2,
+   "segs": 3,
+   "missing": []
+  },
+  "$2N421": {
+   "pads": 2,
+   "segs": 2,
+   "missing": []
+  },
+  "$2N413": {
+   "pads": 2,
+   "segs": 3,
+   "missing": []
+  },
+  "$2N428": {
+   "pads": 2,
+   "segs": 3,
+   "missing": []
+  },
+  "$2N439": {
+   "pads": 2,
+   "segs": 2,
+   "missing": []
+  },
+  "$2N437": {
+   "pads": 2,
+   "segs": 3,
+   "missing": []
+  },
+  "$2N440": {
+   "pads": 2,
+   "segs": 3,
+   "missing": []
+  },
+  "$2N425": {
+   "pads": 2,
+   "segs": 3,
+   "missing": []
+  },
+  "$2N427": {
+   "pads": 2,
+   "segs": 2,
+   "missing": []
+  },
+  "$2N572": {
+   "pads": 2,
+   "segs": 3,
+   "missing": []
+  },
+  "$2N569": {
+   "pads": 2,
+   "segs": 3,
+   "missing": []
+  },
+  "$2N564": {
+   "pads": 3,
+   "segs": 3,
+   "missing": []
+  },
+  "$2N566": {
+   "pads": 3,
+   "segs": 6,
+   "missing": []
+  },
+  "$2N563": {
+   "pads": 2,
+   "segs": 3,
+   "missing": []
+  },
+  "$2N570": {
+   "pads": 2,
+   "segs": 2,
+   "missing": []
+  },
+  "/B12_S10_TOP_IO/H_MEM_SEL0": {
+   "pads": 4,
+   "segs": 7,
+   "missing": []
+  },
+  "/B12_S10_TOP_IO/EXT_CLK_IN": {
+   "pads": 3,
+   "segs": 7,
+   "missing": []
+  },
+  "/B12_S10_TOP_IO/CLK_SEL": {
+   "pads": 4,
+   "segs": 7,
+   "missing": []
+  },
+  "/B12_S10_TOP_IO/LED_MODEL_READY": {
+   "pads": 3,
+   "segs": 4,
+   "missing": []
+  },
+  "/B12_S10_TOP_IO/H_MEM_SEL1": {
+   "pads": 4,
+   "segs": 19,
+   "missing": []
+  },
+  "/B12_S10_TOP_IO/H_MEM_SEL3": {
+   "pads": 4,
+   "segs": 13,
+   "missing": []
+  },
+  "/B12_S10_TOP_IO/H_MEM_SEL2": {
+   "pads": 4,
+   "segs": 9,
+   "missing": []
+  },
+  "/B12_S10_TOP_IO/LED_IMAGE_READY": {
+   "pads": 3,
+   "segs": 7,
+   "missing": []
+  },
+  "/B12_S10_TOP_IO/START_RAW": {
+   "pads": 4,
+   "segs": 14,
+   "missing": []
+  },
+  "/B12_S10_TOP_IO/RESET_RAW_H": {
+   "pads": 2,
+   "segs": 1,
+   "missing": []
+  },
+  "/B12_S10_TOP_IO/ST_IMAGE_READY": {
+   "pads": 3,
+   "segs": 16,
+   "missing": []
+  },
+  "/B12_S10_TOP_IO/ST_ERROR_CODE3": {
+   "pads": 2,
+   "segs": 6,
+   "missing": []
+  },
+  "/B12_S10_TOP_IO/ST_ERROR_CODE0": {
+   "pads": 2,
+   "segs": 6,
+   "missing": []
+  },
+  "/B12_S10_TOP_IO/ST_ERROR_CODE1": {
+   "pads": 2,
+   "segs": 5,
+   "missing": []
+  },
+  "/B12_S10_TOP_IO/ST_ERROR_CODE2": {
+   "pads": 2,
+   "segs": 7,
+   "missing": []
+  },
+  "/B12_S10_TOP_IO/START_S1": {
+   "pads": 2,
+   "segs": 2,
+   "missing": []
+  },
+  "ADDR18": {
+   "pads": 2,
+   "segs": 3,
+   "missing": []
+  },
+  "ADDR20": {
+   "pads": 2,
+   "segs": 6,
+   "missing": []
+  },
+  "ADDR19": {
+   "pads": 2,
+   "segs": 4,
+   "missing": []
+  },
+  "ADDR17": {
+   "pads": 2,
+   "segs": 4,
+   "missing": []
+  },
+  "/B12_S10_TOP_IO/ST_MODEL_READY": {
+   "pads": 3,
+   "segs": 17,
+   "missing": []
+  },
+  "ADDR16": {
+   "pads": 2,
+   "segs": 6,
+   "missing": []
+  },
+  "ADDR22": {
+   "pads": 2,
+   "segs": 10,
+   "missing": []
+  },
+  "ERROR_CODE1": {
+   "pads": 3,
+   "segs": 22,
+   "missing": []
+  },
+  "ADDR23": {
+   "pads": 2,
+   "segs": 9,
+   "missing": []
+  },
+  "CLK": {
+   "pads": 6,
+   "segs": 29,
+   "missing": []
+  },
+  "ADDR21": {
+   "pads": 2,
+   "segs": 7,
+   "missing": []
+  },
+  "MEM_SEL0": {
+   "pads": 4,
+   "segs": 20,
+   "missing": []
+  },
+  "MEM_SEL4": {
+   "pads": 4,
+   "segs": 23,
+   "missing": []
+  },
+  "MEM_SEL1": {
+   "pads": 4,
+   "segs": 21,
+   "missing": []
+  },
+  "MEM_SEL2": {
+   "pads": 4,
+   "segs": 25,
+   "missing": []
+  },
+  "LOAD_NWE": {
+   "pads": 2,
+   "segs": 11,
+   "missing": []
+  },
+  "MODEL_READY": {
+   "pads": 3,
+   "segs": 25,
+   "missing": []
+  },
+  "MODEL_DONE_N": {
+   "pads": 3,
+   "segs": 7,
+   "missing": []
+  },
+  "START": {
+   "pads": 3,
+   "segs": 14,
+   "missing": []
+  },
+  "ERROR_CODE2": {
+   "pads": 3,
+   "segs": 26,
+   "missing": []
+  },
+  "IMAGE_READY": {
+   "pads": 3,
+   "segs": 19,
+   "missing": []
+  },
+  "LOAD_NOE": {
+   "pads": 3,
+   "segs": 19,
+   "missing": []
+  },
+  "+VLED": {
+   "pads": 22,
+   "segs": 1,
+   "missing": [
+    "J21101.10",
+    "J21101.9",
+    "R12011.1",
+    "R12013.1",
+    "R30121.1",
+    "R30123.1",
+    "R30141.1"
+   ]
+  },
+  "RESET_N": {
+   "pads": 5,
+   "segs": 18,
+   "missing": []
+  },
+  "MEM_SEL3": {
+   "pads": 4,
+   "segs": 43,
+   "missing": []
+  },
+  "LOAD_EN": {
+   "pads": 4,
+   "segs": 53,
+   "missing": []
+  },
+  "IMAGE_DONE_N": {
+   "pads": 3,
+   "segs": 9,
+   "missing": []
+  },
+  "ERROR_CODE3": {
+   "pads": 3,
+   "segs": 19,
+   "missing": []
+  },
+  "ERROR_CODE0": {
+   "pads": 3,
+   "segs": 13,
+   "missing": []
+  },
+  "/B12_S10_TOP_IO/RESET_RAW": {
+   "pads": 5,
+   "segs": 14,
+   "missing": []
+  },
+  "/B12_S10_TOP_IO/OSC_OUT": {
+   "pads": 2,
+   "segs": 10,
+   "missing": []
+  },
+  "/B12_S10_TOP_IO/NOT_LOAD_EN": {
+   "pads": 6,
+   "segs": 11,
+   "missing": []
+  },
+  "/B12_S10_TOP_IO/H_MEM_SEL4": {
+   "pads": 4,
+   "segs": 12,
+   "missing": []
+  },
+  "/B12_S10_TOP_IO/H_LOAD_NWE": {
+   "pads": 4,
+   "segs": 14,
+   "missing": []
+  },
+  "/B12_S10_TOP_IO/H_LOAD_NOE": {
+   "pads": 4,
+   "segs": 6,
+   "missing": []
+  },
+  "/B12_S10_TOP_IO/LED_PWR": {
+   "pads": 3,
+   "segs": 9,
+   "missing": []
+  },
+  "/B12_S10_TOP_IO/CLK_BUF": {
+   "pads": 3,
+   "segs": 10,
+   "missing": []
+  }
+ }
+}

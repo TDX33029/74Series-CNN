@@ -1,0 +1,23 @@
+rc=0 906s
+[w] ASTAR_W=2.0
+[order] nets=149 edges=212
+[only] 5 nets restricted
+[seed] failed nets=5 pending edges=5
+  [iter 0] cap 1000000 pending 5
+[iter 0] pending=5 retried_fixed=0 10s
+  [DATA0] ripping ['/B08_S09_FC1/FC_PSUM12', '/B08_S09_FC1/FC_PSUM13', '/B08_S09_FC1/FC_PSUM14', '/B08_S09_FC1/FC_PSUM15', '/B08_S09_FC1/FC_S12_16', '/B08_S09_FC1/FC_S34_16', 'CLK', 'DATA1']
+  [iter 1] cap 3000000 pending 11
+[iter 1] pending=9 retried_fixed=2 193s
+  [DATA0] ripping ['/B08_S09_FC1/FC_PSUM12', 'CLK', 'DATA1']
+  [iter 2] cap 8000000 pending 9
+[iter 2] pending=9 retried_fixed=0 582s
+  [DATA0] ripping ['/B08_S09_FC1/FC_PSUM12', 'CLK', 'DATA1']
+  [iter 3] cap 8000000 pending 7
+[iter 3] pending=7 retried_fixed=0 750s
+  [/B08_S09_FC1/FC_SHIFT_EN] ripping ['/B08_S09_FC1/FC_PSUM12', '/B08_S09_FC1/FC_PSUM3', '/B08_S09_FC1/FC_S12_16', '/B08_S09_FC1/FC_SUM11', 'DATA0', 'DATA2', 'DATA5', 'DATA7']
+{"routed": 145, "failed": 4, "lines": 1526, "vias": 277, "elapsed": 905.4}
+failed: ['DATA0', '/B08_S09_FC1/FC_BM9', '/B08_S09_FC1/FC_BM7', '/B08_S09_FC1/FC_BM5']
+
+plan nets=149 failed=4 ['DATA0', '/B08_S09_FC1/FC_BM9', '/B08_S09_FC1/FC_BM7', '/B08_S09_FC1/FC_BM5']
+report keys ['nets', 'failed', 'skipped', 'summary']
+{'nets': {'FC1_ACC10': {'cls': 'J1', 'pins': 3, 'segs': 15, 'vias': 1, 'length': 3353.782971419796, 'layers': [1, 3, 5]}, 'FC1_ACC12': {'cls': 'J1', 'pins': 4, 'segs': 28, 'vias': 6, 'length': 6802.741699796953, 'layers': [0, 1, 2, 3, 4, 5]}, 'FC1_ACC16': {'cls': 'J1', 'pins': 3, 'segs': 19, 'vias': 5, 'length': 4551.665222413705, 'layers': [1, 4, 5]}, 'FC1_ACC14': {'cls': 'J1', 'pins': 4, 'segs': 24, 'vias': 5, 'length': 5509.777054234136, 'layers': [0, 1, 3, 4, 5]}, 'FC1_ACC20': {'cls': 'J1', 'pins': 3, 'segs': 17, 'vias': 4, 'length': 2623.6753236814707, 'layers': [0, 1, 2, 4]}, 'FC1_ACC18': {'cls': 'J1', 'pins': 3, 'segs': 15, 'vias': 3, 'length': 2979.2388155425124, 'layers': [0, 1, 2, 3]}, 'FC1_REQ_START': {'cls': 'J1', 'pins': 2, 'segs': 6, 'vias': 1, 'length': 3163.9696961967, 'lay

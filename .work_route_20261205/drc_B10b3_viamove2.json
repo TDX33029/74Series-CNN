@@ -1,0 +1,493 @@
+{
+  "context": {
+    "projectUuid": "5e8116b7091c4a7cbbeb685238d0ff3b",
+    "projectName": "B10R_ARGMAX",
+    "documentUuid": "b3e6eeccfc3d7564",
+    "documentType": "pcb",
+    "tabId": "b3e6eeccfc3d7564@5e8116b7091c4a7cbbeb685238d0ff3b"
+  },
+  "windowId": "822f955d-9efe-4a3d-8c9d-c5a4d661123d",
+  "createdAt": "2026-12-08T20:56:52.4014288Z",
+  "passed": false,
+  "total": 7,
+  "counts": {
+    "Clearance Error": 1,
+    "Connection Error": 6
+  },
+  "netCounts": {
+    "Clearance Error": 1,
+    "Connection Error": 1
+  },
+  "violations": [
+    {
+      "rule": "Clearance Error",
+      "objType": "Track to Via",
+      "ruleName": "copperThickness1oz",
+      "net": "GND",
+      "x": 3416,
+      "y": 1876,
+      "layer": "Bottom Layer",
+      "objs": [
+        "9a0cd2fefa65cc81",
+        "e10ed46b969ff982"
+      ],
+      "message": "(GND): e3929 to (RESULT_IN0): e688 distance is 5mil, should be \u003e= 6mil",
+      "globalIndex": "err9"
+    },
+    {
+      "rule": "Connection Error",
+      "objType": "SMD Pad",
+      "ruleName": "Common",
+      "net": "+5V",
+      "x": 461.46,
+      "y": 456,
+      "objs": [
+        "57f8d45907e5ff95e13"
+      ],
+      "message": "(+5V): R301_1 is disconnected from other objects of the same network",
+      "globalIndex": "err10"
+    },
+    {
+      "rule": "Connection Error",
+      "objType": "TH Pad",
+      "ruleName": "Common",
+      "net": "+5V",
+      "x": 155.04,
+      "y": 364.17,
+      "objs": [
+        "f6b1eb469b11f939e127"
+      ],
+      "message": "(+5V): J20901_7 is disconnected from other objects of the same network",
+      "globalIndex": "err11"
+    },
+    {
+      "rule": "Connection Error",
+      "objType": "TH Pad",
+      "ruleName": "Common",
+      "net": "+5V",
+      "x": 1740.17,
+      "y": 790.3,
+      "objs": [
+        "8d42669c0d6068b5e54"
+      ],
+      "message": "(+5V): U13205_16 is disconnected from other objects of the same network",
+      "globalIndex": "err12"
+    },
+    {
+      "rule": "Connection Error",
+      "objType": "Via",
+      "ruleName": "Common",
+      "net": "+5V",
+      "x": 1364,
+      "y": 512,
+      "objs": [
+        "f5c7614de36c9d17"
+      ],
+      "message": "(+5V): e569 is disconnected from other objects of the same network",
+      "globalIndex": "err13"
+    },
+    {
+      "rule": "Connection Error",
+      "objType": "Via",
+      "ruleName": "Common",
+      "net": "+5V",
+      "x": 1732.5,
+      "y": 1199.5,
+      "objs": [
+        "b340db583a68110b"
+      ],
+      "message": "(+5V): e652 is disconnected from other objects of the same network",
+      "globalIndex": "err14"
+    },
+    {
+      "rule": "Connection Error",
+      "objType": "Via",
+      "ruleName": "Common",
+      "net": "+5V",
+      "x": 1339,
+      "y": 1788.1,
+      "objs": [
+        "345ab7013a5a9d57"
+      ],
+      "message": "(+5V): e662 is disconnected from other objects of the same network",
+      "globalIndex": "err15"
+    }
+  ],
+  "nativeResult": {
+    "passed": false,
+    "violations": [
+      {
+        "count": 1,
+        "list": [
+          {
+            "count": 1,
+            "list": [
+              {
+                "errorObjType": "Track to Via",
+                "errorType": "Clearance Error",
+                "explanation": {
+                  "errData": {
+                    "clearance": 0.59843,
+                    "errorType": "Safe Spacing",
+                    "globalIndex": "err9",
+                    "isInSameComponent": false,
+                    "layerIds": [
+                      2
+                    ],
+                    "minDistance": 0.5000000000000113,
+                    "name": "copperThickness1oz",
+                    "obj1": "9a0cd2fefa65cc81",
+                    "obj1Suffix": "(GND): e3929",
+                    "obj1Type": "Track",
+                    "obj2": "e10ed46b969ff982",
+                    "obj2Suffix": "(RESULT_IN0): e688",
+                    "obj2Type": "Via",
+                    "position": {
+                      "x": 341.6,
+                      "y": 187.6
+                    }
+                  },
+                  "param": {
+                    "minDistance": "5mil",
+                    "obj1": "Object 1",
+                    "obj2": "object 2",
+                    "shouldBe": "\u003e= 6mil",
+                    "type": "ClearanceError"
+                  },
+                  "str": "{obj1} to {obj2} distance is {minDistance}, should be {shouldBe}"
+                },
+                "globalIndex": "err9",
+                "layer": "Bottom Layer",
+                "obj1": {
+                  "suffix": "(GND): e3929",
+                  "typeName": "Track"
+                },
+                "obj2": {
+                  "suffix": "(RESULT_IN0): e688",
+                  "typeName": "Via"
+                },
+                "objs": [
+                  "9a0cd2fefa65cc81",
+                  "e10ed46b969ff982"
+                ],
+                "parentId": "DRCTab|_|Errors|_|Clearance Error|_|Track to Via",
+                "pos": {
+                  "x": 341.6,
+                  "y": 187.6
+                },
+                "ruleName": "copperThickness1oz",
+                "ruleTypeName": "Safe Spacing",
+                "visible": true
+              }
+            ],
+            "name": "Track to Via",
+            "title": [
+              "Track",
+              "to",
+              "Via",
+              "(1)"
+            ],
+            "visible": true
+          }
+        ],
+        "name": "Clearance Error",
+        "title": [
+          "Clearance Error",
+          "(1)"
+        ],
+        "visible": true
+      },
+      {
+        "count": 6,
+        "list": [
+          {
+            "count": 6,
+            "doNotTranslate": true,
+            "list": [
+              {
+                "errorObjType": "SMD Pad",
+                "errorType": "Connection Error",
+                "explanation": {
+                  "errData": {
+                    "errorType": "No Connection",
+                    "globalIndex": "err10",
+                    "isFree": false,
+                    "layerIds": [
+                      2
+                    ],
+                    "name": "Common",
+                    "net": "+5V",
+                    "obj1": "57f8d45907e5ff95e13",
+                    "obj1Suffix": "(+5V): R301_1",
+                    "obj1Type": "SMD Pad",
+                    "position": {
+                      "x": 46.146,
+                      "y": 45.6
+                    }
+                  },
+                  "param": {
+                    "obj1": "Object 1",
+                    "type": "ConnectError"
+                  },
+                  "str": "{obj1} is disconnected from other objects of the same network"
+                },
+                "globalIndex": "err10",
+                "isFree": false,
+                "net": "+5V",
+                "obj1": {
+                  "suffix": "(+5V): R301_1",
+                  "typeName": "SMD Pad"
+                },
+                "objs": [
+                  "57f8d45907e5ff95e13"
+                ],
+                "parentId": "DRCTab|_|Errors|_|Connection Error|_|+5V",
+                "pos": {
+                  "x": 46.146,
+                  "y": 45.6
+                },
+                "ruleName": "Common",
+                "visible": true
+              },
+              {
+                "errorObjType": "TH Pad",
+                "errorType": "Connection Error",
+                "explanation": {
+                  "errData": {
+                    "errorType": "No Connection",
+                    "globalIndex": "err11",
+                    "isFree": false,
+                    "layerIds": [
+                      12
+                    ],
+                    "name": "Common",
+                    "net": "+5V",
+                    "obj1": "f6b1eb469b11f939e127",
+                    "obj1Suffix": "(+5V): J20901_7",
+                    "obj1Type": "TH Pad",
+                    "position": {
+                      "x": 15.503899999999991,
+                      "y": 36.417
+                    }
+                  },
+                  "param": {
+                    "obj1": "Object 1",
+                    "type": "ConnectError"
+                  },
+                  "str": "{obj1} is disconnected from other objects of the same network"
+                },
+                "globalIndex": "err11",
+                "isFree": false,
+                "net": "+5V",
+                "obj1": {
+                  "suffix": "(+5V): J20901_7",
+                  "typeName": "TH Pad"
+                },
+                "objs": [
+                  "f6b1eb469b11f939e127"
+                ],
+                "parentId": "DRCTab|_|Errors|_|Connection Error|_|+5V",
+                "pos": {
+                  "x": 15.503899999999991,
+                  "y": 36.417
+                },
+                "ruleName": "Common",
+                "visible": true
+              },
+              {
+                "errorObjType": "TH Pad",
+                "errorType": "Connection Error",
+                "explanation": {
+                  "errData": {
+                    "errorType": "No Connection",
+                    "globalIndex": "err12",
+                    "isFree": false,
+                    "layerIds": [
+                      12
+                    ],
+                    "name": "Common",
+                    "net": "+5V",
+                    "obj1": "8d42669c0d6068b5e54",
+                    "obj1Suffix": "(+5V): U13205_16",
+                    "obj1Type": "TH Pad",
+                    "position": {
+                      "x": 174.01727999999997,
+                      "y": 79.03
+                    }
+                  },
+                  "param": {
+                    "obj1": "Object 1",
+                    "type": "ConnectError"
+                  },
+                  "str": "{obj1} is disconnected from other objects of the same network"
+                },
+                "globalIndex": "err12",
+                "isFree": false,
+                "net": "+5V",
+                "obj1": {
+                  "suffix": "(+5V): U13205_16",
+                  "typeName": "TH Pad"
+                },
+                "objs": [
+                  "8d42669c0d6068b5e54"
+                ],
+                "parentId": "DRCTab|_|Errors|_|Connection Error|_|+5V",
+                "pos": {
+                  "x": 174.01727999999997,
+                  "y": 79.03
+                },
+                "ruleName": "Common",
+                "visible": true
+              },
+              {
+                "errorObjType": "Via",
+                "errorType": "Connection Error",
+                "explanation": {
+                  "errData": {
+                    "errorType": "No Connection",
+                    "globalIndex": "err13",
+                    "isFree": false,
+                    "layerIds": [
+                      12
+                    ],
+                    "name": "Common",
+                    "net": "+5V",
+                    "obj1": "f5c7614de36c9d17",
+                    "obj1Suffix": "(+5V): e569",
+                    "obj1Type": "Via",
+                    "position": {
+                      "x": 136.4,
+                      "y": 51.2
+                    }
+                  },
+                  "param": {
+                    "obj1": "Object 1",
+                    "type": "ConnectError"
+                  },
+                  "str": "{obj1} is disconnected from other objects of the same network"
+                },
+                "globalIndex": "err13",
+                "isFree": false,
+                "net": "+5V",
+                "obj1": {
+                  "suffix": "(+5V): e569",
+                  "typeName": "Via"
+                },
+                "objs": [
+                  "f5c7614de36c9d17"
+                ],
+                "parentId": "DRCTab|_|Errors|_|Connection Error|_|+5V",
+                "pos": {
+                  "x": 136.4,
+                  "y": 51.2
+                },
+                "ruleName": "Common",
+                "visible": true
+              },
+              {
+                "errorObjType": "Via",
+                "errorType": "Connection Error",
+                "explanation": {
+                  "errData": {
+                    "errorType": "No Connection",
+                    "globalIndex": "err14",
+                    "isFree": false,
+                    "layerIds": [
+                      12
+                    ],
+                    "name": "Common",
+                    "net": "+5V",
+                    "obj1": "b340db583a68110b",
+                    "obj1Suffix": "(+5V): e652",
+                    "obj1Type": "Via",
+                    "position": {
+                      "x": 173.25,
+                      "y": 119.95
+                    }
+                  },
+                  "param": {
+                    "obj1": "Object 1",
+                    "type": "ConnectError"
+                  },
+                  "str": "{obj1} is disconnected from other objects of the same network"
+                },
+                "globalIndex": "err14",
+                "isFree": false,
+                "net": "+5V",
+                "obj1": {
+                  "suffix": "(+5V): e652",
+                  "typeName": "Via"
+                },
+                "objs": [
+                  "b340db583a68110b"
+                ],
+                "parentId": "DRCTab|_|Errors|_|Connection Error|_|+5V",
+                "pos": {
+                  "x": 173.25,
+                  "y": 119.95
+                },
+                "ruleName": "Common",
+                "visible": true
+              },
+              {
+                "errorObjType": "Via",
+                "errorType": "Connection Error",
+                "explanation": {
+                  "errData": {
+                    "errorType": "No Connection",
+                    "globalIndex": "err15",
+                    "isFree": false,
+                    "layerIds": [
+                      12
+                    ],
+                    "name": "Common",
+                    "net": "+5V",
+                    "obj1": "345ab7013a5a9d57",
+                    "obj1Suffix": "(+5V): e662",
+                    "obj1Type": "Via",
+                    "position": {
+                      "x": 133.9,
+                      "y": 178.81
+                    }
+                  },
+                  "param": {
+                    "obj1": "Object 1",
+                    "type": "ConnectError"
+                  },
+                  "str": "{obj1} is disconnected from other objects of the same network"
+                },
+                "globalIndex": "err15",
+                "isFree": false,
+                "net": "+5V",
+                "obj1": {
+                  "suffix": "(+5V): e662",
+                  "typeName": "Via"
+                },
+                "objs": [
+                  "345ab7013a5a9d57"
+                ],
+                "parentId": "DRCTab|_|Errors|_|Connection Error|_|+5V",
+                "pos": {
+                  "x": 133.9,
+                  "y": 178.81
+                },
+                "ruleName": "Common",
+                "visible": true
+              }
+            ],
+            "name": "+5V",
+            "title": "+5V (6)",
+            "visible": true
+          }
+        ],
+        "name": "Connection Error",
+        "title": [
+          "Connection Error",
+          "(6)"
+        ],
+        "visible": true
+      }
+    ]
+  }
+}
+pcb drc: native verdict failed (Clearance Error 1 row(s) across 1 net(s); Connection Error 6 row(s) across 1 net(s)); inspect the returned violations

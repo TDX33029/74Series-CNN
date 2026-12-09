@@ -1,0 +1,575 @@
+{
+ "context": {
+  "projectUuid": "2a6c04d9a5634c1a9af943051daac1b3",
+  "projectName": "B05R_POOL1",
+  "documentUuid": "9482b1341e5d5a16",
+  "documentType": "pcb",
+  "tabId": "9482b1341e5d5a16@2a6c04d9a5634c1a9af943051daac1b3"
+ },
+ "windowId": "7c62455f-abd0-47f0-8e33-eecdf42e87fb",
+ "createdAt": "2026-12-09T03:42:49.8349701Z",
+ "passed": false,
+ "total": 7,
+ "counts": {
+  "Clearance Error": 5,
+  "Connection Error": 2
+ },
+ "netCounts": {
+  "Clearance Error": 2,
+  "Connection Error": 1
+ },
+ "violations": [
+  {
+   "rule": "Clearance Error",
+   "objType": "TH Pad to Track",
+   "ruleName": "copperThickness1oz",
+   "net": "+5V",
+   "x": 1443,
+   "y": 741.31,
+   "layer": "Bottom Layer",
+   "objs": [
+    "b9aa5cc0c78cd0d4",
+    "58c4997ccc26c071e63"
+   ],
+   "message": "(+5V): e13021 to (GND): U5030_11 distance is 0.067mm, should be >= 0.152mm",
+   "globalIndex": "err102"
+  },
+  {
+   "rule": "Clearance Error",
+   "objType": "TH Pad to Track",
+   "ruleName": "copperThickness1oz",
+   "net": "+5V",
+   "x": 1414.82,
+   "y": 759.42,
+   "layer": "Inner2",
+   "objs": [
+    "0e6b492a86d0e6bf",
+    "58c4997ccc26c071e63"
+   ],
+   "message": "(+5V): e13024 to (GND): U5030_11 distance is 0.028mm, should be >= 0.152mm",
+   "globalIndex": "err103"
+  },
+  {
+   "rule": "Clearance Error",
+   "objType": "TH Pad to Track",
+   "ruleName": "copperThickness1oz",
+   "net": "+5V",
+   "x": 1414.82,
+   "y": 759.42,
+   "layer": "Inner2",
+   "objs": [
+    "864ed6db428bc1e8",
+    "58c4997ccc26c071e63"
+   ],
+   "message": "(+5V): e13023 to (GND): U5030_11 distance is 0.028mm, should be >= 0.152mm",
+   "globalIndex": "err104"
+  },
+  {
+   "rule": "Clearance Error",
+   "objType": "TH Pad to Via",
+   "ruleName": "copperThickness1oz",
+   "net": "GND",
+   "x": 1427.65,
+   "y": 746.67,
+   "layer": "Top Layer",
+   "objs": [
+    "58c4997ccc26c071e63",
+    "27e110b61ff05f48"
+   ],
+   "message": "(GND): U5030_11 to (+5V): e1902 distance is 0.077mm, should be >= 0.152mm",
+   "globalIndex": "err105"
+  },
+  {
+   "rule": "Clearance Error",
+   "objType": "Hole to TH Pad",
+   "ruleName": "copperThickness1oz",
+   "net": "GND",
+   "x": 1427.16,
+   "y": 745.81,
+   "layer": "Top Layer",
+   "objs": [
+    "58c4997ccc26c071e63",
+    "27e110b61ff05f48"
+   ],
+   "message": "(GND): U5030_11 to (+5V): e1902 distance is 0.127mm, should be >= 0.176mm",
+   "globalIndex": "err106"
+  },
+  {
+   "rule": "Connection Error",
+   "objType": "Track",
+   "ruleName": "Common",
+   "net": "+5V",
+   "x": 1398,
+   "y": 768.5,
+   "objs": [
+    "b31c7404ff5f9f5b"
+   ],
+   "message": "(+5V): e13026 is disconnected from other objects of the same network",
+   "globalIndex": "err107"
+  },
+  {
+   "rule": "Connection Error",
+   "objType": "TH Pad",
+   "ruleName": "Common",
+   "net": "+5V",
+   "x": 1143,
+   "y": 783.5,
+   "objs": [
+    "58c4997ccc26c071e60"
+   ],
+   "message": "(+5V): U5030_14 is disconnected from other objects of the same network",
+   "globalIndex": "err108"
+  }
+ ],
+ "nativeResult": {
+  "passed": false,
+  "violations": [
+   {
+    "count": 5,
+    "list": [
+     {
+      "count": 3,
+      "list": [
+       {
+        "errorObjType": "TH Pad to Track",
+        "errorType": "Clearance Error",
+        "explanation": {
+         "errData": {
+          "clearance": 0.59843,
+          "errorType": "Safe Spacing",
+          "globalIndex": "err102",
+          "isInSameComponent": false,
+          "layerIds": [
+           2
+          ],
+          "minDistance": 0.2630000000000024,
+          "name": "copperThickness1oz",
+          "obj1": "b9aa5cc0c78cd0d4",
+          "obj1Suffix": "(+5V): e13021",
+          "obj1Type": "Track",
+          "obj2": "58c4997ccc26c071e63",
+          "obj2Suffix": "(GND): U5030_11",
+          "obj2Type": "TH Pad",
+          "position": {
+           "x": 144.3,
+           "y": 74.13149999999999
+          }
+         },
+         "param": {
+          "minDistance": "0.067mm",
+          "obj1": "Object 1",
+          "obj2": "object 2",
+          "shouldBe": ">= 0.152mm",
+          "type": "ClearanceError"
+         },
+         "str": "{obj1} to {obj2} distance is {minDistance}, should be {shouldBe}"
+        },
+        "globalIndex": "err102",
+        "layer": "Bottom Layer",
+        "obj1": {
+         "suffix": "(+5V): e13021",
+         "typeName": "Track"
+        },
+        "obj2": {
+         "suffix": "(GND): U5030_11",
+         "typeName": "TH Pad"
+        },
+        "objs": [
+         "b9aa5cc0c78cd0d4",
+         "58c4997ccc26c071e63"
+        ],
+        "parentId": "DRCTab|_|Errors|_|Clearance Error|_|TH Pad to Track",
+        "pos": {
+         "x": 144.3,
+         "y": 74.13149999999999
+        },
+        "ruleName": "copperThickness1oz",
+        "ruleTypeName": "Safe Spacing",
+        "visible": true
+       },
+       {
+        "errorObjType": "TH Pad to Track",
+        "errorType": "Clearance Error",
+        "explanation": {
+         "errData": {
+          "clearance": 0.59843,
+          "errorType": "Safe Spacing",
+          "globalIndex": "err103",
+          "isInSameComponent": false,
+          "layerIds": [
+           16
+          ],
+          "minDistance": 0.10842510143400791,
+          "name": "copperThickness1oz",
+          "obj1": "0e6b492a86d0e6bf",
+          "obj1Suffix": "(+5V): e13024",
+          "obj1Type": "Track",
+          "obj2": "58c4997ccc26c071e63",
+          "obj2Suffix": "(GND): U5030_11",
+          "obj2Type": "TH Pad",
+          "position": {
+           "x": 141.48226888920178,
+           "y": 75.94209135626919
+          }
+         },
+         "param": {
+          "minDistance": "0.028mm",
+          "obj1": "Object 1",
+          "obj2": "object 2",
+          "shouldBe": ">= 0.152mm",
+          "type": "ClearanceError"
+         },
+         "str": "{obj1} to {obj2} distance is {minDistance}, should be {shouldBe}"
+        },
+        "globalIndex": "err103",
+        "layer": "Inner2",
+        "obj1": {
+         "suffix": "(+5V): e13024",
+         "typeName": "Track"
+        },
+        "obj2": {
+         "suffix": "(GND): U5030_11",
+         "typeName": "TH Pad"
+        },
+        "objs": [
+         "0e6b492a86d0e6bf",
+         "58c4997ccc26c071e63"
+        ],
+        "parentId": "DRCTab|_|Errors|_|Clearance Error|_|TH Pad to Track",
+        "pos": {
+         "x": 141.48226888920178,
+         "y": 75.94209135626919
+        },
+        "ruleName": "copperThickness1oz",
+        "ruleTypeName": "Safe Spacing",
+        "visible": true
+       },
+       {
+        "errorObjType": "TH Pad to Track",
+        "errorType": "Clearance Error",
+        "explanation": {
+         "errData": {
+          "clearance": 0.59843,
+          "errorType": "Safe Spacing",
+          "globalIndex": "err104",
+          "isInSameComponent": false,
+          "layerIds": [
+           16
+          ],
+          "minDistance": 0.10842510143400791,
+          "name": "copperThickness1oz",
+          "obj1": "864ed6db428bc1e8",
+          "obj1Suffix": "(+5V): e13023",
+          "obj1Type": "Track",
+          "obj2": "58c4997ccc26c071e63",
+          "obj2Suffix": "(GND): U5030_11",
+          "obj2Type": "TH Pad",
+          "position": {
+           "x": 141.48226888920178,
+           "y": 75.94209135626919
+          }
+         },
+         "param": {
+          "minDistance": "0.028mm",
+          "obj1": "Object 1",
+          "obj2": "object 2",
+          "shouldBe": ">= 0.152mm",
+          "type": "ClearanceError"
+         },
+         "str": "{obj1} to {obj2} distance is {minDistance}, should be {shouldBe}"
+        },
+        "globalIndex": "err104",
+        "layer": "Inner2",
+        "obj1": {
+         "suffix": "(+5V): e13023",
+         "typeName": "Track"
+        },
+        "obj2": {
+         "suffix": "(GND): U5030_11",
+         "typeName": "TH Pad"
+        },
+        "objs": [
+         "864ed6db428bc1e8",
+         "58c4997ccc26c071e63"
+        ],
+        "parentId": "DRCTab|_|Errors|_|Clearance Error|_|TH Pad to Track",
+        "pos": {
+         "x": 141.48226888920178,
+         "y": 75.94209135626919
+        },
+        "ruleName": "copperThickness1oz",
+        "ruleTypeName": "Safe Spacing",
+        "visible": true
+       }
+      ],
+      "name": "TH Pad to Track",
+      "title": [
+       "TH Pad",
+       "to",
+       "Track",
+       "(3)"
+      ],
+      "visible": true
+     },
+     {
+      "count": 1,
+      "list": [
+       {
+        "errorObjType": "TH Pad to Via",
+        "errorType": "Clearance Error",
+        "explanation": {
+         "errData": {
+          "clearance": 0.59843,
+          "errorType": "Safe Spacing",
+          "globalIndex": "err105",
+          "isInSameComponent": false,
+          "layerIds": [
+           1
+          ],
+          "minDistance": 0.3045612517767628,
+          "name": "copperThickness1oz",
+          "obj1": "58c4997ccc26c071e63",
+          "obj1Suffix": "(GND): U5030_11",
+          "obj1Type": "TH Pad",
+          "obj2": "27e110b61ff05f48",
+          "obj2Suffix": "(+5V): e1902",
+          "obj2Type": "Via",
+          "position": {
+           "x": 142.76468453897598,
+           "y": 74.66685733395241
+          }
+         },
+         "param": {
+          "minDistance": "0.077mm",
+          "obj1": "Object 1",
+          "obj2": "object 2",
+          "shouldBe": ">= 0.152mm",
+          "type": "ClearanceError"
+         },
+         "str": "{obj1} to {obj2} distance is {minDistance}, should be {shouldBe}"
+        },
+        "globalIndex": "err105",
+        "layer": "Top Layer",
+        "obj1": {
+         "suffix": "(GND): U5030_11",
+         "typeName": "TH Pad"
+        },
+        "obj2": {
+         "suffix": "(+5V): e1902",
+         "typeName": "Via"
+        },
+        "objs": [
+         "58c4997ccc26c071e63",
+         "27e110b61ff05f48"
+        ],
+        "parentId": "DRCTab|_|Errors|_|Clearance Error|_|TH Pad to Via",
+        "pos": {
+         "x": 142.76468453897598,
+         "y": 74.66685733395241
+        },
+        "ruleName": "copperThickness1oz",
+        "ruleTypeName": "Safe Spacing",
+        "visible": true
+       }
+      ],
+      "name": "TH Pad to Via",
+      "title": [
+       "TH Pad",
+       "to",
+       "Via",
+       "(1)"
+      ],
+      "visible": true
+     },
+     {
+      "count": 1,
+      "list": [
+       {
+        "errorObjType": "Hole to TH Pad",
+        "errorType": "Clearance Error",
+        "explanation": {
+         "errData": {
+          "clearance": 0.6929000000000001,
+          "errorType": "Safe Spacing",
+          "globalIndex": "err106",
+          "isInSameComponent": false,
+          "layerIds": [
+           1,
+           12
+          ],
+          "minDistance": 0.5015612517767627,
+          "name": "copperThickness1oz",
+          "obj1": "58c4997ccc26c071e63",
+          "obj1Suffix": "(GND): U5030_11",
+          "obj1Type": "TH Pad",
+          "obj2": "27e110b61ff05f48",
+          "obj2Suffix": "(+5V): e1902",
+          "obj2Type": "Hole",
+          "position": {
+           "x": 142.71598016496756,
+           "y": 74.58124113249235
+          }
+         },
+         "param": {
+          "minDistance": "0.127mm",
+          "obj1": "Object 1",
+          "obj2": "object 2",
+          "shouldBe": ">= 0.176mm",
+          "type": "ClearanceError"
+         },
+         "str": "{obj1} to {obj2} distance is {minDistance}, should be {shouldBe}"
+        },
+        "globalIndex": "err106",
+        "layer": "Top Layer",
+        "obj1": {
+         "suffix": "(GND): U5030_11",
+         "typeName": "TH Pad"
+        },
+        "obj2": {
+         "suffix": "(+5V): e1902",
+         "typeName": "Hole"
+        },
+        "objs": [
+         "58c4997ccc26c071e63",
+         "27e110b61ff05f48"
+        ],
+        "parentId": "DRCTab|_|Errors|_|Clearance Error|_|Hole to TH Pad",
+        "pos": {
+         "x": 142.71598016496756,
+         "y": 74.58124113249235
+        },
+        "ruleName": "copperThickness1oz",
+        "ruleTypeName": "Safe Spacing",
+        "visible": true
+       }
+      ],
+      "name": "Hole to TH Pad",
+      "title": [
+       "Hole",
+       "to",
+       "TH Pad",
+       "(1)"
+      ],
+      "visible": true
+     }
+    ],
+    "name": "Clearance Error",
+    "title": [
+     "Clearance Error",
+     "(5)"
+    ],
+    "visible": true
+   },
+   {
+    "count": 2,
+    "list": [
+     {
+      "count": 2,
+      "doNotTranslate": true,
+      "list": [
+       {
+        "errorObjType": "Track",
+        "errorType": "Connection Error",
+        "explanation": {
+         "errData": {
+          "errorType": "No Connection",
+          "globalIndex": "err107",
+          "isFree": false,
+          "layerIds": [
+           16
+          ],
+          "name": "Common",
+          "net": "+5V",
+          "obj1": "b31c7404ff5f9f5b",
+          "obj1Suffix": "(+5V): e13026",
+          "obj1Type": "Track",
+          "position": {
+           "x": 139.8,
+           "y": 76.85
+          }
+         },
+         "param": {
+          "obj1": "Object 1",
+          "type": "ConnectError"
+         },
+         "str": "{obj1} is disconnected from other objects of the same network"
+        },
+        "globalIndex": "err107",
+        "isFree": false,
+        "net": "+5V",
+        "obj1": {
+         "suffix": "(+5V): e13026",
+         "typeName": "Track"
+        },
+        "objs": [
+         "b31c7404ff5f9f5b"
+        ],
+        "parentId": "DRCTab|_|Errors|_|Connection Error|_|+5V",
+        "pos": {
+         "x": 139.8,
+         "y": 76.85
+        },
+        "ruleName": "Common",
+        "visible": true
+       },
+       {
+        "errorObjType": "TH Pad",
+        "errorType": "Connection Error",
+        "explanation": {
+         "errData": {
+          "errorType": "No Connection",
+          "globalIndex": "err108",
+          "isFree": false,
+          "layerIds": [
+           12
+          ],
+          "name": "Common",
+          "net": "+5V",
+          "obj1": "58c4997ccc26c071e60",
+          "obj1Suffix": "(+5V): U5030_14",
+          "obj1Type": "TH Pad",
+          "position": {
+           "x": 114.30000000000001,
+           "y": 78.35
+          }
+         },
+         "param": {
+          "obj1": "Object 1",
+          "type": "ConnectError"
+         },
+         "str": "{obj1} is disconnected from other objects of the same network"
+        },
+        "globalIndex": "err108",
+        "isFree": false,
+        "net": "+5V",
+        "obj1": {
+         "suffix": "(+5V): U5030_14",
+         "typeName": "TH Pad"
+        },
+        "objs": [
+         "58c4997ccc26c071e60"
+        ],
+        "parentId": "DRCTab|_|Errors|_|Connection Error|_|+5V",
+        "pos": {
+         "x": 114.30000000000001,
+         "y": 78.35
+        },
+        "ruleName": "Common",
+        "visible": true
+       }
+      ],
+      "name": "+5V",
+      "title": "+5V (2)",
+      "visible": true
+     }
+    ],
+    "name": "Connection Error",
+    "title": [
+     "Connection Error",
+     "(2)"
+    ],
+    "visible": true
+   }
+  ]
+ }
+}

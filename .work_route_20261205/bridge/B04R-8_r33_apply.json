@@ -1,0 +1,125 @@
+{
+ "board": "B04R_CONV1-8",
+ "deleted_lines": [
+  {
+   "id": "0a664e77b2eef922",
+   "rc": 0
+  },
+  {
+   "id": "0b9722222bf6e8ae",
+   "rc": 0
+  },
+  {
+   "id": "198aeffc199e1d50",
+   "rc": 0
+  },
+  {
+   "id": "7520813963223bc6",
+   "rc": 0
+  },
+  {
+   "id": "c7a2df3592b7693b",
+   "rc": 0
+  },
+  {
+   "id": "9c4fc660d91bca46",
+   "rc": 0
+  },
+  {
+   "id": "bd8c00997304cea2",
+   "rc": 0
+  }
+ ],
+ "deleted_vias": [
+  {
+   "id": "e3b2c9aec1e2f670",
+   "rc": 0
+  }
+ ],
+ "written_segs": [
+  [
+   "GND",
+   2,
+   3166.5,
+   1668.2,
+   3166.5,
+   1700.0,
+   10.0
+  ],
+  [
+   "GND",
+   2,
+   3166.5,
+   1700.0,
+   3150.5,
+   1700.0,
+   10.0
+  ]
+ ],
+ "written_vias": [
+  [
+   "GND",
+   3150.5,
+   1700.0
+  ]
+ ],
+ "failed": [],
+ "before_counts": {
+  "Clearance Error": 1,
+  "Connection Error": 2
+ },
+ "after_counts": {
+  "Clearance Error": 1,
+  "Connection Error": 2
+ },
+ "after_passed": false,
+ "conn_nets": {
+  "+VLED": 2
+ },
+ "violations": [
+  {
+   "rule": "Clearance Error",
+   "objType": "Hole to Hole",
+   "ruleName": "otherClearance",
+   "net": "GND",
+   "x": 3156.41,
+   "y": 1700,
+   "layer": "Multi-Layer",
+   "objs": [
+    "881e3749d9c66c05",
+    "3fbdcef5dd84da67"
+   ],
+   "message": "(GND): e255 to (GND): e235 distance is 0mil, should be >= 11.8mil",
+   "globalIndex": "err36"
+  },
+  {
+   "rule": "Connection Error",
+   "objType": "Track",
+   "ruleName": "Common",
+   "net": "+VLED",
+   "x": 3230,
+   "y": 1610.5,
+   "objs": [
+    "a0c7d7338b855a51"
+   ],
+   "message": "(+VLED): e1303 is disconnected from other objects of the same network",
+   "globalIndex": "err37"
+  },
+  {
+   "rule": "Connection Error",
+   "objType": "SMD Pad",
+   "ruleName": "Common",
+   "net": "+VLED",
+   "x": 3221.3,
+   "y": 1482.96,
+   "objs": [
+    "1d460f49a294044ae13"
+   ],
+   "message": "(+VLED): R175_1 is disconnected from other objects of the same network",
+   "globalIndex": "err38"
+  }
+ ],
+ "dump_updated": true,
+ "nlines": 1172,
+ "nvias": 219
+}

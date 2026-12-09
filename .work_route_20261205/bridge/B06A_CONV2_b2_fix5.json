@@ -1,0 +1,134 @@
+{
+ "board": "B06A_CONV2_b2",
+ "written": [
+  {
+   "net": "GND",
+   "layer": 15,
+   "x1": 1510,
+   "y1": 1840,
+   "x2": 1640,
+   "y2": 1880
+  },
+  {
+   "net": "GND",
+   "layer": 18,
+   "x1": 1640,
+   "y1": 1880,
+   "x2": 1720,
+   "y2": 2010
+  },
+  {
+   "net": "GND",
+   "layer": 18,
+   "x1": 1720,
+   "y1": 2010,
+   "x2": 1720,
+   "y2": 2050
+  },
+  {
+   "net": "GND",
+   "layer": 1,
+   "x1": 1720,
+   "y1": 2050,
+   "x2": 1750,
+   "y2": 2090
+  },
+  {
+   "net": "GND",
+   "layer": 1,
+   "x1": 1750,
+   "y1": 2090,
+   "x2": 1760,
+   "y2": 2330
+  },
+  {
+   "net": "GND",
+   "layer": 2,
+   "x1": 1004,
+   "y1": 1725.2,
+   "x2": 964,
+   "y2": 1751.2
+  },
+  {
+   "net": "GND",
+   "layer": 15,
+   "x1": 1760,
+   "y1": 2330,
+   "x2": 1700,
+   "y2": 2300
+  },
+  {
+   "via": [
+    "GND",
+    1640,
+    1880
+   ]
+  },
+  {
+   "via": [
+    "GND",
+    1720,
+    2050
+   ]
+  },
+  {
+   "via": [
+    "GND",
+    1760,
+    2330
+   ]
+  }
+ ],
+ "failed": [],
+ "before_counts": {
+  "Connection Error": 2,
+  "Netlist Error": 1
+ },
+ "after_counts": {
+  "Connection Error": 2,
+  "Netlist Error": 1
+ },
+ "after_passed": false,
+ "conn_nets": {
+  "GND": 2
+ },
+ "violations": [
+  {
+   "rule": "Connection Error",
+   "objType": "Via",
+   "ruleName": "Common",
+   "net": "GND",
+   "x": 850,
+   "y": 1970,
+   "objs": [
+    "29a262c63d9eb1ed"
+   ],
+   "message": "(GND): e3840 is disconnected from other objects of the same network",
+   "globalIndex": "err467"
+  },
+  {
+   "rule": "Connection Error",
+   "objType": "Track",
+   "ruleName": "Common",
+   "net": "GND",
+   "x": 895,
+   "y": 1870,
+   "objs": [
+    "d311bd9ef32fc4c4"
+   ],
+   "message": "(GND): e27647 is disconnected from other objects of the same network",
+   "globalIndex": "err468"
+  },
+  {
+   "rule": "Netlist Error",
+   "objType": "Netlist Error",
+   "ruleName": "Import Changes",
+   "objs": [
+    "err466"
+   ],
+   "message": "PCB and schematic netlist does not match. You can click on the rule name \"Import Changes\" to view the difference.",
+   "globalIndex": "err466"
+  }
+ ],
+ "dump_updated": true
+}

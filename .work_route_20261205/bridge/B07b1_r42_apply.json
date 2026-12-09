@@ -1,0 +1,112 @@
+{
+ "board": "B07A_POOL2_b1",
+ "written_segs": [
+  [
+   "+VLED",
+   2,
+   872.0,
+   316.0,
+   872.0,
+   340.0,
+   20.0
+  ],
+  [
+   "+VLED",
+   2,
+   872.0,
+   340.0,
+   910.0,
+   340.0,
+   20.0
+  ],
+  [
+   "+VLED",
+   2,
+   910.0,
+   340.0,
+   910.0,
+   316.0,
+   20.0
+  ]
+ ],
+ "failed": [],
+ "before_counts": {
+  "Connection Error": 4,
+  "Netlist Error": 1
+ },
+ "after_counts": {
+  "Connection Error": 4,
+  "Netlist Error": 1
+ },
+ "after_passed": false,
+ "conn_nets": {
+  "+VLED": 4
+ },
+ "violations": [
+  {
+   "rule": "Connection Error",
+   "objType": "Via",
+   "ruleName": "Common",
+   "net": "+VLED",
+   "x": 848.67,
+   "y": 571,
+   "objs": [
+    "1b290740d14a6251"
+   ],
+   "message": "(+VLED): e876 is disconnected from other objects of the same network",
+   "globalIndex": "err21"
+  },
+  {
+   "rule": "Connection Error",
+   "objType": "Track",
+   "ruleName": "Common",
+   "net": "+VLED",
+   "x": 852,
+   "y": 316,
+   "objs": [
+    "b3c541b8eabc6b01"
+   ],
+   "message": "(+VLED): e5867 is disconnected from other objects of the same network",
+   "globalIndex": "err22"
+  },
+  {
+   "rule": "Connection Error",
+   "objType": "Via",
+   "ruleName": "Common",
+   "net": "+VLED",
+   "x": 800,
+   "y": 740,
+   "objs": [
+    "151abf204dda81ed"
+   ],
+   "message": "(+VLED): e872 is disconnected from other objects of the same network",
+   "globalIndex": "err23"
+  },
+  {
+   "rule": "Connection Error",
+   "objType": "Via",
+   "ruleName": "Common",
+   "net": "+VLED",
+   "x": 520,
+   "y": 800,
+   "objs": [
+    "73446c21a8f86193"
+   ],
+   "message": "(+VLED): e844 is disconnected from other objects of the same network",
+   "globalIndex": "err24"
+  },
+  {
+   "rule": "Netlist Error",
+   "objType": "Netlist Error",
+   "ruleName": "Import Changes",
+   "objs": [
+    "err20"
+   ],
+   "message": "PCB and schematic netlist does not match. You can click on the rule name \"Import Changes\" to view the difference.",
+   "globalIndex": "err20"
+  }
+ ],
+ "dump_updated": true,
+ "nlines": 1839,
+ "nvias": 403
+}

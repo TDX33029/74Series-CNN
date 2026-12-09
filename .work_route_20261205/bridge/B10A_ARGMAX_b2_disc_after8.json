@@ -1,0 +1,162 @@
+{
+ "context": {
+  "projectUuid": "5e8116b7091c4a7cbbeb685238d0ff3b",
+  "projectName": "B10R_ARGMAX",
+  "documentUuid": "2857cc1aac535d86",
+  "documentType": "pcb",
+  "tabId": "2857cc1aac535d86@5e8116b7091c4a7cbbeb685238d0ff3b"
+ },
+ "windowId": "7c62455f-abd0-47f0-8e33-eecdf42e87fb",
+ "createdAt": "2026-12-09T03:11:19.9930014Z",
+ "passed": false,
+ "total": 2,
+ "counts": {
+  "Connection Error": 2
+ },
+ "netCounts": {
+  "Connection Error": 1
+ },
+ "violations": [
+  {
+   "rule": "Connection Error",
+   "objType": "Track",
+   "ruleName": "Common",
+   "net": "GND",
+   "x": 791.9,
+   "y": 1448.3,
+   "objs": [
+    "576dc24b3ace0f60"
+   ],
+   "message": "(GND): e4650 is disconnected from other objects of the same network",
+   "globalIndex": "err25"
+  },
+  {
+   "rule": "Connection Error",
+   "objType": "Track",
+   "ruleName": "Common",
+   "net": "GND",
+   "x": 749.7,
+   "y": 1517.75,
+   "objs": [
+    "dd08323c614ce5b3"
+   ],
+   "message": "(GND): e4649 is disconnected from other objects of the same network",
+   "globalIndex": "err26"
+  }
+ ],
+ "nativeResult": {
+  "passed": false,
+  "violations": [
+   {
+    "count": 2,
+    "list": [
+     {
+      "count": 2,
+      "doNotTranslate": true,
+      "list": [
+       {
+        "errorObjType": "Track",
+        "errorType": "Connection Error",
+        "explanation": {
+         "errData": {
+          "errorType": "No Connection",
+          "globalIndex": "err25",
+          "isFree": false,
+          "layerIds": [
+           1
+          ],
+          "name": "Common",
+          "net": "GND",
+          "obj1": "576dc24b3ace0f60",
+          "obj1Suffix": "(GND): e4650",
+          "obj1Type": "Track",
+          "position": {
+           "x": 79.19,
+           "y": 144.82999999999998
+          }
+         },
+         "param": {
+          "obj1": "Object 1",
+          "type": "ConnectError"
+         },
+         "str": "{obj1} is disconnected from other objects of the same network"
+        },
+        "globalIndex": "err25",
+        "isFree": false,
+        "net": "GND",
+        "obj1": {
+         "suffix": "(GND): e4650",
+         "typeName": "Track"
+        },
+        "objs": [
+         "576dc24b3ace0f60"
+        ],
+        "parentId": "DRCTab|_|Errors|_|Connection Error|_|GND",
+        "pos": {
+         "x": 79.19,
+         "y": 144.82999999999998
+        },
+        "ruleName": "Common",
+        "visible": true
+       },
+       {
+        "errorObjType": "Track",
+        "errorType": "Connection Error",
+        "explanation": {
+         "errData": {
+          "errorType": "No Connection",
+          "globalIndex": "err26",
+          "isFree": false,
+          "layerIds": [
+           1
+          ],
+          "name": "Common",
+          "net": "GND",
+          "obj1": "dd08323c614ce5b3",
+          "obj1Suffix": "(GND): e4649",
+          "obj1Type": "Track",
+          "position": {
+           "x": 74.97,
+           "y": 151.775
+          }
+         },
+         "param": {
+          "obj1": "Object 1",
+          "type": "ConnectError"
+         },
+         "str": "{obj1} is disconnected from other objects of the same network"
+        },
+        "globalIndex": "err26",
+        "isFree": false,
+        "net": "GND",
+        "obj1": {
+         "suffix": "(GND): e4649",
+         "typeName": "Track"
+        },
+        "objs": [
+         "dd08323c614ce5b3"
+        ],
+        "parentId": "DRCTab|_|Errors|_|Connection Error|_|GND",
+        "pos": {
+         "x": 74.97,
+         "y": 151.775
+        },
+        "ruleName": "Common",
+        "visible": true
+       }
+      ],
+      "name": "GND",
+      "title": "GND (2)",
+      "visible": true
+     }
+    ],
+    "name": "Connection Error",
+    "title": [
+     "Connection Error",
+     "(2)"
+    ],
+    "visible": true
+   }
+  ]
+ }
+}

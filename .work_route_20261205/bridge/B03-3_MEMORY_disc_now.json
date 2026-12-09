@@ -1,0 +1,462 @@
+{
+ "context": {
+  "projectUuid": "86c1d8c59be2462ebb49fab075a5c297",
+  "projectName": "74CNN-BRD",
+  "documentUuid": "7ce97899ea288f46",
+  "documentType": "pcb",
+  "tabId": "7ce97899ea288f46@86c1d8c59be2462ebb49fab075a5c297"
+ },
+ "windowId": "85c93821-55d3-4f5d-86e0-f099ec2e6fbd",
+ "createdAt": "2026-12-09T07:10:19.5840234Z",
+ "passed": false,
+ "total": 6,
+ "counts": {
+  "Clearance Error": 2,
+  "Connection Error": 4
+ },
+ "netCounts": {
+  "Clearance Error": 1,
+  "Connection Error": 1
+ },
+ "violations": [
+  {
+   "rule": "Clearance Error",
+   "objType": "Track to Via",
+   "ruleName": "copperThickness1oz",
+   "net": "$3N343",
+   "x": 3600,
+   "y": -1650.78,
+   "layer": "Bottom Layer",
+   "objs": [
+    "dec1f754e114ac2e",
+    "bd452fd7fec6b2e3"
+   ],
+   "message": "($3N343): e145 to (GND): e120 distance is 0.107mm, should be >= 0.152mm",
+   "globalIndex": "err0"
+  },
+  {
+   "rule": "Clearance Error",
+   "objType": "Hole to Track",
+   "ruleName": "copperThickness1oz",
+   "net": "$3N343",
+   "x": 3600,
+   "y": -1649.8,
+   "layer": "Bottom Layer",
+   "objs": [
+    "dec1f754e114ac2e",
+    "bd452fd7fec6b2e3"
+   ],
+   "message": "($3N343): e145 to (GND): e120 distance is 0.157mm, should be >= 0.176mm",
+   "globalIndex": "err1"
+  },
+  {
+   "rule": "Connection Error",
+   "objType": "Track",
+   "ruleName": "Common",
+   "net": "GND",
+   "x": 3601.2,
+   "y": -770.63,
+   "objs": [
+    "363d83d52e0e61bf"
+   ],
+   "message": "(GND): e1935 is disconnected from other objects of the same network",
+   "globalIndex": "err2"
+  },
+  {
+   "rule": "Connection Error",
+   "objType": "SMD Pad",
+   "ruleName": "Common",
+   "net": "GND",
+   "x": 3602.4,
+   "y": -770.63,
+   "objs": [
+    "ddb26f21e669d831e10"
+   ],
+   "message": "(GND): Q3009_2 is disconnected from other objects of the same network",
+   "globalIndex": "err3"
+  },
+  {
+   "rule": "Connection Error",
+   "objType": "Track",
+   "ruleName": "Common",
+   "net": "GND",
+   "x": 3596.2,
+   "y": -1694.63,
+   "objs": [
+    "547cb8afc5df615b"
+   ],
+   "message": "(GND): e1906 is disconnected from other objects of the same network",
+   "globalIndex": "err4"
+  },
+  {
+   "rule": "Connection Error",
+   "objType": "SMD Pad",
+   "ruleName": "Common",
+   "net": "GND",
+   "x": 3602.4,
+   "y": -1694.63,
+   "objs": [
+    "9371794803fe2e61e10"
+   ],
+   "message": "(GND): Q3005_2 is disconnected from other objects of the same network",
+   "globalIndex": "err5"
+  }
+ ],
+ "nativeResult": {
+  "passed": false,
+  "violations": [
+   {
+    "count": 2,
+    "list": [
+     {
+      "count": 1,
+      "list": [
+       {
+        "errorObjType": "Track to Via",
+        "errorType": "Clearance Error",
+        "explanation": {
+         "errData": {
+          "clearance": 0.59843,
+          "errorType": "Safe Spacing",
+          "globalIndex": "err0",
+          "isInSameComponent": false,
+          "layerIds": [
+           2
+          ],
+          "minDistance": 0.42108000000001766,
+          "name": "copperThickness1oz",
+          "obj1": "dec1f754e114ac2e",
+          "obj1Suffix": "($3N343): e145",
+          "obj1Type": "Track",
+          "obj2": "bd452fd7fec6b2e3",
+          "obj2Suffix": "(GND): e120",
+          "obj2Type": "Via",
+          "position": {
+           "x": 360,
+           "y": -165.07804
+          }
+         },
+         "param": {
+          "minDistance": "0.107mm",
+          "obj1": "Object 1",
+          "obj2": "object 2",
+          "shouldBe": ">= 0.152mm",
+          "type": "ClearanceError"
+         },
+         "str": "{obj1} to {obj2} distance is {minDistance}, should be {shouldBe}"
+        },
+        "globalIndex": "err0",
+        "layer": "Bottom Layer",
+        "obj1": {
+         "suffix": "($3N343): e145",
+         "typeName": "Track"
+        },
+        "obj2": {
+         "suffix": "(GND): e120",
+         "typeName": "Via"
+        },
+        "objs": [
+         "dec1f754e114ac2e",
+         "bd452fd7fec6b2e3"
+        ],
+        "parentId": "DRCTab|_|Errors|_|Clearance Error|_|Track to Via",
+        "pos": {
+         "x": 360,
+         "y": -165.07804
+        },
+        "ruleName": "copperThickness1oz",
+        "ruleTypeName": "Safe Spacing",
+        "visible": true
+       }
+      ],
+      "name": "Track to Via",
+      "title": [
+       "Track",
+       "to",
+       "Via",
+       "(1)"
+      ],
+      "visible": true
+     },
+     {
+      "count": 1,
+      "list": [
+       {
+        "errorObjType": "Hole to Track",
+        "errorType": "Clearance Error",
+        "explanation": {
+         "errData": {
+          "clearance": 0.6929000000000001,
+          "errorType": "Safe Spacing",
+          "globalIndex": "err1",
+          "isInSameComponent": false,
+          "layerIds": [
+           2,
+           12
+          ],
+          "minDistance": 0.6180800000000204,
+          "name": "copperThickness1oz",
+          "obj1": "dec1f754e114ac2e",
+          "obj1Suffix": "($3N343): e145",
+          "obj1Type": "Track",
+          "obj2": "bd452fd7fec6b2e3",
+          "obj2Suffix": "(GND): e120",
+          "obj2Type": "Hole",
+          "position": {
+           "x": 360,
+           "y": -164.97954
+          }
+         },
+         "param": {
+          "minDistance": "0.157mm",
+          "obj1": "Object 1",
+          "obj2": "object 2",
+          "shouldBe": ">= 0.176mm",
+          "type": "ClearanceError"
+         },
+         "str": "{obj1} to {obj2} distance is {minDistance}, should be {shouldBe}"
+        },
+        "globalIndex": "err1",
+        "layer": "Bottom Layer",
+        "obj1": {
+         "suffix": "($3N343): e145",
+         "typeName": "Track"
+        },
+        "obj2": {
+         "suffix": "(GND): e120",
+         "typeName": "Hole"
+        },
+        "objs": [
+         "dec1f754e114ac2e",
+         "bd452fd7fec6b2e3"
+        ],
+        "parentId": "DRCTab|_|Errors|_|Clearance Error|_|Hole to Track",
+        "pos": {
+         "x": 360,
+         "y": -164.97954
+        },
+        "ruleName": "copperThickness1oz",
+        "ruleTypeName": "Safe Spacing",
+        "visible": true
+       }
+      ],
+      "name": "Hole to Track",
+      "title": [
+       "Hole",
+       "to",
+       "Track",
+       "(1)"
+      ],
+      "visible": true
+     }
+    ],
+    "name": "Clearance Error",
+    "title": [
+     "Clearance Error",
+     "(2)"
+    ],
+    "visible": true
+   },
+   {
+    "count": 4,
+    "list": [
+     {
+      "count": 4,
+      "doNotTranslate": true,
+      "list": [
+       {
+        "errorObjType": "Track",
+        "errorType": "Connection Error",
+        "explanation": {
+         "errData": {
+          "errorType": "No Connection",
+          "globalIndex": "err2",
+          "isFree": false,
+          "layerIds": [
+           17
+          ],
+          "name": "Common",
+          "net": "GND",
+          "obj1": "363d83d52e0e61bf",
+          "obj1Suffix": "(GND): e1935",
+          "obj1Type": "Track",
+          "position": {
+           "x": 360.12,
+           "y": -77.063
+          }
+         },
+         "param": {
+          "obj1": "Object 1",
+          "type": "ConnectError"
+         },
+         "str": "{obj1} is disconnected from other objects of the same network"
+        },
+        "globalIndex": "err2",
+        "isFree": false,
+        "net": "GND",
+        "obj1": {
+         "suffix": "(GND): e1935",
+         "typeName": "Track"
+        },
+        "objs": [
+         "363d83d52e0e61bf"
+        ],
+        "parentId": "DRCTab|_|Errors|_|Connection Error|_|GND",
+        "pos": {
+         "x": 360.12,
+         "y": -77.063
+        },
+        "ruleName": "Common",
+        "visible": true
+       },
+       {
+        "errorObjType": "SMD Pad",
+        "errorType": "Connection Error",
+        "explanation": {
+         "errData": {
+          "errorType": "No Connection",
+          "globalIndex": "err3",
+          "isFree": false,
+          "layerIds": [
+           2
+          ],
+          "name": "Common",
+          "net": "GND",
+          "obj1": "ddb26f21e669d831e10",
+          "obj1Suffix": "(GND): Q3009_2",
+          "obj1Type": "SMD Pad",
+          "position": {
+           "x": 360.24,
+           "y": -77.06299999999999
+          }
+         },
+         "param": {
+          "obj1": "Object 1",
+          "type": "ConnectError"
+         },
+         "str": "{obj1} is disconnected from other objects of the same network"
+        },
+        "globalIndex": "err3",
+        "isFree": false,
+        "net": "GND",
+        "obj1": {
+         "suffix": "(GND): Q3009_2",
+         "typeName": "SMD Pad"
+        },
+        "objs": [
+         "ddb26f21e669d831e10"
+        ],
+        "parentId": "DRCTab|_|Errors|_|Connection Error|_|GND",
+        "pos": {
+         "x": 360.24,
+         "y": -77.06299999999999
+        },
+        "ruleName": "Common",
+        "visible": true
+       },
+       {
+        "errorObjType": "Track",
+        "errorType": "Connection Error",
+        "explanation": {
+         "errData": {
+          "errorType": "No Connection",
+          "globalIndex": "err4",
+          "isFree": false,
+          "layerIds": [
+           17
+          ],
+          "name": "Common",
+          "net": "GND",
+          "obj1": "547cb8afc5df615b",
+          "obj1Suffix": "(GND): e1906",
+          "obj1Type": "Track",
+          "position": {
+           "x": 359.62,
+           "y": -169.46300000000002
+          }
+         },
+         "param": {
+          "obj1": "Object 1",
+          "type": "ConnectError"
+         },
+         "str": "{obj1} is disconnected from other objects of the same network"
+        },
+        "globalIndex": "err4",
+        "isFree": false,
+        "net": "GND",
+        "obj1": {
+         "suffix": "(GND): e1906",
+         "typeName": "Track"
+        },
+        "objs": [
+         "547cb8afc5df615b"
+        ],
+        "parentId": "DRCTab|_|Errors|_|Connection Error|_|GND",
+        "pos": {
+         "x": 359.62,
+         "y": -169.46300000000002
+        },
+        "ruleName": "Common",
+        "visible": true
+       },
+       {
+        "errorObjType": "SMD Pad",
+        "errorType": "Connection Error",
+        "explanation": {
+         "errData": {
+          "errorType": "No Connection",
+          "globalIndex": "err5",
+          "isFree": false,
+          "layerIds": [
+           2
+          ],
+          "name": "Common",
+          "net": "GND",
+          "obj1": "9371794803fe2e61e10",
+          "obj1Suffix": "(GND): Q3005_2",
+          "obj1Type": "SMD Pad",
+          "position": {
+           "x": 360.24,
+           "y": -169.46299999999997
+          }
+         },
+         "param": {
+          "obj1": "Object 1",
+          "type": "ConnectError"
+         },
+         "str": "{obj1} is disconnected from other objects of the same network"
+        },
+        "globalIndex": "err5",
+        "isFree": false,
+        "net": "GND",
+        "obj1": {
+         "suffix": "(GND): Q3005_2",
+         "typeName": "SMD Pad"
+        },
+        "objs": [
+         "9371794803fe2e61e10"
+        ],
+        "parentId": "DRCTab|_|Errors|_|Connection Error|_|GND",
+        "pos": {
+         "x": 360.24,
+         "y": -169.46299999999997
+        },
+        "ruleName": "Common",
+        "visible": true
+       }
+      ],
+      "name": "GND",
+      "title": "GND (4)",
+      "visible": true
+     }
+    ],
+    "name": "Connection Error",
+    "title": [
+     "Connection Error",
+     "(4)"
+    ],
+    "visible": true
+   }
+  ]
+ }
+}

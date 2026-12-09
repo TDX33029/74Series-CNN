@@ -1,0 +1,163 @@
+{
+  "context": {
+    "projectUuid": "e454e80a3103434389e53635d4a89db0",
+    "projectName": "B06R_CONV2",
+    "documentUuid": "02b7311a3aadc97f",
+    "documentType": "pcb",
+    "tabId": "02b7311a3aadc97f@e454e80a3103434389e53635d4a89db0"
+  },
+  "windowId": "7c62455f-abd0-47f0-8e33-eecdf42e87fb",
+  "createdAt": "2026-12-09T02:54:38.7555108Z",
+  "passed": false,
+  "total": 2,
+  "counts": {
+    "Connection Error": 2
+  },
+  "netCounts": {
+    "Connection Error": 1
+  },
+  "violations": [
+    {
+      "rule": "Connection Error",
+      "objType": "Track",
+      "ruleName": "Common",
+      "net": "+VLED",
+      "x": 3614,
+      "y": 1336,
+      "objs": [
+        "e7ea5379b56d9aff"
+      ],
+      "message": "(+VLED): e5341 is disconnected from other objects of the same network",
+      "globalIndex": "err0"
+    },
+    {
+      "rule": "Connection Error",
+      "objType": "Via",
+      "ruleName": "Common",
+      "net": "+VLED",
+      "x": 3604,
+      "y": 1424,
+      "objs": [
+        "ce6fcb499a24adb7"
+      ],
+      "message": "(+VLED): e591 is disconnected from other objects of the same network",
+      "globalIndex": "err1"
+    }
+  ],
+  "nativeResult": {
+    "passed": false,
+    "violations": [
+      {
+        "count": 2,
+        "list": [
+          {
+            "count": 2,
+            "doNotTranslate": true,
+            "list": [
+              {
+                "errorObjType": "Track",
+                "errorType": "Connection Error",
+                "explanation": {
+                  "errData": {
+                    "errorType": "No Connection",
+                    "globalIndex": "err0",
+                    "isFree": false,
+                    "layerIds": [
+                      2
+                    ],
+                    "name": "Common",
+                    "net": "+VLED",
+                    "obj1": "e7ea5379b56d9aff",
+                    "obj1Suffix": "(+VLED): e5341",
+                    "obj1Type": "Track",
+                    "position": {
+                      "x": 361.4,
+                      "y": 133.6
+                    }
+                  },
+                  "param": {
+                    "obj1": "Object 1",
+                    "type": "ConnectError"
+                  },
+                  "str": "{obj1} is disconnected from other objects of the same network"
+                },
+                "globalIndex": "err0",
+                "isFree": false,
+                "net": "+VLED",
+                "obj1": {
+                  "suffix": "(+VLED): e5341",
+                  "typeName": "Track"
+                },
+                "objs": [
+                  "e7ea5379b56d9aff"
+                ],
+                "parentId": "DRCTab|_|Errors|_|Connection Error|_|+VLED",
+                "pos": {
+                  "x": 361.4,
+                  "y": 133.6
+                },
+                "ruleName": "Common",
+                "visible": true
+              },
+              {
+                "errorObjType": "Via",
+                "errorType": "Connection Error",
+                "explanation": {
+                  "errData": {
+                    "errorType": "No Connection",
+                    "globalIndex": "err1",
+                    "isFree": false,
+                    "layerIds": [
+                      12
+                    ],
+                    "name": "Common",
+                    "net": "+VLED",
+                    "obj1": "ce6fcb499a24adb7",
+                    "obj1Suffix": "(+VLED): e591",
+                    "obj1Type": "Via",
+                    "position": {
+                      "x": 360.4,
+                      "y": 142.4
+                    }
+                  },
+                  "param": {
+                    "obj1": "Object 1",
+                    "type": "ConnectError"
+                  },
+                  "str": "{obj1} is disconnected from other objects of the same network"
+                },
+                "globalIndex": "err1",
+                "isFree": false,
+                "net": "+VLED",
+                "obj1": {
+                  "suffix": "(+VLED): e591",
+                  "typeName": "Via"
+                },
+                "objs": [
+                  "ce6fcb499a24adb7"
+                ],
+                "parentId": "DRCTab|_|Errors|_|Connection Error|_|+VLED",
+                "pos": {
+                  "x": 360.4,
+                  "y": 142.4
+                },
+                "ruleName": "Common",
+                "visible": true
+              }
+            ],
+            "name": "+VLED",
+            "title": "+VLED (2)",
+            "visible": true
+          }
+        ],
+        "name": "Connection Error",
+        "title": [
+          "Connection Error",
+          "(2)"
+        ],
+        "visible": true
+      }
+    ]
+  }
+}
+pcb drc: native verdict failed (Connection Error 2 row(s) across 1 net(s)); inspect the returned violations

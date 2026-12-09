@@ -1,0 +1,180 @@
+{
+ "board": "B07A_POOL2_b1",
+ "deleted_lines": [
+  {
+   "id": "a25ec7bd1aa02f6d",
+   "rc": 0
+  },
+  {
+   "id": "6f741c158bd6578e",
+   "rc": 0
+  },
+  {
+   "id": "70895cf722bb67d4",
+   "rc": 0
+  },
+  {
+   "id": "78e54d833ca5215c",
+   "rc": 0
+  },
+  {
+   "id": "7f3d87b4e4f043cd",
+   "rc": 0
+  },
+  {
+   "id": "28d13559b4154dc8",
+   "rc": 0
+  },
+  {
+   "id": "6e468d17cf8c5412",
+   "rc": 0
+  },
+  {
+   "id": "06078c3276a82089",
+   "rc": 0
+  },
+  {
+   "id": "adb1b622d0861086",
+   "rc": 0
+  },
+  {
+   "id": "872959513b0f7553",
+   "rc": 0
+  },
+  {
+   "id": "81f17323b46ee595",
+   "rc": 0
+  },
+  {
+   "id": "eed3ed0999b22510",
+   "rc": 0
+  },
+  {
+   "id": "d21606bbfb405f6c",
+   "rc": 0
+  },
+  {
+   "id": "5b3a1d04bda68f88",
+   "rc": 0
+  },
+  {
+   "id": "fae8cd191f5afc4c",
+   "rc": 0
+  },
+  {
+   "id": "354057477056abf8",
+   "rc": 0
+  },
+  {
+   "id": "d112bc132321887b",
+   "rc": 0
+  }
+ ],
+ "deleted_vias": [
+  {
+   "id": "049624ce37946027",
+   "rc": 0
+  },
+  {
+   "id": "409089f1ec784082",
+   "rc": 0
+  }
+ ],
+ "written": [
+  {
+   "net": "+VLED",
+   "layer": 18,
+   "x1": 900.0,
+   "y1": 120.0,
+   "x2": 690.0,
+   "y2": 120.0
+  },
+  {
+   "net": "+VLED",
+   "layer": 18,
+   "x1": 920.0,
+   "y1": 320.0,
+   "x2": 860.0,
+   "y2": 320.0
+  }
+ ],
+ "failed": [],
+ "before_counts": {
+  "Clearance Error": 2,
+  "Connection Error": 4,
+  "Netlist Error": 1
+ },
+ "after_counts": {
+  "Connection Error": 4,
+  "Netlist Error": 1
+ },
+ "after_passed": false,
+ "conn_nets": {
+  "+VLED": 4
+ },
+ "violations": [
+  {
+   "rule": "Connection Error",
+   "objType": "Track",
+   "ruleName": "Common",
+   "net": "+VLED",
+   "x": 795,
+   "y": 120,
+   "objs": [
+    "41ca2fcdd6b80625"
+   ],
+   "message": "(+VLED): e5759 is disconnected from other objects of the same network",
+   "globalIndex": "err371"
+  },
+  {
+   "rule": "Connection Error",
+   "objType": "Via",
+   "ruleName": "Common",
+   "net": "+VLED",
+   "x": 918,
+   "y": 315.7,
+   "objs": [
+    "cfc235636d618531"
+   ],
+   "message": "(+VLED): e843 is disconnected from other objects of the same network",
+   "globalIndex": "err372"
+  },
+  {
+   "rule": "Connection Error",
+   "objType": "Track",
+   "ruleName": "Common",
+   "net": "+VLED",
+   "x": 770,
+   "y": 640,
+   "objs": [
+    "c007c1ba9fdcb670"
+   ],
+   "message": "(+VLED): e5619 is disconnected from other objects of the same network",
+   "globalIndex": "err373"
+  },
+  {
+   "rule": "Connection Error",
+   "objType": "Track",
+   "ruleName": "Common",
+   "net": "+VLED",
+   "x": 870,
+   "y": 320,
+   "objs": [
+    "c0e7c62fdfbe04f9"
+   ],
+   "message": "(+VLED): e5761 is disconnected from other objects of the same network",
+   "globalIndex": "err374"
+  },
+  {
+   "rule": "Netlist Error",
+   "objType": "Netlist Error",
+   "ruleName": "Import Changes",
+   "objs": [
+    "err370"
+   ],
+   "message": "PCB and schematic netlist does not match. You can click on the rule name \"Import Changes\" to view the difference.",
+   "globalIndex": "err370"
+  }
+ ],
+ "dump_updated": true
+}

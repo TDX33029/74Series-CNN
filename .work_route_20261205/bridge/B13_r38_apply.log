@@ -1,0 +1,20 @@
+[23:01:21] project open rc=0
+[23:01:23] ready 104
+[23:01:23] L18+VLED hits=[{'pid': '8f7b766bd6038300', 'name': 'POUR6'}]
+[23:01:25] before counts={'Connection Error': 26}
+[23:01:25] pour-delete rc=0 tail=  "documentType": "pcb",
+    "tabId": "af41eacfd0e7736e@86c1d8c59be2462ebb49fab075a5c297",
+    "pageVisibility": "visible"
+  },
+  "mutationContextAvailable": true,
+  "seq": 701,
+  "seqAbandoned": 0
+}
+
+[23:01:25] pour-fit rc=0 tail= stale engine state; authoritative workflows should save, run `easyeda doc reload`, then read back; if refresh fails, treat the data as unavailable
+⚠ staleRisk: PCB was mutated by pcb.pour.delete since the last reload — pcb.pour.list (and DRC) may read stale engine state; authoritative workflows should save, run `easyeda doc reload`, then read back; if refresh fails, treat the data as unavailable
+
+[23:01:27] pour#1 rc=0
+[23:01:30] pour#2 rc=0
+[23:01:31] after counts={'Connection Error': 26} passed=False conn={'+VLED': 24, 'GND': 2}
+[23:01:32] snap saved lines=674 vias=66 poured=5

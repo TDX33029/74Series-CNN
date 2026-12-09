@@ -1,0 +1,260 @@
+{
+ "context": {
+  "projectUuid": "86c1d8c59be2462ebb49fab075a5c297",
+  "projectName": "74CNN-BRD",
+  "documentUuid": "7f08bbdec72478d8",
+  "documentType": "pcb",
+  "tabId": "7f08bbdec72478d8@86c1d8c59be2462ebb49fab075a5c297"
+ },
+ "windowId": "85c93821-55d3-4f5d-86e0-f099ec2e6fbd",
+ "createdAt": "2026-12-09T07:10:04.8116165Z",
+ "passed": false,
+ "total": 3,
+ "counts": {
+  "Clearance Error": 1,
+  "Connection Error": 2
+ },
+ "netCounts": {
+  "Clearance Error": 1,
+  "Connection Error": 1
+ },
+ "violations": [
+  {
+   "rule": "Clearance Error",
+   "objType": "Track to Via",
+   "ruleName": "copperThickness1oz",
+   "net": "$2N1368",
+   "x": 3590,
+   "y": -775.39,
+   "layer": "Inner2",
+   "objs": [
+    "1a26d4e35a09f231",
+    "f10ee2b86bab236e"
+   ],
+   "message": "($2N1368): e54 to (GND): e110 distance is 0.129mm, should be >= 0.152mm",
+   "globalIndex": "err0"
+  },
+  {
+   "rule": "Connection Error",
+   "objType": "SMD Pad",
+   "ruleName": "Common",
+   "net": "+VLED",
+   "x": 3475,
+   "y": -1091.04,
+   "objs": [
+    "7ba721b72e7a764fe13"
+   ],
+   "message": "(+VLED): R3027_1 is disconnected from other objects of the same network",
+   "globalIndex": "err1"
+  },
+  {
+   "rule": "Connection Error",
+   "objType": "Track",
+   "ruleName": "Common",
+   "net": "+VLED",
+   "x": 3477.5,
+   "y": -1091.04,
+   "objs": [
+    "e52a61715cfe9be9"
+   ],
+   "message": "(+VLED): e1523 is disconnected from other objects of the same network",
+   "globalIndex": "err2"
+  }
+ ],
+ "nativeResult": {
+  "passed": false,
+  "violations": [
+   {
+    "count": 1,
+    "list": [
+     {
+      "count": 1,
+      "list": [
+       {
+        "errorObjType": "Track to Via",
+        "errorType": "Clearance Error",
+        "explanation": {
+         "errData": {
+          "clearance": 0.59843,
+          "errorType": "Safe Spacing",
+          "globalIndex": "err0",
+          "isInSameComponent": false,
+          "layerIds": [
+           16
+          ],
+          "minDistance": 0.5067000000000093,
+          "name": "copperThickness1oz",
+          "obj1": "1a26d4e35a09f231",
+          "obj1Suffix": "($2N1368): e54",
+          "obj1Type": "Track",
+          "obj2": "f10ee2b86bab236e",
+          "obj2Suffix": "(GND): e110",
+          "obj2Type": "Via",
+          "position": {
+           "x": 359,
+           "y": -77.53915
+          }
+         },
+         "param": {
+          "minDistance": "0.129mm",
+          "obj1": "Object 1",
+          "obj2": "object 2",
+          "shouldBe": ">= 0.152mm",
+          "type": "ClearanceError"
+         },
+         "str": "{obj1} to {obj2} distance is {minDistance}, should be {shouldBe}"
+        },
+        "globalIndex": "err0",
+        "layer": "Inner2",
+        "obj1": {
+         "suffix": "($2N1368): e54",
+         "typeName": "Track"
+        },
+        "obj2": {
+         "suffix": "(GND): e110",
+         "typeName": "Via"
+        },
+        "objs": [
+         "1a26d4e35a09f231",
+         "f10ee2b86bab236e"
+        ],
+        "parentId": "DRCTab|_|Errors|_|Clearance Error|_|Track to Via",
+        "pos": {
+         "x": 359,
+         "y": -77.53915
+        },
+        "ruleName": "copperThickness1oz",
+        "ruleTypeName": "Safe Spacing",
+        "visible": true
+       }
+      ],
+      "name": "Track to Via",
+      "title": [
+       "Track",
+       "to",
+       "Via",
+       "(1)"
+      ],
+      "visible": true
+     }
+    ],
+    "name": "Clearance Error",
+    "title": [
+     "Clearance Error",
+     "(1)"
+    ],
+    "visible": true
+   },
+   {
+    "count": 2,
+    "list": [
+     {
+      "count": 2,
+      "doNotTranslate": true,
+      "list": [
+       {
+        "errorObjType": "SMD Pad",
+        "errorType": "Connection Error",
+        "explanation": {
+         "errData": {
+          "errorType": "No Connection",
+          "globalIndex": "err1",
+          "isFree": false,
+          "layerIds": [
+           2
+          ],
+          "name": "Common",
+          "net": "+VLED",
+          "obj1": "7ba721b72e7a764fe13",
+          "obj1Suffix": "(+VLED): R3027_1",
+          "obj1Type": "SMD Pad",
+          "position": {
+           "x": 347.5,
+           "y": -109.10399999999998
+          }
+         },
+         "param": {
+          "obj1": "Object 1",
+          "type": "ConnectError"
+         },
+         "str": "{obj1} is disconnected from other objects of the same network"
+        },
+        "globalIndex": "err1",
+        "isFree": false,
+        "net": "+VLED",
+        "obj1": {
+         "suffix": "(+VLED): R3027_1",
+         "typeName": "SMD Pad"
+        },
+        "objs": [
+         "7ba721b72e7a764fe13"
+        ],
+        "parentId": "DRCTab|_|Errors|_|Connection Error|_|+VLED",
+        "pos": {
+         "x": 347.5,
+         "y": -109.10399999999998
+        },
+        "ruleName": "Common",
+        "visible": true
+       },
+       {
+        "errorObjType": "Track",
+        "errorType": "Connection Error",
+        "explanation": {
+         "errData": {
+          "errorType": "No Connection",
+          "globalIndex": "err2",
+          "isFree": false,
+          "layerIds": [
+           18
+          ],
+          "name": "Common",
+          "net": "+VLED",
+          "obj1": "e52a61715cfe9be9",
+          "obj1Suffix": "(+VLED): e1523",
+          "obj1Type": "Track",
+          "position": {
+           "x": 347.75,
+           "y": -109.104
+          }
+         },
+         "param": {
+          "obj1": "Object 1",
+          "type": "ConnectError"
+         },
+         "str": "{obj1} is disconnected from other objects of the same network"
+        },
+        "globalIndex": "err2",
+        "isFree": false,
+        "net": "+VLED",
+        "obj1": {
+         "suffix": "(+VLED): e1523",
+         "typeName": "Track"
+        },
+        "objs": [
+         "e52a61715cfe9be9"
+        ],
+        "parentId": "DRCTab|_|Errors|_|Connection Error|_|+VLED",
+        "pos": {
+         "x": 347.75,
+         "y": -109.104
+        },
+        "ruleName": "Common",
+        "visible": true
+       }
+      ],
+      "name": "+VLED",
+      "title": "+VLED (2)",
+      "visible": true
+     }
+    ],
+    "name": "Connection Error",
+    "title": [
+     "Connection Error",
+     "(2)"
+    ],
+    "visible": true
+   }
+  ]
+ }
+}

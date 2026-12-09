@@ -1,0 +1,51 @@
+{
+  "id": "req_9046",
+  "type": "response",
+  "version": "v1",
+  "windowId": "85c93821-55d3-4f5d-86e0-f099ec2e6fbd",
+  "createdAt": "2026-12-09T05:47:06.4633218Z",
+  "ok": false,
+  "result": {
+    "degraded": {
+      "consecutiveFailures": 2,
+      "degraded": true,
+      "degradedActions": [
+        "debug.exec_js"
+      ],
+      "fakeFailures": 0,
+      "fakeSuccesses": 0,
+      "recentFailureRate": 0.2,
+      "recentSamples": 20,
+      "verifiedSamples": 0
+    }
+  },
+  "warnings": [
+    "connector looks DEGRADED under load (recent EFFECT failure rate 20%, 2 consecutive failures) — this write may have LANDED despite the failure (假失败定律): verify with a light read before resending, and do NOT blind-retry. Worst road(s): debug.exec_js"
+  ],
+  "error": {
+    "code": "EDA_CALL_FAILED",
+    "message": "exec_js failed.",
+    "detail": "eda.sch_Document.getNetlistFile is not a function"
+  },
+  "seq": 8934,
+  "seqAbandoned": 15,
+  "abandonedIds": [
+    "req_4640",
+    "req_5229",
+    "req_5231",
+    "req_5238",
+    "req_5250",
+    "req_7340",
+    "req_7342",
+    "req_7348",
+    "req_7353",
+    "req_7358",
+    "req_7363",
+    "req_9726",
+    "req_10015",
+    "req_3646",
+    "req_3697"
+  ]
+}
+⚠ no checkpoint before debug.exec_js: document.source.get failed: Document source exceeds the 2 MiB UTF-8 limit. (the write continues; this step cannot be rolled back)
+⚠ connector looks DEGRADED under load (recent EFFECT failure rate 20%, 2 consecutive failures) — this write may have LANDED despite the failure (假失败定律): verify with a light read before resending, and do NOT blind-retry. Worst road(s): debug.exec_js

@@ -1,0 +1,51 @@
+{
+ "board": "B03-2_MEMORY",
+ "written_segs": [
+  [
+   "+VLED",
+   2,
+   3475.0,
+   -1091.0,
+   3480.0,
+   -1090.0,
+   20.0
+  ]
+ ],
+ "written_vias": [
+  [
+   "+VLED",
+   3480.0,
+   -1090.0
+  ]
+ ],
+ "failed": [],
+ "before_counts": {
+  "Clearance Error": 1,
+  "Connection Error": 2
+ },
+ "after_counts": {
+  "Clearance Error": 1
+ },
+ "after_passed": false,
+ "conn_nets": {},
+ "violations": [
+  {
+   "rule": "Clearance Error",
+   "objType": "Track to Via",
+   "ruleName": "copperThickness1oz",
+   "net": "$2N1368",
+   "x": 3590,
+   "y": -775.39,
+   "layer": "Inner2",
+   "objs": [
+    "1a26d4e35a09f231",
+    "f10ee2b86bab236e"
+   ],
+   "message": "($2N1368): e54 to (GND): e110 distance is 0.129mm, should be >= 0.152mm",
+   "globalIndex": "err12"
+  }
+ ],
+ "dump_updated": true,
+ "nlines": 1556,
+ "nvias": 116
+}

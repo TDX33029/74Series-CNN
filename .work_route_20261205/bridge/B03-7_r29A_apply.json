@@ -1,0 +1,191 @@
+{
+ "board": "B03-7_MEMORY",
+ "deleted": [
+  {
+   "id": "e970fc454450903b",
+   "rc": 0
+  },
+  {
+   "id": "6565d2734d370fa9",
+   "rc": 0
+  }
+ ],
+ "written_segs": [
+  [
+   "+VLED",
+   2,
+   3410.0,
+   -1065.0,
+   3430.0,
+   -1065.0,
+   10.0
+  ],
+  [
+   "+VLED",
+   2,
+   3410.0,
+   -2285.0,
+   3370.0,
+   -2285.0,
+   10.0
+  ],
+  [
+   "+VLED",
+   2,
+   3370.0,
+   -2285.0,
+   3370.0,
+   -2163.0,
+   10.0
+  ],
+  [
+   "GND",
+   2,
+   3602.4,
+   -1252.6,
+   3602.4,
+   -1268.6,
+   20.0
+  ],
+  [
+   "GND",
+   2,
+   3602.4,
+   -1374.6,
+   3602.4,
+   -1390.6,
+   20.0
+  ],
+  [
+   "GND",
+   2,
+   3602.4,
+   -2106.6,
+   3610.0,
+   -2106.6,
+   20.0
+  ],
+  [
+   "GND",
+   2,
+   3610.0,
+   -2106.6,
+   3610.0,
+   -2138.3,
+   20.0
+  ]
+ ],
+ "written_vias": [
+  [
+   "+VLED",
+   3430.0,
+   -1065.0
+  ],
+  [
+   "GND",
+   3602.4,
+   -1268.6
+  ],
+  [
+   "GND",
+   3602.4,
+   -1390.6
+  ]
+ ],
+ "failed": [],
+ "clusters": [
+  {
+   "label": "R4027",
+   "ok": true
+  },
+  {
+   "label": "R4008",
+   "ok": true
+  },
+  {
+   "label": "Q14",
+   "ok": true
+  },
+  {
+   "label": "Q13",
+   "ok": true
+  },
+  {
+   "label": "Q7",
+   "ok": true
+  }
+ ],
+ "before_counts": {
+  "Clearance Error": 2,
+  "Connection Error": 12
+ },
+ "after_counts": {
+  "Clearance Error": 2,
+  "Connection Error": 2
+ },
+ "after_passed": false,
+ "conn_nets": {
+  "+VLED": 2
+ },
+ "violations": [
+  {
+   "rule": "Clearance Error",
+   "objType": "Hole to Hole",
+   "ruleName": "otherClearance",
+   "net": "+VLED",
+   "x": 3435.91,
+   "y": -1065,
+   "layer": "Multi-Layer",
+   "objs": [
+    "45ce1a1859371d9a",
+    "14e01b9d976bca66"
+   ],
+   "message": "(+VLED): e101 to (+VLED): e99 distance is 0mm, should be >= 0.3mm",
+   "globalIndex": "err16"
+  },
+  {
+   "rule": "Clearance Error",
+   "objType": "Track to Track",
+   "ruleName": "copperThickness1oz",
+   "net": "POOL1_OUT_ADDR7",
+   "x": 3420,
+   "y": -937.93,
+   "layer": "Inner4",
+   "objs": [
+    "ec949b00d610f311",
+    "1c5d2350abd14689"
+   ],
+   "message": "(POOL1_OUT_ADDR7): e816 to (+VLED): e1082 distance is 0.056mm, should be >= 0.102mm",
+   "globalIndex": "err15"
+  },
+  {
+   "rule": "Connection Error",
+   "objType": "Track",
+   "ruleName": "Common",
+   "net": "+VLED",
+   "x": 3420,
+   "y": -945.7,
+   "objs": [
+    "1c5d2350abd14689"
+   ],
+   "message": "(+VLED): e1082 is disconnected from other objects of the same network",
+   "globalIndex": "err17"
+  },
+  {
+   "rule": "Connection Error",
+   "objType": "SMD Pad",
+   "ruleName": "Common",
+   "net": "+VLED",
+   "x": 3410,
+   "y": -943.04,
+   "objs": [
+    "ebbaf9054eb554f5e13"
+   ],
+   "message": "(+VLED): R4029_1 is disconnected from other objects of the same network",
+   "globalIndex": "err18"
+  }
+ ],
+ "dump_updated": true,
+ "nlines": 1049,
+ "nvias": 104
+}

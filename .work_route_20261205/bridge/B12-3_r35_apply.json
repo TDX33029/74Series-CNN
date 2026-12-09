@@ -1,0 +1,186 @@
+{
+ "board": "B12-3_HOSTIO",
+ "deleted": [
+  {
+   "id": "c0b11a3b31cc5f1e",
+   "rc": 0
+  },
+  {
+   "id": "1f29936f5101bfc4",
+   "rc": 0
+  }
+ ],
+ "written_segs": [
+  [
+   "/B12_S10_TOP_IO/H_A12",
+   2,
+   3362.211,
+   -2542.173,
+   3354.211,
+   -2534.173,
+   10.0
+  ],
+  [
+   "/B12_S10_TOP_IO/H_A12",
+   2,
+   3354.211,
+   -2534.173,
+   3354.211,
+   -2425.914,
+   10.0
+  ],
+  [
+   "/B12_S10_TOP_IO/H_A12",
+   2,
+   3354.211,
+   -2425.914,
+   3362.211,
+   -2417.914,
+   10.0
+  ],
+  [
+   "ADDR13",
+   18,
+   2493.474,
+   -1447.036,
+   2520.474,
+   -1420.036,
+   10.0
+  ],
+  [
+   "ADDR13",
+   18,
+   2520.474,
+   -1420.036,
+   3434.071,
+   -1420.036,
+   10.0
+  ],
+  [
+   "ADDR13",
+   18,
+   3434.071,
+   -1420.036,
+   3461.071,
+   -1447.036,
+   10.0
+  ]
+ ],
+ "failed": [],
+ "targets": [
+  {
+   "pref": "c0b11a3b31cc5f1e",
+   "hits": 1,
+   "ok": true,
+   "coord": [
+    "/B12_S10_TOP_IO/H_A12",
+    2,
+    3362.2114999999994,
+    -2542.1735,
+    3362.2114999999994,
+    -2417.9139
+   ]
+  },
+  {
+   "pref": "1f29936f5101bfc4",
+   "hits": 1,
+   "ok": true,
+   "coord": [
+    "ADDR13",
+    18,
+    2493.4737,
+    -1447.0363,
+    3461.0712000000003,
+    -1447.0363
+   ]
+  }
+ ],
+ "before_counts": {
+  "Clearance Error": 2
+ },
+ "after_counts": {
+  "Clearance Error": 5
+ },
+ "after_passed": false,
+ "conn_nets": {},
+ "violations": [
+  {
+   "rule": "Clearance Error",
+   "objType": "Track to Via",
+   "ruleName": "copperThickness1oz",
+   "net": "ADDR13",
+   "x": 3360.78,
+   "y": -1416.55,
+   "layer": "Inner4",
+   "objs": [
+    "1c0615e5116ef419",
+    "92bdd79058fcfe18"
+   ],
+   "message": "(ADDR13): e893 to (/B12_S10_TOP_IO/H_A7): e21 distance is 0.05mm, should be >= 0.152mm",
+   "globalIndex": "err27"
+  },
+  {
+   "rule": "Clearance Error",
+   "objType": "Track to Via",
+   "ruleName": "copperThickness1oz",
+   "net": "ADDR13",
+   "x": 3420,
+   "y": -1420.23,
+   "layer": "Inner4",
+   "objs": [
+    "1c0615e5116ef419",
+    "8d3dc9de0f80fdab"
+   ],
+   "message": "(ADDR13): e893 to (GND): e107 distance is 0mm, should be >= 0.152mm",
+   "globalIndex": "err28"
+  },
+  {
+   "rule": "Clearance Error",
+   "objType": "Hole to Track",
+   "ruleName": "copperThickness1oz",
+   "net": "ADDR13",
+   "x": 3420,
+   "y": -1421.22,
+   "layer": "Inner4",
+   "objs": [
+    "1c0615e5116ef419",
+    "8d3dc9de0f80fdab"
+   ],
+   "message": "(ADDR13): e893 to (GND): e107 distance is 0mm, should be >= 0.176mm",
+   "globalIndex": "err29"
+  },
+  {
+   "rule": "Clearance Error",
+   "objType": "Track to Via",
+   "ruleName": "copperThickness1oz",
+   "net": "ADDR13",
+   "x": 3430.43,
+   "y": -1422.18,
+   "layer": "Inner4",
+   "objs": [
+    "06dbb31952b6ab93",
+    "8d3dc9de0f80fdab"
+   ],
+   "message": "(ADDR13): e895 to (GND): e107 distance is 0.087mm, should be >= 0.152mm",
+   "globalIndex": "err30"
+  },
+  {
+   "rule": "Clearance Error",
+   "objType": "Hole to Track",
+   "ruleName": "copperThickness1oz",
+   "net": "ADDR13",
+   "x": 3429.58,
+   "y": -1422.68,
+   "layer": "Inner4",
+   "objs": [
+    "06dbb31952b6ab93",
+    "8d3dc9de0f80fdab"
+   ],
+   "message": "(ADDR13): e895 to (GND): e107 distance is 0.137mm, should be >= 0.176mm",
+   "globalIndex": "err31"
+  }
+ ],
+ "dump_updated": true,
+ "nlines": 782,
+ "nvias": 112
+}

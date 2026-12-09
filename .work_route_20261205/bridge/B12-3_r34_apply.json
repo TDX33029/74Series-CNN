@@ -1,0 +1,265 @@
+{
+ "board": "B12-3_HOSTIO",
+ "deleted": [
+  {
+   "id": "a9567d62d05c09d3",
+   "rc": 0
+  },
+  {
+   "id": "927c4138dd76721e",
+   "rc": 0
+  },
+  {
+   "id": "c81952e3aed6c788",
+   "rc": 0
+  },
+  {
+   "id": "a82356ff7ed2da6f",
+   "rc": 0
+  },
+  {
+   "id": "5b23027c7bd3f328",
+   "rc": 0
+  },
+  {
+   "id": "9ca75e835d948654",
+   "rc": 0
+  },
+  {
+   "id": "912049cf1d6f1a69",
+   "rc": 0
+  },
+  {
+   "id": "2f2696e0f92028a7",
+   "rc": 0
+  }
+ ],
+ "written_segs": [
+  [
+   "GND",
+   2,
+   3572.4,
+   -520.6,
+   3570.0,
+   -520.6,
+   20.0
+  ],
+  [
+   "GND",
+   2,
+   3570.0,
+   -520.6,
+   3570.0,
+   -488.3,
+   20.0
+  ],
+  [
+   "GND",
+   2,
+   3385.0,
+   -821.0,
+   3420.0,
+   -821.0,
+   20.0
+  ],
+  [
+   "GND",
+   2,
+   3420.0,
+   -821.0,
+   3420.0,
+   -818.3,
+   20.0
+  ],
+  [
+   "GND",
+   2,
+   3385.0,
+   -943.0,
+   3350.0,
+   -943.0,
+   20.0
+  ],
+  [
+   "GND",
+   2,
+   3350.0,
+   -943.0,
+   3350.0,
+   -948.3,
+   20.0
+  ],
+  [
+   "GND",
+   2,
+   3385.0,
+   -1431.0,
+   3420.0,
+   -1431.0,
+   20.0
+  ],
+  [
+   "GND",
+   2,
+   3420.0,
+   -1431.0,
+   3420.0,
+   -1428.3,
+   20.0
+  ],
+  [
+   "GND",
+   2,
+   3385.0,
+   -2721.0,
+   3420.0,
+   -2721.0,
+   20.0
+  ],
+  [
+   "GND",
+   2,
+   3420.0,
+   -2721.0,
+   3420.0,
+   -2718.3,
+   20.0
+  ],
+  [
+   "GND",
+   2,
+   3385.0,
+   -2843.0,
+   3350.0,
+   -2843.0,
+   20.0
+  ],
+  [
+   "GND",
+   2,
+   3350.0,
+   -2843.0,
+   3350.0,
+   -2848.3,
+   20.0
+  ],
+  [
+   "GND",
+   2,
+   3385.0,
+   -699.0,
+   3381.0,
+   -699.0,
+   20.0
+  ],
+  [
+   "GND",
+   2,
+   3315.0,
+   -2355.0,
+   3295.0,
+   -2355.0,
+   20.0
+  ],
+  [
+   "GND",
+   2,
+   3295.0,
+   -2355.0,
+   3295.0,
+   -2379.0,
+   20.0
+  ]
+ ],
+ "written_vias": [
+  [
+   "GND",
+   3381.0,
+   -699.0
+  ],
+  [
+   "GND",
+   3295.0,
+   -2379.0
+  ]
+ ],
+ "failed": [],
+ "clusters": [
+  {
+   "label": "Q7",
+   "ok": true
+  },
+  {
+   "label": "R9003",
+   "ok": true
+  },
+  {
+   "label": "R9004",
+   "ok": true
+  },
+  {
+   "label": "R9008",
+   "ok": true
+  },
+  {
+   "label": "R9014",
+   "ok": true
+  },
+  {
+   "label": "R9015",
+   "ok": true
+  },
+  {
+   "label": "R9002",
+   "ok": true
+  },
+  {
+   "label": "R9011",
+   "ok": true
+  }
+ ],
+ "before_counts": {
+  "Clearance Error": 2,
+  "Connection Error": 16
+ },
+ "after_counts": {
+  "Clearance Error": 2
+ },
+ "after_passed": false,
+ "conn_nets": {},
+ "violations": [
+  {
+   "rule": "Clearance Error",
+   "objType": "Track to Via",
+   "ruleName": "copperThickness1oz",
+   "net": "/B12_S10_TOP_IO/H_A12",
+   "x": 3367.17,
+   "y": -2488.3,
+   "layer": "Bottom Layer",
+   "objs": [
+    "c0b11a3b31cc5f1e",
+    "f09ae9eb1c502ce9"
+   ],
+   "message": "(/B12_S10_TOP_IO/H_A12): e225 to (GND): e75 distance is 0.125mm, should be >= 0.152mm",
+   "globalIndex": "err18"
+  },
+  {
+   "rule": "Clearance Error",
+   "objType": "Track to Via",
+   "ruleName": "copperThickness1oz",
+   "net": "ADDR13",
+   "x": 3420,
+   "y": -1441.61,
+   "layer": "Inner4",
+   "objs": [
+    "1f29936f5101bfc4",
+    "8d3dc9de0f80fdab"
+   ],
+   "message": "(ADDR13): e496 to (GND): e107 distance is 0.149mm, should be >= 0.152mm",
+   "globalIndex": "err19"
+  }
+ ],
+ "dump_updated": true,
+ "nlines": 781,
+ "nvias": 112
+}

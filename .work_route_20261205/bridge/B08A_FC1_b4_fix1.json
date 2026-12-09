@@ -1,0 +1,72 @@
+{
+ "board": "B08A_FC1_b4",
+ "written_vias": [
+  {
+   "net": "+5V",
+   "x": 2170.0,
+   "y": 930.0
+  },
+  {
+   "net": "+5V",
+   "x": 2180.0,
+   "y": 1020.0
+  },
+  {
+   "net": "GND",
+   "x": 1940.0,
+   "y": 530.0
+  },
+  {
+   "net": "GND",
+   "x": 1960.0,
+   "y": 340.0
+  },
+  {
+   "net": "GND",
+   "x": 2110.0,
+   "y": 750.0
+  },
+  {
+   "net": "GND",
+   "x": 2220.0,
+   "y": 640.0
+  },
+  {
+   "net": "GND",
+   "x": 2360.0,
+   "y": 640.0
+  },
+  {
+   "net": "GND",
+   "x": 2160.0,
+   "y": 1330.0
+  }
+ ],
+ "failed": [],
+ "before_counts": {
+  "Clearance Error": 24,
+  "Connection Error": 9
+ },
+ "after_counts": {
+  "Clearance Error": 1
+ },
+ "after_passed": false,
+ "conn_nets": {},
+ "violations": [
+  {
+   "rule": "Clearance Error",
+   "objType": "Hole to Hole",
+   "ruleName": "otherClearance",
+   "net": "+5V",
+   "x": 2175.9,
+   "y": 930,
+   "layer": "Multi-Layer",
+   "objs": [
+    "e33650743c26fe99",
+    "df9425d6be7f14a8"
+   ],
+   "message": "(+5V): e1883 to (+5V): e1884 distance is 0mil, should be >= 11.8mil",
+   "globalIndex": "err78"
+  }
+ ]
+}
