@@ -1,0 +1,36 @@
+{
+  "ok": false,
+  "dryRun": false,
+  "reconciled": false,
+  "replaceNets": [
+    "/B08_S09_FC1/FC_BM2",
+    "/B08_S09_FC1/FC_BYTE0",
+    "/B08_S09_FC1/FC_MEM_STAT_NCE",
+    "/B08_S09_FC1/FC_NEURON9_LO_N",
+    "CLK",
+    "FC1_ACC18"
+  ],
+  "passes": 2,
+  "linesDeleted": 2,
+  "viasDeleted": 0,
+  "linesCreated": 74,
+  "viasCreated": 15,
+  "leftoverSweeps": 0,
+  "otherNetsIntact": true,
+  "mismatches": [
+    {
+      "net": "/B08_S09_FC1/FC_BYTE0",
+      "layer": 16,
+      "kind": "length",
+      "expectedMil": 798.9,
+      "actualMil": 454.5
+    }
+  ]
+}
+⚠ staleRisk: PCB was mutated by pcb.via.create since the last reload — pcb.line.list (and DRC) may read stale engine state; authoritative workflows should save, run `easyeda doc reload`, then read back; if refresh fails, treat the data as unavailable
+⚠ staleRisk: PCB was mutated by pcb.via.create since the last reload — pcb.via.list (and DRC) may read stale engine state; authoritative workflows should save, run `easyeda doc reload`, then read back; if refresh fails, treat the data as unavailable
+⚠ staleRisk: PCB was mutated by pcb.route.delete since the last reload — pcb.line.list (and DRC) may read stale engine state; authoritative workflows should save, run `easyeda doc reload`, then read back; if refresh fails, treat the data as unavailable
+⚠ staleRisk: PCB was mutated by pcb.route.delete since the last reload — pcb.via.list (and DRC) may read stale engine state; authoritative workflows should save, run `easyeda doc reload`, then read back; if refresh fails, treat the data as unavailable
+⚠ staleRisk: PCB was mutated by pcb.line.create since the last reload — pcb.line.list (and DRC) may read stale engine state; authoritative workflows should save, run `easyeda doc reload`, then read back; if refresh fails, treat the data as unavailable
+⚠ staleRisk: PCB was mutated by pcb.line.create since the last reload — pcb.via.list (and DRC) may read stale engine state; authoritative workflows should save, run `easyeda doc reload`, then read back; if refresh fails, treat the data as unavailable
+board does not match the plan after 2 pass(es): 1 mismatch(es), first: net /B08_S09_FC1/FC_BYTE0 length

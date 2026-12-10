@@ -1,0 +1,34 @@
+{
+  "ok": false,
+  "dryRun": false,
+  "reconciled": false,
+  "replaceNets": [
+    "DATA2",
+    "DATA3",
+    "DATA6",
+    "DATA7"
+  ],
+  "passes": 2,
+  "linesDeleted": 11,
+  "viasDeleted": 0,
+  "linesCreated": 116,
+  "viasCreated": 20,
+  "leftoverSweeps": 0,
+  "otherNetsIntact": true,
+  "mismatches": [
+    {
+      "net": "DATA3",
+      "layer": 2,
+      "kind": "length",
+      "expectedMil": 2554.6,
+      "actualMil": 2430.2
+    }
+  ]
+}
+⚠ staleRisk: PCB was mutated by pcb.via.create since the last reload — pcb.line.list (and DRC) may read stale engine state; authoritative workflows should save, run `easyeda doc reload`, then read back; if refresh fails, treat the data as unavailable
+⚠ staleRisk: PCB was mutated by pcb.via.create since the last reload — pcb.via.list (and DRC) may read stale engine state; authoritative workflows should save, run `easyeda doc reload`, then read back; if refresh fails, treat the data as unavailable
+⚠ staleRisk: PCB was mutated by pcb.route.delete since the last reload — pcb.line.list (and DRC) may read stale engine state; authoritative workflows should save, run `easyeda doc reload`, then read back; if refresh fails, treat the data as unavailable
+⚠ staleRisk: PCB was mutated by pcb.route.delete since the last reload — pcb.via.list (and DRC) may read stale engine state; authoritative workflows should save, run `easyeda doc reload`, then read back; if refresh fails, treat the data as unavailable
+⚠ staleRisk: PCB was mutated by pcb.line.create since the last reload — pcb.line.list (and DRC) may read stale engine state; authoritative workflows should save, run `easyeda doc reload`, then read back; if refresh fails, treat the data as unavailable
+⚠ staleRisk: PCB was mutated by pcb.line.create since the last reload — pcb.via.list (and DRC) may read stale engine state; authoritative workflows should save, run `easyeda doc reload`, then read back; if refresh fails, treat the data as unavailable
+board does not match the plan after 2 pass(es): 1 mismatch(es), first: net DATA3 length

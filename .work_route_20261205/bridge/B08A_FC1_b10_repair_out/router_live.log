@@ -1,0 +1,18 @@
+[w] ASTAR_W=2.0
+[order] nets=142 edges=180
+[only] 3 nets restricted
+[seed] failed nets=3 pending edges=3
+  [iter 0] cap 1000000 pending 3
+[iter 0] pending=3 retried_fixed=0 2s
+  [/B08_S09_FC1/FC_MX1_5] ripping ['/B08_S09_FC1/FC_MX1_3', '/B08_S09_FC1/FC_MX1_4', '/B08_S09_FC1/FC_MX2_4', '/B08_S09_FC1/FC_NEURON2', 'FC1_REQ_QSTB', 'FC1_REQ_START', 'RESET_N']
+  [iter 1] cap 3000000 pending 10
+[iter 1] pending=6 retried_fixed=4 300s
+  [RESET_N] ripping ['/B08_S09_FC1/FC_MX1_2', '/B08_S09_FC1/FC_MX1_6']
+  [iter 2] cap 8000000 pending 7
+[iter 2] pending=6 retried_fixed=1 732s
+  [RESET_N] ripping ['/B08_S09_FC1/FC_MX1_2', '/B08_S09_FC1/FC_MX1_6']
+  [iter 3] cap 8000000 pending 6
+[iter 3] pending=6 retried_fixed=0 1159s
+  [RESET_N] ripping ['/B08_S09_FC1/FC_MX1_2', '/B08_S09_FC1/FC_MX1_6']
+{"routed": 140, "failed": 2, "lines": 1178, "vias": 195, "elapsed": 1310.3}
+failed: ['/B08_S09_FC1/FC_MX1_1', '/B08_S09_FC1/FC_BM2']

@@ -1,0 +1,483 @@
+Analysis & Synthesis report for argmax_board
+Thu Dec 10 01:44:23 2026
+Quartus Prime Version 18.0.0 Build 614 04/24/2018 SJ Standard Edition
+
+
+---------------------
+; Table of Contents ;
+---------------------
+  1. Legal Notice
+  2. Analysis & Synthesis Summary
+  3. Analysis & Synthesis Settings
+  4. Parallel Compilation
+  5. Analysis & Synthesis Source Files Read
+  6. Analysis & Synthesis Resource Usage Summary
+  7. Analysis & Synthesis Resource Utilization by Entity
+  8. State Machine - |argmax_board|echo_byte
+  9. State Machine - |argmax_board|rep_step
+ 10. State Machine - |argmax_board|st
+ 11. State Machine - |argmax_board|uart_rx:u_rx|st
+ 12. Registers Removed During Synthesis
+ 13. General Register Statistics
+ 14. Inverted Register Statistics
+ 15. Multiplexer Restructuring Statistics (Restructuring Performed)
+ 16. Parameter Settings for User Entity Instance: Top-level Entity: |argmax_board
+ 17. Parameter Settings for User Entity Instance: uart_rx:u_rx
+ 18. Parameter Settings for User Entity Instance: uart_tx:u_tx
+ 19. Post-Synthesis Netlist Statistics for Top Partition
+ 20. Elapsed Time Per Partition
+ 21. Analysis & Synthesis Messages
+ 22. Analysis & Synthesis Suppressed Messages
+
+
+
+----------------
+; Legal Notice ;
+----------------
+Copyright (C) 2018  Intel Corporation. All rights reserved.
+Your use of Intel Corporation's design tools, logic functions 
+and other software and tools, and its AMPP partner logic 
+functions, and any output files from any of the foregoing 
+(including device programming or simulation files), and any 
+associated documentation or information are expressly subject 
+to the terms and conditions of the Intel Program License 
+Subscription Agreement, the Intel Quartus Prime License Agreement,
+the Intel FPGA IP License Agreement, or other applicable license
+agreement, including, without limitation, that your use is for
+the sole purpose of programming logic devices manufactured by
+Intel and sold by Intel or its authorized distributors.  Please
+refer to the applicable agreement for further details.
+
+
+
++--------------------------------------------------------------------------------------+
+; Analysis & Synthesis Summary                                                         ;
++------------------------------------+-------------------------------------------------+
+; Analysis & Synthesis Status        ; Successful - Thu Dec 10 01:44:23 2026           ;
+; Quartus Prime Version              ; 18.0.0 Build 614 04/24/2018 SJ Standard Edition ;
+; Revision Name                      ; argmax_board                                    ;
+; Top-level Entity Name              ; argmax_board                                    ;
+; Family                             ; Cyclone IV E                                    ;
+; Total logic elements               ; 1,957                                           ;
+;     Total combinational functions  ; 1,399                                           ;
+;     Dedicated logic registers      ; 752                                             ;
+; Total registers                    ; 752                                             ;
+; Total pins                         ; 14                                              ;
+; Total virtual pins                 ; 0                                               ;
+; Total memory bits                  ; 0                                               ;
+; Embedded Multiplier 9-bit elements ; 0                                               ;
+; Total PLLs                         ; 0                                               ;
++------------------------------------+-------------------------------------------------+
+
+
++------------------------------------------------------------------------------------------------------------+
+; Analysis & Synthesis Settings                                                                              ;
++------------------------------------------------------------------+--------------------+--------------------+
+; Option                                                           ; Setting            ; Default Value      ;
++------------------------------------------------------------------+--------------------+--------------------+
+; Device                                                           ; EP4CE10F17C8       ;                    ;
+; Top-level entity name                                            ; argmax_board       ; argmax_board       ;
+; Family name                                                      ; Cyclone IV E       ; Cyclone V          ;
+; Maximum processors allowed for parallel compilation              ; 4                  ;                    ;
+; Use smart compilation                                            ; Off                ; Off                ;
+; Enable parallel Assembler and Timing Analyzer during compilation ; On                 ; On                 ;
+; Enable compact report table                                      ; Off                ; Off                ;
+; Restructure Multiplexers                                         ; Auto               ; Auto               ;
+; Create Debugging Nodes for IP Cores                              ; Off                ; Off                ;
+; Preserve fewer node names                                        ; On                 ; On                 ;
+; Intel FPGA IP Evaluation Mode                                    ; Enable             ; Enable             ;
+; Verilog Version                                                  ; Verilog_2001       ; Verilog_2001       ;
+; VHDL Version                                                     ; VHDL_1993          ; VHDL_1993          ;
+; State Machine Processing                                         ; Auto               ; Auto               ;
+; Safe State Machine                                               ; Off                ; Off                ;
+; Extract Verilog State Machines                                   ; On                 ; On                 ;
+; Extract VHDL State Machines                                      ; On                 ; On                 ;
+; Ignore Verilog initial constructs                                ; Off                ; Off                ;
+; Iteration limit for constant Verilog loops                       ; 5000               ; 5000               ;
+; Iteration limit for non-constant Verilog loops                   ; 250                ; 250                ;
+; Add Pass-Through Logic to Inferred RAMs                          ; On                 ; On                 ;
+; Infer RAMs from Raw Logic                                        ; On                 ; On                 ;
+; Parallel Synthesis                                               ; On                 ; On                 ;
+; DSP Block Balancing                                              ; Auto               ; Auto               ;
+; NOT Gate Push-Back                                               ; On                 ; On                 ;
+; Power-Up Don't Care                                              ; On                 ; On                 ;
+; Remove Redundant Logic Cells                                     ; Off                ; Off                ;
+; Remove Duplicate Registers                                       ; On                 ; On                 ;
+; Ignore CARRY Buffers                                             ; Off                ; Off                ;
+; Ignore CASCADE Buffers                                           ; Off                ; Off                ;
+; Ignore GLOBAL Buffers                                            ; Off                ; Off                ;
+; Ignore ROW GLOBAL Buffers                                        ; Off                ; Off                ;
+; Ignore LCELL Buffers                                             ; Off                ; Off                ;
+; Ignore SOFT Buffers                                              ; On                 ; On                 ;
+; Limit AHDL Integers to 32 Bits                                   ; Off                ; Off                ;
+; Optimization Technique                                           ; Balanced           ; Balanced           ;
+; Carry Chain Length                                               ; 70                 ; 70                 ;
+; Auto Carry Chains                                                ; On                 ; On                 ;
+; Auto Open-Drain Pins                                             ; On                 ; On                 ;
+; Perform WYSIWYG Primitive Resynthesis                            ; Off                ; Off                ;
+; Auto ROM Replacement                                             ; On                 ; On                 ;
+; Auto RAM Replacement                                             ; On                 ; On                 ;
+; Auto DSP Block Replacement                                       ; On                 ; On                 ;
+; Auto Shift Register Replacement                                  ; Auto               ; Auto               ;
+; Allow Shift Register Merging across Hierarchies                  ; Auto               ; Auto               ;
+; Auto Clock Enable Replacement                                    ; On                 ; On                 ;
+; Strict RAM Replacement                                           ; Off                ; Off                ;
+; Allow Synchronous Control Signals                                ; On                 ; On                 ;
+; Force Use of Synchronous Clear Signals                           ; Off                ; Off                ;
+; Auto RAM Block Balancing                                         ; On                 ; On                 ;
+; Auto RAM to Logic Cell Conversion                                ; Off                ; Off                ;
+; Auto Resource Sharing                                            ; Off                ; Off                ;
+; Allow Any RAM Size For Recognition                               ; Off                ; Off                ;
+; Allow Any ROM Size For Recognition                               ; Off                ; Off                ;
+; Allow Any Shift Register Size For Recognition                    ; Off                ; Off                ;
+; Use LogicLock Constraints during Resource Balancing              ; On                 ; On                 ;
+; Ignore translate_off and synthesis_off directives                ; Off                ; Off                ;
+; Timing-Driven Synthesis                                          ; On                 ; On                 ;
+; Report Parameter Settings                                        ; On                 ; On                 ;
+; Report Source Assignments                                        ; On                 ; On                 ;
+; Report Connectivity Checks                                       ; On                 ; On                 ;
+; Ignore Maximum Fan-Out Assignments                               ; Off                ; Off                ;
+; Synchronization Register Chain Length                            ; 2                  ; 2                  ;
+; Power Optimization During Synthesis                              ; Normal compilation ; Normal compilation ;
+; HDL message level                                                ; Level2             ; Level2             ;
+; Suppress Register Optimization Related Messages                  ; Off                ; Off                ;
+; Number of Removed Registers Reported in Synthesis Report         ; 5000               ; 5000               ;
+; Number of Swept Nodes Reported in Synthesis Report               ; 5000               ; 5000               ;
+; Number of Inverted Registers Reported in Synthesis Report        ; 100                ; 100                ;
+; Clock MUX Protection                                             ; On                 ; On                 ;
+; Auto Gated Clock Conversion                                      ; Off                ; Off                ;
+; Block Design Naming                                              ; Auto               ; Auto               ;
+; SDC constraint protection                                        ; Off                ; Off                ;
+; Synthesis Effort                                                 ; Auto               ; Auto               ;
+; Shift Register Replacement - Allow Asynchronous Clear Signal     ; On                 ; On                 ;
+; Pre-Mapping Resynthesis Optimization                             ; Off                ; Off                ;
+; Analysis & Synthesis Message Level                               ; Medium             ; Medium             ;
+; Disable Register Merging Across Hierarchies                      ; Auto               ; Auto               ;
+; Resource Aware Inference For Block RAM                           ; On                 ; On                 ;
++------------------------------------------------------------------+--------------------+--------------------+
+
+
++------------------------------------------+
+; Parallel Compilation                     ;
++----------------------------+-------------+
+; Processors                 ; Number      ;
++----------------------------+-------------+
+; Number detected on machine ; 20          ;
+; Maximum allowed            ; 4           ;
+;                            ;             ;
+; Average used               ; 1.00        ;
+; Maximum used               ; 4           ;
+;                            ;             ;
+; Usage by Processor         ; % Time Used ;
+;     Processor 1            ; 100.0%      ;
+;     Processor 2            ;   0.1%      ;
+;     Processor 3            ;   0.0%      ;
+;     Processor 4            ;   0.0%      ;
++----------------------------+-------------+
+
+
++---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Analysis & Synthesis Source Files Read                                                                                                                                          ;
++----------------------------------+-----------------+------------------------+-----------------------------------------------------------------------------------------+---------+
+; File Name with User-Entered Path ; Used in Netlist ; File Type              ; File Name with Absolute Path                                                            ; Library ;
++----------------------------------+-----------------+------------------------+-----------------------------------------------------------------------------------------+---------+
+; ../rtl_copy/argmax_board.v       ; yes             ; User Verilog HDL File  ; D:/Document/tempPrj/74Series-CNN/Simulation5/host/firmware/fpga/rtl_copy/argmax_board.v ;         ;
++----------------------------------+-----------------+------------------------+-----------------------------------------------------------------------------------------+---------+
+
+
++---------------------------------------------------------+
+; Analysis & Synthesis Resource Usage Summary             ;
++---------------------------------------------+-----------+
+; Resource                                    ; Usage     ;
++---------------------------------------------+-----------+
+; Estimated Total logic elements              ; 1,957     ;
+;                                             ;           ;
+; Total combinational functions               ; 1399      ;
+; Logic element usage by number of LUT inputs ;           ;
+;     -- 4 input functions                    ; 1135      ;
+;     -- 3 input functions                    ; 158       ;
+;     -- <=2 input functions                  ; 106       ;
+;                                             ;           ;
+; Logic elements by mode                      ;           ;
+;     -- normal mode                          ; 1292      ;
+;     -- arithmetic mode                      ; 107       ;
+;                                             ;           ;
+; Total registers                             ; 752       ;
+;     -- Dedicated logic registers            ; 752       ;
+;     -- I/O registers                        ; 0         ;
+;                                             ;           ;
+; I/O pins                                    ; 14        ;
+;                                             ;           ;
+; Embedded Multiplier 9-bit elements          ; 0         ;
+;                                             ;           ;
+; Maximum fan-out node                        ; clk~input ;
+; Maximum fan-out                             ; 752       ;
+; Total fan-out                               ; 7826      ;
+; Average fan-out                             ; 3.59      ;
++---------------------------------------------+-----------+
+
+
++------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Analysis & Synthesis Resource Utilization by Entity                                                                                                                                                              ;
++----------------------------+---------------------+---------------------------+-------------+--------------+---------+-----------+------+--------------+----------------------------+--------------+--------------+
+; Compilation Hierarchy Node ; Combinational ALUTs ; Dedicated Logic Registers ; Memory Bits ; DSP Elements ; DSP 9x9 ; DSP 18x18 ; Pins ; Virtual Pins ; Full Hierarchy Name        ; Entity Name  ; Library Name ;
++----------------------------+---------------------+---------------------------+-------------+--------------+---------+-----------+------+--------------+----------------------------+--------------+--------------+
+; |argmax_board              ; 1399 (1313)         ; 752 (680)                 ; 0           ; 0            ; 0       ; 0         ; 14   ; 0            ; |argmax_board              ; argmax_board ; work         ;
+;    |uart_rx:u_rx|          ; 45 (45)             ; 42 (42)                   ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |argmax_board|uart_rx:u_rx ; uart_rx      ; work         ;
+;    |uart_tx:u_tx|          ; 41 (41)             ; 30 (30)                   ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |argmax_board|uart_tx:u_tx ; uart_tx      ; work         ;
++----------------------------+---------------------+---------------------------+-------------+--------------+---------+-----------+------+--------------+----------------------------+--------------+--------------+
+Note: For table entries with two numbers listed, the numbers in parentheses indicate the number of resources of the given type used by the specific entity alone. The numbers listed outside of parentheses indicate the total resources of the given type used by the specific entity and all of its sub-entities in the hierarchy.
+
+
+Encoding Type:  One-Hot
++--------------------------------------------------------------------------+
+; State Machine - |argmax_board|echo_byte                                  ;
++--------------+--------------+--------------+--------------+--------------+
+; Name         ; echo_byte.11 ; echo_byte.10 ; echo_byte.01 ; echo_byte.00 ;
++--------------+--------------+--------------+--------------+--------------+
+; echo_byte.00 ; 0            ; 0            ; 0            ; 0            ;
+; echo_byte.01 ; 0            ; 0            ; 1            ; 1            ;
+; echo_byte.10 ; 0            ; 1            ; 0            ; 1            ;
+; echo_byte.11 ; 1            ; 0            ; 0            ; 1            ;
++--------------+--------------+--------------+--------------+--------------+
+
+
+Encoding Type:  One-Hot
++-------------------------------------------------------+
+; State Machine - |argmax_board|rep_step                ;
++-------------+-------------+-------------+-------------+
+; Name        ; rep_step.00 ; rep_step.10 ; rep_step.01 ;
++-------------+-------------+-------------+-------------+
+; rep_step.00 ; 0           ; 0           ; 0           ;
+; rep_step.01 ; 1           ; 0           ; 1           ;
+; rep_step.10 ; 1           ; 1           ; 0           ;
++-------------+-------------+-------------+-------------+
+
+
+Encoding Type:  One-Hot
++-----------------------------------------------------------------+
+; State Machine - |argmax_board|st                                ;
++-----------+-----------+--------+----------+----------+----------+
+; Name      ; st.S_DATA ; st.S_N ; st.S_CMD ; st.S_SOF ; st.S_CRC ;
++-----------+-----------+--------+----------+----------+----------+
+; st.S_SOF  ; 0         ; 0      ; 0        ; 0        ; 0        ;
+; st.S_CMD  ; 0         ; 0      ; 1        ; 1        ; 0        ;
+; st.S_N    ; 0         ; 1      ; 0        ; 1        ; 0        ;
+; st.S_DATA ; 1         ; 0      ; 0        ; 1        ; 0        ;
+; st.S_CRC  ; 0         ; 0      ; 0        ; 1        ; 1        ;
++-----------+-----------+--------+----------+----------+----------+
+
+
+Encoding Type:  One-Hot
++---------------------------------------------------+
+; State Machine - |argmax_board|uart_rx:u_rx|st     ;
++----------+---------+---------+----------+---------+
+; Name     ; st.STOP ; st.DATA ; st.START ; st.IDLE ;
++----------+---------+---------+----------+---------+
+; st.IDLE  ; 0       ; 0       ; 0        ; 0       ;
+; st.START ; 0       ; 0       ; 1        ; 1       ;
+; st.DATA  ; 0       ; 1       ; 0        ; 1       ;
+; st.STOP  ; 1       ; 0       ; 0        ; 1       ;
++----------+---------+---------+----------+---------+
+
+
++---------------------------------------------------------------------------------+
+; Registers Removed During Synthesis                                              ;
++----------------------------------------+----------------------------------------+
+; Register name                          ; Reason for Removal                     ;
++----------------------------------------+----------------------------------------+
+; rep_idx[5..7]                          ; Stuck at GND due to stuck port data_in ;
+; rep_crc[5..7]                          ; Stuck at GND due to stuck port data_in ;
+; uart_tx:u_tx|sh[9]                     ; Stuck at VCC due to stuck port data_in ;
+; echo_byte~8                            ; Lost fanout                            ;
+; echo_byte~9                            ; Lost fanout                            ;
+; st~9                                   ; Lost fanout                            ;
+; st~10                                  ; Lost fanout                            ;
+; uart_rx:u_rx|st~8                      ; Lost fanout                            ;
+; uart_rx:u_rx|st~9                      ; Lost fanout                            ;
+; uart_rx:u_rx|st~10                     ; Lost fanout                            ;
+; Total Number of Removed Registers = 14 ;                                        ;
++----------------------------------------+----------------------------------------+
+
+
++------------------------------------------------------+
+; General Register Statistics                          ;
++----------------------------------------------+-------+
+; Statistic                                    ; Value ;
++----------------------------------------------+-------+
+; Total registers                              ; 752   ;
+; Number of registers using Synchronous Clear  ; 40    ;
+; Number of registers using Synchronous Load   ; 45    ;
+; Number of registers using Asynchronous Clear ; 235   ;
+; Number of registers using Asynchronous Load  ; 0     ;
+; Number of registers using Clock Enable       ; 714   ;
+; Number of registers using Preset             ; 0     ;
++----------------------------------------------+-------+
+
+
++---------------------------------------------------+
+; Inverted Register Statistics                      ;
++-----------------------------------------+---------+
+; Inverted Register                       ; Fan out ;
++-----------------------------------------+---------+
+; uart_tx:u_tx|tx                         ; 2       ;
+; uart_tx:u_tx|sh[1]                      ; 1       ;
+; uart_tx:u_tx|sh[2]                      ; 1       ;
+; uart_tx:u_tx|sh[3]                      ; 1       ;
+; uart_tx:u_tx|sh[4]                      ; 1       ;
+; uart_tx:u_tx|sh[5]                      ; 1       ;
+; uart_tx:u_tx|sh[6]                      ; 1       ;
+; uart_rx:u_rx|rx_d                       ; 1       ;
+; uart_tx:u_tx|sh[7]                      ; 1       ;
+; uart_tx:u_tx|sh[8]                      ; 1       ;
+; Total number of inverted registers = 10 ;         ;
++-----------------------------------------+---------+
+
+
++-----------------------------------------------------------------------------------------------------------------------------------------------------+
+; Multiplexer Restructuring Statistics (Restructuring Performed)                                                                                      ;
++--------------------+-----------+---------------+----------------------+------------------------+------------+---------------------------------------+
+; Multiplexer Inputs ; Bus Width ; Baseline Area ; Area if Restructured ; Saving if Restructured ; Registered ; Example Multiplexer Output            ;
++--------------------+-----------+---------------+----------------------+------------------------+------------+---------------------------------------+
+; 3:1                ; 4 bits    ; 8 LEs         ; 4 LEs                ; 4 LEs                  ; Yes        ; |argmax_board|uart_tx:u_tx|bitn[0]    ;
+; 3:1                ; 4 bits    ; 8 LEs         ; 4 LEs                ; 4 LEs                  ; Yes        ; |argmax_board|echo_word[0]            ;
+; 3:1                ; 5 bits    ; 10 LEs        ; 5 LEs                ; 5 LEs                  ; Yes        ; |argmax_board|scan[2]                 ;
+; 4:1                ; 16 bits   ; 32 LEs        ; 16 LEs               ; 16 LEs                 ; Yes        ; |argmax_board|uart_tx:u_tx|cnt[10]    ;
+; 4:1                ; 2 bits    ; 4 LEs         ; 2 LEs                ; 2 LEs                  ; Yes        ; |argmax_board|led[9]~reg0             ;
+; 4:1                ; 2 bits    ; 4 LEs         ; 2 LEs                ; 2 LEs                  ; Yes        ; |argmax_board|led[1]~reg0             ;
+; 4:1                ; 5 bits    ; 10 LEs        ; 10 LEs               ; 0 LEs                  ; Yes        ; |argmax_board|best_i[4]               ;
+; 4:1                ; 32 bits   ; 64 LEs        ; 64 LEs               ; 0 LEs                  ; Yes        ; |argmax_board|best[13]                ;
+; 5:1                ; 4 bits    ; 12 LEs        ; 4 LEs                ; 8 LEs                  ; Yes        ; |argmax_board|led[5]~reg0             ;
+; 5:1                ; 2 bits    ; 6 LEs         ; 2 LEs                ; 4 LEs                  ; Yes        ; |argmax_board|led[2]~reg0             ;
+; 5:1                ; 4 bits    ; 12 LEs        ; 4 LEs                ; 8 LEs                  ; Yes        ; |argmax_board|uart_rx:u_rx|bitn[1]    ;
+; 6:1                ; 8 bits    ; 32 LEs        ; 8 LEs                ; 24 LEs                 ; Yes        ; |argmax_board|crc[3]                  ;
+; 5:1                ; 16 bits   ; 48 LEs        ; 16 LEs               ; 32 LEs                 ; Yes        ; |argmax_board|uart_rx:u_rx|cnt[5]     ;
+; 67:1               ; 2 bits    ; 88 LEs        ; 86 LEs               ; 2 LEs                  ; Yes        ; |argmax_board|tx_data[5]              ;
+; 67:1               ; 3 bits    ; 132 LEs       ; 129 LEs              ; 3 LEs                  ; Yes        ; |argmax_board|tx_data[6]              ;
+; 69:1               ; 3 bits    ; 138 LEs       ; 132 LEs              ; 6 LEs                  ; Yes        ; |argmax_board|tx_data[1]              ;
+; 3:1                ; 7 bits    ; 14 LEs        ; 7 LEs                ; 7 LEs                  ; Yes        ; |argmax_board|uart_tx:u_tx|sh[7]      ;
+; 3:1                ; 4 bits    ; 8 LEs         ; 8 LEs                ; 0 LEs                  ; No         ; |argmax_board|echo_byte               ;
+; 3:1                ; 16 bits   ; 32 LEs        ; 16 LEs               ; 16 LEs                 ; No         ; |argmax_board|ShiftLeft0              ;
+; 3:1                ; 16 bits   ; 32 LEs        ; 16 LEs               ; 16 LEs                 ; No         ; |argmax_board|ShiftLeft0              ;
+; 16:1               ; 32 bits   ; 320 LEs       ; 320 LEs              ; 0 LEs                  ; No         ; |argmax_board|Mux13                   ;
+; 16:1               ; 32 bits   ; 320 LEs       ; 320 LEs              ; 0 LEs                  ; No         ; |argmax_board|Mux55                   ;
+; 7:1                ; 2 bits    ; 8 LEs         ; 4 LEs                ; 4 LEs                  ; No         ; |argmax_board|st                      ;
+; 8:1                ; 2 bits    ; 10 LEs        ; 4 LEs                ; 6 LEs                  ; No         ; |argmax_board|uart_rx:u_rx|Selector19 ;
+; 8:1                ; 2 bits    ; 10 LEs        ; 4 LEs                ; 6 LEs                  ; No         ; |argmax_board|uart_rx:u_rx|Selector18 ;
++--------------------+-----------+---------------+----------------------+------------------------+------------+---------------------------------------+
+
+
++------------------------------------------------------------------------------+
+; Parameter Settings for User Entity Instance: Top-level Entity: |argmax_board ;
++----------------+----------+--------------------------------------------------+
+; Parameter Name ; Value    ; Type                                             ;
++----------------+----------+--------------------------------------------------+
+; CLK_HZ         ; 50000000 ; Signed Integer                                   ;
+; BAUD           ; 115200   ; Signed Integer                                   ;
+; NMAX           ; 16       ; Signed Integer                                   ;
++----------------+----------+--------------------------------------------------+
+Note: In order to hide this table in the UI and the text report file, please set the "Show Parameter Settings in Synthesis Report" option in "Analysis and Synthesis Settings -> More Settings" to "Off".
+
+
++-----------------------------------------------------------+
+; Parameter Settings for User Entity Instance: uart_rx:u_rx ;
++----------------+----------+-------------------------------+
+; Parameter Name ; Value    ; Type                          ;
++----------------+----------+-------------------------------+
+; CLK_HZ         ; 50000000 ; Signed Integer                ;
+; BAUD           ; 115200   ; Signed Integer                ;
++----------------+----------+-------------------------------+
+Note: In order to hide this table in the UI and the text report file, please set the "Show Parameter Settings in Synthesis Report" option in "Analysis and Synthesis Settings -> More Settings" to "Off".
+
+
++-----------------------------------------------------------+
+; Parameter Settings for User Entity Instance: uart_tx:u_tx ;
++----------------+----------+-------------------------------+
+; Parameter Name ; Value    ; Type                          ;
++----------------+----------+-------------------------------+
+; CLK_HZ         ; 50000000 ; Signed Integer                ;
+; BAUD           ; 115200   ; Signed Integer                ;
++----------------+----------+-------------------------------+
+Note: In order to hide this table in the UI and the text report file, please set the "Show Parameter Settings in Synthesis Report" option in "Analysis and Synthesis Settings -> More Settings" to "Off".
+
+
++-----------------------------------------------------+
+; Post-Synthesis Netlist Statistics for Top Partition ;
++-----------------------+-----------------------------+
+; Type                  ; Count                       ;
++-----------------------+-----------------------------+
+; boundary_port         ; 14                          ;
+; cycloneiii_ff         ; 752                         ;
+;     CLR               ; 21                          ;
+;     CLR SCLR          ; 16                          ;
+;     CLR SLD           ; 1                           ;
+;     ENA               ; 517                         ;
+;     ENA CLR           ; 129                         ;
+;     ENA CLR SCLR      ; 24                          ;
+;     ENA CLR SLD       ; 44                          ;
+; cycloneiii_lcell_comb ; 1400                        ;
+;     arith             ; 107                         ;
+;         2 data inputs ; 44                          ;
+;         3 data inputs ; 63                          ;
+;     normal            ; 1293                        ;
+;         1 data inputs ; 9                           ;
+;         2 data inputs ; 54                          ;
+;         3 data inputs ; 95                          ;
+;         4 data inputs ; 1135                        ;
+;                       ;                             ;
+; Max LUT depth         ; 11.10                       ;
+; Average LUT depth     ; 6.60                        ;
++-----------------------+-----------------------------+
+
+
++-------------------------------+
+; Elapsed Time Per Partition    ;
++----------------+--------------+
+; Partition Name ; Elapsed Time ;
++----------------+--------------+
+; Top            ; 00:00:02     ;
++----------------+--------------+
+
+
++-------------------------------+
+; Analysis & Synthesis Messages ;
++-------------------------------+
+Info: *******************************************************************
+Info: Running Quartus Prime Analysis & Synthesis
+    Info: Version 18.0.0 Build 614 04/24/2018 SJ Standard Edition
+    Info: Processing started: Thu Dec 10 01:44:06 2026
+Info: Command: quartus_map --read_settings_files=on --write_settings_files=off argmax_board -c argmax_board
+Info (20032): Parallel compilation is enabled and will use up to 4 processors
+Info (12021): Found 3 design units, including 3 entities, in source file rtl_copy/argmax_board.v
+    Info (12023): Found entity 1: argmax_board File: D:/Document/tempPrj/74Series-CNN/Simulation5/host/firmware/fpga/rtl_copy/argmax_board.v Line: 34
+    Info (12023): Found entity 2: uart_rx File: D:/Document/tempPrj/74Series-CNN/Simulation5/host/firmware/fpga/rtl_copy/argmax_board.v Line: 332
+    Info (12023): Found entity 3: uart_tx File: D:/Document/tempPrj/74Series-CNN/Simulation5/host/firmware/fpga/rtl_copy/argmax_board.v Line: 400
+Info (12127): Elaborating entity "argmax_board" for the top level hierarchy
+Warning (10036): Verilog HDL or VHDL warning at argmax_board.v(55): object "idx" assigned a value but never read File: D:/Document/tempPrj/74Series-CNN/Simulation5/host/firmware/fpga/rtl_copy/argmax_board.v Line: 55
+Warning (10036): Verilog HDL or VHDL warning at argmax_board.v(126): object "echo_crc" assigned a value but never read File: D:/Document/tempPrj/74Series-CNN/Simulation5/host/firmware/fpga/rtl_copy/argmax_board.v Line: 126
+Info (12128): Elaborating entity "uart_rx" for hierarchy "uart_rx:u_rx" File: D:/Document/tempPrj/74Series-CNN/Simulation5/host/firmware/fpga/rtl_copy/argmax_board.v Line: 73
+Info (12128): Elaborating entity "uart_tx" for hierarchy "uart_tx:u_tx" File: D:/Document/tempPrj/74Series-CNN/Simulation5/host/firmware/fpga/rtl_copy/argmax_board.v Line: 85
+Info (13000): Registers with preset signals will power-up high File: D:/Document/tempPrj/74Series-CNN/Simulation5/host/firmware/fpga/rtl_copy/argmax_board.v Line: 410
+Info (13003): DEV_CLRn pin will set, and not reset, register with preset signal due to NOT Gate Push-Back
+Info (286030): Timing-Driven Synthesis is running
+Info (17049): 7 registers lost all their fanouts during netlist optimizations.
+Info (144001): Generated suppressed messages file D:/Document/tempPrj/74Series-CNN/Simulation5/host/firmware/fpga/argmax_board.map.smsg
+Info (16010): Generating hard_block partition "hard_block:auto_generated_inst"
+    Info (16011): Adding 0 node(s), including 0 DDIO, 0 PLL, 0 transceiver and 0 LCELL
+Info (21057): Implemented 1989 device resources after synthesis - the final resource count might be different
+    Info (21058): Implemented 3 input pins
+    Info (21059): Implemented 11 output pins
+    Info (21061): Implemented 1975 logic cells
+Info: Quartus Prime Analysis & Synthesis was successful. 0 errors, 2 warnings
+    Info: Peak virtual memory: 4770 megabytes
+    Info: Processing ended: Thu Dec 10 01:44:23 2026
+    Info: Elapsed time: 00:00:17
+    Info: Total CPU time (on all processors): 00:00:30
+
+
++------------------------------------------+
+; Analysis & Synthesis Suppressed Messages ;
++------------------------------------------+
+The suppressed messages can be found in D:/Document/tempPrj/74Series-CNN/Simulation5/host/firmware/fpga/argmax_board.map.smsg.
+
+

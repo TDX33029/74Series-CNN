@@ -1,0 +1,40 @@
+{
+  "firmware": {
+    "top": "argmax_board",
+    "device": "EP4CE10F17C8 (user part EP4CE10F17C8N; Quartus drops the lead-free suffix)",
+    "sim": "ModelSim ASE 10.5b, tb_argmax + tb_argmax_all",
+    "tb_cases": 23,
+    "tb_pass": 23,
+    "tb_fail": 0,
+    "tb_breakdown": "15 real hardware logit vectors (v0-v7, v9-v15 from the joint dump) + 8 synthetic edge cases (all-equal tie, tie at top, max at last index, all-negative, int32 extremes, int32-min everywhere, zero vs negatives, 0x7fffffff twice)",
+    "quartus": "Quartus Prime 18.0.0 Build 614 Standard Edition",
+    "synth_errors": 0,
+    "fit_errors": 0,
+    "asm_errors": 0,
+    "total_logic_elements": "1541 / 10320 (15%)",
+    "dedicated_registers": "752 / 10320 (7%)",
+    "total_memory_bits": "0 / 423936 (0%)",
+    "total_pins": "14 / 180 (8%)",
+    "sdc": "create_clock -period 20.000 (50 MHz)",
+    "setup_slack_ns": 3.986,
+    "hold_slack_ns": 0.453,
+    "sof": "host/firmware/fpga/argmax_board.sof",
+    "pin_assignments": "none -- assign against your board's schematic (fabrication of pin numbers produced illegal-location errors)",
+    "total_combinational": "1399 / 10320 (14%)",
+    "min_pulse_width_slack_ns": 9.781,
+    "tns_ns": 0.0,
+    "note": "LE count differs from the fitter-only run (1510) because the full flow re-runs synthesis with the assembler's optimisations; both are the same 15% figure."
+  },
+  "host": {
+    "selftest": "PASS=1 FAIL=0 SKIP=0 (loopback model == strict greater-than argmax)",
+    "protocol": "0xA5 | CMD | N | 4*N int32 LE | XOR CRC  ->  0x5A | IDX | IDX",
+    "baud": 115200
+  },
+  "defects_found_and_fixed": [
+    "rep_valid / tx_data / tx_start were driven from two always blocks -> X resolution, no byte ever left the chip. Fixed by folding the reply sequencer into the main FSM (single driver).",
+    "The testbench did not account for full duplex: the board answers before the CRC byte has finished leaving the host, so a blocking send_byte + recv_byte sequence entered the receiver mid-frame and decoded 0x2b. Fixed with fork/join so send and receive overlap (this is also how the real host must behave).",
+    "uart_tx drove the start bit from sh[0] under a non-blocking assignment (read the OLD value). Fixed to tx <= 1'b0.",
+    "The scan compared nlg in the same cycle it was written (saw the old 0 and exited immediately). Fixed with a scan_n latch.",
+    "The final element of the scan was never compared (compare lived in the else branch). Fixed with an explicit fold at scan end."
+  ]
+}

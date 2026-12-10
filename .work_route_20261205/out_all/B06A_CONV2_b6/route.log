@@ -1,0 +1,26 @@
+[w] ASTAR_W=2.0
+[order] nets=127 edges=194
+  pass0 expand cap 250000 (mid 1000000 >600mil, full 8000000 >1800mil)
+  pass0 20/194 pending=174 2s
+  pass0 40/194 pending=156 24s
+  pass0 60/194 pending=139 103s
+  pass0 80/194 pending=128 236s
+  pass0 100/194 pending=112 650s
+  pass0 120/194 pending=92 716s
+  pass0 140/194 pending=72 741s
+  pass0 160/194 pending=53 782s
+  pass0 180/194 pending=33 789s
+  [iter 0] cap 1000000 pending 19
+[iter 0] pending=19 retried_fixed=0 909s
+  [CLK] ripping ['/B06_S08_CONV2/C2_PSUM17', '/B06_S08_CONV2/C2_SUM12', '/B06_S08_CONV2/C2_SUM15', '/B06_S08_CONV2/C2_SUM27', '/B06_S08_CONV2/C2_SUM28', '/B06_S15_REQUANT_C2/C2_RQ_HIGH_L2_1', 'C2_ACC14', 'C2_ACC16', 'C2_ACC30', 'C2_REQ_QSTB', 'DATA4']
+  [iter 1] cap 3000000 pending 18
+[iter 1] pending=16 retried_fixed=2 1341s
+  [C2_ACC23] ripping ['/B06_S08_CONV2/C2_BM9', '/B06_S08_CONV2/C2_MEM_STAT_DONE', '/B06_S08_CONV2/C2_POINT_LAST', '/B06_S15_REQUANT_C2/C2_RQ_NEG_N', 'C2_ACC31', 'C2_ACC8']
+  [iter 2] cap 8000000 pending 17
+[iter 2] pending=15 retried_fixed=2 2068s
+  [C2_ACC31] ripping ['/B06_S08_CONV2/C2_B_LOAD', '/B06_S08_CONV2/C2_OUT_BUF_N', 'C2_ACC16', 'C2_ACC8']
+  [iter 3] cap 8000000 pending 13
+[iter 3] pending=12 retried_fixed=1 2471s
+  [C2_ACC21] ripping ['/B06_S08_CONV2/C2_B_LOAD', '/B06_S08_CONV2/C2_POINT_LAST', '/B06_S08_CONV2/C2_SUM10', '/B06_S08_CONV2/C2_SUM14', '/B06_S08_CONV2/C2_SUM17', 'C2_ACC10', 'C2_ACC12', 'C2_ACC19', 'C2_ACC22', 'C2_ACC23', 'C2_ACC31']
+{"routed": 119, "failed": 8, "lines": 985, "vias": 128, "elapsed": 2525.0}
+failed: ['DATA7', 'DATA5', '/B06_S08_CONV2/C2_SHIFT_EN', 'C2_ACC20', '/B06_S08_CONV2/C2_BM12', 'C2_REQ_DONE', 'DATA0', '/B06_S15_REQUANT_C2/C2_RQ_NEG_N']

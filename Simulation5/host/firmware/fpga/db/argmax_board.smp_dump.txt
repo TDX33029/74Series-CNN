@@ -1,0 +1,28 @@
+
+State Machine - |argmax_board|echo_byte
+Name echo_byte.11 echo_byte.10 echo_byte.01 echo_byte.00 
+echo_byte.00 0 0 0 0 
+echo_byte.01 0 0 1 1 
+echo_byte.10 0 1 0 1 
+echo_byte.11 1 0 0 1 
+
+State Machine - |argmax_board|rep_step
+Name rep_step.00 rep_step.10 rep_step.01 
+rep_step.00 0 0 0 
+rep_step.01 1 0 1 
+rep_step.10 1 1 0 
+
+State Machine - |argmax_board|st
+Name st.S_DATA st.S_N st.S_CMD st.S_SOF st.S_CRC 
+st.S_SOF 0 0 0 0 0 
+st.S_CMD 0 0 1 1 0 
+st.S_N 0 1 0 1 0 
+st.S_DATA 1 0 0 1 0 
+st.S_CRC 0 0 0 1 1 
+
+State Machine - |argmax_board|uart_rx:u_rx|st
+Name st.STOP st.DATA st.START st.IDLE 
+st.IDLE 0 0 0 0 
+st.START 0 0 1 1 
+st.DATA 0 1 0 1 
+st.STOP 1 0 0 1 

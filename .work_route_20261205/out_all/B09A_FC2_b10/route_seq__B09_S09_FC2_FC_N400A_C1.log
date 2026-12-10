@@ -1,0 +1,16 @@
+[w] ASTAR_W=2.0
+[order] nets=109 edges=153
+[only] 1 nets restricted
+[seed] failed nets=0 pending edges=1
+[power-obs] replayed power seed nets=3 segs=144 vias=55
+  [iter 0] cap 1000000 pending 1
+[iter 0] pending=1 retried_fixed=0 8s
+  [/B09_S09_FC2/FC_N400A_C1] no-rip mode -> stuck
+  [iter 1] cap 3000000 pending 1
+[iter 1] pending=1 retried_fixed=0 49s
+  [/B09_S09_FC2/FC_N400A_C1] no-rip mode -> stuck
+  [iter 2] cap 8000000 pending 1
+[iter 2] pending=1 retried_fixed=0 106s
+  [/B09_S09_FC2/FC_N400A_C1] no-rip mode -> stuck
+{"routed": 106, "failed": 3, "lines": 843, "vias": 117, "elapsed": 106.0}
+failed: ['FC2_ACC15', 'FC2_ACC22', '/B09_S09_FC2/FC_N400A_C1']

@@ -1,0 +1,35 @@
+# Quartus project for the B10 argmax decision board.
+# Target: EP4CE10F17C8N (the part the user owns).
+# Regenerate / resynthesise with:  quartus_sh --flow compile argmax_board
+set_global_assignment -name FAMILY "Cyclone IV E"
+set_global_assignment -name DEVICE EP4CE10F17C8   # user part is EP4CE10F17C8N; Quartus drops the lead-free suffix
+set_global_assignment -name TOP_LEVEL_ENTITY argmax_board
+set_global_assignment -name VERILOG_FILE ../rtl_copy/argmax_board.v
+set_global_assignment -name ORIGINAL_QUARTUS_VERSION 18.0
+
+# 100 MHz on-board oscillator (dev boards wire this to the 50 MHz can also be
+# used; the CLK_HZ parameter must match whatever you feed in).
+
+# keep it simple: no timing closure needed at 115200 baud
+set_global_assignment -name OPTIMIZATION_TECHNIQUE BALANCED
+
+
+
+# ---------------------------------------------------------------------------
+# PIN ASSIGNMENTS ARE DELIBERATELY ABSENT.
+# The F17C8 package has 256 balls and the dev board's header wiring is not
+# known here.  Guessing pin numbers produces "illegal location assignment"
+# errors that look like the design does not fit (it does -- see the fitter
+# report).  Assign pins in Quartus Pin Planner against YOUR board's schematic,
+# then re-run the fitter.  Suggested mapping on a typical EP4CE10F17 core board:
+#     clk   -> the 50 MHz canned oscillator   (set CLK_HZ to match!)
+#     rst_n -> a push button (active low)
+#     rx    -> USB-serial TX  (crossed)
+#     tx    -> USB-serial RX  (crossed)
+#     led[0..9] -> any ten free LEDs / header pins
+# ---------------------------------------------------------------------------
+set_global_assignment -name NUM_PARALLEL_PROCESSORS 4
+
+set_global_assignment -name SDC_FILE argmax_board.sdc
+
+set_global_assignment -name LAST_QUARTUS_VERSION "18.0.0 Standard Edition"
