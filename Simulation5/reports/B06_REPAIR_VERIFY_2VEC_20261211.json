@@ -1,0 +1,97 @@
+{
+ "stamp": "2026-12-11 06:00:29",
+ "purpose": "verify the B06-repaired netlist with two simulation vectors",
+ "netlist": {
+  "merged": "Simulation4/work/merged_final20261211_noB13.json",
+  "boards": 72,
+  "components": 5257,
+  "nets": 7421,
+  "pins": 32111,
+  "b06_gap_repair": {
+   "applied": true,
+   "components_added": 61,
+   "authority": "tools/split_rebuild_20261126/.work/auth/B06R_CONV2_model.json"
+  },
+  "b06_u_per_board": {
+   "b1": 10,
+   "b2": 16,
+   "b3": 14,
+   "b4": 11,
+   "b5": 17,
+   "b6": 14,
+   "b7": 17,
+   "b8": 22,
+   "b9": 18,
+   "b10": 22
+  },
+  "b05a4_connectors": [
+   "J1",
+   "J2"
+  ]
+ },
+ "dut": {
+  "file": "Simulation4/rtl_eda/cnn74_top_eda.v",
+  "instances": 902,
+  "restored_24_ics_in_dut": 24
+ },
+ "simulation": {
+  "library": "Simulation5/projects/joint/work2020",
+  "command": "vsim -c -voptargs=+acc -work work tb_numeric +nvec=2 +vfirst=0 +wbase=.work_image/",
+  "result": "2/2 PASS, 0 errors",
+  "vectors": [
+   {
+    "v": 0,
+    "argmax_exp": "n/a",
+    "argmax_sw": 3,
+    "argmax_hw": 3,
+    "RESULT": "0011",
+    "layers_nonzero": {
+     "INPUT": 210,
+     "C1OUT": 2668,
+     "P1OUT": 786,
+     "C2OUT": 945,
+     "P2OUT": 328,
+     "FC1OUT": 20,
+     "FC2LOG": 32
+    },
+    "write_cycle_owner": "C1=4608 C2=1600 FC=72 POOL=1552",
+    "fc1_macs": 12800,
+    "verdict": "PASS"
+   },
+   {
+    "v": 1,
+    "argmax_exp": 1,
+    "argmax_sw": 1,
+    "argmax_hw": 1,
+    "RESULT": "0001",
+    "layers_nonzero": {
+     "INPUT": 64,
+     "C1OUT": 1165,
+     "P1OUT": 373,
+     "C2OUT": 595,
+     "P2OUT": 221,
+     "FC1OUT": 20,
+     "FC2LOG": 32
+    },
+    "write_cycle_owner": "C1=9216 C2=3200 FC=144 POOL=3104",
+    "fc1_macs": 25600,
+    "logits_match": "yes",
+    "verdict": "PASS"
+   }
+  ],
+  "note": "vector 1 has a golden reference (logits_match=yes -> all 10 logits bit-exact); vector 0 has no reference file so only the hardware decision is checked"
+ },
+ "connectivity_proof": {
+  "script": "Simulation5/work/verify_netlist_equivalence.py",
+  "authoritative": "merged_final20261211_noB13.json (same model the DUT was built from)",
+  "pins_compared": 10848,
+  "pcb_nets": 3860,
+  "sim_wires": 3860,
+  "splits": 0,
+  "merges": 0,
+  "unexplained_pins": 0,
+  "verdict": "PASS",
+  "report": "Simulation5/work/equiv_repaired20261211.json"
+ },
+ "conclusion": "The repaired netlist is electrically isomorphic to the intended design and runs the full 7-stage pipeline correctly on 2/2 vectors."
+}

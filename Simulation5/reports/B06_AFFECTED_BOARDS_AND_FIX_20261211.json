@@ -1,0 +1,164 @@
+{
+ "stamp": "2026-12-11 05:50:25",
+ "title": "B06 缺失 24 颗 IC —— 受影响板清单与修复方案",
+ "verdict": "REAL DEFECT (hardware gap), must be fixed by reworking B06 b8/b9/b10",
+ "affected_boards": {
+  "B06A_CONV2_b8": {
+   "pcb_U": 12,
+   "required_U": 22,
+   "missing": 10,
+   "parts": {
+    "CD74HC283E": 8,
+    "SN74HC161N": 1,
+    "SN74HC688N": 1
+   },
+   "refs": [
+    "U8001",
+    "U8002",
+    "U8043",
+    "U8044",
+    "U8046",
+    "U8047",
+    "U8048",
+    "U8049",
+    "U8050",
+    "U8051"
+   ],
+   "free_space": {
+    "largest_contiguous_rect_mil": [
+     3900,
+     650
+    ],
+    "at": [
+     0,
+     2100
+    ],
+    "note": "top strip is completely clean: 0 copper lines and 0 components above y=2200 except the J1/J2 connectors at y>=2798"
+   },
+   "feasibility": "GOOD - all 10 DIP-16 fit in one 3900x650 strip"
+  },
+  "B06A_CONV2_b9": {
+   "pcb_U": 13,
+   "required_U": 18,
+   "missing": 5,
+   "parts": {
+    "CD74HC283E": 2,
+    "SN74HC157N": 3
+   },
+   "refs": [
+    "U8031",
+    "U8041",
+    "U8125",
+    "U8129",
+    "U8130"
+   ],
+   "free_space": {
+    "largest_contiguous_rect_mil": [
+     1700,
+     400
+    ],
+    "at": [
+     0,
+     2350
+    ],
+    "note": "180 copper lines already routed above y=2200; LED column at x 3607..3897 occupies the right edge"
+   },
+   "feasibility": "TIGHT - needs rerouting of the top strip, or place the 5 DIPs in the left/centre gap"
+  },
+  "B06A_CONV2_b10": {
+   "pcb_U": 13,
+   "required_U": 22,
+   "missing": 9,
+   "parts": {
+    "CD74HC283E": 8,
+    "SN74HC157N": 1
+   },
+   "refs": [
+    "U8026",
+    "U8029",
+    "U8032",
+    "U8033",
+    "U8034",
+    "U8038",
+    "U8039",
+    "U8042",
+    "U8126"
+   ],
+   "free_space": {
+    "largest_contiguous_rect_mil": [
+     200,
+     3200
+    ],
+    "at": [
+     0,
+     0
+    ],
+    "note": "136 copper lines above y=2200; only a 200 mil wide left corridor is fully free"
+   },
+   "feasibility": "HARD - 9 DIP-16 do not fit in the remaining free space; needs a layout change or a piggy-back board"
+  }
+ },
+ "unaffected": "B06 b1..b7 are complete and match the baseline exactly (10/16/14/11/17/14/17 U-devices).",
+ "functional_gap": {
+  "C2_IN_ADDR": {
+   "pcb_bits": "0..3",
+   "required_bits": "0..12",
+   "missing_driver": "U8125/U8126 + U8031/U8032"
+  },
+  "C2_W_ADDR": {
+   "pcb_bits": "0..3",
+   "required_bits": "0..10",
+   "missing_driver": "U8125/U8126 + U8041/U8042"
+  },
+  "C2_OUT_ADDR": {
+   "pcb_bits": "0..3",
+   "required_bits": "0..10",
+   "missing_driver": "U8129/U8130 + U8049/U8050/U8051"
+  },
+  "dead_end_nets_on_b10": [
+   "C2_IC9_C0",
+   "C2_OC24_8",
+   "C2_OC24_C1",
+   "C2_OC9_0",
+   "C2_T1_4",
+   "C2_T1_5",
+   "C2_T1_6",
+   "C2_T1_7",
+   "C2_T1_C1",
+   "C2_W1_C0"
+  ],
+  "effect": "C2 addresses only 16 locations instead of 2048; conv2 output can never be written"
+ },
+ "solutions": [
+  {
+   "id": "S1",
+   "name": "改板重做 B06 b8/b9/b10（推荐）",
+   "desc": "在 EDA 里给 b8/b9/b10 补上 24 个 DIP-16 封装，按权威模型 B06R_CONV2_model.json 连线，重新出 Gerber 打样。",
+   "pros": "唯一能真正修好的方案；与原理图/网表/仿真完全一致",
+   "cons": "三块板要重新打样；b9/b10 需要重排顶部走线与 LED 列",
+   "effort": "b8 容易；b9 中等；b10 需要改布局"
+  },
+  {
+   "id": "S2",
+   "name": "飞线 + 洞洞板补装（应急验证）",
+   "desc": "用 24 颗 DIP-16 焊在洞洞板上，飞线接到 b8/b9/b10 对应焊盘/过孔。",
+   "pros": "不用重新打样，能立刻验证功能",
+   "cons": "24 颗 × 16 脚 ≈ 384 根飞线，可靠性差，只适合验证不适合成品",
+   "effort": "大，但可分批做"
+  },
+  {
+   "id": "S3",
+   "name": "重做一版合并板（B06 三块合一）",
+   "desc": "把 b8/b9/b10 的逻辑合并到 1-2 块新板上重新布局，面积足够放下全部 161 颗器件。",
+   "pros": "一次解决容量问题，还能减少接缝",
+   "cons": "改动最大，需要重新验证接缝",
+   "effort": "最大"
+  }
+ ],
+ "recommendation": "S1：先改 b8（最容易，顶部完全空闲），验证 C2 地址高位恢复；再改 b9/b10。",
+ "authority_files": {
+  "required_device_list": "tools/split_rebuild_20261126/.work/auth/B06R_CONV2_model.json",
+  "pcb_snapshot": ".work_route_20261205/dumps_now/B06A_CONV2_b{8,9,10}.json",
+  "verdict_report": "Simulation5/reports/B06_24IC_VERDICT_20261211.json"
+ }
+}

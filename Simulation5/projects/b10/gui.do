@@ -1,0 +1,8 @@
+; B10 group (strict netlist) -- head-less run
+vlib work
+vlog -work work  \
+  "D:/Document/tempPrj/74Series-CNN/Simulation5/rtl/models_eda.v" \
+  "D:/Document/tempPrj/74Series-CNN/Simulation5/rtl/b10_dut.v" \
+  "D:/Document/tempPrj/74Series-CNN/Simulation5/tb/tb_b10.v"
+vsim -work work tb_b10_dut
+run -all

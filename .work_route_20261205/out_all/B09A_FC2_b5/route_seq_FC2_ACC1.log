@@ -1,0 +1,19 @@
+[w] ASTAR_W=2.0
+[order] nets=181 edges=278
+[only] 1 nets restricted
+[seed] failed nets=0 pending edges=2
+[power-obs] replayed power seed nets=3 segs=190 vias=154
+  [iter 0] cap 1000000 pending 2
+[iter 0] pending=2 retried_fixed=0 10s
+  [rip-max] limited to 4: ['/B09_S09_FC2/FC_OUT_D2', '/B09_S09_FC2/FC_OUT_DATA4', '/B09_S09_FC2/FC_OUT_DATA6', '/B09_S09_FC2/FC_SUM1']
+  [FC2_ACC1] ripping ['/B09_S09_FC2/FC_OUT_D2', '/B09_S09_FC2/FC_OUT_DATA4', '/B09_S09_FC2/FC_OUT_DATA6', '/B09_S09_FC2/FC_SUM1']
+  [iter 1] cap 3000000 pending 6
+[iter 1] pending=5 retried_fixed=1 82s
+  [rip-max] limited to 4: ['/B09_S09_FC2/FC_OUT_DATA7', '/B09_S09_FC2/FC_PSUM3', '/B09_S09_FC2/FC_PSUM9', '/B09_S17_FC2/FC_RQ_B23_4']
+  [/B09_S09_FC2/FC_OUT_DATA6] ripping ['/B09_S09_FC2/FC_OUT_DATA7', '/B09_S09_FC2/FC_PSUM3', '/B09_S09_FC2/FC_PSUM9', '/B09_S17_FC2/FC_RQ_B23_4']
+  [iter 2] cap 8000000 pending 5
+[iter 2] pending=5 retried_fixed=0 137s
+  [rip-max] limited to 4: ['/B09_S09_FC2/FC_OUT_DATA6', '/B09_S09_FC2/FC_PSUM3', '/B09_S09_FC2/FC_PSUM8', '/B09_S17_FC2/FC_RQ_B23_4']
+  [/B09_S09_FC2/FC_OUT_DATA7] ripping ['/B09_S09_FC2/FC_OUT_DATA6', '/B09_S09_FC2/FC_PSUM3', '/B09_S09_FC2/FC_PSUM8', '/B09_S17_FC2/FC_RQ_B23_4']
+{"routed": 176, "failed": 5, "lines": 3833, "vias": 704, "elapsed": 148.7}
+failed: ['/B09_S09_FC2/FC_SUM2', '/B09_S09_FC2/FC_SUM0', 'FC2_ACC6', '/B09_S09_FC2/FC_SUM6', '/B09_S17_FC2/FC_RQ_BYTE3']

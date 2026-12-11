@@ -1,0 +1,19 @@
+[w] ASTAR_W=2.0
+[order] nets=167 edges=200
+[only] 167 nets restricted
+[seed] failed nets=0 pending edges=200
+[power-obs] replayed power seed nets=0 segs=0 vias=0
+  [iter 0] cap 1000000 pending 200
+[iter 0] pending=5 retried_fixed=195 233s
+  [AUTO_5N8124_8239A9] no-rip mode -> stuck
+  [iter 1] cap 3000000 pending 5
+[iter 1] pending=4 retried_fixed=1 377s
+  [AUTO_5N8124_8239A9] no-rip mode -> stuck
+  [iter 2] cap 8000000 pending 4
+[iter 2] pending=4 retried_fixed=0 543s
+  [AUTO_5N8124_8239A9] no-rip mode -> stuck
+  [iter 3] cap 8000000 pending 4
+[iter 3] pending=4 retried_fixed=0 710s
+  [AUTO_5N8124_8239A9] no-rip mode -> stuck
+{"routed": 163, "failed": 4, "lines": 948, "vias": 138, "elapsed": 710.4}
+failed: ['AUTO_5N8023', 'AUTO_5N8088', 'AUTO_5N8100', 'AUTO_5N8124_8239A9']

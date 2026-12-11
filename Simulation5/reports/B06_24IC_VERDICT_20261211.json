@@ -1,0 +1,54 @@
+{
+ "stamp": "2026-12-11 05:48:24",
+ "question": "are the 24 missing B06 ICs optimised away, or a real defect?",
+ "verdict": "REAL DEFECT - they are absent from the PCB and their function is missing",
+ "authority": ".work_route_20261205/dumps_now/B06A_CONV2_b*.json (PCB pad.net grouping)",
+ "b05a4_note": "B05A_POOL1_b4 uses the fromPCB export .work_route_20261205/bridge/netlists_pcb_20261211/B05A_POOL1_b4_fromPCB.enet (134 comps / 171 nets / 496 pins, identical to the 2026-12-06 export). The 2026-12-11 schematic page had lost J1/J2; the PCB keeps them.",
+ "b06_ic_counts": {
+  "pcb": {
+   "total_U": 137,
+   "CD74HC283E": 34,
+   "SN74HC157N": 31,
+   "SN74HC161N": 8,
+   "SN74HC688N": 6
+  },
+  "old_baseline": {
+   "total_U": 161,
+   "CD74HC283E": 52,
+   "SN74HC157N": 35,
+   "SN74HC161N": 9,
+   "SN74HC688N": 7
+  },
+  "delta": {
+   "total_U": -24,
+   "CD74HC283E": -18,
+   "SN74HC157N": -4,
+   "SN74HC161N": -1,
+   "SN74HC688N": -1
+  }
+ },
+ "proof": {
+  "nets_used_by_24_ics": 136,
+  "nets_with_zero_pcb_pads": 97,
+  "remaining_39_nets": "shared control nets driven by other PCB devices (U8124/U8127/U8128/U8131, U8018/U8020, U8136, U8145)",
+  "no_output_drives_a_non_target_pad": true
+ },
+ "functional_consequence": {
+  "C2_IN_ADDR": "PCB has only bits 0..3 (driven by U8030 + U8124); old baseline had 0..12",
+  "C2_W_ADDR": "PCB has only bits 0..3 (driven by U8040 + U8124); old baseline had 0..10",
+  "C2_OUT_ADDR": "PCB has only bits 0..3 (driven by U8128); old baseline had 0..10 via U8129/U8130",
+  "effect": "C2 can only address 16 memory locations instead of 2048, so the conv2 layer cannot be written out. Simulation on the PCB-authoritative netlist gives C2OUT=0, P2OUT=0, FC1OUT=0, FC2LOG=0 and argmax is always 0.",
+  "pcb_ram_present": "B06 has only AT27C512R EPROMs (10 total); no SRAM for C2 output"
+ },
+ "simulation": {
+  "pcb_authority_dut_instances": 878,
+  "vector0_result": "FAIL - argmax_hw=0, C2OUT=0",
+  "patched_dut_instances": 902,
+  "patched_16_vectors": "16/16 PASS (but only because the missing ICs were injected)"
+ },
+ "recommendation": [
+  "This is a hardware gap, not a netlist/export artefact: the 24 ICs are not on the PCB.",
+  "B06 b8/b9/b10 need the C2 address-generation logic added (U8001/U8002/U8031-U8051/U8125/U8126/U8129/U8130).",
+  "Until the boards are reworked, B06 cannot produce conv2 output and the full pipeline cannot classify."
+ ]
+}

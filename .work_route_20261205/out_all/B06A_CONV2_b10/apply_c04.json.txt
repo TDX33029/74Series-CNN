@@ -1,0 +1,36 @@
+{
+  "ok": false,
+  "dryRun": false,
+  "reconciled": false,
+  "replaceNets": [
+    "/B06_S08_CONV2/C2_KY0",
+    "/B06_S08_CONV2/C2_MEM_STAT_NOE",
+    "/B06_S08_CONV2/C2_OX_LAST_LO_N",
+    "/B06_S08_CONV2/C2_OY_PE_N",
+    "C2_ACC19",
+    "C2_REQ_BUSY"
+  ],
+  "passes": 2,
+  "linesDeleted": 4,
+  "viasDeleted": 0,
+  "linesCreated": 69,
+  "viasCreated": 14,
+  "leftoverSweeps": 0,
+  "otherNetsIntact": true,
+  "mismatches": [
+    {
+      "net": "/B06_S08_CONV2/C2_OX_LAST_LO_N",
+      "layer": 2,
+      "kind": "length",
+      "expectedMil": 2140.1,
+      "actualMil": 2030.1
+    }
+  ]
+}
+⚠ staleRisk: PCB was mutated by pcb.via.create since the last reload — pcb.line.list (and DRC) may read stale engine state; authoritative workflows should save, run `easyeda doc reload`, then read back; if refresh fails, treat the data as unavailable
+⚠ staleRisk: PCB was mutated by pcb.via.create since the last reload — pcb.via.list (and DRC) may read stale engine state; authoritative workflows should save, run `easyeda doc reload`, then read back; if refresh fails, treat the data as unavailable
+⚠ staleRisk: PCB was mutated by pcb.route.delete since the last reload — pcb.line.list (and DRC) may read stale engine state; authoritative workflows should save, run `easyeda doc reload`, then read back; if refresh fails, treat the data as unavailable
+⚠ staleRisk: PCB was mutated by pcb.route.delete since the last reload — pcb.via.list (and DRC) may read stale engine state; authoritative workflows should save, run `easyeda doc reload`, then read back; if refresh fails, treat the data as unavailable
+⚠ staleRisk: PCB was mutated by pcb.line.create since the last reload — pcb.line.list (and DRC) may read stale engine state; authoritative workflows should save, run `easyeda doc reload`, then read back; if refresh fails, treat the data as unavailable
+⚠ staleRisk: PCB was mutated by pcb.line.create since the last reload — pcb.via.list (and DRC) may read stale engine state; authoritative workflows should save, run `easyeda doc reload`, then read back; if refresh fails, treat the data as unavailable
+board does not match the plan after 2 pass(es): 1 mismatch(es), first: net /B06_S08_CONV2/C2_OX_LAST_LO_N length

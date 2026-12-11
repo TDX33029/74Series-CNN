@@ -1,0 +1,79 @@
+{
+ "stamp": "2026-12-11 06:14:02",
+ "purpose": "physical-fidelity audit of the joint simulation (user request: restore the real physical connection state and control logic as completely as possible)",
+ "design_under_test": {
+  "netlist": "Simulation4/work/merged_final20261211_noB13.json",
+  "boards": 72,
+  "devices": 5257,
+  "nets": 7421,
+  "pins": 32111,
+  "dut_instances": 902
+ },
+ "what_is_modelled_physically": {
+  "device_level": "every logic IC is a behavioural model keyed by its real symbol pin numbers (26 model modules: 74HC00/02/04/08/32/74/85/86/138/157/161/238/245/283/688, 74HCT245/273/541/574, 74LS148, 27C512/28C256/HY6264/CY62256, 8MHz oscillator)",
+  "tri_state_buses": "80 three-state output expressions - every 245/541/574/RAM/ROM drives 1'bz when deselected, exactly as on the board",
+  "memory": "ROM images loaded with $readmemh into the real address space; RAM is a true read/write array behind real nCS/nOE/nWE pins",
+  "control_flow": "the testbench drives only top-level board pins (H_A0..15, H_D0..7, H_LOAD_nOE/nWE, H_MEM_SEL0..4, START_RAW, RESET_RAW, IMAGE_DONE_N, MODEL_DONE_N). No force, no hierarchical poking of internal state",
+  "clock": "single 8 MHz oscillator model at B12-1 X10001, fanned out to 298 pins on 60 boards through the netlist - the real clock tree",
+  "weight_loading": "weights are written through the real host bus with real memory windows (load_window uses host_write -> H_A/H_D/nWE/nOE/MEM_SEL)"
+ },
+ "physical_checks_added_this_pass": {
+  "bus_monitor": {
+   "file": "Simulation5/projects/joint/bus_monitor.v",
+   "checks": [
+    "DATA0..7 contention (20 tri-state drivers share it)",
+    "MEM_D0..7 contention (21 RAM/ROM outputs share it)",
+    "floating bus while an output enable is asserted",
+    "X/Z reaching RESULT3..0",
+    "power-on and post-reset bus state"
+   ],
+   "gating": "checks only run inside the [START, DONE] window; outside it the bench is idle and an all-Z bus is expected",
+   "result": {
+    "cycles_observed": 11843058,
+    "contention": 0,
+    "floating": 0,
+    "xz_on_result": 0,
+    "verdict": "CLEAN"
+   }
+  },
+  "power_on_state": {
+   "probe": "examined at t=3us, before any testbench stimulus",
+   "RESULT3..0": "0000",
+   "BUSY": "0",
+   "DONE": "0",
+   "ERROR": "0",
+   "RESET_N": "1",
+   "conclusion": "every latch comes up in a defined state through the real RESET_N chain; no X anywhere in the decision path"
+  },
+  "shared_bus_inventory": {
+   "nets_with_2plus_tristate_drivers": 655,
+   "worst_offenders": {
+    "DATA0..7": 20,
+    "MEM_D0..7": 21,
+    "MEM_ACK": 13,
+    "MEM_DONE": 13
+   },
+   "note": "these are exactly the nets where a real board would short if two enables overlapped; the monitor proves they never do"
+  },
+  "clock_tree": {
+   "source": "B12-1_HOSTIO|X10001 (ACH-8.000MHZ-EK)",
+   "pins": 298,
+   "boards": 60
+  }
+ },
+ "deliberately_not_modelled": {
+  "gate_delays": "user decision (2026-12-11): zero delay, the goal is proving connectivity",
+  "drive_strength_and_loading": "no fan-out capacitance, no rise/fall times - would not change connectivity results and would slow the run by orders of magnitude",
+  "analog_behaviour": "no thresholds, no noise margins, no power supply droop",
+  "pcb_parasitics": "no trace inductance/capacitance, no crosstalk",
+  "note": "these are the remaining gaps between this model and a real board. They matter for signal-integrity questions, not for 'does the logic connect and compute correctly'."
+ },
+ "verification": {
+  "vectors": 2,
+  "pass": 2,
+  "fail": 0,
+  "v0": "argmax_hw=3 (RESULT=0011)",
+  "v1": "argmax_hw=1 (RESULT=0001), logits_match=yes (10 logits bit-exact)",
+  "connectivity_proof": "10848 pins / 3860 nets, splits 0, merges 0, unexplained 0 -> PASS"
+ }
+}

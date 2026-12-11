@@ -1,0 +1,129 @@
+{
+ "stamp": "2026-12-11 05:22:12",
+ "purpose": "verify the 2026-12-11 fresh 73-board netlist against the fabricated hardware",
+ "netlist_dir": ".work_route_20261205/bridge/netlists_fresh_20261211",
+ "boards": 73,
+ "components_reported": 5298,
+ "nets_reported": 10349,
+ "sha256_check": {
+  "missing": 0,
+  "mismatch": 0
+ },
+ "u_device_counts": {
+  "B01": 26,
+  "B02": 11,
+  "B03": 56,
+  "B04": 161,
+  "B05": 46,
+  "B06": 137,
+  "B07": 46,
+  "B08": 158,
+  "B09": 158,
+  "B10": 50,
+  "B11": 19,
+  "B12": 9,
+  "B13": 6,
+  "TOTAL": 883
+ },
+ "diff_vs_20261206": {
+  "boards_with_component_diff": 1,
+  "detail": "B05A_POOL1_b4: 134 comps/171 nets -> 132 comps/166 nets; J1 and J2 absent",
+  "all_other_boards": "identical component and net counts"
+ },
+ "diff_vs_simulation_baseline_merged_72": {
+  "u_devices_missing": 24,
+  "refs": [
+   "U8001",
+   "U8002",
+   "U8026",
+   "U8029",
+   "U8031",
+   "U8032",
+   "U8033",
+   "U8034",
+   "U8038",
+   "U8039",
+   "U8041",
+   "U8042",
+   "U8043",
+   "U8044",
+   "U8046",
+   "U8047",
+   "U8048",
+   "U8049",
+   "U8050",
+   "U8051",
+   "U8125",
+   "U8126",
+   "U8129",
+   "U8130"
+  ],
+  "boards": {
+   "B06A_CONV2_b8": 10,
+   "B06A_CONV2_b9": 5,
+   "B06A_CONV2_b10": 9
+  },
+  "type_counts": {
+   "CD74HC283E": 20,
+   "SN74HC157N": 3,
+   "SN74HC688N": 1,
+   "SN74HC161N": 1
+  },
+  "authority": "tools/split_rebuild_20261126/.work/auth/B06R_CONV2_model.json",
+  "patch_script": "Simulation4/work/patch_b06_gap.py",
+  "components_restored_by_patch": 61,
+  "note": "the same 24 ICs are absent from BOTH the 2026-12-06 and 2026-12-11 exports; the old simulation baseline only worked because patch_b06_gap.py had injected them"
+ },
+ "simulation_result": {
+  "dut": "Simulation4/rtl_eda/cnn74_top_eda.v",
+  "instances": 902,
+  "library": "Simulation5/projects/joint/work2020_fresh",
+  "vectors": 16,
+  "pass": 16,
+  "fail": 0,
+  "unverified": 0,
+  "per_layer_nonzero": {
+   "C1OUT": 2668,
+   "P1OUT": 786,
+   "C2OUT": 945,
+   "P2OUT": 328,
+   "FC1OUT": 20,
+   "FC2LOG": 32
+  },
+  "decisions": {
+   "0": 3,
+   "1": 1,
+   "2": 2,
+   "3": 3,
+   "4": 4,
+   "5": 5,
+   "6": 6,
+   "7": 7,
+   "8": 0,
+   "9": 8,
+   "10": 8,
+   "11": 8,
+   "12": 9,
+   "13": 8,
+   "14": 9,
+   "15": 8
+  },
+  "matches_old_baseline": true
+ },
+ "equivalence_proof": {
+  "script": "Simulation5/work/verify_netlist_equivalence.py",
+  "report": "Simulation5/work/equiv_fresh20261211.json",
+  "pins_compared": 10627,
+  "pcb_nets": 3782,
+  "sim_wires": 3782,
+  "splits": 0,
+  "merges": 0,
+  "unexplained_pins": 0,
+  "verdict": "PASS"
+ },
+ "open_items": [
+  "B05A_POOL1_b4 has no J1/J2 in the 2026-12-11 export while every other POOL tail board (B07A-4, B08A-12, B09A-12, B10A-4) keeps them -> the B05->B06 seam has no connector on the B05 side. Logic connectivity is unaffected because Protel2 nets are global by name, but the physical stacking joint is missing.",
+  "B05A_POOL1_b1 carries an extra J20401 that other group head boards (B06A-1, B07A-1, B08A-1) do not have.",
+  "24 B06 logic ICs are still missing from every official export since 2026-12-06; the simulation only closes because patch_b06_gap.py restores them from the authority model."
+ ]
+}
