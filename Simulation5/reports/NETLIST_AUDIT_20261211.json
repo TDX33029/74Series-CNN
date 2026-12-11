@@ -1,0 +1,166 @@
+{
+ "netdir": "D:\\Document\\tempPrj\\74Series-CNN\\.work_route_20261205\\bridge\\netlists_fresh_20261211",
+ "sections": [
+  {
+   "name": "1. PARSE + sha256",
+   "ok": true,
+   "lines": [
+    "73 boards parsed, 73 in INDEX, sha256 verified"
+   ],
+   "fatal": true
+  },
+  {
+   "name": "2. PINS exist on components",
+   "ok": true,
+   "lines": [
+    "32315 pin references checked"
+   ],
+   "fatal": false
+  },
+  {
+   "name": "3. SINGLETON nets",
+   "ok": true,
+   "lines": [
+    "53 single-pin nets total (0 on connectors, 53 on components)",
+    "   DEAD END /B01_S01_SUPERVISOR/MCR4                 B01_SUPERVISOR U1004.15",
+    "   DEAD END /B01_S01_SUPERVISOR/MCR3                 B01_SUPERVISOR U1004.16",
+    "   DEAD END /B01_S01_SUPERVISOR/MCR2                 B01_SUPERVISOR U1004.17",
+    "   DEAD END /B01_S01_SUPERVISOR/MCR1                 B01_SUPERVISOR U1004.18",
+    "   DEAD END /B01_S01_SUPERVISOR/MCR0                 B01_SUPERVISOR U1004.19",
+    "   DEAD END /B01_S01_SUPERVISOR/MCR15                B01_SUPERVISOR U1005.12",
+    "   DEAD END /B02_S02_TIMING/MC_REG2                  B02_TIMING U2003.17",
+    "   DEAD END /B02_S02_TIMING/MC_REG1                  B02_TIMING U2003.18",
+    "   DEAD END /B02_S02_TIMING/MC_REG0                  B02_TIMING U2003.19",
+    "   DEAD END /B02_S02_TIMING/RELEASE_N                B02_TIMING U2004.10",
+    "   DEAD END /B02_S02_TIMING/HOLD_N                   B02_TIMING U2004.11",
+    "   DEAD END /B02_S02_TIMING/CAPTURE_N                B02_TIMING U2004.12",
+    "   DEAD END /B02_S02_TIMING/WAIT_N                   B02_TIMING U2004.13",
+    "   DEAD END /B02_S02_TIMING/READ_I                   B02_TIMING U2011.2",
+    "   DEAD END /B04_S07_CONV1/C1_IC0                    B04R_CONV1-10 U86.14",
+    "   DEAD END /B04_S07_CONV1/C1_MEM_STAT_NWE           B04R_CONV1-10 U95.16",
+    "   DEAD END /B05_S05_POOL1/IDLE_OR                   B05A_POOL1_b2 U5031.8",
+    "   DEAD END POOL1_P2_DONE_NC                         B05A_POOL1_b2 U5041.6",
+    "   DEAD END POOL1_OUT_WE_NC                          B05A_POOL1_b2 U5039.18",
+    "   DEAD END /B07_S05_POOL2/IDLE_OR                   B07A_POOL2_b2 U5131.8",
+    "   DEAD END POOL2_P1_DONE_NC                         B07A_POOL2_b2 U5141.3",
+    "   DEAD END POOL2_OUT_WE_NC                          B07A_POOL2_b2 U5139.18",
+    "   DEAD END FC1_SAT_FLAG                             B08A_FC1_b5 U16006.8",
+    "   DEAD END FC1_FC2_DONE_NC                          B08A_FC1_b8 U9131.3",
+    "   DEAD END FC2_FC1_DONE_NC                          B09A_FC2_b8 U9329.11",
+    "   ... 28 more component dead ends"
+   ],
+   "fatal": false
+  },
+  {
+   "name": "4. 50 top-level ports reach a connector",
+   "ok": true,
+   "lines": [
+    "50 ports checked",
+    "H_A0           -> B12-3_HOSTIO|J21103.11",
+    "H_A1           -> B12-3_HOSTIO|J21103.12",
+    "H_A2           -> B12-3_HOSTIO|J21103.19",
+    "H_A3           -> B12-3_HOSTIO|J21103.20",
+    "H_A4           -> B12-3_HOSTIO|J21103.21",
+    "H_A5           -> B12-3_HOSTIO|J21103.22",
+    "H_A6           -> B12-3_HOSTIO|J21103.23",
+    "H_A7           -> B12-3_HOSTIO|J21103.24",
+    "H_A8           -> B12-3_HOSTIO|J21103.25",
+    "H_A9           -> B12-3_HOSTIO|J21103.26",
+    "H_A10          -> B12-3_HOSTIO|J21103.13",
+    "H_A11          -> B12-3_HOSTIO|J21103.14",
+    "H_A12          -> B12-3_HOSTIO|J21103.15",
+    "H_A13          -> B12-3_HOSTIO|J21103.16",
+    "H_A14          -> B12-3_HOSTIO|J21103.17",
+    "H_A15          -> B12-3_HOSTIO|J21103.18",
+    "H_D0           -> B12-2_HOSTIO|J21102.11",
+    "H_D1           -> B12-2_HOSTIO|J21102.12",
+    "H_D2           -> B12-2_HOSTIO|J21102.13",
+    "H_D3           -> B12-2_HOSTIO|J21102.14",
+    "H_D4           -> B12-2_HOSTIO|J21102.15",
+    "H_D5           -> B12-2_HOSTIO|J21102.16",
+    "H_D6           -> B12-2_HOSTIO|J21102.17",
+    "H_D7           -> B12-2_HOSTIO|J21102.18",
+    "H_MEM_SEL0     -> B12-1_HOSTIO|J21101.15",
+    "H_MEM_SEL1     -> B12-1_HOSTIO|J21101.16",
+    "H_MEM_SEL2     -> B12-1_HOSTIO|J21101.17",
+    "H_MEM_SEL3     -> B12-1_HOSTIO|J21101.18",
+    "H_MEM_SEL4     -> B12-1_HOSTIO|J21101.19",
+    "H_LOAD_nOE     -> B12-1_HOSTIO|J21101.13",
+    "H_LOAD_nWE     -> B12-1_HOSTIO|J21101.14",
+    "START_RAW      -> B12-1_HOSTIO|J21101.23",
+    "RESET_RAW      -> B12-1_HOSTIO|J21101.22",
+    "LOAD_EN        -> B03-1_MEMORY|J20201.52, B11-1_BUSFAB|J21001.44, B12-1_HOSTIO|J21101.45",
+    "IMAGE_DONE_N   -> B03-5_MEMORY|J20205.40, B03-6_MEMORY|J20206.48, B12-1_HOSTIO|J21101.43",
+    "MODEL_DONE_N   -> B03-5_MEMORY|J20205.43, B12-1_HOSTIO|J21101.53",
+    "BUSY           -> B01_SUPERVISOR|J20001.13, B12-2_HOSTIO|J21102.28",
+    "DONE           -> B01_SUPERVISOR|J20001.19, B12-2_HOSTIO|J21102.29",
+    "RESULT_VALID   -> B01_SUPERVISOR|J20001.46, B12-2_HOSTIO|J21102.44",
+    "ERROR          -> B01_SUPERVISOR|J20001.20, B12-2_HOSTIO|J21102.30",
+    "IMAGE_READY    -> B01_SUPERVISOR|J20001.30, B03-5_MEMORY|J20205.41, B12-1_HOSTIO|J21101.44",
+    "MODEL_READY    -> B01_SUPERVISOR|J20001.31, B03-5_MEMORY|J20205.44, B12-1_HOSTIO|J21101.54",
+    "RESULT0        -> B01_SUPERVISOR|J20001.38, B12-2_HOSTIO|J21102.40",
+    "RESULT1        -> B01_SUPERVISOR|J20001.39, B12-2_HOSTIO|J21102.41",
+    "RESULT2        -> B01_SUPERVISOR|J20001.40, B12-2_HOSTIO|J21102.42",
+    "RESULT3        -> B01_SUPERVISOR|J20001.41, B12-2_HOSTIO|J21102.43",
+    "ERROR_CODE0    -> B01_SUPERVISOR|J20001.21, B12-1_HOSTIO|J21101.39",
+    "ERROR_CODE1    -> B01_SUPERVISOR|J20001.22, B12-1_HOSTIO|J21101.40",
+    "ERROR_CODE2    -> B01_SUPERVISOR|J20001.23, B12-1_HOSTIO|J21101.41",
+    "ERROR_CODE3    -> B01_SUPERVISOR|J20001.24, B12-1_HOSTIO|J21101.42"
+   ],
+   "fatal": false
+  },
+  {
+   "name": "5. LOAD PATH (host -> B03 memory)",
+   "ok": true,
+   "lines": [
+    "H_D0..7 -> U10003 (B12-2) -> LOAD_DATA0..7 -> B03: complete",
+    "H_A0..15 (J21103) -> ADDR0..15 -> B03: complete",
+    "H_LOAD_NOE   -> 4 pins (connector yes)",
+    "H_LOAD_NWE   -> 4 pins (connector yes)",
+    "H_MEM_SEL0..4 reach J21101"
+   ],
+   "fatal": false
+  },
+  {
+   "name": "6. STATE MACHINE signals",
+   "ok": true,
+   "lines": [
+    "CLK            on 60 board(s): ['B01_SUPERVISOR', 'B02_TIMING', 'B03-5_MEMORY', 'B04R_CONV1-1', 'B04R_CONV1-10', 'B04R_CONV1-11']",
+    "RESET_N        on 36 board(s): ['B01_SUPERVISOR', 'B02_TIMING', 'B03-5_MEMORY', 'B04R_CONV1-10', 'B04R_CONV1-9', 'B05A_POOL1_b1']",
+    "START          on 2 board(s): ['B01_SUPERVISOR', 'B12-1_HOSTIO']",
+    "DONE           on 2 board(s): ['B01_SUPERVISOR', 'B12-2_HOSTIO']",
+    "BUSY           on 2 board(s): ['B01_SUPERVISOR', 'B12-2_HOSTIO']",
+    "C1_DONE        on 2 board(s): ['B01_SUPERVISOR', 'B04R_CONV1-9']",
+    "P1_DONE        on 5 board(s): ['B01_SUPERVISOR', 'B05A_POOL1_b1', 'B05A_POOL1_b2', 'B05A_POOL1_b3', 'B05A_POOL1_b4']",
+    "C2_DONE        on 2 board(s): ['B01_SUPERVISOR', 'B06A_CONV2_b7']",
+    "P2_DONE        on 5 board(s): ['B01_SUPERVISOR', 'B07A_POOL2_b1', 'B07A_POOL2_b2', 'B07A_POOL2_b3', 'B07A_POOL2_b4']",
+    "FC1_DONE       on 3 board(s): ['B01_SUPERVISOR', 'B08A_FC1_b7', 'B08A_FC1_b8']",
+    "FC2_DONE       on 2 board(s): ['B01_SUPERVISOR', 'B09A_FC2_b8']",
+    "ARGMAX_DONE    on 4 board(s): ['B01_SUPERVISOR', 'B10A_ARGMAX_b1', 'B10A_ARGMAX_b2', 'B10A_ARGMAX_b3']",
+    "IMAGE_READY    on 3 board(s): ['B01_SUPERVISOR', 'B03-5_MEMORY', 'B12-1_HOSTIO']",
+    "MODEL_READY    on 3 board(s): ['B01_SUPERVISOR', 'B03-5_MEMORY', 'B12-1_HOSTIO']",
+    "MEM_nOE        on 6 board(s): ['B02_TIMING', 'B03-1_MEMORY', 'B04R_CONV1-10', 'B06A_CONV2_b7', 'B08A_FC1_b7', 'B09A_FC2_b8']",
+    "MEM_nWE        on 6 board(s): ['B02_TIMING', 'B03-1_MEMORY', 'B04R_CONV1-10', 'B06A_CONV2_b7', 'B08A_FC1_b7', 'B09A_FC2_b8']"
+   ],
+   "fatal": false
+  },
+  {
+   "name": "7. B06 restored ICs are wired",
+   "ok": true,
+   "lines": [
+    "B06A_CONV2_b8: 22 ICs, 22 have >=1 two-point net",
+    "B06A_CONV2_b9: 18 ICs, 18 have >=1 two-point net",
+    "B06A_CONV2_b10: 22 ICs, 22 have >=1 two-point net"
+   ],
+   "fatal": false
+  },
+  {
+   "name": "8. CONNECTOR seams",
+   "ok": true,
+   "lines": [
+    "1212 nets span two or more boards via connectors"
+   ],
+   "fatal": false
+  }
+ ]
+}

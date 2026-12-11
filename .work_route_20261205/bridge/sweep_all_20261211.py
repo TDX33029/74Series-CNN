@@ -30,6 +30,9 @@ with eda_lock(timeout=14400, tag='sweep-all'):
             PF.open_doc_api(pcb,win)
             base=['--doc',pcb,'--project',proj,'--window',win]
             n=PF.ready(base,pcb,proj,win)
+            # 双重建强制铺铜物化+文档变脏, 使DRC真正重算(否则未改动板返回缓存旧时间戳)
+            PF.call(['pcb','pour-rebuild']+base,1200); PF.save_ok(base)
+            PF.call(['pcb','pour-rebuild']+base,1200); PF.save_ok(base)
             PF.focus()
             rc,so=PF.call(['pcb','drc','--json','--timeout','900']+base,1200)
             d=PF.jl(so); ok=PF.drc_ok(d) if d else False

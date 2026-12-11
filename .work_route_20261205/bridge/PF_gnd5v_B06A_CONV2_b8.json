@@ -1,16 +1,20 @@
 {
  "board": "B06A_CONV2_b8",
  "mode": "GND/+5V only, VLED skipped",
- "pf_one": "{'board': 'B06A_CONV2_b8', 'rounds': [{'pads': 7, 'lines': 0, 'vias': 7, 'conn': {'+VLED': 20}, 'counts': {'Connection Error': 20}, 'fail': [], 'left_pads': {'+5V': 0, 'GND': 0}}]}",
+ "pf_one": "{'board': 'B06A_CONV2_b8', 'rounds': [{'pads': 10, 'lines': 0, 'vias': 10, 'conn': {'+5V': 6, '+VLED': 20, 'GND': 30}, 'counts': {'Connection Error': 56}, 'fail': [], 'left_pads': {'+5V': 6, 'GND': 30}}, {'pads': 10, 'lines': 0, 'vias': 10, 'conn': {'+VLED': 20, 'GND': 26}, 'counts': {'Connection Error': 46}, 'fail': [], 'left_pads': {'+5V': 0, 'GND': 26}}, {'pads': 10, 'lines': 0, 'vias': 10, 'conn': {'+VLED': 20, 'GND': 16}, 'counts': {'Connection Error': 36}, 'fail': [], 'left_pads': {'+5V': 0, 'GND': 16}}, {'pads': 10, 'lines': 0, 'vias': 10, 'conn': {'+VLED': 20, 'GND': 9}, 'counts': {'Connection Error': 29}, 'fail': [], 'left_pads': {'+5V': 0, 'GND': 6}}]}",
  "final_counts": {
-  "Connection Error": 20
+  "Connection Error": 29
  },
  "final_by_rule_net": [
   [
    "('Connection Error', '+VLED')",
    20
+  ],
+  [
+   "('Connection Error', 'GND')",
+   9
   ]
  ],
- "nlines": 1117,
- "nvias": 206
+ "nlines": 1125,
+ "nvias": 227
 }

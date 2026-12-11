@@ -1,0 +1,96 @@
+{
+ "context": {
+  "projectUuid": "78a055e2e4a14292a593ca57aec5a066",
+  "projectName": "B07R_POOL2",
+  "documentUuid": "90c8649c9e720602",
+  "documentType": "pcb",
+  "tabId": "90c8649c9e720602@78a055e2e4a14292a593ca57aec5a066"
+ },
+ "windowId": "cdd08584-85ef-485e-8a6b-81b310ab1179",
+ "createdAt": "2026-12-11T10:20:04.6995272Z",
+ "passed": false,
+ "total": 1,
+ "counts": {
+  "Netlist Error": 1
+ },
+ "netCounts": {},
+ "violations": [
+  {
+   "rule": "Netlist Error",
+   "objType": "Netlist Error",
+   "ruleName": "Import Changes",
+   "objs": [
+    "err0"
+   ],
+   "message": "PCB and schematic netlist does not match. You can click on the rule name \"Import Changes\" to view the difference.",
+   "globalIndex": "err0"
+  }
+ ],
+ "binding": {
+  "boardName": "B07A-1_POOL2",
+  "hint": "Netlist Error is often a stale Board binding — verify the schematic UUID matches the open schematic; if not, run `easyeda board rebind --schematic <uuid> --pcb <uuid>`.",
+  "pcbName": "B07A-1_POOL2_PCB",
+  "pcbUuid": "90c8649c9e720602",
+  "schematicName": "B07A-1_POOL2_SCH",
+  "schematicUuid": "959250d96d4151c1"
+ },
+ "nativeResult": {
+  "binding": {
+   "boardName": "B07A-1_POOL2",
+   "hint": "Netlist Error is often a stale Board binding — verify the schematic UUID matches the open schematic; if not, run `easyeda board rebind --schematic <uuid> --pcb <uuid>`.",
+   "pcbName": "B07A-1_POOL2_PCB",
+   "pcbUuid": "90c8649c9e720602",
+   "schematicName": "B07A-1_POOL2_SCH",
+   "schematicUuid": "959250d96d4151c1"
+  },
+  "passed": false,
+  "violations": [
+   {
+    "count": 1,
+    "list": [
+     {
+      "count": 1,
+      "list": [
+       {
+        "errorObjType": "Netlist Error",
+        "errorType": "Netlist Error",
+        "explanation": {
+         "param": {},
+         "str": "PCB and schematic netlist does not match. You can click on the rule name \"Import Changes\" to view the difference."
+        },
+        "globalIndex": "err0",
+        "obj1": {
+         "suffix": "",
+         "typeName": "Schematic Netlist"
+        },
+        "obj2": {
+         "suffix": "",
+         "typeName": "PCB Netlist"
+        },
+        "objs": [
+         "err0"
+        ],
+        "parentId": "DRCTab|_|Errors|_|Netlist Error|_|Netlist Error",
+        "ruleName": "Import Changes",
+        "ruleTypeName": "Import Changes",
+        "visible": true
+       }
+      ],
+      "name": "Netlist Error",
+      "title": [
+       "Netlist Error",
+       "(1)"
+      ],
+      "visible": true
+     }
+    ],
+    "name": "Netlist Error",
+    "title": [
+     "Netlist Error",
+     "(1)"
+    ],
+    "visible": true
+   }
+  ]
+ }
+}

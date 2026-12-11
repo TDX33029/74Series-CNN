@@ -1,9 +1,9 @@
-# 74CNN 全系统网表 (Protel2, 2026-12-11 04:42:56)
+# 74CNN 全系统网表 (Protel2, 2026-12-11 22:52:23)
 
-**共 73 块板**，器件 5298，网段 10349。经 debug exec 调 eda.getNetlistFile 现场导出，逐份校验 PROTEL 头+网段>0+sha256。
+**共 73 块板**，器件 5322，网段 10465。经 debug exec 调 eda.getNetlistFile 现场导出，逐份校验 PROTEL 头+网段>0+sha256。B06 b8/b9/b10 于 2026-12-11 修复后重导出覆盖。
 
 | 板 | EDA板名 | 器件 | 网 | 字节 | sha256(12) |
-|---|---|---:|---:|---:|---|---|
+|---|---|---:|---:|---:|---|
 | B01_SUPERVISOR | B01_SUPERVISOR | 125 | 227 | 122738 | b4e73c1e07df |
 | B02_TIMING | B02_TIMING | 102 | 130 | 99407 | 5bbc09263f91 |
 | B03-1_MEMORY | B03-1_MEMORY | 98 | 131 | 89538 | d8499675222e |
@@ -30,15 +30,15 @@
 | B05A_POOL1_b3 | B05A-3_POOL1 | 13 | 59 | 21159 | cdfcf74c9fad |
 | B05A_POOL1_b4 | B05A-4_POOL1 | 132 | 166 | 165791 | 5c6bc687c41f |
 | B06A_CONV2_b1 | B06A-1_CONV2 | 12 | 85 | 25316 | 0f311f13f821 |
-| B06A_CONV2_b10 | B06A-10_CONV2 | 97 | 146 | 123320 | 5248b280b533 |
+| B06A_CONV2_b10 | B06A-10_CONV2 | 106 | 183 | 135557 | 977ca136863b |
 | B06A_CONV2_b2 | B06A-2_CONV2 | 103 | 207 | 140661 | 59698bd815c0 |
 | B06A_CONV2_b3 | B06A-3_CONV2 | 42 | 165 | 69230 | 7b531ea1c049 |
 | B06A_CONV2_b4 | B06A-4_CONV2 | 73 | 178 | 102051 | c5c835e361d8 |
 | B06A_CONV2_b5 | B06A-5_CONV2 | 71 | 173 | 100027 | 417be53ac806 |
 | B06A_CONV2_b6 | B06A-6_CONV2 | 50 | 133 | 71361 | 133f18b35c20 |
 | B06A_CONV2_b7 | B06A-7_CONV2 | 98 | 203 | 134880 | 5044df990fb6 |
-| B06A_CONV2_b8 | B06A-8_CONV2 | 66 | 113 | 90472 | 4f9a86edf540 |
-| B06A_CONV2_b9 | B06A-9_CONV2 | 99 | 178 | 129016 | a7b3ca2d10ca |
+| B06A_CONV2_b8 | B06A-8_CONV2 | 76 | 159 | 104847 | bf465c18cb90 |
+| B06A_CONV2_b9 | B06A-9_CONV2 | 104 | 211 | 137148 | de11e6d72ef7 |
 | B07A_POOL2_b1 | B07A-1_POOL2 | 114 | 172 | 150032 | 68f61656eb38 |
 | B07A_POOL2_b2 | B07A-2_POOL2 | 50 | 141 | 75348 | 7042d5157719 |
 | B07A_POOL2_b3 | B07A-3_POOL2 | 13 | 59 | 21159 | 89d7d6fb9e34 |
