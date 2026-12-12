@@ -1341,7 +1341,8 @@ module tb_numeric;
 
     nvec = 1;
     if (!$value$plusargs("nvec=%d", nvec)) nvec = 1;
-    if (nvec > 8) nvec = 8;
+    // 16 is the full MNIST demo set; the arrays below are sized for 16.
+    if (nvec > 16) nvec = 16;
     vfirst = 0;
     if (!$value$plusargs("vfirst=%d", vfirst)) vfirst = 0;
     if (!$value$plusargs("wbase=%s", wbase)) wbase = "../../weights/x28s/";

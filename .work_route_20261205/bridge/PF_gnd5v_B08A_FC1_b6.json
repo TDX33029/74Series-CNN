@@ -1,27 +1,31 @@
 {
  "board": "B08A_FC1_b6",
  "mode": "GND/+5V only, VLED skipped",
- "pf_one": "{'board': 'B08A_FC1_b6', 'rounds': [{'pads': 6, 'wrote': 0, 'conn': {'+5V': 14, '+VLED': 7, 'GND': 13}, 'fail': ['U16016_16', 'U9107_1', 'U16012_8', 'U16013_8', 'U9107_10', 'U16016_8']}]}",
+ "pf_one": "{'board': 'B08A_FC1_b6', 'rounds': [{'pads': 10, 'lines': 42, 'vias': 9, 'conn': {'+5V': 2, '+VLED': 23, 'GND': 13}, 'counts': {'Clearance Error': 7, 'Connection Error': 38, 'Netlist Error': 1}, 'fail': ['U9091_16'], 'left_pads': {'+5V': 2, 'GND': 10}}, {'pads': 10, 'lines': 24, 'vias': 9, 'conn': {'+5V': 2, '+VLED': 23, 'GND': 2}, 'counts': {'Clearance Error': 10, 'Connection Error': 27, 'Netlist Error': 1}, 'fail': ['U9091_16'], 'left_pads': {'+5V': 2, 'GND': 1}}, {'pads': 3, 'lines': 27, 'vias': 2, 'conn': {'+5V': 2, '+VLED': 23}, 'counts': {'Clearance Error': 12, 'Connection Error': 25, 'Netlist Error': 1}, 'fail': ['U9091_16'], 'left_pads': {'+5V': 2, 'GND': 0}}, {'pads': 2, 'lines': 32, 'vias': 1, 'conn': {'+5V': 2, '+VLED': 23}, 'counts': {'Clearance Error': 14, 'Connection Error': ",
  "final_counts": {
-  "Clearance Error": 1,
-  "Connection Error": 34,
+  "Clearance Error": 14,
+  "Connection Error": 25,
   "Netlist Error": 1
  },
  "final_by_rule_net": [
   [
-   "('Connection Error', '+5V')",
-   14
-  ],
-  [
-   "('Connection Error', 'GND')",
-   13
-  ],
-  [
    "('Connection Error', '+VLED')",
-   7
+   23
   ],
   [
-   "('Clearance Error', '+VLED')",
+   "('Clearance Error', '+5V')",
+   12
+  ],
+  [
+   "('Connection Error', '+5V')",
+   2
+  ],
+  [
+   "('Clearance Error', '/B08_S09_FC1/FC_ACCSUM_C3')",
+   1
+  ],
+  [
+   "('Clearance Error', 'AUTO_3N381')",
    1
   ],
   [
@@ -29,6 +33,6 @@
    1
   ]
  ],
- "nlines": 2926,
- "nvias": 548
+ "nlines": 1999,
+ "nvias": 404
 }
