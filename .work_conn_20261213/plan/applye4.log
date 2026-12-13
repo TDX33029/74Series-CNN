@@ -1,0 +1,249 @@
+rip-up rc 0 t=1s
+save-rip rc 0 t=0s
+reload rc 0 t=12s
+chunk0 rc 0 t=18s
+  ok: True
+save rc 0 t=0s
+chunk1 rc 0 t=34s
+  ok: True
+save rc 0 t=0s
+chunk2 rc 0 t=65s
+  ok: True
+save rc 0 t=0s
+chunk3 rc 0 t=55s
+  ok: True
+save rc 0 t=0s
+chunk4 rc 0 t=51s
+  ok: True
+save rc 0 t=0s
+chunk5 rc 0 t=61s
+  ok: True
+save rc 0 t=0s
+chunk6 rc 1 t=69s
+},
+    {
+      "net": "/B04_S07_CONV1/C1_S12_8",
+      "layer": 16,
+      "kind": "length",
+      "expectedMil": 310.4
+    },
+    {
+      "net": "/B04_S07_CONV1/C1_WAIT_A",
+      "kind": "via-missing",
+      "x": 1037.5,
+      "y": -662.5
+    },
+    {
+      "net": "/B04_S07_CONV1/C1_WAIT_A",
+      "layer": 1,
+      "kind": "length",
+      "expectedMil": 1620.7
+    },
+    {
+      "net": "/B04_S07_CONV1/C1_WAIT_A",
+      "layer": 18,
+      "kind": "length",
+      "expectedMil": 1680.3
+    }
+  ]
+}
+ e; authoritative workflows should save, run `easyeda doc reload`, then read back; if refresh fails, treat the data as unavailable
+pcb.line.create: Post "http://127.0.0.1:60832/action": read tcp 127.0.0.1:50126->127.0.0.1:60832: wsarecv: An existing connection was forcibly closed by the remote host.
+
+  ok: False
+save rc 1 t=0s
+ --doc guard: no easyeda-agent daemon found on 127.0.0.1:60832-60841 (start it with `easyeda daemon start`)
+
+chunk7 rc 1 t=0s
+
+    "/B03_S04_MEMORIES/NCS_LUT0_HI",
+    "/B03_S04_MEMORIES/NCS_LUT0_LO",
+    "/B03_S04_MEMORIES/NCS_LUT1_HI",
+    "/B04_S07_CONV1/C1_S12_1",
+    "/B04_S07_CONV1/C1_S12_11",
+    "/B04_S07_CONV1/C1_SP_PE_N",
+    "/B04_S07_CONV1/C1_WAIT_A_N",
+    "DONE",
+    "ERROR",
+    "RESULT0",
+    "RESULT1",
+    "RESULT2",
+    "RESULT3",
+    "RESULT_VALID"
+  ],
+  "passes": 0,
+  "linesDeleted": 0,
+  "viasDeleted": 0,
+  "linesCreated": 0,
+  "viasCreated": 0,
+  "leftoverSweeps": 0,
+  "otherNetsIntact": false
+}
+ pcb.line.list: --doc guard: no easyeda-agent daemon found on 127.0.0.1:60832-60841 (start it with `easyeda daemon start`)
+
+  ok: False
+save rc 1 t=0s
+ --doc guard: no easyeda-agent daemon found on 127.0.0.1:60832-60841 (start it with `easyeda daemon start`)
+
+chunk8 rc 1 t=0s
+ADDR6",
+    "/B03_S04_MEMORIES/MADDR8",
+    "/B03_S04_MEMORIES/MEM_NOE_INT",
+    "/B03_S04_MEMORIES/NCS_LUT3_HI",
+    "/B03_S04_MEMORIES/NCS_W_CONV1",
+    "/B04_S07_CONV1/C1_KX_LAST",
+    "/B04_S07_CONV1/C1_OX_EN",
+    "/B04_S07_CONV1/C1_S12_2",
+    "/B12_S10_TOP_IO/NOT_LOAD_EN",
+    "BUSY",
+    "LOAD_DATA2",
+    "LOAD_DATA4",
+    "LOAD_DATA6"
+  ],
+  "passes": 0,
+  "linesDeleted": 0,
+  "viasDeleted": 0,
+  "linesCreated": 0,
+  "viasCreated": 0,
+  "leftoverSweeps": 0,
+  "otherNetsIntact": false
+}
+ pcb.line.list: --doc guard: no easyeda-agent daemon found on 127.0.0.1:60832-60841 (start it with `easyeda daemon start`)
+
+  ok: False
+save rc 1 t=0s
+ --doc guard: no easyeda-agent daemon found on 127.0.0.1:60832-60841 (start it with `easyeda daemon start`)
+
+chunk9 rc 1 t=0s
+IES/NCS_W_FC2",
+    "/B03_S04_MEMORIES/READ_DIR",
+    "/B04_S07_CONV1/C1_CNT_RESET_N",
+    "/B04_S07_CONV1/C1_P3_10",
+    "/B04_S07_CONV1/C1_S12_13",
+    "/B04_S07_CONV1/C1_S12_15",
+    "/B04_S07_CONV1/C1_SP_LAST_HI_N",
+    "/B04_S07_CONV1/C1_SP_LAST_LO_N",
+    "ERROR_CODE0",
+    "ERROR_CODE1",
+    "ERROR_CODE2",
+    "ERROR_CODE3",
+    "START"
+  ],
+  "passes": 0,
+  "linesDeleted": 0,
+  "viasDeleted": 0,
+  "linesCreated": 0,
+  "viasCreated": 0,
+  "leftoverSweeps": 0,
+  "otherNetsIntact": false
+}
+ pcb.line.list: --doc guard: no easyeda-agent daemon found on 127.0.0.1:60832-60841 (start it with `easyeda daemon start`)
+
+  ok: False
+save rc 1 t=0s
+ --doc guard: no easyeda-agent daemon found on 127.0.0.1:60832-60841 (start it with `easyeda daemon start`)
+
+chunk10 rc 1 t=0s
+/B03_S04_MEMORIES/MSEL4",
+    "/B04_S07_CONV1/C1_ACCSUM_C1",
+    "/B04_S07_CONV1/C1_ADD_SEL0",
+    "/B04_S07_CONV1/C1_IN_ADDR4",
+    "/B04_S07_CONV1/C1_IN_ADDR5",
+    "/B04_S07_CONV1/C1_IN_ADDR6",
+    "/B04_S07_CONV1/C1_IN_ADDR7",
+    "/B04_S07_CONV1/C1_IN_ADDR9",
+    "/B04_S07_CONV1/C1_KY2",
+    "/B04_S07_CONV1/C1_PSUM_C1",
+    "MODEL_DONE_N"
+  ],
+  "passes": 0,
+  "linesDeleted": 0,
+  "viasDeleted": 0,
+  "linesCreated": 0,
+  "viasCreated": 0,
+  "leftoverSweeps": 0,
+  "otherNetsIntact": false
+}
+ pcb.line.list: --doc guard: no easyeda-agent daemon found on 127.0.0.1:60832-60841 (start it with `easyeda daemon start`)
+
+  ok: False
+save rc 1 t=0s
+ --doc guard: no easyeda-agent daemon found on 127.0.0.1:60832-60841 (start it with `easyeda daemon start`)
+
+chunk11 rc 1 t=0s
+B04_S07_CONV1/C1_B_LOAD",
+    "/B04_S07_CONV1/C1_KY5_C0",
+    "/B04_S07_CONV1/C1_MX1_1",
+    "/B04_S07_CONV1/C1_MX1_3",
+    "/B04_S07_CONV1/C1_OC1",
+    "/B04_S07_CONV1/C1_OC25_4",
+    "/B04_S07_CONV1/C1_OC25_6",
+    "/B04_S07_CONV1/C1_OUT_BUF_N",
+    "ARGMAX_BUSY_N",
+    "IMAGE_DONE_N",
+    "IMAGE_READY",
+    "MODEL_READY",
+    "POOL2_BUSY_N"
+  ],
+  "passes": 0,
+  "linesDeleted": 0,
+  "viasDeleted": 0,
+  "linesCreated": 0,
+  "viasCreated": 0,
+  "leftoverSweeps": 0,
+  "otherNetsIntact": false
+}
+ pcb.line.list: --doc guard: no easyeda-agent daemon found on 127.0.0.1:60832-60841 (start it with `easyeda daemon start`)
+
+  ok: False
+save rc 1 t=0s
+ --doc guard: no easyeda-agent daemon found on 127.0.0.1:60832-60841 (start it with `easyeda daemon start`)
+
+chunk12 rc 1 t=0s
+{
+  "ok": false,
+  "dryRun": false,
+  "reconciled": false,
+  "replaceNets": [
+    "/B04_S07_CONV1/C1_ACC_MR_N",
+    "ADDR17",
+    "ADDR21",
+    "C1_ACC31",
+    "C1_REQ_QSTB",
+    "C2_BUSY_N",
+    "FC1_BUSY_N",
+    "LOAD_NOE",
+    "MEM_DONE",
+    "MEM_NOE",
+    "MEM_NWE",
+    "POOL1_MEM_NCE_OUT",
+    "POOL2_MEM_WE"
+  ],
+  "passes": 0,
+  "linesDeleted": 0,
+  "viasDeleted": 0,
+  "linesCreated": 0,
+  "viasCreated": 0,
+  "leftoverSweeps": 0,
+  "otherNetsIntact": false
+}
+ pcb.line.list: --doc guard: no easyeda-agent daemon found on 127.0.0.1:60832-60841 (start it with `easyeda daemon start`)
+
+  ok: False
+save rc 1 t=0s
+ --doc guard: no easyeda-agent daemon found on 127.0.0.1:60832-60841 (start it with `easyeda daemon start`)
+
+APPLY DONE fails: [6, 7, 8, 9, 10, 11, 12]
+via-list rc 1 t=0s
+ --doc guard: no easyeda-agent daemon found on 127.0.0.1:60832-60841 (start it with `easyeda daemon start`)
+
+Traceback (most recent call last):
+  File "D:\Document\tempPrj\74Series-CNN\.work_conn_20261213\apply_exact4.py", line 29, in <module>
+    d=json.loads(out); r=d.get("result") or d
+  File "C:\Users\Lenovo\AppData\Local\Programs\Python\Python310\lib\json\__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+  File "C:\Users\Lenovo\AppData\Local\Programs\Python\Python310\lib\json\decoder.py", line 337, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+  File "C:\Users\Lenovo\AppData\Local\Programs\Python\Python310\lib\json\decoder.py", line 355, in raw_decode
+    raise JSONDecodeError("Expecting value", s, err.value) from None
+json.decoder.JSONDecodeError: Expecting value: line 1 column 1 (char 0)

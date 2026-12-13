@@ -1,0 +1,17 @@
+window: None
+Traceback (most recent call last):
+  File "D:\Document\tempPrj\74Series-CNN\.work_conn_20261213\measure_width.py", line 16, in <module>
+    run(["easyeda","doc","switch",PCB,"--window",win],timeout=300)
+  File "D:\Document\tempPrj\74Series-CNN\.work_conn_20261213\measure_width.py", line 4, in run
+    p=subprocess.run(args,capture_output=True,text=True,encoding="utf-8",errors="replace",timeout=timeout,env=env)
+  File "C:\Users\Lenovo\AppData\Local\Programs\Python\Python310\lib\subprocess.py", line 503, in run
+    with Popen(*popenargs, **kwargs) as process:
+  File "C:\Users\Lenovo\AppData\Local\Programs\Python\Python310\lib\subprocess.py", line 971, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "C:\Users\Lenovo\AppData\Local\Programs\Python\Python310\lib\subprocess.py", line 1380, in _execute_child
+    args = list2cmdline(args)
+  File "C:\Users\Lenovo\AppData\Local\Programs\Python\Python310\lib\subprocess.py", line 563, in list2cmdline
+    for arg in map(os.fsdecode, seq):
+  File "C:\Users\Lenovo\AppData\Local\Programs\Python\Python310\lib\os.py", line 823, in fsdecode
+    filename = fspath(filename)  # Does type-checking of `filename`.
+TypeError: expected str, bytes or os.PathLike object, not NoneType

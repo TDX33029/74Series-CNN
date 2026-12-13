@@ -1,0 +1,72 @@
+{
+ "at": "2026-12-13 04:28:55",
+ "fixes": [
+  {
+   "board": "B03-4_MEMORY",
+   "designator": "J20204",
+   "pin": 21,
+   "expected_net": "ADDR10",
+   "open": {
+    "tab": "8dda95842b12b9e5@5218875c427a46369f7d4bcb0aa34f82",
+    "t": 1,
+    "u": "8dda95842b12b9e5",
+    "n": null
+   },
+   "pin_readback": {
+    "net": "$6N21",
+    "noConnected": false,
+    "otherProperty": {},
+    "pinName": "21",
+    "pinNumber": "21",
+    "primitiveId": "f6a98488359b5533-e175",
+    "rotation": 180,
+    "x": 345,
+    "y": 660
+   },
+   "wire_exists_before": true,
+   "label_rc": 0,
+   "save": {
+    "rc": 0,
+    "saved_true": true
+   }
+  },
+  {
+   "board": "B03-6_MEMORY",
+   "designator": "J20206",
+   "pin": 35,
+   "expected_net": "C2_ADDR14",
+   "open": {
+    "tab": "565d84a87166fa6e@5218875c427a46369f7d4bcb0aa34f82",
+    "t": 1,
+    "u": "565d84a87166fa6e",
+    "n": null
+   },
+   "pin_readback": {
+    "net": "",
+    "noConnected": false,
+    "otherProperty": {},
+    "pinName": "35",
+    "pinNumber": "35",
+    "primitiveId": "22171677949219c0-e119",
+    "rotation": 180,
+    "x": 345,
+    "y": 590
+   },
+   "wire_exists_before": false,
+   "wire_rc": 0,
+   "label_rc": 0,
+   "save": {
+    "rc": 0,
+    "saved_true": true
+   }
+  }
+ ],
+ "verify_after_reopen": {
+  "J20204-21": "ADDR10",
+  "J20206-35": "C2_ADDR14",
+  "expect_J20204-21": "ADDR10",
+  "expect_J20206-35": "C2_ADDR14",
+  "total_J20204_pins": 64,
+  "total_J20206_pins": 64
+ }
+}
