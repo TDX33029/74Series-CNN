@@ -1,0 +1,43 @@
+targets: ['DATA0', 'POOL1_IN_ADDR11', 'POOL1_MEM_NCE_OUT', 'POOL2_IN_ADDR0', 'POOL2_IN_ADDR11', 'POOL2_IN_ADDR8'] segs: 292 vias: 22
+dryrun rc 0 t=0s
+dryrun parsed ok: True keys: ['ok', 'dryRun', 'reconciled', 'replaceNets', 'passes', 'linesDeleted', 'viasDeleted', 'linesCreated', 'viasCreated', 'leftoverSweeps']
+dryrun ok field: True result0: None
+apply6 rc 0 t=27s
+apply6 ok: True
+apply ok field: True result0: None
+save-after-apply rc 0 t=0s
+reload-after-apply rc 0 t=5s
+track-list rc 0 t=0s
+board total lines: 6266 parsed: 6266 widths: {6: 6266}
+ net DATA0 board: 108 plan: 108 MATCH
+ net POOL1_IN_ADDR11 board: 36 plan: 34 DIFF
+ net POOL1_MEM_NCE_OUT board: 57 plan: 57 MATCH
+ net POOL2_IN_ADDR0 board: 35 plan: 35 MATCH
+ net POOL2_IN_ADDR11 board: 37 plan: 37 MATCH
+ net POOL2_IN_ADDR8 board: 21 plan: 21 MATCH
+via-list rc 0 t=0s
+vias total: 230 todo-resize: 20
+via-mod rc 0 t=0s
+via-mod rc 0 t=0s
+via-mod rc 0 t=0s
+via-mod rc 0 t=0s
+via-mod rc 0 t=0s
+via-mod rc 0 t=0s
+via-mod rc 0 t=0s
+via-mod rc 0 t=0s
+via-mod rc 0 t=0s
+via-mod rc 0 t=0s
+via-mod rc 0 t=0s
+via-mod rc 0 t=0s
+via-mod rc 0 t=0s
+via-mod rc 0 t=0s
+via-mod rc 0 t=0s
+via-mod rc 0 t=0s
+via-mod rc 0 t=0s
+via-mod rc 0 t=0s
+via-mod rc 0 t=0s
+via-mod rc 0 t=0s
+VIA-DONE fails: 0 []
+save-final rc 0 t=0s
+reload-final rc 0 t=5s
+RECT6-APPLY-DONE

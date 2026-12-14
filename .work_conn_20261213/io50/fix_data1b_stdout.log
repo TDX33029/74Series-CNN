@@ -1,0 +1,17 @@
+list-now rc 0 t=0s
+tracks-now rc 0 t=2s
+vias-now rc 0 t=0s
+pads 2288 segs 10774 vias 635
+whole-net delete tracks: 338 vias: 37 nets: ['DATA1']
+seeded obstacles (DATA1 removed): 10436 vias 598
+ DATA1 pads: [('B03-1_MEMORY.46', 11016.2, -1573.7), ('B03-5_MEMORY.34', 10543.8, -2173.7), ('B03-8_MEMORY.37', 10171.3, -1973.7), ('B04R_CONV1-2.47', 3084.7, -1473.7), ('B04R_CONV1-3.38', 4402.0, -1973.7), ('B08_FC1_EXT.34', 1800.0, -410.0), ('B09_FC2_EXT.45', 5700.0, -510.0), ('B10_ARGMAX_EXT.30', 8200.0, -410.0)]
+ DATA1 -> B03-5_MEMORY.34 from B03-1_MEMORY.46 segs=11 vias=1 rect_min=1228.29
+ DATA1 -> B03-8_MEMORY.37 from B03-5_MEMORY.34 segs=4 vias=0 rect_min=1567.37
+ DATA1 -> B10_ARGMAX_EXT.30 from B03-8_MEMORY.37 segs=46 vias=5 rect_min=1095.42
+ DATA1 -> B09_FC2_EXT.45 from B10_ARGMAX_EXT.30 segs=4 vias=0 rect_min=13.00
+ DATA1 -> B04R_CONV1-3.38 from B09_FC2_EXT.45 segs=30 vias=2 rect_min=1078.00
+ DATA1 -> B04R_CONV1-2.47 from B04R_CONV1-3.38 segs=7 vias=0 rect_min=1007.77
+ DATA1 -> B08_FC1_EXT.34 from B04R_CONV1-2.47 segs=22 vias=0 rect_min=971.77
+ DATA1 rerouted OK
+D1 plans entries: 7 segs: 124 vias: 8
+DRY (pass apply)

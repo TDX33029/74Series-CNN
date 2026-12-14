@@ -1,0 +1,38 @@
+list-now rc 0 t=0s
+tracks-now rc 0 t=3s
+vias-now rc 0 t=0s
+pads 2288 segs 11457 vias 701
+DRC bad tracks: 101 vias: 19
+ ERROR_CODE2 B01_SUPERVISOR.24->B12-1_HOSTIO.42 connected=True prims=14
+ ERROR_CODE2 B01_SUPERVISOR.24->IOI.4 connected=True prims=94
+ ERROR_CODE3 B01_SUPERVISOR.23->B12-1_HOSTIO.41 connected=True prims=11
+ ERROR_CODE3 B01_SUPERVISOR.23->IOI.5 connected=True prims=119
+ ERROR_CODE0 B01_SUPERVISOR.22->B12-1_HOSTIO.40 connected=True prims=8
+ ERROR_CODE0 B01_SUPERVISOR.22->IOI.2 connected=True prims=96
+ RESULT1 B01_SUPERVISOR.40->B12-2_HOSTIO.42 connected=True prims=4
+ RESULT1 B01_SUPERVISOR.40->IOH.2 connected=True prims=70
+ RESULT3 B01_SUPERVISOR.42->B12-2_HOSTIO.44 connected=True prims=4
+ RESULT3 B01_SUPERVISOR.42->IOH.4 connected=True prims=67
+must-keep prims: 446
+DELETE tracks: 30 (kept bad-but-essential: 71 ) vias: 2 (kept: 17 )
+seeded obstacles (post-delete): 11427 vias 699
+ ERROR_CODE2 round0: groups=[3]
+ ERROR_CODE3 round0: groups=[3]
+ ERROR_CODE0 round0: groups=[3]
+ RESULT1 round0: groups=[2, 1]
+  RESULT1 src (9126.4,-1773.7) all-vc fail exp=101242
+  RESULT1 src (9100.0,-1787.5) all-vc fail exp=101209
+  RESULT1 src (9087.5,-1787.5) all-vc fail exp=101197
+  RESULT1 src (9062.5,-1812.5) all-vc fail exp=101113
+  RESULT1 src (9062.5,-1850.0) all-vc fail exp=100984
+  RESULT1 src (9050.0,-1862.5) all-vc fail exp=101006
+  RESULT1 src (9050.0,-1975.0) all-vc fail exp=101014
+  RESULT1 src (9012.5,-2012.5) all-vc fail exp=100954
+  RESULT1 src (9012.5,-2150.0) all-vc fail exp=100980
+  RESULT1 src (8800.0,-1787.5) all-vc fail exp=100976
+  RESULT1 src (8762.5,-1825.0) all-vc fail exp=100931
+  RESULT1 src (8712.5,-1825.0) all-vc fail exp=108773
+  RESULT1 src (8912.5,-2250.0) all-vc fail exp=100945
+  RESULT1 src (8675.0,-1862.5) all-vc fail exp=108829
+  RESULT1 src (8654.0,-1873.7) all-vc fail exp=108810
+ RESULT1 FAIL round 0 to IOH.2

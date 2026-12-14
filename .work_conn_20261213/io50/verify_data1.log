@@ -1,0 +1,38 @@
+np B03-1_MEMORY.46->B03-5_MEMORY.34 rc 0 t=1s
+np B03-1_MEMORY.46->B03-8_MEMORY.37 rc 0 t=1s
+np B03-1_MEMORY.46->B04R_CONV1-2.47 rc 0 t=1s
+np B03-1_MEMORY.46->B04R_CONV1-3.38 rc 0 t=1s
+np B03-1_MEMORY.46->B08_FC1_EXT.34 rc 0 t=1s
+np B03-1_MEMORY.46->B09_FC2_EXT.45 rc 0 t=1s
+np B03-1_MEMORY.46->B10_ARGMAX_EXT.30 rc 0 t=1s
+np B03-5_MEMORY.34->B03-8_MEMORY.37 rc 0 t=1s
+np B03-5_MEMORY.34->B04R_CONV1-2.47 rc 0 t=1s
+np B03-5_MEMORY.34->B04R_CONV1-3.38 rc 0 t=1s
+np B03-5_MEMORY.34->B08_FC1_EXT.34 rc 0 t=1s
+np B03-5_MEMORY.34->B09_FC2_EXT.45 rc 0 t=1s
+np B03-5_MEMORY.34->B10_ARGMAX_EXT.30 rc 0 t=1s
+np B03-8_MEMORY.37->B04R_CONV1-2.47 rc 0 t=1s
+np B03-8_MEMORY.37->B04R_CONV1-3.38 rc 0 t=1s
+np B03-8_MEMORY.37->B08_FC1_EXT.34 rc 0 t=1s
+np B03-8_MEMORY.37->B09_FC2_EXT.45 rc 0 t=1s
+np B03-8_MEMORY.37->B10_ARGMAX_EXT.30 rc 0 t=1s
+np B04R_CONV1-2.47->B04R_CONV1-3.38 rc 0 t=1s
+np B04R_CONV1-2.47->B08_FC1_EXT.34 rc 0 t=1s
+np B04R_CONV1-2.47->B09_FC2_EXT.45 rc 0 t=1s
+np B04R_CONV1-2.47->B10_ARGMAX_EXT.30 rc 0 t=1s
+np B04R_CONV1-3.38->B08_FC1_EXT.34 rc 0 t=1s
+np B04R_CONV1-3.38->B09_FC2_EXT.45 rc 0 t=1s
+np B04R_CONV1-3.38->B10_ARGMAX_EXT.30 rc 0 t=1s
+np B08_FC1_EXT.34->B09_FC2_EXT.45 rc 0 t=1s
+np B08_FC1_EXT.34->B10_ARGMAX_EXT.30 rc 0 t=1s
+np B09_FC2_EXT.45->B10_ARGMAX_EXT.30 rc 0 t=1s
+NETPATH 28/28 connected
+drc rc 1 t=2s
+ OUTtail:          "err0"                 ],                 "parentId": "DRCTab|_|Errors|_|Netlist Error|_|Netlist Error",                 "ruleName": "Import Changes",                 "ruleTypeName": "Import Changes",                 "visible": true               }             ],             "name": "Netlist Error",             "title": [               "Netlist Error",               "(1)"             ],             "visible": true           }         ],         "name": "Netlist Error",         "title": [           "Netlist Error",           "(1)"         ],         "visible": true       }     ]   } }  pcb drc: native verdict failed (Connection Error 677 row(s) across 3 net(s); Netlist Error 1 row(s)); inspect the returned violations 
+DRC keys: <class 'list'>
+DRC Clearance Error: 0
+DRC Connection Error: 0
+ Connection nets: {}
+DRC No Connection: 0
+DRC Netlist Error: 0
+VERIFY-DONE netpath_ok= 28

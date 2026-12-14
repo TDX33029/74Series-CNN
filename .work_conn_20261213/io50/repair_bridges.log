@@ -1,0 +1,18 @@
+ POOL west->islandW: points=[(9925.0, -187.5), (9937.5, -200.0), (9950.0, -200.0)] edge_clear=136.65
+ POOL islandE->eastNbr: points=[(10487.5, -750.0), (10500.0, -762.5)] edge_clear=543.95
+ RESET west->islandW: points=[(9925.0, -187.5), (9937.5, -200.0), (9950.0, -200.0)] edge_clear=136.65
+ RESET islandE->eastNbr: points=[(10387.5, -650.0), (10400.0, -662.5)] edge_clear=402.55
+DRY (pass apply)
+ POOL west->islandW: points=[(9925.0, -187.5), (9937.5, -200.0), (9950.0, -200.0)] edge_clear=136.65
+ POOL islandE->eastNbr: points=[(10487.5, -750.0), (10500.0, -762.5)] edge_clear=543.95
+ RESET west->islandW: points=[(9925.0, -187.5), (9937.5, -200.0), (9950.0, -200.0)] edge_clear=136.65
+ RESET islandE->eastNbr: points=[(10387.5, -650.0), (10400.0, -662.5)] edge_clear=402.55
+bridge-POOL west->islandW rc 0 t=0s
+bridge-POOL west->islandW rc 0 t=0s
+bridge-POOL islandE->eastNbr rc 0 t=0s
+bridge-RESET west->islandW rc 0 t=0s
+bridge-RESET west->islandW rc 0 t=0s
+bridge-RESET islandE->eastNbr rc 0 t=0s
+save-bridges rc 0 t=0s
+reload-bridges rc 0 t=7s
+BRIDGES-APPLIED done: 6 fails: 0

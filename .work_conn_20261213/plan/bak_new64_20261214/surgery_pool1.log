@@ -1,0 +1,35 @@
+pre-list rc 0 t=0s
+pre-check OK: 7 bad prims present with expected geometry, total board segs for net: 36
+node (3325,-87.5) as start of: 80c036f1a8041a68  node (3662.5,-362.5) as start of: d4b063ac19206515
+pre-list rc 0 t=0s
+pre-check OK: 7 bad prims present with expected geometry, total board segs for net: 36
+node (3325,-87.5) touching: ['6d3cf9855d144cac', '80c036f1a8041a68']  node (3662.5,-362.5) touching: ['4e68e6496df074b8', 'd4b063ac19206515']
+delete7 rc 0 t=0s
+delete result: {"id": "req_9067", "type": "response", "version": "v1", "windowId": "a1e2f6c1-dcae-48a0-af03-8066f1a7445e", "createdAt": "2026-12-14T10:09:24.9684327Z", "ok": true, "result": {"count": 7, "deleted": {"tracks": {"ok": true, "requested": 7}}, "notFound": [], "removed": [{"endX": 3425, "endY": -187.5, "kind": "track", "layer": 2, "lineWidth": 6, "net": "POOL1_IN_ADDR11", "primitiveId": "80c036f1a8041a68", "startX": 3325, "startY": -87.5}, {"endX": 3525, "endY": -187.5, "kind": "track", "layer": 2, "lineWidth": 6, "net": "POOL1_IN_ADDR11", "primitiveId": "bf2728f2002960e6", "startX": 3425, "startY": -187.5}, {"endX": 3550, "endY": -212.5, "kind": "track", "layer": 2, "lineWidth": 6, "net": "POOL1_IN_ADDR11", "primitiveId": "c55477d84256205e", "startX": 3525, "startY": -187.5}, {"endX": 3550, "
+save-after-delete rc 0 t=0s
+reload-after-delete rc 0 t=5s
+create-3325,-87.5 rc 0 t=0s
+ create (3325, -87.5) -> (3412.5, -175) ok= True
+create-3412.5,-175 rc 0 t=0s
+ create (3412.5, -175) -> (3537.5, -175) ok= True
+create-3537.5,-175 rc 0 t=0s
+ create (3537.5, -175) -> (3550, -187.5) ok= True
+create-3550,-187.5 rc 0 t=0s
+ create (3550, -187.5) -> (3625, -187.5) ok= True
+create-3625,-187.5 rc 0 t=0s
+ create (3625, -187.5) -> (3650, -212.5) ok= True
+create-3650,-212.5 rc 0 t=0s
+ create (3650, -212.5) -> (3650, -237.5) ok= True
+create-3650,-237.5 rc 0 t=0s
+ create (3650, -237.5) -> (3662.5, -250) ok= True
+create-3662.5,-250 rc 0 t=0s
+ create (3662.5, -250) -> (3662.5, -262.5) ok= True
+create-3662.5,-262.5 rc 0 t=0s
+ create (3662.5, -262.5) -> (3762.5, -362.5) ok= True
+save-after-create rc 0 t=0s
+reload-after-create rc 0 t=5s
+post-list rc 0 t=0s
+post: board segs: 38 planEdges: 432 boardEdges: 440 boardOnly: 36 planOnly: 28
+ boardOnly sample: [(1, 3662.5, -362.5, 3675.0, -362.5), (1, 3675.0, -362.5, 3687.5, -362.5), (1, 3687.5, -362.5, 3700.0, -362.5), (1, 3700.0, -362.5, 3712.5, -362.5), (1, 3712.5, -362.5, 3725.0, -375.0), (1, 3725.0, -375.0, 3737.5, -387.5), (1, 3737.5, -387.5, 3750.0, -400.0), (1, 3750.0, -425.0, 3762.5, -437.5)]
+ planOnly sample: [(1, 3762.5, -362.5, 3775.0, -362.5), (1, 3775.0, -362.5, 3787.5, -362.5), (1, 3787.5, -362.5, 3800.0, -362.5), (1, 3800.0, -362.5, 3812.5, -362.5), (1, 3812.5, -362.5, 3825.0, -375.0), (1, 3825.0, -375.0, 3837.5, -387.5), (1, 3837.5, -387.5, 3850.0, -400.0), (1, 3850.0, -425.0, 3862.5, -437.5)]
+SURGERY-DONE

@@ -1,0 +1,97 @@
+fresh rc 0 t=1s
+patch segs to delete: 15
+ del c1984a957274a9b3 DATA1 (4402, -1974) (4387.5, -1959.5)
+ del 6e8f81903b3ea3b1 DATA2 (2985, -1374) (2973.5, -1362.5)
+ del 7a7598d409828b8a DATA2 (4502, -1974) (4512.5, -1963.5)
+ del 4be5141c5528a115 DATA3 (3085, -1374) (3073.5, -1362.5)
+ del 4902dac14bd5fd10 DATA3 (4402, -1874) (4413.5, -1862.5)
+ del 282c5b4e3f38820c DATA4 (4502, -1874) (4490.5, -1862.5)
+ del df4d02b67de618dc DATA4 (5800, -410) (5810, -400)
+ del 5a3fc6b0b374f958 DATA5 (4402, -1774) (4413.5, -1762.5)
+ del 42f27d27d1130252 DATA5 (3085, -1274) (3073.5, -1262.5)
+ del 3703e54e6e42dd9c DATA6 (2985, -1174) (2973.5, -1162.5)
+ del f63f71330f499547 DATA6 (4502, -1774) (4513.5, -1762.5)
+ del d42ff7fecd06c440 DATA7 (4402, -1674) (4390.5, -1662.5)
+ del 718fa51a9a3ed6ee DATA7 (6000, -510) (6012.5, -522.5)
+ del 1cd3b2a07ec4a80c RESET_N (2040, -2274) (2025, -2259)
+ del 240a7c8b8c54428c RESET_N (5347, -2874) (5350, -2871)
+delete-patch rc 0 t=0s
+delete: {"id": "req_14564", "type": "response", "version": "v1", "windowId": "a1e2f6c1-dcae-48a0-af03-8066f1a7445e", "createdAt": "2026-12-14T12:00:56.3319484Z", "ok": true, "result": {"count": 15, "deleted": {"tracks": {"ok": true, "requested": 15}}, "notFound": [], "removed": [{"endX": 4387.5, "endY": -1959.5, "kind": "track", "layer": 16, "lineWidth": 6, "net": "DATA1", "primitiveId": "c1984a957274a9b3", "startX": 4402, "startY": -1974}, {"endX": 2973.5, "endY": -1362.5, "kind": "track", "layer": 1, "lineWidth": 6, "net": "DATA2", "primitiveId": "6e8f81903b3ea3b1", "startX": 2985, "startY": -1374},
+save-del rc 0 t=0s
+reload-del rc 0 t=5s
+postdel-list rc 0 t=1s
+DATA1 ('B04R_CONV1-2', '47') pad(3084.7,-1473.7) snap=(3037.5, -1462.5) dist=48.5 L16 path=[(3084.7, -1473.7, 3073.5, -1462.5), (3073.5, -1462.5, 3037.5, -1462.5)]
+rebuild-DATA1 rc 0 t=0s
+  created pid: 0e9819b7fde1df41 ok: True
+rebuild-DATA1 rc 0 t=0s
+  created pid: 2bd80991a7bd4f98 ok: True
+DATA1 ('B04R_CONV1-3', '38') pad(4402.0,-1973.7) snap=(4387.5, -1959.5) dist=20.3 L16 path=[(4402.0, -1973.7, 4387.8, -1959.5), (4387.8, -1959.5, 4387.5, -1959.5)]
+rebuild-DATA1 rc 0 t=0s
+  created pid: 4799d2708b8a8d8e ok: True
+rebuild-DATA1 rc 0 t=0s
+  created pid: 254eeecad058b18f ok: True
+DATA2 ('B04R_CONV1-2', '50') pad(2984.7,-1373.7) snap=(2973.5, -1362.5) dist=15.8 L1 path=[(2984.7, -1373.7, 2973.5, -1362.5)]
+rebuild-DATA2 rc 0 t=0s
+  created pid: 74e00f6afddf6fd8 ok: True
+DATA2 ('B04R_CONV1-3', '37') pad(4502.0,-1973.7) snap=(4512.5, -1963.5) dist=14.6 L16 path=[(4502.0, -1973.7, 4512.2, -1963.5), (4512.2, -1963.5, 4512.5, -1963.5)]
+rebuild-DATA2 rc 0 t=0s
+  created pid: b231b82d45d880fe ok: True
+rebuild-DATA2 rc 0 t=0s
+  created pid: e9ac16069698f922 ok: True
+DATA3 ('B04R_CONV1-2', '49') pad(3084.7,-1373.7) snap=(3073.5, -1362.5) dist=15.8 L15 path=[(3084.7, -1373.7, 3073.5, -1362.5)]
+rebuild-DATA3 rc 0 t=0s
+  created pid: 2d787f10049e6e04 ok: True
+DATA3 ('B04R_CONV1-3', '40') pad(4402.0,-1873.7) snap=(4413.5, -1862.5) dist=16.1 L18 path=[(4402.0, -1873.7, 4413.2, -1862.5), (4413.2, -1862.5, 4413.5, -1862.5)]
+rebuild-DATA3 rc 0 t=0s
+  created pid: 1d0c5466d2c5d4d3 ok: True
+rebuild-DATA3 rc 0 t=0s
+  created pid: d548ecabeef1c399 ok: True
+DATA4 ('B04R_CONV1-3', '39') pad(4502.0,-1873.7) snap=(4490.5, -1862.5) dist=16.1 L2 path=[(4502.0, -1873.7, 4490.8, -1862.5), (4490.8, -1862.5, 4490.5, -1862.5)]
+rebuild-DATA4 rc 0 t=0s
+  created pid: 93163cbfe5679877 ok: True
+rebuild-DATA4 rc 0 t=0s
+  created pid: d360cd53459a016f ok: True
+DATA4 ('B09_FC2_EXT', '48') pad(5800.0,-410.0) snap=(5810, -400) dist=14.1 L1 path=[(5800.0, -410.0, 5810, -400)]
+rebuild-DATA4 rc 0 t=0s
+  created pid: d5d4ab2a89ab0865 ok: True
+DATA5 ('B04R_CONV1-3', '42') pad(4402.0,-1773.7) snap=(4413.5, -1762.5) dist=16.1 L16 path=[(4402.0, -1773.7, 4413.2, -1762.5), (4413.2, -1762.5, 4413.5, -1762.5)]
+rebuild-DATA5 rc 0 t=0s
+  created pid: cb8feeb48adb9f7a ok: True
+rebuild-DATA5 rc 0 t=0s
+  created pid: 295e7896bb9253c8 ok: True
+DATA5 ('B04R_CONV1-2', '51') pad(3084.6,-1273.7) snap=(3073.5, -1262.5) dist=15.8 L15 path=[(3084.6, -1273.7, 3073.5, -1262.6000000000001), (3073.5, -1262.6000000000001, 3073.5, -1262.5)]
+rebuild-DATA5 rc 0 t=0s
+  created pid: 8e14803736e1ae53 ok: True
+rebuild-DATA5 rc 0 t=0s
+  created pid: 5083fcce54878b0a ok: True
+DATA6 ('B04R_CONV1-2', '54') pad(2984.7,-1173.7) snap=(2973.5, -1162.5) dist=15.8 L1 path=[(2984.7, -1173.7, 2973.5, -1162.5)]
+rebuild-DATA6 rc 0 t=0s
+  created pid: f20f8ef91f109238 ok: True
+DATA6 ('B04R_CONV1-3', '41') pad(4502.0,-1773.7) snap=(4513.5, -1762.5) dist=16.1 L2 path=[(4502.0, -1773.7, 4513.2, -1762.5), (4513.2, -1762.5, 4513.5, -1762.5)]
+rebuild-DATA6 rc 0 t=0s
+  created pid: 98c3e716f9f40b6f ok: True
+rebuild-DATA6 rc 0 t=0s
+  created pid: eae3a3ceb21d093a ok: True
+DATA7 ('B04R_CONV1-3', '44') pad(4402.0,-1673.7) snap=(4390.5, -1662.5) dist=16.1 L2 path=[(4402.0, -1673.7, 4390.8, -1662.5), (4390.8, -1662.5, 4390.5, -1662.5)]
+rebuild-DATA7 rc 0 t=0s
+  created pid: 972f96e986809aac ok: True
+rebuild-DATA7 rc 0 t=0s
+  created pid: d69b9e0430063811 ok: True
+DATA7 ('B09_FC2_EXT', '51') pad(6000.1,-509.9) snap=(6012.5, -522.5) dist=17.7 L1 path=[(6000.1, -509.9, 6012.5, -522.2999999999996), (6012.5, -522.2999999999996, 6012.5, -522.5)]
+rebuild-DATA7 rc 0 t=0s
+  created pid: cc719051e6ab7399 ok: True
+rebuild-DATA7 rc 0 t=0s
+  created pid: 412e83b11ae0b27c ok: True
+RESET_N ('B04R_CONV1-10', '32') pad(2039.8,-2273.7) snap=(2025, -2259) dist=20.9 L1 path=[(2039.8, -2273.7, 2025.1000000000001, -2259.0), (2025.1000000000001, -2259.0, 2025, -2259)]
+rebuild-RESET_N rc 0 t=0s
+  created pid: 5f22417fb6d0478b ok: True
+rebuild-RESET_N rc 0 t=0s
+  created pid: 2019e5c83996dc09 ok: True
+RESET_N ('B02_TIMING', '20') pad(5346.9,-2873.7) snap=(5350, -2871) dist=4.1 L15 path=[(5346.9, -2873.7, 5349.599999999999, -2871.0), (5349.599999999999, -2871.0, 5350, -2871)]
+rebuild-RESET_N rc 0 t=0s
+  created pid: 51862dc6caebef52 ok: True
+rebuild-RESET_N rc 0 t=0s
+  created pid: 6ffb40021f5c39d5 ok: True
+save-rebuild rc 0 t=0s
+reload-rebuild rc 0 t=5s
+REBUILD-DONE newsegs: 28 withpid: 28

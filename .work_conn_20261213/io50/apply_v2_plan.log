@@ -1,0 +1,78 @@
+plan nets: 54 segs: 2256 vias: 180 APPLY: False
+ deletions: segs 436 vias 28
+DRY-RUN only
+plan nets: 54 segs: 2256 vias: 180 APPLY: True
+ deletions: segs 436 vias 28
+ track-delete batch 0 n=100 rc=0 ok=True t=1s
+ track-delete batch 1 n=100 rc=0 ok=True t=1s
+ track-delete batch 2 n=100 rc=0 ok=True t=2s
+ track-delete batch 3 n=100 rc=0 ok=True t=2s
+ track-delete batch 4 n=36 rc=0 ok=True t=3s
+ via-delete batch 0 n=28 rc=0 ok=True t=3s
+ deletions done, fails: 0 t= 13
+net /B12_S10_TOP_IO/CLK_SEL done segs=51 vias=0 fails=0 t=25s
+net /B12_S10_TOP_IO/EXT_CLK_IN done segs=103 vias=1 fails=0 t=38s
+net /B12_S10_TOP_IO/H_A0 done segs=166 vias=2 fails=0 t=53s
+ progress segs=200/2256 vias=2/180 fails=0 t=61s
+net /B12_S10_TOP_IO/H_A1 done segs=253 vias=6 fails=0 t=75s
+net /B12_S10_TOP_IO/H_A10 done segs=309 vias=10 fails=0 t=89s
+net /B12_S10_TOP_IO/H_A11 done segs=398 vias=15 fails=0 t=110s
+ progress segs=400/2256 vias=15/180 fails=0 t=111s
+net /B12_S10_TOP_IO/H_A12 done segs=465 vias=20 fails=0 t=127s
+net /B12_S10_TOP_IO/H_A13 done segs=529 vias=27 fails=0 t=143s
+net /B12_S10_TOP_IO/H_A14 done segs=574 vias=35 fails=0 t=155s
+ progress segs=600/2256 vias=35/180 fails=0 t=161s
+net /B12_S10_TOP_IO/H_A15 done segs=640 vias=41 fails=0 t=171s
+net /B12_S10_TOP_IO/H_A2 done segs=721 vias=48 fails=0 t=191s
+net /B12_S10_TOP_IO/H_A3 done segs=799 vias=56 fails=0 t=211s
+ progress segs=800/2256 vias=56/180 fails=0 t=211s
+net /B12_S10_TOP_IO/H_A4 done segs=881 vias=64 fails=0 t=232s
+net /B12_S10_TOP_IO/H_A5 done segs=950 vias=68 fails=0 t=248s
+ progress segs=1000/2256 vias=68/180 fails=0 t=261s
+net /B12_S10_TOP_IO/H_A6 done segs=1015 vias=77 fails=0 t=266s
+net /B12_S10_TOP_IO/H_A7 done segs=1074 vias=81 fails=0 t=280s
+net /B12_S10_TOP_IO/H_A8 done segs=1138 vias=88 fails=0 t=297s
+ progress segs=1200/2256 vias=88/180 fails=0 t=311s
+net /B12_S10_TOP_IO/H_A9 done segs=1203 vias=93 fails=0 t=313s
+net /B12_S10_TOP_IO/H_D0 done segs=1255 vias=95 fails=0 t=325s
+net /B12_S10_TOP_IO/H_D1 done segs=1302 vias=97 fails=0 t=337s
+net /B12_S10_TOP_IO/H_D2 done segs=1350 vias=101 fails=0 t=353s
+net /B12_S10_TOP_IO/H_D3 done segs=1383 vias=103 fails=0 t=364s
+ progress segs=1400/2256 vias=103/180 fails=0 t=370s
+net /B12_S10_TOP_IO/H_D4 done segs=1437 vias=107 fails=0 t=383s
+net /B12_S10_TOP_IO/H_D5 done segs=1480 vias=111 fails=0 t=398s
+net /B12_S10_TOP_IO/H_D6 done segs=1524 vias=114 fails=0 t=413s
+net /B12_S10_TOP_IO/H_D7 done segs=1582 vias=119 fails=0 t=433s
+ progress segs=1600/2256 vias=119/180 fails=0 t=440s
+net /B12_S10_TOP_IO/H_LOAD_NOE done segs=1635 vias=122 fails=0 t=452s
+net /B12_S10_TOP_IO/H_LOAD_NWE done segs=1691 vias=125 fails=0 t=471s
+net /B12_S10_TOP_IO/H_MEM_SEL0 done segs=1753 vias=129 fails=0 t=492s
+net /B12_S10_TOP_IO/H_MEM_SEL1 done segs=1796 vias=136 fails=0 t=508s
+ progress segs=1800/2256 vias=136/180 fails=0 t=509s
+net /B12_S10_TOP_IO/H_MEM_SEL2 done segs=1852 vias=143 fails=0 t=528s
+net /B12_S10_TOP_IO/H_MEM_SEL3 done segs=1891 vias=149 fails=0 t=542s
+net /B12_S10_TOP_IO/H_MEM_SEL4 done segs=1936 vias=153 fails=0 t=558s
+net /B12_S10_TOP_IO/OSC_OUT done segs=1995 vias=156 fails=0 t=578s
+ progress segs=2000/2256 vias=156/180 fails=0 t=580s
+net /B12_S10_TOP_IO/RESET_RAW done segs=2041 vias=161 fails=0 t=595s
+net /B12_S10_TOP_IO/START_RAW done segs=2095 vias=167 fails=0 t=613s
+net BUSY done segs=2099 vias=167 fails=0 t=615s
+net DONE done segs=2100 vias=167 fails=0 t=615s
+net ERROR done segs=2107 vias=169 fails=0 t=618s
+net ERROR_CODE0 done segs=2120 vias=170 fails=0 t=622s
+net ERROR_CODE1 done segs=2132 vias=172 fails=0 t=627s
+net ERROR_CODE2 done segs=2142 vias=173 fails=0 t=630s
+net ERROR_CODE3 done segs=2150 vias=173 fails=0 t=633s
+net IMAGE_DONE_N done segs=2159 vias=173 fails=0 t=636s
+net IMAGE_READY done segs=2161 vias=173 fails=0 t=636s
+net LOAD_EN done segs=2173 vias=173 fails=0 t=640s
+net MODEL_DONE_N done segs=2179 vias=173 fails=0 t=643s
+net MODEL_READY done segs=2181 vias=173 fails=0 t=643s
+ progress segs=2200/2256 vias=173/180 fails=0 t=649s
+net RESET_N done segs=2214 vias=176 fails=0 t=655s
+net RESULT0 done segs=2220 vias=177 fails=0 t=657s
+net RESULT1 done segs=2229 vias=178 fails=0 t=660s
+net RESULT2 done segs=2240 vias=179 fails=0 t=664s
+net RESULT3 done segs=2254 vias=180 fails=0 t=669s
+net RESULT_VALID done segs=2256 vias=180 fails=0 t=670s
+ prefixed internal fix jobs: 2262

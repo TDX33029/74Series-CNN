@@ -1,0 +1,84 @@
+switch-pcb rc 0 t=2s
+add-A rc 0 t=2s
+ add result: {"assignedNets": 16, "bindingVerified": true, "designator": "IO_A_ADDR", "padCount": 16, "primitiveId": "9bc413b4472f23f5", "uniqueId": "io-a-addr", "unmatchedPads": []}
+add-B rc 0 t=1s
+ add result: {"assignedNets": 8, "bindingVerified": true, "designator": "IOB", "padCount": 8, "primitiveId": "4beaa07db9838dcd", "uniqueId": "io-b-h_d", "unmatchedPads": []}
+add-C rc 0 t=1s
+ add result: {"assignedNets": 4, "bindingVerified": true, "designator": "IOC", "padCount": 4, "primitiveId": "93e4328f130cc1e6", "uniqueId": "io-c-load_ctl", "unmatchedPads": []}
+add-D rc 0 t=1s
+ add result: {"assignedNets": 5, "bindingVerified": true, "designator": "IOD", "padCount": 8, "primitiveId": "92bffae4f565378c", "uniqueId": "io-d-mem_sel", "unmatchedPads": []}
+add-E rc 0 t=1s
+ add result: {"assignedNets": 2, "bindingVerified": true, "designator": "IOE", "padCount": 4, "primitiveId": "d1b00e4f1d811dcd", "uniqueId": "io-e-reset", "unmatchedPads": []}
+add-F rc 0 t=1s
+ add result: {"assignedNets": 1, "bindingVerified": true, "designator": "IOF", "padCount": 4, "primitiveId": "5ba5c48523cb4e63", "uniqueId": "io-f-start", "unmatchedPads": []}
+add-G rc 0 t=1s
+ add result: {"assignedNets": 5, "bindingVerified": true, "designator": "IOG", "padCount": 8, "primitiveId": "8eab96130593e59b", "uniqueId": "io-g-status", "unmatchedPads": []}
+add-H rc 0 t=2s
+ add result: {"assignedNets": 4, "bindingVerified": true, "designator": "IOH", "padCount": 4, "primitiveId": "5bfa53d26ab560a2", "uniqueId": "io-h-result", "unmatchedPads": []}
+add-I rc 0 t=2s
+ add result: {"assignedNets": 5, "bindingVerified": true, "designator": "IOI", "padCount": 8, "primitiveId": "19824555ebe1fe0b", "uniqueId": "io-i-error", "unmatchedPads": []}
+add-J rc 0 t=1s
+ add result: {"assignedNets": 2, "bindingVerified": true, "designator": "IOJ", "padCount": 4, "primitiveId": "efcc65bbc39a6a41", "uniqueId": "io-j-handshake", "unmatchedPads": []}
+add-K rc 0 t=1s
+ add result: {"assignedNets": 2, "bindingVerified": true, "designator": "IOK", "padCount": 4, "primitiveId": "a86ff0e4a297cf46", "uniqueId": "io-k-clock_cfg", "unmatchedPads": []}
+save-add rc 0 t=0s
+reload-add rc 0 t=11s
+list-after rc 0 t=0s
+ FOUND IO_A_ADDR pads 16 bbox {'maxX': 11204.999, 'maxY': -126.575, 'minX': 10395.001, 'minY': -333.425}
+ FOUND IOB pads 8 bbox {'maxX': 12054.999, 'maxY': -175, 'minX': 11245.001, 'minY': -285}
+ FOUND IOC pads 4 bbox {'maxX': 11855, 'maxY': -405, 'minX': 11445, 'minY': -515}
+ FOUND IOD pads 8 bbox {'maxX': 11204.999, 'maxY': -505, 'minX': 10395.001, 'minY': -615}
+ FOUND IOE pads 4 bbox {'maxX': 11855, 'maxY': -505, 'minX': 11445, 'minY': -615}
+ FOUND IOF pads 4 bbox {'maxX': 12355, 'maxY': -505, 'minX': 11945, 'minY': -615}
+ FOUND IOG pads 8 bbox {'maxX': 11204.999, 'maxY': -735, 'minX': 10395.001, 'minY': -845}
+ FOUND IOH pads 4 bbox {'maxX': 11855, 'maxY': -735, 'minX': 11445, 'minY': -845}
+ FOUND IOI pads 8 bbox {'maxX': 12554.999, 'maxY': -735, 'minX': 11745.001, 'minY': -845}
+ FOUND IOJ pads 4 bbox {'maxX': 11005, 'maxY': -965, 'minX': 10595, 'minY': -1075}
+ FOUND IOK pads 4 bbox {'maxX': 12355, 'maxY': -965, 'minX': 11945, 'minY': -1075}
+ A IO_A_ADDR: padcount=16 net_mismatch=[]
+ B IOB: padcount=8 net_mismatch=[]
+ C IOC: padcount=4 net_mismatch=[]
+ D IOD: padcount=8 net_mismatch=[]
+ E IOE: padcount=4 net_mismatch=[]
+ F IOF: padcount=4 net_mismatch=[]
+ G IOG: padcount=8 net_mismatch=[]
+ H IOH: padcount=4 net_mismatch=[]
+ I IOI: padcount=8 net_mismatch=[]
+ J IOJ: padcount=4 net_mismatch=[]
+ K IOK: padcount=4 net_mismatch=[]
+silk-A rc 0 t=0s
+ silk A A H_A ADDR rc 0 {'bbox': {'maxX': 11092.3, 'maxY': -70, 'minX': 10800, 'minY': -115}, 'fontFamily': 'default', 'fontSize': 45, 'layer': 3, 'lineWidth': 6, 'primitiveId': 'b23355dfd3404dfb', 'rotation': 0, 'x': 10800, 'y': -70}
+silk-B rc 0 t=0s
+ silk B B H_D DATA rc 0 {'bbox': {'maxX': 11939.9, 'maxY': -70, 'minX': 11650, 'minY': -115}, 'fontFamily': 'default', 'fontSize': 45, 'layer': 3, 'lineWidth': 6, 'primitiveId': '2ab54e12e6e53596', 'rotation': 0, 'x': 11650, 'y': -70}
+silk-C rc 0 t=0s
+ silk C C LOAD rc 0 {'bbox': {'maxX': 11819.8, 'maxY': -300, 'minX': 11650, 'minY': -345}, 'fontFamily': 'default', 'fontSize': 45, 'layer': 3, 'lineWidth': 6, 'primitiveId': 'afdf7c7533c89e4c', 'rotation': 0, 'x': 11650, 'y': -300}
+silk-D rc 0 t=0s
+ silk D D MEMSEL rc 0 {'bbox': {'maxX': 11024, 'maxY': -400, 'minX': 10800, 'minY': -445}, 'fontFamily': 'default', 'fontSize': 45, 'layer': 3, 'lineWidth': 6, 'primitiveId': '44fc9a3697900bcb', 'rotation': 0, 'x': 10800, 'y': -400}
+silk-E rc 0 t=0s
+ silk E E RESET rc 0 {'bbox': {'maxX': 11841.199999999999, 'maxY': -400, 'minX': 11650, 'minY': -445}, 'fontFamily': 'default', 'fontSize': 45, 'layer': 3, 'lineWidth': 6, 'primitiveId': '4b8352481e635357', 'rotation': 0, 'x': 11650, 'y': -400}
+silk-F rc 0 t=0s
+ silk F F START rc 0 {'bbox': {'maxX': 12346.099999999999, 'maxY': -400, 'minX': 12150, 'minY': -445}, 'fontFamily': 'default', 'fontSize': 45, 'layer': 3, 'lineWidth': 6, 'primitiveId': 'b69587c0e6467be8', 'rotation': 0, 'x': 12150, 'y': -400}
+silk-G rc 0 t=0s
+ silk G G STATUS rc 0 {'bbox': {'maxX': 11027.5, 'maxY': -630, 'minX': 10800, 'minY': -675}, 'fontFamily': 'default', 'fontSize': 45, 'layer': 3, 'lineWidth': 6, 'primitiveId': 'ffa24f8bc6574350', 'rotation': 0, 'x': 10800, 'y': -630}
+silk-H rc 0 t=0s
+ silk H H RESULT rc 0 {'bbox': {'maxX': 11870.2, 'maxY': -630, 'minX': 11650, 'minY': -675}, 'fontFamily': 'default', 'fontSize': 45, 'layer': 3, 'lineWidth': 6, 'primitiveId': '779af51cf4c234bf', 'rotation': 0, 'x': 11650, 'y': -630}
+silk-I rc 0 t=0s
+ silk I I ERROR rc 0 {'bbox': {'maxX': 12329.1, 'maxY': -630, 'minX': 12150, 'minY': -675}, 'fontFamily': 'default', 'fontSize': 45, 'layer': 3, 'lineWidth': 6, 'primitiveId': 'bab9c33ad91feb8f', 'rotation': 0, 'x': 12150, 'y': -630}
+silk-J rc 0 t=0s
+ silk J J HSHAKE rc 0 {'bbox': {'maxX': 11020.2, 'maxY': -860, 'minX': 10800, 'minY': -905}, 'fontFamily': 'default', 'fontSize': 45, 'layer': 3, 'lineWidth': 6, 'primitiveId': '310fec06cc8d9960', 'rotation': 0, 'x': 10800, 'y': -860}
+silk-K rc 0 t=0s
+ silk K K CLOCK rc 0 {'bbox': {'maxX': 12347.4, 'maxY': -860, 'minX': 12150, 'minY': -905}, 'fontFamily': 'default', 'fontSize': 45, 'layer': 3, 'lineWidth': 6, 'primitiveId': '23d8a626593c84e9', 'rotation': 0, 'x': 12150, 'y': -860}
+save-silk rc 0 t=0s
+reload-silk rc 0 t=9s
+SYNC-IO-DONE
+  A IO_A_ADDR found= True mismatch= []
+  B IOB found= True mismatch= []
+  C IOC found= True mismatch= []
+  D IOD found= True mismatch= []
+  E IOE found= True mismatch= []
+  F IOF found= True mismatch= []
+  G IOG found= True mismatch= []
+  H IOH found= True mismatch= []
+  I IOI found= True mismatch= []
+  J IOJ found= True mismatch= []
+  K IOK found= True mismatch= []

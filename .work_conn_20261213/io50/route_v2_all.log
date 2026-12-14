@@ -1,0 +1,117 @@
+pads: 2288 segs: 7525 vias: 320
+RECT pads: 44 [('B01_SUPERVISOR', '1', 'GND'), ('B02_TIMING', '1', 'GND'), ('B03-1_MEMORY', '1', '+VLED'), ('B03-2_MEMORY', '1', 'GND'), ('B03-3_MEMORY', '1', 'GND'), ('B03-4_MEMORY', '1', 'GND'), ('B03-5_MEMORY', '1', 'GND'), ('B03-6_MEMORY', '1', 'GND'), ('B03-7_MEMORY', '1', 'GND'), ('B03-8_MEMORY', '1', 'GND'), ('B04R_CONV1-1', '1', 'GND'), ('B04R_CONV1-2', '1', 'GND'), ('B04R_CONV1-3', '1', 'GND'), ('B04R_CONV1-4', '1', 'GND'), ('B04R_CONV1-5', '1', 'GND'), ('B04R_CONV1-6', '1', 'GND'), ('B04R_CONV1-7', '1', 'GND'), ('B04R_CONV1-8', '1', 'GND'), ('B04R_CONV1-9', '1', 'GND'), ('B04R_CONV1-10', '1', 'GND'), ('B04R_CONV1-11', '1', 'GND'), ('B11-1_BUSFAB', '1', 'GND'), ('B11-2_BUSFAB', '1', 'GND'), ('B12-1_HOSTIO', '1', 'GND'), ('B12-2_HOSTIO', '1', 'GND'), ('B12-3_HOSTIO', '1', 'GND'), ('POWER', '1', '+5V'), ('B05_POOL1_EXT', '1', 'GND'), ('B06_CONV2_EXT', '1', 'GND'), ('B07_POOL2_EXT', '1', 'GND'), ('B08_FC1_EXT', '1', 'GND'), ('B09_FC2_EXT', '1', 'GND'), ('B10_ARGMAX_EXT', '1', 'GND'), ('IO_A_ADDR', '1', '/B12_S10_TOP_IO/H_A0'), ('IOB', '1', '/B12_S10_TOP_IO/H_D0'), ('IOC', '1', '/B12_S10_TOP_IO/H_LOAD_NOE'), ('IOD', '1', '/B12_S10_TOP_IO/H_MEM_SEL0'), ('IOE', '1', '/B12_S10_TOP_IO/RESET_RAW'), ('IOF', '1', '/B12_S10_TOP_IO/START_RAW'), ('IOG', '1', 'BUSY'), ('IOH', '1', 'RESULT0'), ('IOI', '1', 'ERROR'), ('IOJ', '1', 'IMAGE_DONE_N'), ('IOK', '1', '/B12_S10_TOP_IO/OSC_OUT')]
+contracted deletions: 436 segs, 28 vias
+seeded obstacles: segs 7089 vias 292
+  /B12_S10_TOP_IO/CLK_SEL -> IOC.4 from B12-1_HOSTIO.12 segs+=51 vias+=0 rect_min=68.55 t=1s
+[/B12_S10_TOP_IO/CLK_SEL] OK segs=51 vias=0 rect_min=68.55 t=1s
+  /B12_S10_TOP_IO/EXT_CLK_IN -> IOK.2 from B12-1_HOSTIO.11 segs+=52 vias+=1 rect_min=12.27 t=3s
+[/B12_S10_TOP_IO/EXT_CLK_IN] OK segs=52 vias=1 rect_min=12.27 t=3s
+  /B12_S10_TOP_IO/H_A0 -> IO_A_ADDR.1 from B12-3_HOSTIO.12 segs+=63 vias+=1 rect_min=100.17 t=4s
+[/B12_S10_TOP_IO/H_A0] OK segs=63 vias=1 rect_min=100.17 t=4s
+  /B12_S10_TOP_IO/H_A1 -> IO_A_ADDR.2 from B12-3_HOSTIO.11 segs+=87 vias+=4 rect_min=51.55 t=8s
+[/B12_S10_TOP_IO/H_A1] OK segs=87 vias=4 rect_min=51.55 t=8s
+  /B12_S10_TOP_IO/H_A10 -> IO_A_ADDR.11 from B12-3_HOSTIO.14 segs+=56 vias+=4 rect_min=208.00 t=13s
+[/B12_S10_TOP_IO/H_A10] OK segs=56 vias=4 rect_min=208.00 t=13s
+  /B12_S10_TOP_IO/H_A11 -> IO_A_ADDR.12 from B12-3_HOSTIO.13 segs+=89 vias+=5 rect_min=14.95 t=18s
+[/B12_S10_TOP_IO/H_A11] OK segs=89 vias=5 rect_min=14.95 t=18s
+  /B12_S10_TOP_IO/H_A12 -> IO_A_ADDR.13 from B12-3_HOSTIO.16 segs+=67 vias+=5 rect_min=242.45 t=24s
+[/B12_S10_TOP_IO/H_A12] OK segs=67 vias=5 rect_min=242.45 t=24s
+  /B12_S10_TOP_IO/H_A13 -> IO_A_ADDR.14 from B12-3_HOSTIO.15 segs+=64 vias+=7 rect_min=31.22 t=29s
+[/B12_S10_TOP_IO/H_A13] OK segs=64 vias=7 rect_min=31.22 t=29s
+  /B12_S10_TOP_IO/H_A14 -> IO_A_ADDR.15 from B12-3_HOSTIO.18 segs+=45 vias+=8 rect_min=154.95 t=35s
+[/B12_S10_TOP_IO/H_A14] OK segs=45 vias=8 rect_min=154.95 t=35s
+  /B12_S10_TOP_IO/H_A15 -> IO_A_ADDR.16 from B12-3_HOSTIO.17 segs+=66 vias+=6 rect_min=142.45 t=42s
+[/B12_S10_TOP_IO/H_A15] OK segs=66 vias=6 rect_min=142.45 t=42s
+  /B12_S10_TOP_IO/H_A2 -> IO_A_ADDR.3 from B12-3_HOSTIO.20 segs+=81 vias+=7 rect_min=14.04 t=46s
+[/B12_S10_TOP_IO/H_A2] OK segs=81 vias=7 rect_min=14.04 t=46s
+  /B12_S10_TOP_IO/H_A3 -> IO_A_ADDR.4 from B12-3_HOSTIO.19 segs+=78 vias+=8 rect_min=12.27 t=53s
+[/B12_S10_TOP_IO/H_A3] OK segs=78 vias=8 rect_min=12.27 t=53s
+  /B12_S10_TOP_IO/H_A4 -> IO_A_ADDR.5 from B12-3_HOSTIO.22 segs+=82 vias+=8 rect_min=57.74 t=60s
+[/B12_S10_TOP_IO/H_A4] OK segs=82 vias=8 rect_min=57.74 t=60s
+  /B12_S10_TOP_IO/H_A5 -> IO_A_ADDR.6 from B12-3_HOSTIO.21 segs+=69 vias+=4 rect_min=12.56 t=68s
+[/B12_S10_TOP_IO/H_A5] OK segs=69 vias=4 rect_min=12.56 t=68s
+  /B12_S10_TOP_IO/H_A6 -> IO_A_ADDR.7 from B12-3_HOSTIO.24 segs+=65 vias+=9 rect_min=66.58 t=76s
+[/B12_S10_TOP_IO/H_A6] OK segs=65 vias=9 rect_min=66.58 t=76s
+  /B12_S10_TOP_IO/H_A7 -> IO_A_ADDR.8 from B12-3_HOSTIO.23 segs+=59 vias+=4 rect_min=12.56 t=82s
+[/B12_S10_TOP_IO/H_A7] OK segs=59 vias=4 rect_min=12.56 t=82s
+  /B12_S10_TOP_IO/H_A8 -> IO_A_ADDR.9 from B12-3_HOSTIO.26 segs+=64 vias+=7 rect_min=290.00 t=89s
+[/B12_S10_TOP_IO/H_A8] OK segs=64 vias=7 rect_min=290.00 t=89s
+  /B12_S10_TOP_IO/H_A9 -> IO_A_ADDR.10 from B12-3_HOSTIO.25 segs+=65 vias+=5 rect_min=114.05 t=96s
+[/B12_S10_TOP_IO/H_A9] OK segs=65 vias=5 rect_min=114.05 t=96s
+  /B12_S10_TOP_IO/H_D0 -> IOB.1 from B12-2_HOSTIO.12 segs+=52 vias+=2 rect_min=17.45 t=98s
+[/B12_S10_TOP_IO/H_D0] OK segs=52 vias=2 rect_min=17.45 t=98s
+  /B12_S10_TOP_IO/H_D1 -> IOB.2 from B12-2_HOSTIO.11 segs+=47 vias+=2 rect_min=79.95 t=99s
+[/B12_S10_TOP_IO/H_D1] OK segs=47 vias=2 rect_min=79.95 t=99s
+  /B12_S10_TOP_IO/H_D2 -> IOB.3 from B12-2_HOSTIO.14 segs+=48 vias+=4 rect_min=104.95 t=101s
+[/B12_S10_TOP_IO/H_D2] OK segs=48 vias=4 rect_min=104.95 t=101s
+  /B12_S10_TOP_IO/H_D3 -> IOB.4 from B12-2_HOSTIO.13 segs+=33 vias+=2 rect_min=204.95 t=103s
+[/B12_S10_TOP_IO/H_D3] OK segs=33 vias=2 rect_min=204.95 t=103s
+  /B12_S10_TOP_IO/H_D4 -> IOB.5 from B12-2_HOSTIO.16 segs+=54 vias+=4 rect_min=280.48 t=104s
+[/B12_S10_TOP_IO/H_D4] OK segs=54 vias=4 rect_min=280.48 t=104s
+  /B12_S10_TOP_IO/H_D5 -> IOB.6 from B12-2_HOSTIO.15 segs+=43 vias+=4 rect_min=368.55 t=106s
+[/B12_S10_TOP_IO/H_D5] OK segs=43 vias=4 rect_min=368.55 t=106s
+  /B12_S10_TOP_IO/H_D6 -> IOB.7 from B12-2_HOSTIO.18 segs+=44 vias+=3 rect_min=280.48 t=107s
+[/B12_S10_TOP_IO/H_D6] OK segs=44 vias=3 rect_min=280.48 t=107s
+  /B12_S10_TOP_IO/H_D7 -> IOB.8 from B12-2_HOSTIO.17 segs+=58 vias+=5 rect_min=168.55 t=108s
+[/B12_S10_TOP_IO/H_D7] OK segs=58 vias=5 rect_min=168.55 t=108s
+  /B12_S10_TOP_IO/H_LOAD_NOE -> IOC.1 from B12-1_HOSTIO.14 segs+=53 vias+=3 rect_min=57.53 t=110s
+[/B12_S10_TOP_IO/H_LOAD_NOE] OK segs=53 vias=3 rect_min=57.53 t=110s
+  /B12_S10_TOP_IO/H_LOAD_NWE -> IOC.2 from B12-1_HOSTIO.13 segs+=56 vias+=3 rect_min=13.33 t=112s
+[/B12_S10_TOP_IO/H_LOAD_NWE] OK segs=56 vias=3 rect_min=13.33 t=112s
+  /B12_S10_TOP_IO/H_MEM_SEL0 -> IOD.1 from B12-1_HOSTIO.16 segs+=62 vias+=4 rect_min=134.05 t=115s
+[/B12_S10_TOP_IO/H_MEM_SEL0] OK segs=62 vias=4 rect_min=134.05 t=115s
+  /B12_S10_TOP_IO/H_MEM_SEL1 -> IOD.2 from B12-1_HOSTIO.15 segs+=43 vias+=7 rect_min=77.45 t=118s
+[/B12_S10_TOP_IO/H_MEM_SEL1] OK segs=43 vias=7 rect_min=77.45 t=118s
+  /B12_S10_TOP_IO/H_MEM_SEL2 -> IOD.3 from B12-1_HOSTIO.18 segs+=56 vias+=7 rect_min=177.45 t=121s
+[/B12_S10_TOP_IO/H_MEM_SEL2] OK segs=56 vias=7 rect_min=177.45 t=121s
+  /B12_S10_TOP_IO/H_MEM_SEL3 -> IOD.4 from B12-1_HOSTIO.17 segs+=39 vias+=6 rect_min=289.95 t=123s
+[/B12_S10_TOP_IO/H_MEM_SEL3] OK segs=39 vias=6 rect_min=289.95 t=123s
+  /B12_S10_TOP_IO/H_MEM_SEL4 -> IOD.5 from B12-1_HOSTIO.20 segs+=45 vias+=4 rect_min=324.67 t=126s
+[/B12_S10_TOP_IO/H_MEM_SEL4] OK segs=45 vias=4 rect_min=324.67 t=126s
+  /B12_S10_TOP_IO/OSC_OUT -> IOK.1 from B12-1_HOSTIO.22 segs+=59 vias+=3 rect_min=56.55 t=128s
+[/B12_S10_TOP_IO/OSC_OUT] OK segs=59 vias=3 rect_min=56.55 t=128s
+  /B12_S10_TOP_IO/RESET_RAW -> IOE.1 from B12-1_HOSTIO.21 segs+=46 vias+=5 rect_min=33.13 t=129s
+[/B12_S10_TOP_IO/RESET_RAW] OK segs=46 vias=5 rect_min=33.13 t=129s
+  /B12_S10_TOP_IO/START_RAW -> IOF.1 from B12-1_HOSTIO.24 segs+=54 vias+=6 rect_min=140.55 t=131s
+[/B12_S10_TOP_IO/START_RAW] OK segs=54 vias=6 rect_min=140.55 t=131s
+  BUSY -> IOG.1 from JUNC.0 segs+=4 vias+=0 rect_min=101.65 t=168s
+[BUSY] OK segs=4 vias=0 rect_min=101.65 t=168s
+  DONE -> IOG.2 from JUNC.0 segs+=1 vias+=0 rect_min=92.45 t=185s
+[DONE] OK segs=1 vias=0 rect_min=92.45 t=185s
+  ERROR -> IOI.1 from JUNC.0 segs+=7 vias+=2 rect_min=10.01 t=201s
+[ERROR] OK segs=7 vias=2 rect_min=10.01 t=201s
+  ERROR_CODE0 -> IOI.2 from JUNC.0 segs+=13 vias+=1 rect_min=79.95 t=225s
+[ERROR_CODE0] OK segs=13 vias=1 rect_min=79.95 t=225s
+  ERROR_CODE1 -> IOI.3 from JUNC.0 segs+=12 vias+=2 rect_min=179.95 t=267s
+[ERROR_CODE1] OK segs=12 vias=2 rect_min=179.95 t=267s
+  ERROR_CODE2 -> IOI.4 from JUNC.0 segs+=10 vias+=1 rect_min=279.95 t=299s
+[ERROR_CODE2] OK segs=10 vias=1 rect_min=279.95 t=299s
+  ERROR_CODE3 -> IOI.5 from JUNC.0 segs+=8 vias+=0 rect_min=250.21 t=321s
+[ERROR_CODE3] OK segs=8 vias=0 rect_min=250.21 t=321s
+  IMAGE_DONE_N -> IOJ.1 from JUNC.0 segs+=9 vias+=0 rect_min=10.86 t=357s
+[IMAGE_DONE_N] OK segs=9 vias=0 rect_min=10.86 t=357s
+  IMAGE_READY -> IOG.4 from JUNC.0 segs+=2 vias+=0 rect_min=279.95 t=379s
+[IMAGE_READY] OK segs=2 vias=0 rect_min=279.95 t=379s
+  LOAD_EN -> IOC.3 from B03-1_MEMORY.51 segs+=12 vias+=0 rect_min=11.55 t=390s
+[LOAD_EN] OK segs=12 vias=0 rect_min=11.55 t=390s
+  MODEL_DONE_N -> IOJ.2 from JUNC.0 segs+=6 vias+=0 rect_min=18.55 t=405s
+[MODEL_DONE_N] OK segs=6 vias=0 rect_min=18.55 t=405s
+  MODEL_READY -> IOG.5 from JUNC.0 segs+=2 vias+=0 rect_min=379.95 t=427s
+[MODEL_READY] OK segs=2 vias=0 rect_min=379.95 t=427s
+  RESET_N -> IOE.2 from JUNC.0 segs+=1 vias+=0 rect_min=33.49 t=681s
+  RESET_N -> B04R_CONV1-10.32 from JUNC.0 segs+=15 vias+=3 rect_min=1214.20 t=927s
+  RESET_N -> B04R_CONV1-9.39 from B04R_CONV1-10.32 segs+=1 vias+=0 rect_min=1491.52 t=1194s
+  RESET_N -> B05_POOL1_EXT.52 from B04R_CONV1-9.39 segs+=16 vias+=0 rect_min=778.35 t=1362s
+[RESET_N] OK segs=33 vias=3 rect_min=33.49 t=1362s
+  RESULT0 -> IOH.1 from JUNC.0 segs+=6 vias+=1 rect_min=12.98 t=1373s
+[RESULT0] OK segs=6 vias=1 rect_min=12.98 t=1373s
+  RESULT1 -> IOH.2 from JUNC.0 segs+=9 vias+=1 rect_min=18.55 t=1390s
+[RESULT1] OK segs=9 vias=1 rect_min=18.55 t=1390s
+  RESULT2 -> IOH.3 from JUNC.0 segs+=11 vias+=1 rect_min=118.55 t=1408s
+[RESULT2] OK segs=11 vias=1 rect_min=118.55 t=1408s
+  RESULT3 -> IOH.4 from JUNC.0 segs+=14 vias+=1 rect_min=18.55 t=1425s
+[RESULT3] OK segs=14 vias=1 rect_min=18.55 t=1425s
+  RESULT_VALID -> IOG.3 from JUNC.0 segs+=2 vias+=0 rect_min=179.95 t=1431s
+[RESULT_VALID] OK segs=2 vias=0 rect_min=179.95 t=1431s
+DONE ok: 54 fail: {}
+entries: 54 segs: 2256 vias: 180

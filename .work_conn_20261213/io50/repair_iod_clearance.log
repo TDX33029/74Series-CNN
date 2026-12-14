@@ -1,0 +1,51 @@
+list-fresh rc 0 t=0s
+tracks-fresh rc 0 t=4s
+vias-fresh rc 0 t=0s
+pads 2288 segs 9345 vias 472
+seeded without 2 bad segs: 9343
+ POOL2_OUT_DATA6 bad seg L16 (9925, -187.5)->(10500, -762.5) src_pts=8
+  groups: endS root=('pt', 9925.0, -187.5) endE root=('pt', 10525.0, -762.5) same=False
+  vc=90.0 segs=7 vias=0 rect_min=17.08
+  detour OK segs=7 vias=0 rect_min=17.08
+ RESET_N bad seg L1 (9925, -187.5)->(10400, -662.5) src_pts=231
+  groups: endS root=('via', 291) endE root=('pt', 10525.0, -662.5) same=False
+  vc=90.0 segs=9 vias=0 rect_min=17.08
+  detour OK segs=9 vias=0 rect_min=17.08
+plan nets: 2 segs: 16 vias: 0
+DRY (pass apply)
+list-fresh rc 0 t=0s
+tracks-fresh rc 0 t=4s
+vias-fresh rc 0 t=0s
+pads 2288 segs 9345 vias 472
+seeded without 2 bad segs: 9343
+ POOL2_OUT_DATA6 bad seg L16 (9925, -187.5)->(10500, -762.5) src_pts=8
+  groups: endS root=('pt', 9925.0, -187.5) endE root=('pt', 10525.0, -762.5) same=False
+  vc=90.0 segs=7 vias=0 rect_min=17.08
+  detour OK segs=7 vias=0 rect_min=17.08
+ RESET_N bad seg L1 (9925, -187.5)->(10400, -662.5) src_pts=231
+  groups: endS root=('via', 291) endE root=('pt', 10525.0, -662.5) same=False
+  vc=90.0 segs=9 vias=0 rect_min=17.08
+  detour OK segs=9 vias=0 rect_min=17.08
+plan nets: 2 segs: 16 vias: 0
+delete-bad rc 0 t=0s
+save-delbad rc 0 t=0s
+reload-delbad rc 0 t=7s
+repair-track-POOL2_OUT_DATA6 rc 0 t=0s
+repair-track-POOL2_OUT_DATA6 rc 0 t=0s
+repair-track-POOL2_OUT_DATA6 rc 0 t=0s
+repair-track-POOL2_OUT_DATA6 rc 0 t=0s
+repair-track-POOL2_OUT_DATA6 rc 0 t=0s
+repair-track-POOL2_OUT_DATA6 rc 0 t=0s
+repair-track-POOL2_OUT_DATA6 rc 0 t=0s
+repair-track-RESET_N rc 0 t=0s
+repair-track-RESET_N rc 0 t=1s
+repair-track-RESET_N rc 0 t=0s
+repair-track-RESET_N rc 0 t=0s
+repair-track-RESET_N rc 0 t=0s
+repair-track-RESET_N rc 0 t=0s
+repair-track-RESET_N rc 0 t=0s
+repair-track-RESET_N rc 0 t=0s
+repair-track-RESET_N rc 0 t=0s
+save-repair rc 0 t=0s
+reload-repair rc 0 t=7s
+REPAIR-APPLIED done: 16 fails: 0
