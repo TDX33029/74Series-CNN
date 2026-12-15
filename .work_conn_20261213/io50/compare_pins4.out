@@ -1,0 +1,46 @@
+== direct boards ==
+ B01_SUPERVISOR       MIXED(same=26/64 swap=32/64 seteq=True)
+ B02_TIMING           MIXED(same=54/64 swap=32/64 seteq=True)
+ B03-1_MEMORY         MIXED(same=8/64 swap=30/64 seteq=True)
+ B03-2_MEMORY         MIXED(same=12/64 swap=32/64 seteq=True)
+ B03-3_MEMORY         MIXED(same=10/64 swap=32/64 seteq=True)
+ B03-4_MEMORY         MIXED(same=12/64 swap=32/64 seteq=True)
+ B03-5_MEMORY         MIXED(same=10/64 swap=32/64 seteq=True)
+ B03-6_MEMORY         MIXED(same=12/64 swap=32/64 seteq=True)
+ B03-7_MEMORY         MIXED(same=10/64 swap=32/64 seteq=True)
+ B03-8_MEMORY         MIXED(same=10/64 swap=32/64 seteq=True)
+ B11-1_BUSFAB         MIXED(same=18/64 swap=32/64 seteq=True)
+ B11-2_BUSFAB         MIXED(same=24/64 swap=32/64 seteq=True)
+ B12-1_HOSTIO         MIXED(same=18/64 swap=32/64 seteq=True)
+ B12-2_HOSTIO         MIXED(same=30/64 swap=32/64 seteq=True)
+ B12-3_HOSTIO         MIXED(same=30/64 swap=32/64 seteq=True)
+
+== B04 group net-multiset (signal) ==
+ only-in-orig: signal pins=43 nets=38 eg={'DATA6': 1, 'DATA2': 1, 'C1_SAT_FLAG': 2, 'C1_ACC12': 2, '/B04_S07_CONV1/C1_MEM_STAT_NOE': 2, 'C1_ACC15': 2, 'DATA3': 1, 'DATA7': 1, 'MEM_NOE': 1, 'C1_MEM_WE': 1, 'C1_MEM_NCE_W': 1, 'C1_MEM_NCE_OUT': 1}
+ only-in-cur: signal pins=335 nets=68 eg={'/B04_S07_CONV1/C1_ACC_LD': 1, '/B04_S07_CONV1/C1_ACCSUM_C3': 2, '/B04_S07_CONV1/C1_BM12': 2, '/B04_S07_CONV1/C1_ACC_MR_N': 1, '/B04_S07_CONV1/C1_BM14': 2, '/B04_S07_CONV1/C1_BM13': 2, '/B04_S07_CONV1/C1_BM15': 2, '/B04_S07_CONV1/C1_PSUM_C2': 2, '/B04_S07_CONV1/C1_S34_C2': 2, '/B04_S13_REQUANT_C1/C1_RQ_SAT_POS': 2, 'C1_ACC31': 1, 'C1_REQ_START': 2}
+
+== EXT groups ==
+ B05_POOL1_EXT: cur-extra-signal={} exact-src=[('B05-1_POOL1', 'J20401', 'SAME')]
+ B06_CONV2_EXT: cur-extra-signal={} exact-src=[('B06-1_CONV2', 'J20501', 'SAME')]
+ B07_POOL2_EXT: cur-extra-signal={} exact-src=[('B07-1_POOL2', 'J20601', 'SAME')]
+ B08_FC1_EXT: cur-extra-signal={} exact-src=[('B08-1_FC1', 'J20701', 'SAME')]
+ B09_FC2_EXT: cur-extra-signal={} exact-src=[('B09-1_FC2', 'J20801', 'SAME')]
+ B10_ARGMAX_EXT: cur-extra-signal={} exact-src=[('B10-1_ARGMAX', 'J20901', 'SAME')]
+
+== per-connector detail for MIXED direct boards (pin-level diff lists, swap-aware) ==
+ B01_SUPERVISOR residual-after-swap diffs=32 pins: ['1', '3', '5', '7', '9', '11', '13', '15', '17', '19', '21', '23', '25', '27', '29', '31', '33', '35', '37', '39']
+ B02_TIMING residual-after-swap diffs=32 pins: ['1', '3', '5', '7', '9', '11', '13', '15', '17', '19', '21', '23', '25', '27', '29', '31', '33', '35', '37', '39']
+ B03-1_MEMORY residual-after-swap diffs=34 pins: ['1', '2', '3', '5', '7', '9', '10', '11', '13', '15', '17', '19', '21', '23', '25', '27', '29', '31', '33', '35']
+ B03-2_MEMORY residual-after-swap diffs=32 pins: ['1', '3', '5', '7', '9', '11', '13', '15', '17', '19', '21', '23', '25', '27', '29', '31', '33', '35', '37', '39']
+ B03-3_MEMORY residual-after-swap diffs=32 pins: ['1', '3', '5', '7', '9', '11', '13', '15', '17', '19', '21', '23', '25', '27', '29', '31', '33', '35', '37', '39']
+ B03-4_MEMORY residual-after-swap diffs=32 pins: ['1', '3', '5', '7', '9', '11', '13', '15', '17', '19', '21', '23', '25', '27', '29', '31', '33', '35', '37', '39']
+ B03-5_MEMORY residual-after-swap diffs=32 pins: ['1', '3', '5', '7', '9', '11', '13', '15', '17', '19', '21', '23', '25', '27', '29', '31', '33', '35', '37', '39']
+ B03-6_MEMORY residual-after-swap diffs=32 pins: ['1', '3', '5', '7', '9', '11', '13', '15', '17', '19', '21', '23', '25', '27', '29', '31', '33', '35', '37', '39']
+ B03-7_MEMORY residual-after-swap diffs=32 pins: ['1', '3', '5', '7', '9', '11', '13', '15', '17', '19', '21', '23', '25', '27', '29', '31', '33', '35', '37', '39']
+ B03-8_MEMORY residual-after-swap diffs=32 pins: ['1', '3', '5', '7', '9', '11', '13', '15', '17', '19', '21', '23', '25', '27', '29', '31', '33', '35', '37', '39']
+ B11-1_BUSFAB residual-after-swap diffs=32 pins: ['1', '3', '5', '7', '9', '11', '13', '15', '17', '19', '21', '23', '25', '27', '29', '31', '33', '35', '37', '39']
+ B11-2_BUSFAB residual-after-swap diffs=32 pins: ['1', '3', '5', '7', '9', '11', '13', '15', '17', '19', '21', '23', '25', '27', '29', '31', '33', '35', '37', '39']
+ B12-1_HOSTIO residual-after-swap diffs=32 pins: ['1', '3', '5', '7', '9', '11', '13', '15', '17', '19', '21', '23', '25', '27', '29', '31', '33', '35', '37', '39']
+ B12-2_HOSTIO residual-after-swap diffs=32 pins: ['1', '3', '5', '7', '9', '11', '13', '15', '17', '19', '21', '23', '25', '27', '29', '31', '33', '35', '37', '39']
+ B12-3_HOSTIO residual-after-swap diffs=32 pins: ['1', '3', '5', '7', '9', '11', '13', '15', '17', '19', '21', '23', '25', '27', '29', '31', '33', '35', '37', '39']
+COMPARE4-DONE

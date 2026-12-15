@@ -1,0 +1,27 @@
+pour-list-pre rc 0 t=0s
+pre pours: {'count': 0, 'pours': []}
+pour L1 GND rc 0 t=16s
+ L1 GND: ok=True verified=True poured=True id=e4e54b28df573a42
+save-L1 rc 0 t=0s
+pour L2 +5V rc 0 t=7s
+ L2 +5V: ok=True verified=True poured=True id=6f086e6088f85872
+save-L2 rc 0 t=0s
+pour L15 GND rc 0 t=5s
+ L15 GND: ok=True verified=True poured=True id=884ddb6721284024
+save-L15 rc 0 t=0s
+pour L16 +5V rc 0 t=4s
+ L16 +5V: ok=True verified=True poured=True id=4d2128e1bd4a9bec
+save-L16 rc 0 t=0s
+pour L17 GND rc 0 t=5s
+ L17 GND: ok=True verified=True poured=True id=c2af99e62b536461
+save-L17 rc 0 t=0s
+pour L18 +VLED rc 0 t=5s
+ L18 +VLED: ok=True verified=True poured=True id=453567780ad2c8f8
+save-L18 rc 0 t=0s
+pour-rebuild rc 1 t=18s
+ OUTtail: {     "writeStall": {       "action": "pcb.pour.rebuild",       "budgetMs": 18000,       "writeState": "unknown",       "consecutiveWriteTimeouts": 1,       "readsAnsweredSince": 0,       "suspected": "write-timeout",       "recovery": [         "do not resend this write: the EasyEDA call cannot be cancelled and may still land late",         "read back the target (e.g. `easyeda sch list` on the page) and re-issue only what is proven missing; playbooks: reconcile, then `easyeda apply --resume`"       ]     }   },   "warnings": [     "pcb.pour.rebuild got no answer within 18000ms; write state is UNKNOWN (it may still land) — read back before any retry"   ],   "error": {     "code": "DISPATCH_FAILED",     "message": "connector did not respond",     "detail": "context deadline exceeded"   } }  ⚠ pcb.pour.rebuild got no answer within 18000ms; write state is UNKNOWN (it may still land) — read back before any retry 
+pour-list-post rc 0 t=4s
+post pours: {"count": 6, "pours": [{"fillMethod": "solid", "geometryAvailable": true, "layer": 1, "lineWidth": 0.2, "locked": false, "net": "GND", "pourName": "POUR1", "primitiveId": "e4e54b28df573a42", "priority": 0, "source": [10, -10, "L", 12588, -10, 12588, -3927, 10, -3927, 10, -10]}, {"fillMethod": "solid", "geometryAvailable": true, "layer": 2, "lineWidth": 0.2, "locked": false, "net": "+5V", "pourName": "POUR2", "primitiveId": "6f086e6088f85872", "priority": 0, "source": [10, -10, "L", 12588, -10, 12588, -3927, 10, -3927, 10, -10]}, {"fillMethod": "solid", "geometryAvailable": true, "layer": 15, "lineWidth": 0.2, "locked": false, "net": "GND", "pourName": "POUR3", "primitiveId": "884ddb6721284024", "priority": 0, "source": [10, -10, "L", 12588, -10, 12588, -3927, 10, -3927, 10, -10]}, {"fillMethod": "solid", "geometryAvailable": true, "layer": 16, "lineWidth": 0.2, "locked": false, "net": "+5V", "pourName": "POUR4", "primitiveId": "4d2128e1bd4a9bec", "priority": 0, "source": [10, -10, "L", 12588, -10, 12588, -3927, 10, -3927, 10, -10]}, {"fillMethod": "solid", "geometryAvailable": true, "layer": 17, "lineWidth": 0.2, "locked": false, "net": "GND", "pourName": "POUR5", "primitiveId": "c2af99e62b536461", "priority": 0, "source": [10, -10, "L", 12588, -10, 12588, -3927, 10, -3927, 10, -10]}, {"fillMethod": "solid", "geometryAvailable": true, "layer": 18, "lineWidth": 0.2, "locked": false, "net": "+VLED", "pourName": "POUR6", "primitiveId": "453567780ad2c8f8", "priority": 0, "source": [10, -10, "L", 12588, -10, 12588, -3927, 10, -3927, 10, -10]}]}
+save-pour rc 0 t=0s
+reload-pour rc 0 t=15s
+POUR-APPLIED-DONE

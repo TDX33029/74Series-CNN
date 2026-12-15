@@ -1,0 +1,33 @@
+list-now rc 0 t=1s
+tracks-now rc 0 t=4s
+vias-now rc 0 t=0s
+pads 2288 segs 10191 vias 574
+whole-net delete tracks: 365 vias: 21 nets: ['DATA7', 'RESET_N', 'BUSY', 'ERROR']
+seeded obstacles (targets removed): 9826 vias 553
+ DATA7 -> B03-5_MEMORY.40 from B03-1_MEMORY.52 segs=7 vias=0 rect_min=928.56
+ DATA7 -> B10_ARGMAX_EXT.36 from B03-5_MEMORY.40 segs=28 vias=5 rect_min=836.16
+ DATA7 -> B03-6_MEMORY.48 from B10_ARGMAX_EXT.36 segs=34 vias=0 rect_min=863.64
+ DATA7 -> B09_FC2_EXT.51 from B03-6_MEMORY.48 segs=18 vias=0 rect_min=521.22
+ DATA7 -> B04R_CONV1-3.44 from B09_FC2_EXT.51 segs=24 vias=1 rect_min=790.50
+ DATA7 -> B04R_CONV1-2.53 from B04R_CONV1-3.44 segs=5 vias=0 rect_min=734.60
+ DATA7 -> B08_FC1_EXT.40 from B04R_CONV1-2.53 segs=18 vias=0 rect_min=738.94
+ DATA7 rerouted OK
+ RESET_N -> B12-1_HOSTIO.56 from B01_SUPERVISOR.38 segs=9 vias=0 rect_min=1463.51
+ RESET_N -> B10_ARGMAX_EXT.39 from B12-1_HOSTIO.56 segs=8 vias=0 rect_min=1355.37
+ RESET_N -> B07_POOL2_EXT.52 from B10_ARGMAX_EXT.39 segs=22 vias=0 rect_min=752.72
+ RESET_N -> B03-5_MEMORY.64 from B07_POOL2_EXT.52 segs=9 vias=0 rect_min=17.08
+ RESET_N -> IOE.2 from B03-5_MEMORY.64 segs=8 vias=0 rect_min=18.55
+ RESET_N -> B06_CONV2_EXT.64 from B12-1_HOSTIO.56 segs=16 vias=0 rect_min=10.79
+ RESET_N -> B02_TIMING.20 from B06_CONV2_EXT.64 segs=33 vias=2 rect_min=184.39
+ RESET_N -> B04R_CONV1-10.32 from B02_TIMING.20 segs=15 vias=0 rect_min=880.48
+ RESET_N -> B04R_CONV1-9.39 from B04R_CONV1-10.32 segs=1 vias=0 rect_min=1491.52
+ RESET_N -> B05_POOL1_EXT.52 from B04R_CONV1-9.39 segs=16 vias=0 rect_min=778.35
+ RESET_N rerouted OK
+ BUSY -> B12-2_HOSTIO.27 from B01_SUPERVISOR.14 segs=16 vias=1 rect_min=592.23
+ BUSY -> IOG.1 from B12-2_HOSTIO.27 segs=32 vias=5 rect_min=114.15
+ BUSY rerouted OK
+ ERROR -> B12-2_HOSTIO.29 from B01_SUPERVISOR.19 segs=5 vias=0 rect_min=876.70
+ ERROR -> IOI.1 from B12-2_HOSTIO.29 segs=34 vias=5 rect_min=10.01
+ ERROR rerouted OK
+RCFIX plans entries: 21 segs: 358 vias: 19
+DRY (pass apply)

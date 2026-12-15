@@ -1,0 +1,352 @@
+{
+  "context": {
+    "projectUuid": "5218875c427a46369f7d4bcb0aa34f82",
+    "projectName": "74CNN-BRD-CONN",
+    "documentUuid": "d37f0e53933ec064",
+    "documentType": "pcb",
+    "tabId": "d37f0e53933ec064@5218875c427a46369f7d4bcb0aa34f82"
+  },
+  "windowId": "a1e2f6c1-dcae-48a0-af03-8066f1a7445e",
+  "createdAt": "2026-12-14T17:32:31.4098856Z",
+  "passed": false,
+  "total": 5,
+  "counts": {
+    "Connection Error": 4,
+    "Netlist Error": 1
+  },
+  "netCounts": {
+    "Connection Error": 1
+  },
+  "violations": [
+    {
+      "rule": "Connection Error",
+      "objType": "TH Pad",
+      "ruleName": "Common",
+      "net": "+VLED",
+      "x": 3900,
+      "y": -230.04,
+      "objs": [
+        "45a986b180956a2be125"
+      ],
+      "message": "(+VLED): B06_CONV2_EXT_9 is disconnected from other objects of the same network",
+      "globalIndex": "err1"
+    },
+    {
+      "rule": "Connection Error",
+      "objType": "TH Pad",
+      "ruleName": "Common",
+      "net": "+VLED",
+      "x": 3900.06,
+      "y": -409.96,
+      "objs": [
+        "7d3380c802919d10e124"
+      ],
+      "message": "(+VLED): B09_FC2_EXT_10 is disconnected from other objects of the same network",
+      "globalIndex": "err2"
+    },
+    {
+      "rule": "Connection Error",
+      "objType": "TH Pad",
+      "ruleName": "Common",
+      "net": "+VLED",
+      "x": 7200,
+      "y": -510.04,
+      "objs": [
+        "0a380ad6d304272fe125"
+      ],
+      "message": "(+VLED): B10_ARGMAX_EXT_9 is disconnected from other objects of the same network",
+      "globalIndex": "err3"
+    },
+    {
+      "rule": "Connection Error",
+      "objType": "TH Pad",
+      "ruleName": "Common",
+      "net": "+VLED",
+      "x": 7236.56,
+      "y": -3373.66,
+      "objs": [
+        "dcd2097384c92b45e124"
+      ],
+      "message": "(+VLED): B11-2_BUSFAB_10 is disconnected from other objects of the same network",
+      "globalIndex": "err4"
+    },
+    {
+      "rule": "Netlist Error",
+      "objType": "Netlist Error",
+      "ruleName": "Import Changes",
+      "objs": [
+        "err0"
+      ],
+      "message": "PCB and schematic netlist does not match. You can click on the rule name \"Import Changes\" to view the difference.",
+      "globalIndex": "err0"
+    }
+  ],
+  "binding": {
+    "boardName": "Board2",
+    "hint": "Netlist Error is often a stale Board binding — verify the schematic UUID matches the open schematic; if not, run `easyeda board rebind --schematic \u003cuuid\u003e --pcb \u003cuuid\u003e`.",
+    "pcbName": "PCB2",
+    "pcbUuid": "d37f0e53933ec064",
+    "schematicName": "Schematic2",
+    "schematicUuid": "34935b5642fc0c34"
+  },
+  "nativeResult": {
+    "binding": {
+      "boardName": "Board2",
+      "hint": "Netlist Error is often a stale Board binding — verify the schematic UUID matches the open schematic; if not, run `easyeda board rebind --schematic \u003cuuid\u003e --pcb \u003cuuid\u003e`.",
+      "pcbName": "PCB2",
+      "pcbUuid": "d37f0e53933ec064",
+      "schematicName": "Schematic2",
+      "schematicUuid": "34935b5642fc0c34"
+    },
+    "passed": false,
+    "violations": [
+      {
+        "count": 4,
+        "list": [
+          {
+            "count": 4,
+            "doNotTranslate": true,
+            "list": [
+              {
+                "errorObjType": "TH Pad",
+                "errorType": "Connection Error",
+                "explanation": {
+                  "errData": {
+                    "errorType": "No Connection",
+                    "globalIndex": "err1",
+                    "isFree": false,
+                    "layerIds": [
+                      12
+                    ],
+                    "name": "Common",
+                    "net": "+VLED",
+                    "obj1": "45a986b180956a2be125",
+                    "obj1Suffix": "(+VLED): B06_CONV2_EXT_9",
+                    "obj1Type": "TH Pad",
+                    "position": {
+                      "x": 390,
+                      "y": -23.0038
+                    }
+                  },
+                  "param": {
+                    "obj1": "Object 1",
+                    "type": "ConnectError"
+                  },
+                  "str": "{obj1} is disconnected from other objects of the same network"
+                },
+                "globalIndex": "err1",
+                "isFree": false,
+                "net": "+VLED",
+                "obj1": {
+                  "suffix": "(+VLED): B06_CONV2_EXT_9",
+                  "typeName": "TH Pad"
+                },
+                "objs": [
+                  "45a986b180956a2be125"
+                ],
+                "parentId": "DRCTab|_|Errors|_|Connection Error|_|+VLED",
+                "pos": {
+                  "x": 390,
+                  "y": -23.0038
+                },
+                "ruleName": "Common",
+                "visible": true
+              },
+              {
+                "errorObjType": "TH Pad",
+                "errorType": "Connection Error",
+                "explanation": {
+                  "errData": {
+                    "errorType": "No Connection",
+                    "globalIndex": "err2",
+                    "isFree": false,
+                    "layerIds": [
+                      12
+                    ],
+                    "name": "Common",
+                    "net": "+VLED",
+                    "obj1": "7d3380c802919d10e124",
+                    "obj1Suffix": "(+VLED): B09_FC2_EXT_10",
+                    "obj1Type": "TH Pad",
+                    "position": {
+                      "x": 390.006,
+                      "y": -40.9958
+                    }
+                  },
+                  "param": {
+                    "obj1": "Object 1",
+                    "type": "ConnectError"
+                  },
+                  "str": "{obj1} is disconnected from other objects of the same network"
+                },
+                "globalIndex": "err2",
+                "isFree": false,
+                "net": "+VLED",
+                "obj1": {
+                  "suffix": "(+VLED): B09_FC2_EXT_10",
+                  "typeName": "TH Pad"
+                },
+                "objs": [
+                  "7d3380c802919d10e124"
+                ],
+                "parentId": "DRCTab|_|Errors|_|Connection Error|_|+VLED",
+                "pos": {
+                  "x": 390.006,
+                  "y": -40.9958
+                },
+                "ruleName": "Common",
+                "visible": true
+              },
+              {
+                "errorObjType": "TH Pad",
+                "errorType": "Connection Error",
+                "explanation": {
+                  "errData": {
+                    "errorType": "No Connection",
+                    "globalIndex": "err3",
+                    "isFree": false,
+                    "layerIds": [
+                      12
+                    ],
+                    "name": "Common",
+                    "net": "+VLED",
+                    "obj1": "0a380ad6d304272fe125",
+                    "obj1Suffix": "(+VLED): B10_ARGMAX_EXT_9",
+                    "obj1Type": "TH Pad",
+                    "position": {
+                      "x": 720,
+                      "y": -51.0038
+                    }
+                  },
+                  "param": {
+                    "obj1": "Object 1",
+                    "type": "ConnectError"
+                  },
+                  "str": "{obj1} is disconnected from other objects of the same network"
+                },
+                "globalIndex": "err3",
+                "isFree": false,
+                "net": "+VLED",
+                "obj1": {
+                  "suffix": "(+VLED): B10_ARGMAX_EXT_9",
+                  "typeName": "TH Pad"
+                },
+                "objs": [
+                  "0a380ad6d304272fe125"
+                ],
+                "parentId": "DRCTab|_|Errors|_|Connection Error|_|+VLED",
+                "pos": {
+                  "x": 720,
+                  "y": -51.0038
+                },
+                "ruleName": "Common",
+                "visible": true
+              },
+              {
+                "errorObjType": "TH Pad",
+                "errorType": "Connection Error",
+                "explanation": {
+                  "errData": {
+                    "errorType": "No Connection",
+                    "globalIndex": "err4",
+                    "isFree": false,
+                    "layerIds": [
+                      12
+                    ],
+                    "name": "Common",
+                    "net": "+VLED",
+                    "obj1": "dcd2097384c92b45e124",
+                    "obj1Suffix": "(+VLED): B11-2_BUSFAB_10",
+                    "obj1Type": "TH Pad",
+                    "position": {
+                      "x": 723.65574,
+                      "y": -337.36555999999996
+                    }
+                  },
+                  "param": {
+                    "obj1": "Object 1",
+                    "type": "ConnectError"
+                  },
+                  "str": "{obj1} is disconnected from other objects of the same network"
+                },
+                "globalIndex": "err4",
+                "isFree": false,
+                "net": "+VLED",
+                "obj1": {
+                  "suffix": "(+VLED): B11-2_BUSFAB_10",
+                  "typeName": "TH Pad"
+                },
+                "objs": [
+                  "dcd2097384c92b45e124"
+                ],
+                "parentId": "DRCTab|_|Errors|_|Connection Error|_|+VLED",
+                "pos": {
+                  "x": 723.65574,
+                  "y": -337.36555999999996
+                },
+                "ruleName": "Common",
+                "visible": true
+              }
+            ],
+            "name": "+VLED",
+            "title": "+VLED (4)",
+            "visible": true
+          }
+        ],
+        "name": "Connection Error",
+        "title": [
+          "Connection Error",
+          "(4)"
+        ],
+        "visible": true
+      },
+      {
+        "count": 1,
+        "list": [
+          {
+            "count": 1,
+            "list": [
+              {
+                "errorObjType": "Netlist Error",
+                "errorType": "Netlist Error",
+                "explanation": {
+                  "param": {},
+                  "str": "PCB and schematic netlist does not match. You can click on the rule name \"Import Changes\" to view the difference."
+                },
+                "globalIndex": "err0",
+                "obj1": {
+                  "suffix": "",
+                  "typeName": "Schematic Netlist"
+                },
+                "obj2": {
+                  "suffix": "",
+                  "typeName": "PCB Netlist"
+                },
+                "objs": [
+                  "err0"
+                ],
+                "parentId": "DRCTab|_|Errors|_|Netlist Error|_|Netlist Error",
+                "ruleName": "Import Changes",
+                "ruleTypeName": "Import Changes",
+                "visible": true
+              }
+            ],
+            "name": "Netlist Error",
+            "title": [
+              "Netlist Error",
+              "(1)"
+            ],
+            "visible": true
+          }
+        ],
+        "name": "Netlist Error",
+        "title": [
+          "Netlist Error",
+          "(1)"
+        ],
+        "visible": true
+      }
+    ]
+  }
+}
+pcb drc: native verdict failed (Connection Error 4 row(s) across 1 net(s); Netlist Error 1 row(s)); inspect the returned violations

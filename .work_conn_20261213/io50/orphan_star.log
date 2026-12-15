@@ -1,0 +1,309 @@
+list-now rc 0 t=0s
+tracks-now rc 0 t=4s
+vias-now rc 0 t=0s
+pads 2288 segs 10550 vias 606
+bare leaves: 24 nets: ['BUSY', 'DATA7', 'DONE', 'ERROR', 'ERROR_CODE1', 'IMAGE_DONE_N', 'IMAGE_READY', 'MODEL_DONE_N', 'MODEL_READY', 'POOL1_IN_ADDR11', 'RESET_N', 'RESULT0', 'RESULT2', 'RESULT_VALID']
+np B01_SUPERVISOR.14->B12-2_HOSTIO.27 rc 0 t=0s
+ BUSY star B01_SUPERVISOR.14->B12-2_HOSTIO.27 connected=True prims=16
+np B01_SUPERVISOR.14->IOG.1 rc 0 t=0s
+ BUSY star B01_SUPERVISOR.14->IOG.1 connected=True prims=52
+NET 'BUSY' star_ok=True used_t=46 used_v=6
+np B03-1_MEMORY.52->B03-5_MEMORY.40 rc 0 t=0s
+ DATA7 star B03-1_MEMORY.52->B03-5_MEMORY.40 connected=True prims=9
+np B03-1_MEMORY.52->B03-6_MEMORY.48 rc 0 t=0s
+ DATA7 star B03-1_MEMORY.52->B03-6_MEMORY.48 connected=True prims=76
+np B03-1_MEMORY.52->B04R_CONV1-2.53 rc 0 t=0s
+ DATA7 star B03-1_MEMORY.52->B04R_CONV1-2.53 connected=True prims=137
+np B03-1_MEMORY.52->B04R_CONV1-3.44 rc 0 t=0s
+ DATA7 star B03-1_MEMORY.52->B04R_CONV1-3.44 connected=True prims=127
+np B03-1_MEMORY.52->B08_FC1_EXT.40 rc 0 t=0s
+ DATA7 star B03-1_MEMORY.52->B08_FC1_EXT.40 connected=True prims=151
+np B03-1_MEMORY.52->B09_FC2_EXT.51 rc 0 t=1s
+ DATA7 star B03-1_MEMORY.52->B09_FC2_EXT.51 connected=True prims=94
+np B03-1_MEMORY.52->B10_ARGMAX_EXT.36 rc 0 t=0s
+ DATA7 star B03-1_MEMORY.52->B10_ARGMAX_EXT.36 connected=True prims=42
+NET 'DATA7' star_ok=True used_t=144 used_v=7
+np B01_SUPERVISOR.20->B12-2_HOSTIO.30 rc 0 t=0s
+ DONE star B01_SUPERVISOR.20->B12-2_HOSTIO.30 connected=True prims=7
+np B01_SUPERVISOR.20->IOG.2 rc 0 t=0s
+ DONE star B01_SUPERVISOR.20->IOG.2 connected=True prims=45
+NET 'DONE' star_ok=True used_t=38 used_v=7
+np B01_SUPERVISOR.19->B12-2_HOSTIO.29 rc 0 t=0s
+ ERROR star B01_SUPERVISOR.19->B12-2_HOSTIO.29 connected=True prims=5
+np B01_SUPERVISOR.19->IOI.1 rc 0 t=0s
+ ERROR star B01_SUPERVISOR.19->IOI.1 connected=True prims=41
+NET 'ERROR' star_ok=True used_t=36 used_v=5
+np B01_SUPERVISOR.21->B12-1_HOSTIO.39 rc 0 t=1s
+ ERROR_CODE1 star B01_SUPERVISOR.21->B12-1_HOSTIO.39 connected=True prims=22
+np B01_SUPERVISOR.21->IOI.3 rc 0 t=1s
+ ERROR_CODE1 star B01_SUPERVISOR.21->IOI.3 connected=True prims=111
+NET 'ERROR_CODE1' star_ok=True used_t=99 used_v=12
+np B03-5_MEMORY.39->B03-6_MEMORY.47 rc 0 t=1s
+ IMAGE_DONE_N star B03-5_MEMORY.39->B03-6_MEMORY.47 connected=True prims=19
+np B03-5_MEMORY.39->B12-1_HOSTIO.44 rc 0 t=0s
+ IMAGE_DONE_N star B03-5_MEMORY.39->B12-1_HOSTIO.44 connected=True prims=9
+np B03-5_MEMORY.39->IOJ.1 rc 0 t=1s
+ IMAGE_DONE_N star B03-5_MEMORY.39->IOJ.1 connected=True prims=23
+NET 'IMAGE_DONE_N' star_ok=True used_t=42 used_v=0
+np B01_SUPERVISOR.29->B03-5_MEMORY.42 rc 0 t=0s
+ IMAGE_READY star B01_SUPERVISOR.29->B03-5_MEMORY.42 connected=True prims=19
+np B01_SUPERVISOR.29->B12-1_HOSTIO.43 rc 0 t=0s
+ IMAGE_READY star B01_SUPERVISOR.29->B12-1_HOSTIO.43 connected=True prims=15
+np B01_SUPERVISOR.29->IOG.4 rc 0 t=0s
+ IMAGE_READY star B01_SUPERVISOR.29->IOG.4 connected=True prims=41
+NET 'IMAGE_READY' star_ok=True used_t=37 used_v=4
+np B03-5_MEMORY.44->B12-1_HOSTIO.54 rc 0 t=0s
+ MODEL_DONE_N star B03-5_MEMORY.44->B12-1_HOSTIO.54 connected=True prims=15
+np B03-5_MEMORY.44->IOJ.2 rc 0 t=0s
+ MODEL_DONE_N star B03-5_MEMORY.44->IOJ.2 connected=True prims=24
+NET 'MODEL_DONE_N' star_ok=True used_t=37 used_v=2
+np B01_SUPERVISOR.32->B03-5_MEMORY.43 rc 0 t=0s
+ MODEL_READY star B01_SUPERVISOR.32->B03-5_MEMORY.43 connected=True prims=15
+np B01_SUPERVISOR.32->B12-1_HOSTIO.53 rc 0 t=0s
+ MODEL_READY star B01_SUPERVISOR.32->B12-1_HOSTIO.53 connected=True prims=12
+np B01_SUPERVISOR.32->IOG.5 rc 0 t=0s
+ MODEL_READY star B01_SUPERVISOR.32->IOG.5 connected=True prims=30
+NET 'MODEL_READY' star_ok=True used_t=40 used_v=2
+np B03-6_MEMORY.49->B05_POOL1_EXT.28 rc 0 t=0s
+ POOL1_IN_ADDR11 star B03-6_MEMORY.49->B05_POOL1_EXT.28 connected=True prims=39
+NET 'POOL1_IN_ADDR11' star_ok=True used_t=38 used_v=1
+np B01_SUPERVISOR.38->B02_TIMING.20 rc 0 t=0s
+ RESET_N star B01_SUPERVISOR.38->B02_TIMING.20 connected=True prims=59
+np B01_SUPERVISOR.38->B03-5_MEMORY.64 rc 0 t=0s
+ RESET_N star B01_SUPERVISOR.38->B03-5_MEMORY.64 connected=True prims=42
+np B01_SUPERVISOR.38->B04R_CONV1-9.39 rc 0 t=0s
+ RESET_N star B01_SUPERVISOR.38->B04R_CONV1-9.39 connected=True prims=75
+np B01_SUPERVISOR.38->B04R_CONV1-10.32 rc 0 t=0s
+ RESET_N star B01_SUPERVISOR.38->B04R_CONV1-10.32 connected=True prims=74
+np B01_SUPERVISOR.38->B12-1_HOSTIO.56 rc 0 t=0s
+ RESET_N star B01_SUPERVISOR.38->B12-1_HOSTIO.56 connected=True prims=11
+np B01_SUPERVISOR.38->B05_POOL1_EXT.52 rc 0 t=1s
+ RESET_N star B01_SUPERVISOR.38->B05_POOL1_EXT.52 connected=True prims=91
+np B01_SUPERVISOR.38->B06_CONV2_EXT.64 rc 0 t=0s
+ RESET_N star B01_SUPERVISOR.38->B06_CONV2_EXT.64 connected=True prims=25
+np B01_SUPERVISOR.38->B07_POOL2_EXT.52 rc 0 t=0s
+ RESET_N star B01_SUPERVISOR.38->B07_POOL2_EXT.52 connected=True prims=28
+np B01_SUPERVISOR.38->B10_ARGMAX_EXT.39 rc 0 t=0s
+ RESET_N star B01_SUPERVISOR.38->B10_ARGMAX_EXT.39 connected=True prims=16
+np B01_SUPERVISOR.38->IOE.2 rc 0 t=1s
+ RESET_N star B01_SUPERVISOR.38->IOE.2 connected=True prims=57
+NET 'RESET_N' star_ok=True used_t=134 used_v=3
+np B01_SUPERVISOR.37->B12-2_HOSTIO.39 rc 0 t=0s
+ RESULT0 star B01_SUPERVISOR.37->B12-2_HOSTIO.39 connected=True prims=4
+np B01_SUPERVISOR.37->IOH.1 rc 0 t=0s
+ RESULT0 star B01_SUPERVISOR.37->IOH.1 connected=True prims=45
+NET 'RESULT0' star_ok=True used_t=41 used_v=4
+np B01_SUPERVISOR.39->B12-2_HOSTIO.41 rc 0 t=0s
+ RESULT2 star B01_SUPERVISOR.39->B12-2_HOSTIO.41 connected=True prims=4
+np B01_SUPERVISOR.39->IOH.3 rc 0 t=0s
+ RESULT2 star B01_SUPERVISOR.39->IOH.3 connected=True prims=82
+NET 'RESULT2' star_ok=True used_t=76 used_v=6
+np B01_SUPERVISOR.45->B12-2_HOSTIO.43 rc 0 t=0s
+ RESULT_VALID star B01_SUPERVISOR.45->B12-2_HOSTIO.43 connected=True prims=4
+np B01_SUPERVISOR.45->IOG.3 rc 0 t=0s
+ RESULT_VALID star B01_SUPERVISOR.45->IOG.3 connected=True prims=66
+NET 'RESULT_VALID' star_ok=True used_t=64 used_v=6
+candidates (off-star) tracks: 364 vias: 32
+cand by net: {'RESULT2': 50, 'IMAGE_READY': 26, 'DATA7': 137, 'RESET_N': 58, 'ERROR_CODE1': 51, 'IMAGE_DONE_N': 9, 'BUSY': 5, 'RESULT_VALID': 2, 'RESULT0': 6, 'ERROR': 10, 'MODEL_DONE_N': 6, 'POOL1_IN_ADDR11': 1, 'DONE': 1, 'MODEL_READY': 2}
+ CAND seg 005c96db75 net='RESULT2' L18 (10925,-2825)->(11125,-2825)
+ CAND seg 009d571b1e net='RESULT2' L18 (12112.5,-725)->(12425,-412.5)
+ CAND seg 0144d2bc68 net='IMAGE_READY' L18 (10687.5,-1375)->(10862.5,-1200)
+ CAND seg 01a8f854a6 net='DATA7' L2 (4862.5,-1625)->(4725,-1762.5)
+ CAND seg 01ec6c1b31 net='RESET_N' L1 (5750,-2262.5)->(5725,-2287.5)
+ CAND seg 01ff5a9116 net='ERROR_CODE1' L17 (10175,-2225)->(10187.5,-2212.5)
+ CAND seg 04d83541e2 net='DATA7' L16 (4600,-1562.5)->(4537.5,-1625)
+ CAND seg 04e1851b82 net='ERROR_CODE1' L15 (11175,-450)->(11175,-337.5)
+ CAND seg 0503537f88 net='RESET_N' L2 (1662.5,-1850)->(1675,-1837.5)
+ CAND seg 054ce4fd6c net='RESULT2' L17 (8975,-2150)->(8975,-2400)
+ CAND seg 057ad54c53 net='DATA7' L1 (4512.5,-1525)->(4487.5,-1525)
+ CAND seg 0628b2e999 net='DATA7' L17 (4575,-1725)->(4487.5,-1725)
+ CAND seg 068f59f645 net='DATA7' L16 (5525,-625)->(5437.5,-625)
+ CAND seg 0807f79c8b net='DATA7' L2 (5062.5,-1137.5)->(5062.5,-1150)
+ CAND seg 0858a5c5af net='IMAGE_READY' L16 (10887.5,-987.5)->(10887.5,-875)
+ CAND seg 08a95e8b63 net='RESULT2' L18 (11537.5,-2462.5)->(11575,-2425)
+ CAND seg 0a6eaedd2d net='IMAGE_DONE_N' L15 (11237.5,-512.5)->(11387.5,-512.5)
+ CAND seg 0b4a079e9d net='DATA7' L1 (4687.5,-1337.5)->(4687.5,-1350)
+ CAND seg 0bb3595fbd net='DATA7' L2 (4450,-1662.5)->(4425,-1662.5)
+ CAND seg 0c26bbcf99 net='RESULT2' L18 (11125,-2825)->(11425,-2525)
+ CAND seg 0d1652e099 net='DATA7' L16 (5400,-687.5)->(5362.5,-725)
+ CAND seg 0d1b5ac998 net='RESET_N' L1 (4600,-2375)->(4562.5,-2375)
+ CAND seg 0d477fd18d net='RESET_N' L1 (5400,-2812.5)->(5362.5,-2850)
+ CAND seg 0dad648c99 net='DATA7' L2 (5337.5,-1225)->(5037.5,-1525)
+ CAND seg 0fd712033f net='DATA7' L17 (4712.5,-1762.5)->(4662.5,-1762.5)
+ CAND seg 104ca27886 net='DATA7' L15 (5725,-700)->(5637.5,-700)
+ CAND seg 11a96aed84 net='BUSY' L1 (10387.5,-1587.5)->(10387.5,-1575)
+ CAND seg 11d41ed637 net='RESULT2' L18 (9050,-2712.5)->(9075,-2737.5)
+ CAND seg 1214bf12b1 net='ERROR_CODE1' L1 (11125,-1525)->(11300,-1350)
+ CAND seg 125d793ae1 net='DATA7' L16 (5437.5,-825)->(5400,-862.5)
+ CAND seg 12958abd1c net='DATA7' L1 (4425,-1612.5)->(4425,-1637.5)
+ CAND seg 13435ed2ba net='RESET_N' L2 (1675,-1837.5)->(1675,-1825)
+ CAND seg 138a4f44a0 net='DATA7' L2 (5362.5,-1325)->(5337.5,-1325)
+ CAND seg 14fff4a660 net='RESET_N' L15 (6150,-1825)->(6087.5,-1887.5)
+ CAND seg 150d513cb8 net='RESULT2' L15 (11212.5,-287.5)->(11237.5,-262.5)
+ CAND seg 1574651958 net='ERROR_CODE1' L1 (11062.5,-1687.5)->(11062.5,-1562.5)
+ CAND seg 15d00ce65f net='DATA7' L2 (5775,-800)->(5687.5,-887.5)
+ CAND seg 15ffe2a7f4 net='ERROR_CODE1' L1 (11100,-1525)->(11125,-1525)
+ CAND seg 163ad4a08b net='RESET_N' L2 (2662.5,-137.5)->(2675,-137.5)
+ CAND seg 173a939453 net='IMAGE_READY' L18 (10587.5,-1462.5)->(10625,-1425)
+STAR-DRY-DONE
+list-now rc 0 t=0s
+tracks-now rc 0 t=3s
+vias-now rc 0 t=0s
+pads 2288 segs 10550 vias 606
+bare leaves: 24 nets: ['BUSY', 'DATA7', 'DONE', 'ERROR', 'ERROR_CODE1', 'IMAGE_DONE_N', 'IMAGE_READY', 'MODEL_DONE_N', 'MODEL_READY', 'POOL1_IN_ADDR11', 'RESET_N', 'RESULT0', 'RESULT2', 'RESULT_VALID']
+np B01_SUPERVISOR.14->B12-2_HOSTIO.27 rc 0 t=0s
+ BUSY star B01_SUPERVISOR.14->B12-2_HOSTIO.27 connected=True prims=16
+np B01_SUPERVISOR.14->IOG.1 rc 0 t=0s
+ BUSY star B01_SUPERVISOR.14->IOG.1 connected=True prims=52
+NET 'BUSY' star_ok=True used_t=46 used_v=6
+np B03-1_MEMORY.52->B03-5_MEMORY.40 rc 0 t=0s
+ DATA7 star B03-1_MEMORY.52->B03-5_MEMORY.40 connected=True prims=9
+np B03-1_MEMORY.52->B03-6_MEMORY.48 rc 0 t=0s
+ DATA7 star B03-1_MEMORY.52->B03-6_MEMORY.48 connected=True prims=76
+np B03-1_MEMORY.52->B04R_CONV1-2.53 rc 0 t=0s
+ DATA7 star B03-1_MEMORY.52->B04R_CONV1-2.53 connected=True prims=137
+np B03-1_MEMORY.52->B04R_CONV1-3.44 rc 0 t=0s
+ DATA7 star B03-1_MEMORY.52->B04R_CONV1-3.44 connected=True prims=127
+np B03-1_MEMORY.52->B08_FC1_EXT.40 rc 0 t=0s
+ DATA7 star B03-1_MEMORY.52->B08_FC1_EXT.40 connected=True prims=151
+np B03-1_MEMORY.52->B09_FC2_EXT.51 rc 0 t=0s
+ DATA7 star B03-1_MEMORY.52->B09_FC2_EXT.51 connected=True prims=94
+np B03-1_MEMORY.52->B10_ARGMAX_EXT.36 rc 0 t=0s
+ DATA7 star B03-1_MEMORY.52->B10_ARGMAX_EXT.36 connected=True prims=42
+NET 'DATA7' star_ok=True used_t=144 used_v=7
+np B01_SUPERVISOR.20->B12-2_HOSTIO.30 rc 0 t=0s
+ DONE star B01_SUPERVISOR.20->B12-2_HOSTIO.30 connected=True prims=7
+np B01_SUPERVISOR.20->IOG.2 rc 0 t=0s
+ DONE star B01_SUPERVISOR.20->IOG.2 connected=True prims=45
+NET 'DONE' star_ok=True used_t=38 used_v=7
+np B01_SUPERVISOR.19->B12-2_HOSTIO.29 rc 0 t=0s
+ ERROR star B01_SUPERVISOR.19->B12-2_HOSTIO.29 connected=True prims=5
+np B01_SUPERVISOR.19->IOI.1 rc 0 t=0s
+ ERROR star B01_SUPERVISOR.19->IOI.1 connected=True prims=41
+NET 'ERROR' star_ok=True used_t=36 used_v=5
+np B01_SUPERVISOR.21->B12-1_HOSTIO.39 rc 0 t=0s
+ ERROR_CODE1 star B01_SUPERVISOR.21->B12-1_HOSTIO.39 connected=True prims=22
+np B01_SUPERVISOR.21->IOI.3 rc 0 t=0s
+ ERROR_CODE1 star B01_SUPERVISOR.21->IOI.3 connected=True prims=111
+NET 'ERROR_CODE1' star_ok=True used_t=99 used_v=12
+np B03-5_MEMORY.39->B03-6_MEMORY.47 rc 0 t=0s
+ IMAGE_DONE_N star B03-5_MEMORY.39->B03-6_MEMORY.47 connected=True prims=19
+np B03-5_MEMORY.39->B12-1_HOSTIO.44 rc 0 t=0s
+ IMAGE_DONE_N star B03-5_MEMORY.39->B12-1_HOSTIO.44 connected=True prims=9
+np B03-5_MEMORY.39->IOJ.1 rc 0 t=0s
+ IMAGE_DONE_N star B03-5_MEMORY.39->IOJ.1 connected=True prims=23
+NET 'IMAGE_DONE_N' star_ok=True used_t=42 used_v=0
+np B01_SUPERVISOR.29->B03-5_MEMORY.42 rc 0 t=0s
+ IMAGE_READY star B01_SUPERVISOR.29->B03-5_MEMORY.42 connected=True prims=19
+np B01_SUPERVISOR.29->B12-1_HOSTIO.43 rc 0 t=0s
+ IMAGE_READY star B01_SUPERVISOR.29->B12-1_HOSTIO.43 connected=True prims=15
+np B01_SUPERVISOR.29->IOG.4 rc 0 t=1s
+ IMAGE_READY star B01_SUPERVISOR.29->IOG.4 connected=True prims=41
+NET 'IMAGE_READY' star_ok=True used_t=37 used_v=4
+np B03-5_MEMORY.44->B12-1_HOSTIO.54 rc 0 t=0s
+ MODEL_DONE_N star B03-5_MEMORY.44->B12-1_HOSTIO.54 connected=True prims=15
+np B03-5_MEMORY.44->IOJ.2 rc 0 t=0s
+ MODEL_DONE_N star B03-5_MEMORY.44->IOJ.2 connected=True prims=24
+NET 'MODEL_DONE_N' star_ok=True used_t=37 used_v=2
+np B01_SUPERVISOR.32->B03-5_MEMORY.43 rc 0 t=0s
+ MODEL_READY star B01_SUPERVISOR.32->B03-5_MEMORY.43 connected=True prims=15
+np B01_SUPERVISOR.32->B12-1_HOSTIO.53 rc 0 t=0s
+ MODEL_READY star B01_SUPERVISOR.32->B12-1_HOSTIO.53 connected=True prims=12
+np B01_SUPERVISOR.32->IOG.5 rc 0 t=0s
+ MODEL_READY star B01_SUPERVISOR.32->IOG.5 connected=True prims=30
+NET 'MODEL_READY' star_ok=True used_t=40 used_v=2
+np B03-6_MEMORY.49->B05_POOL1_EXT.28 rc 0 t=0s
+ POOL1_IN_ADDR11 star B03-6_MEMORY.49->B05_POOL1_EXT.28 connected=True prims=39
+NET 'POOL1_IN_ADDR11' star_ok=True used_t=38 used_v=1
+np B01_SUPERVISOR.38->B02_TIMING.20 rc 0 t=0s
+ RESET_N star B01_SUPERVISOR.38->B02_TIMING.20 connected=True prims=59
+np B01_SUPERVISOR.38->B03-5_MEMORY.64 rc 0 t=0s
+ RESET_N star B01_SUPERVISOR.38->B03-5_MEMORY.64 connected=True prims=42
+np B01_SUPERVISOR.38->B04R_CONV1-9.39 rc 0 t=0s
+ RESET_N star B01_SUPERVISOR.38->B04R_CONV1-9.39 connected=True prims=75
+np B01_SUPERVISOR.38->B04R_CONV1-10.32 rc 0 t=0s
+ RESET_N star B01_SUPERVISOR.38->B04R_CONV1-10.32 connected=True prims=74
+np B01_SUPERVISOR.38->B12-1_HOSTIO.56 rc 0 t=0s
+ RESET_N star B01_SUPERVISOR.38->B12-1_HOSTIO.56 connected=True prims=11
+np B01_SUPERVISOR.38->B05_POOL1_EXT.52 rc 0 t=0s
+ RESET_N star B01_SUPERVISOR.38->B05_POOL1_EXT.52 connected=True prims=91
+np B01_SUPERVISOR.38->B06_CONV2_EXT.64 rc 0 t=0s
+ RESET_N star B01_SUPERVISOR.38->B06_CONV2_EXT.64 connected=True prims=25
+np B01_SUPERVISOR.38->B07_POOL2_EXT.52 rc 0 t=0s
+ RESET_N star B01_SUPERVISOR.38->B07_POOL2_EXT.52 connected=True prims=28
+np B01_SUPERVISOR.38->B10_ARGMAX_EXT.39 rc 0 t=0s
+ RESET_N star B01_SUPERVISOR.38->B10_ARGMAX_EXT.39 connected=True prims=16
+np B01_SUPERVISOR.38->IOE.2 rc 0 t=0s
+ RESET_N star B01_SUPERVISOR.38->IOE.2 connected=True prims=57
+NET 'RESET_N' star_ok=True used_t=134 used_v=3
+np B01_SUPERVISOR.37->B12-2_HOSTIO.39 rc 0 t=0s
+ RESULT0 star B01_SUPERVISOR.37->B12-2_HOSTIO.39 connected=True prims=4
+np B01_SUPERVISOR.37->IOH.1 rc 0 t=0s
+ RESULT0 star B01_SUPERVISOR.37->IOH.1 connected=True prims=45
+NET 'RESULT0' star_ok=True used_t=41 used_v=4
+np B01_SUPERVISOR.39->B12-2_HOSTIO.41 rc 0 t=0s
+ RESULT2 star B01_SUPERVISOR.39->B12-2_HOSTIO.41 connected=True prims=4
+np B01_SUPERVISOR.39->IOH.3 rc 0 t=0s
+ RESULT2 star B01_SUPERVISOR.39->IOH.3 connected=True prims=82
+NET 'RESULT2' star_ok=True used_t=76 used_v=6
+np B01_SUPERVISOR.45->B12-2_HOSTIO.43 rc 0 t=0s
+ RESULT_VALID star B01_SUPERVISOR.45->B12-2_HOSTIO.43 connected=True prims=4
+np B01_SUPERVISOR.45->IOG.3 rc 0 t=0s
+ RESULT_VALID star B01_SUPERVISOR.45->IOG.3 connected=True prims=66
+NET 'RESULT_VALID' star_ok=True used_t=64 used_v=6
+candidates (off-star) tracks: 364 vias: 32
+cand by net: {'RESULT2': 50, 'IMAGE_READY': 26, 'DATA7': 137, 'RESET_N': 58, 'ERROR_CODE1': 51, 'IMAGE_DONE_N': 9, 'BUSY': 5, 'RESULT_VALID': 2, 'RESULT0': 6, 'ERROR': 10, 'MODEL_DONE_N': 6, 'POOL1_IN_ADDR11': 1, 'DONE': 1, 'MODEL_READY': 2}
+ CAND seg 005c96db75 net='RESULT2' L18 (10925,-2825)->(11125,-2825)
+ CAND seg 009d571b1e net='RESULT2' L18 (12112.5,-725)->(12425,-412.5)
+ CAND seg 0144d2bc68 net='IMAGE_READY' L18 (10687.5,-1375)->(10862.5,-1200)
+ CAND seg 01a8f854a6 net='DATA7' L2 (4862.5,-1625)->(4725,-1762.5)
+ CAND seg 01ec6c1b31 net='RESET_N' L1 (5750,-2262.5)->(5725,-2287.5)
+ CAND seg 01ff5a9116 net='ERROR_CODE1' L17 (10175,-2225)->(10187.5,-2212.5)
+ CAND seg 04d83541e2 net='DATA7' L16 (4600,-1562.5)->(4537.5,-1625)
+ CAND seg 04e1851b82 net='ERROR_CODE1' L15 (11175,-450)->(11175,-337.5)
+ CAND seg 0503537f88 net='RESET_N' L2 (1662.5,-1850)->(1675,-1837.5)
+ CAND seg 054ce4fd6c net='RESULT2' L17 (8975,-2150)->(8975,-2400)
+ CAND seg 057ad54c53 net='DATA7' L1 (4512.5,-1525)->(4487.5,-1525)
+ CAND seg 0628b2e999 net='DATA7' L17 (4575,-1725)->(4487.5,-1725)
+ CAND seg 068f59f645 net='DATA7' L16 (5525,-625)->(5437.5,-625)
+ CAND seg 0807f79c8b net='DATA7' L2 (5062.5,-1137.5)->(5062.5,-1150)
+ CAND seg 0858a5c5af net='IMAGE_READY' L16 (10887.5,-987.5)->(10887.5,-875)
+ CAND seg 08a95e8b63 net='RESULT2' L18 (11537.5,-2462.5)->(11575,-2425)
+ CAND seg 0a6eaedd2d net='IMAGE_DONE_N' L15 (11237.5,-512.5)->(11387.5,-512.5)
+ CAND seg 0b4a079e9d net='DATA7' L1 (4687.5,-1337.5)->(4687.5,-1350)
+ CAND seg 0bb3595fbd net='DATA7' L2 (4450,-1662.5)->(4425,-1662.5)
+ CAND seg 0c26bbcf99 net='RESULT2' L18 (11125,-2825)->(11425,-2525)
+ CAND seg 0d1652e099 net='DATA7' L16 (5400,-687.5)->(5362.5,-725)
+ CAND seg 0d1b5ac998 net='RESET_N' L1 (4600,-2375)->(4562.5,-2375)
+ CAND seg 0d477fd18d net='RESET_N' L1 (5400,-2812.5)->(5362.5,-2850)
+ CAND seg 0dad648c99 net='DATA7' L2 (5337.5,-1225)->(5037.5,-1525)
+ CAND seg 0fd712033f net='DATA7' L17 (4712.5,-1762.5)->(4662.5,-1762.5)
+ CAND seg 104ca27886 net='DATA7' L15 (5725,-700)->(5637.5,-700)
+ CAND seg 11a96aed84 net='BUSY' L1 (10387.5,-1587.5)->(10387.5,-1575)
+ CAND seg 11d41ed637 net='RESULT2' L18 (9050,-2712.5)->(9075,-2737.5)
+ CAND seg 1214bf12b1 net='ERROR_CODE1' L1 (11125,-1525)->(11300,-1350)
+ CAND seg 125d793ae1 net='DATA7' L16 (5437.5,-825)->(5400,-862.5)
+ CAND seg 12958abd1c net='DATA7' L1 (4425,-1612.5)->(4425,-1637.5)
+ CAND seg 13435ed2ba net='RESET_N' L2 (1675,-1837.5)->(1675,-1825)
+ CAND seg 138a4f44a0 net='DATA7' L2 (5362.5,-1325)->(5337.5,-1325)
+ CAND seg 14fff4a660 net='RESET_N' L15 (6150,-1825)->(6087.5,-1887.5)
+ CAND seg 150d513cb8 net='RESULT2' L15 (11212.5,-287.5)->(11237.5,-262.5)
+ CAND seg 1574651958 net='ERROR_CODE1' L1 (11062.5,-1687.5)->(11062.5,-1562.5)
+ CAND seg 15d00ce65f net='DATA7' L2 (5775,-800)->(5687.5,-887.5)
+ CAND seg 15ffe2a7f4 net='ERROR_CODE1' L1 (11100,-1525)->(11125,-1525)
+ CAND seg 163ad4a08b net='RESET_N' L2 (2662.5,-137.5)->(2675,-137.5)
+ CAND seg 173a939453 net='IMAGE_READY' L18 (10587.5,-1462.5)->(10625,-1425)
+STAR-DRY-DONE
+track-delete rc 0 t=1s
+ track-delete batch 0 n=100 rc=0 ok=True
+track-delete rc 0 t=0s
+ track-delete batch 1 n=100 rc=0 ok=True
+track-delete rc 0 t=0s
+ track-delete batch 2 n=100 rc=0 ok=True
+track-delete rc 0 t=0s
+ track-delete batch 3 n=64 rc=0 ok=True
+via-delete rc 0 t=0s
+ via-delete batch 0 n=32 rc=0 ok=True
+save-star rc 0 t=0s
+reload-star rc 0 t=11s
+STAR-APPLIED delete_fails: 0
