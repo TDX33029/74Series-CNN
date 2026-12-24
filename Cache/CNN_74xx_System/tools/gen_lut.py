@@ -1,9 +1,21 @@
 """Generate and exhaustively verify the 8x8 LUT multiplier ROM images.
 
-Two variants:
-  * unsigned (default): p = a * b, both 8-bit unsigned   (V1 contract)
-  * --signed          : p = a * int8(b), 16-bit two's complement
-                        (V2/scheme C: a = uint8 pixel, b = int8 weight)
+Variants:
+  * signed (default, V16 / scheme C production contract):
+        p = a * int8(b), 16-bit two's complement
+        a = uint8 pixel, b = int8 weight
+  * --unsigned (reference only, V1 contract):
+        p = a * b, both 8-bit unsigned
+
+File naming (important for burning):
+  * signed build    -> lut_lo.bin/.hex and lut_hi.bin/.hex   (canonical,
+                       the files simulation and production use) plus
+                       lut_lo_signed.bin/.hex, lut_hi_signed.bin/.hex
+  * --unsigned      -> lut_lo_unsigned.bin/.hex and
+                       lut_hi_unsigned.bin/.hex ONLY.  It never touches the
+                       canonical files: an earlier version left the canonical
+                       lut_hi.bin as the stale unsigned image while
+                       lut_hi.hex was signed, a burn hazard.
 """
 from __future__ import annotations
 
@@ -15,8 +27,11 @@ PROJECT_DIR = os.path.abspath(os.path.join(HERE, ".."))
 OUT = os.path.join(PROJECT_DIR, "model", "lut")
 os.makedirs(OUT, exist_ok=True)
 
-SIGNED = "--signed" in sys.argv
-TAG = "_signed" if SIGNED else ""
+UNSIGNED = "--unsigned" in sys.argv
+if "--signed" in sys.argv:
+    UNSIGNED = False
+SIGNED = not UNSIGNED
+TAG = "_signed" if SIGNED else "_unsigned"
 
 lo = bytearray(65536)
 hi = bytearray(65536)
@@ -28,27 +43,24 @@ for a in range(256):
         lo[addr] = p & 0xFF
         hi[addr] = (p >> 8) & 0xFF
 
-with open(os.path.join(OUT, f"lut_lo{TAG}.bin"), "wb") as f:
-    f.write(lo)
-with open(os.path.join(OUT, f"lut_hi{TAG}.bin"), "wb") as f:
-    f.write(hi)
-
 # Human-readable hex files for ROM programmers (one byte per line).
-with open(os.path.join(OUT, f"lut_lo{TAG}.hex"), "w", encoding="ascii", newline="\n") as f:
-    f.writelines(f"{b:02X}\n" for b in lo)
-with open(os.path.join(OUT, f"lut_hi{TAG}.hex"), "w", encoding="ascii", newline="\n") as f:
-    f.writelines(f"{b:02X}\n" for b in hi)
+def write_pair(stem: str, data: bytearray) -> None:
+    with open(os.path.join(OUT, stem + ".bin"), "wb") as f:
+        f.write(data)
+    with open(os.path.join(OUT, stem + ".hex"), "w", encoding="ascii",
+              newline="\n") as f:
+        f.writelines(f"{b:02X}\n" for b in data)
+
+
+# Tagged files always reflect this build.
+for stem, data in (("lut_lo", lo), ("lut_hi", hi)):
+    write_pair(f"{stem}{TAG}", data)
 
 if SIGNED:
-    # Scheme C is the production contract: the signed image is the canonical
-    # one that gen_rtl.py copies into rtl/init.  Keep the unsigned build for
-    # reference.
+    # Canonical names are the signed production images.  Write both .bin and
+    # .hex so they can never drift apart again.
     for stem, data in (("lut_lo", lo), ("lut_hi", hi)):
-        u = os.path.join(OUT, stem + ".hex")
-        if os.path.exists(u) and not os.path.exists(os.path.join(OUT, stem + "_unsigned.hex")):
-            os.replace(u, os.path.join(OUT, stem + "_unsigned.hex"))
-        with open(u, "w", encoding="ascii", newline="\n") as f:
-            f.writelines(f"{b:02X}\n" for b in data)
+        write_pair(stem, data)
 
 errors = 0
 for a in range(256):

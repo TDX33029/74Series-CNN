@@ -2584,3 +2584,22 @@ LED 靠右。全批跨层最小实测 **6.21 mil**。
        （导致自定义图片拿错参考报 FAIL），还残留一条半截 `vsim` 命令，
        其 `^` 续行符把后面三行（注释 + `set WBASE`）吞成了参数。
        **纪律：同一件事只实现一次，bat 只做转发。**
+
+210. **🚨 W27C512 烧录镜像：`lut_hi.bin` 曾长期是旧无符号版（2026-12-25 修复）**
+     `gen_lut.py --signed` 原来只覆盖 `lut_lo.hex`/`lut_hi.hex`，**不更新 `.bin`**
+     ⇒ 仓库里 `lut_hi.hex` 是有符号（d942fd1b…）而 `lut_hi.bin` 是无符号（c6e93852…）。
+     仿真按 `.hex` 装载（`gen_current_dut.py` 的 `MEM_OVERRIDE` 写的是 `.bin` 名，
+     但实际取同 stem 的 `.hex`），所以 16 向量仿真用的是有符号表；
+     而编程器若直接烧 `lut_hi.bin` 会得到**旧 V1 无符号表**（HI 字节 32640/65536 项不同）。
+     - 修：`gen_lut.py` 默认即有符号，`.bin` 与 `.hex` 一起写；`--unsigned` 只写
+       `lut_*_unsigned.*`，**绝不覆盖 canonical**；旧无符号 `.bin` 已删，
+       仅留 `lut_lo_unsigned.hex` / `lut_hi_unsigned.hex` 作参照。
+     - 新增 `tools/verify_w27c512_burn.py`（197 项，只读可重复）：
+       镜像存在/大小/`.bin==.hex`、LUT 全 65536 项有符号复算、5 个生成器临时沙箱
+       重放逐字节一致、final+fresh 两套网表 54 片 ROM 位号→镜像分类一致、
+       BOM 54 片集合一致、仿真 DUT 52 个 INIT 与 52 组引脚逐脚一致、
+       `accept_joint.py` → `PASS=15 UNVERIFIED=1 FAIL=0`。
+     - 清单：`docs/W27C512_BURN_LIST.md`、`BOM/W27C512_BURN_MANIFEST.csv`
+       （54 行 = 系统 52 + B13 参考 2，含每片 MD5）。
+     - 纪律：**烧录只认 canonical `.bin`/`.hex`，`*_unsigned.*` 永不烧**；
+       改任何生成器后必须重跑 `python tools/verify_w27c512_burn.py`。

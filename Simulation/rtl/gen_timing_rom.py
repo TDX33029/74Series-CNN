@@ -31,6 +31,7 @@ import os
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(HERE, "init", "timing.hex")
+OUT_BIN = os.path.join(HERE, "init", "timing.bin")
 
 IDLE, SETUP, WAIT, CAPTURE, HOLD, RELEASE, DONE, GAP_WE = range(8)
 
@@ -118,7 +119,10 @@ def main() -> int:
     words += [0] * (65536 - len(words))
     with open(OUT, "w", encoding="ascii", newline="\n") as f:
         f.write("\n".join(f"{w:02X}" for w in words) + "\n")
+    with open(OUT_BIN, "wb") as f:
+        f.write(bytes(words))
     print(f"wrote {OUT}")
+    print(f"wrote {OUT_BIN} ({len(words)} bytes)")
     for addr in range(8):
         print(f"  addr {addr:02X} -> {words[addr]:02X}")
     return 0
